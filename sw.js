@@ -1,7 +1,7 @@
 'use strict';
 
 // Service worker de la page de test. Tout est préfixé "test-ipad-".
-var VERSION = '1';
+var VERSION = '2';
 var CACHE = 'test-ipad-cache-v' + VERSION;
 var FICHIERS = [
   './',

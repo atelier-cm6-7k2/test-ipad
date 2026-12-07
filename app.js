@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var PAGE_VERSION = '1';
+  var PAGE_VERSION = '2';
   var DB_NAME = 'test-ipad-db';
   var DB_VERSION = 1;
   var JOUR_MS = 24 * 60 * 60 * 1000;
