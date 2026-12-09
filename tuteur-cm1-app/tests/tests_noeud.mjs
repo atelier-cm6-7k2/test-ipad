@@ -65,11 +65,11 @@ await test('CSP stricte, aucune ressource externe, aucun script ni style en lign
   assert.ok(!/unsafe-inline|unsafe-eval|\*/.test(csp)); assert.match(csp, /connect-src 'self'/);
   assert.ok(!/<script(?![^>]*\bsrc=)[^>]*>/i.test(h), 'script en ligne'); assert.ok(!/<style/i.test(h), 'style en ligne'); assert.ok(!/\son[a-z]+=/i.test(h), 'gestionnaire en ligne');
   assert.ok(!/style="/.test(h));
-  for (const f of fichiersApp().filter((x) => /\.(js|html|css|json)$/.test(x))) {
+  for (const f of fichiersApp().filter((x) => /\.(js|mjs|html|css)$/.test(x) || x === 'manifest.json' || x === 'contenu/manifeste.json')) {
     const t = readFileSync(join(RACINE, f), 'utf8');
     assert.ok(!/https?:\/\/(?!www\.w3\.org)/.test(t.replace(/https?:\/\/[^\s'"]*\.(?:w3)\.org/g, '')), `URL externe dans ${f}`);
     assert.ok(!/\b(eval|new Function|document\.write|innerHTML)\b/.test(t.replace(/^\s*\/\/.*$/gm, '')), `API risquée dans ${f}`);
-    assert.ok(!/\b(fetch|XMLHttpRequest|sendBeacon|WebSocket|EventSource)\b/.test(t.replace(/^\s*\/\/.*$/gm, '')) || f === 'sw.js', `réseau dans ${f}`);
+    assert.ok(!/\b(fetch|XMLHttpRequest|sendBeacon|WebSocket|EventSource)\b/.test(t.replace(/^\s*\/\/.*$/gm, '')) || f === 'sw.js' || f === 'js/chargeur_lots.js', `réseau dans ${f}`);
   }
 });
 

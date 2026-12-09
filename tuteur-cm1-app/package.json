@@ -1,9 +1,10 @@
 {
   "name": "tuteur-cm1-app",
-  "version": "4a-1",
+  "version": "4b-2-1",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/tests_noeud.mjs && node tests/tests_navigateur.mjs"
+    "test": "node tests/tests_noeud.mjs && node tests/tests_noeud_4b.mjs && node tests/tests_navigateur.mjs && node tests/tests_navigateur_4b.mjs",
+    "copier": "node outils/copier_contenu.mjs"
   }
 }

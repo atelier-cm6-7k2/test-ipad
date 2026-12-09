@@ -1,7 +1,7 @@
 'use strict';
 // Service worker de l'application. Tout est préfixé « tuteur-cm1- » (dépôt GitHub Pages partagé).
 // VERSION : à changer à CHAQUE publication (le test tests_noeud.mjs vérifie que la liste ci-dessous est complète).
-var VERSION = '4a-2';
+var VERSION = '4b-2-1';
 var CACHE = 'tuteur-cm1-cache-v' + VERSION;
 var FICHIERS = [
   './',
@@ -17,7 +17,32 @@ var FICHIERS = [
   './js/format.js',
   './js/db.js',
   './js/depot.js',
-  './js/maj.js'
+  './js/maj.js',
+  './js/version.js',
+  './js/messages.js',
+  './js/flux.js',
+  './js/figures.js',
+  './js/reglages.js',
+  './js/chargeur_lots.js',
+  './js/composants.js',
+  './js/atelier.js',
+  './js/etat_clavier.js',
+  './js/moteur/normaliser.mjs',
+  './js/moteur/detecteurs.mjs',
+  './js/moteur/classification.mjs',
+  './js/moteur/qcm.mjs',
+  './js/moteur/rng.mjs',
+  './js/moteur/erreurs.mjs',
+  './js/moteur/config.mjs',
+  './contenu/manifeste.json',
+  './contenu/lots/ACC-N1.json',
+  './contenu/lots/ACC-N2.json',
+  './contenu/lots/ACC-N3.json',
+  './contenu/lots/ACC-N4.json',
+  './contenu/lots/FRA-N1.json',
+  './contenu/lots/FRA-N2.json',
+  './contenu/lots/FRA-N3.json',
+  './contenu/lots/FRA-N4.json'
 ];
 
 self.addEventListener('install', function (event) {

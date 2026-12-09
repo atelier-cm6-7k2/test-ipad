@@ -1,0 +1,70 @@
+{
+ "format": "tuteur-cm1-manifeste-lots",
+ "version": 1,
+ "lots": [
+  {
+   "fichier": "ACC-N1.json",
+   "niveau": "ACC-N1",
+   "version_lot": "ACC-N1-expert-2",
+   "exercices": 48,
+   "octets": 94958,
+   "sha256": "85c45b2087ea5a11460750c0193196db4356f4f446c1ae3e8c7b92deca5f6def"
+  },
+  {
+   "fichier": "ACC-N2.json",
+   "niveau": "ACC-N2",
+   "version_lot": "ACC-N2-expert-2",
+   "exercices": 48,
+   "octets": 100097,
+   "sha256": "9ade8b7cab9999dc673c9b1e708171e25ae4dea84907e029828178acc9aec2c5"
+  },
+  {
+   "fichier": "ACC-N3.json",
+   "niveau": "ACC-N3",
+   "version_lot": "ACC-N3-expert-2",
+   "exercices": 48,
+   "octets": 94698,
+   "sha256": "604ca4b499238fb3be399680a5954e642b109e1d46c74f65e2db07c365c81d9f"
+  },
+  {
+   "fichier": "ACC-N4.json",
+   "niveau": "ACC-N4",
+   "version_lot": "ACC-N4-expert-1",
+   "exercices": 46,
+   "octets": 88989,
+   "sha256": "7c2f4130ec6e8307e9f7de6b756dd7b3d4385fe72e94e72e93d1acc3b3460079"
+  },
+  {
+   "fichier": "FRA-N1.json",
+   "niveau": "FRA-N1",
+   "version_lot": "FRA-N1-expert-2",
+   "exercices": 52,
+   "octets": 114494,
+   "sha256": "cb9e6b5371f29ec4fbb8e8d981d08921ec59883b75939158cf3014dea21845d1"
+  },
+  {
+   "fichier": "FRA-N2.json",
+   "niveau": "FRA-N2",
+   "version_lot": "FRA-N2-expert-2",
+   "exercices": 50,
+   "octets": 99776,
+   "sha256": "9ac001227e9069fffb281368fccb8575e388d3a4cd690008d8f3abc9f3ba3544"
+  },
+  {
+   "fichier": "FRA-N3.json",
+   "niveau": "FRA-N3",
+   "version_lot": "FRA-N3-expert-1",
+   "exercices": 54,
+   "octets": 107563,
+   "sha256": "f1be6e49eb061d7ac3822246ad60c65c3149ca9a4f952f963d4b5ff781c77900"
+  },
+  {
+   "fichier": "FRA-N4.json",
+   "niveau": "FRA-N4",
+   "version_lot": "FRA-N4-expert-1",
+   "exercices": 46,
+   "octets": 88804,
+   "sha256": "3765ab85d610cceaa32cbb55cb862124c62ef404b6f07ab7593f9e281328deec"
+  }
+ ]
+}

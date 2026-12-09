@@ -11,7 +11,8 @@ let chromium;
 try { ({ chromium } = require('playwright')); } catch (_) { ({ chromium } = require('/opt/npm-tools/node_modules/playwright')); }
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png' };
+const V1 = readFileSync(join(RACINE, 'js/version.js'), 'utf8').match(/VERSION_APP = '([^']+)'/)[1]; const V2 = V1.replace(/\d+$/, (n) => String(Number(n) + 1));
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png' };
 let versionSw = null;                                    // si défini : le serveur sert un sw.js avec cette VERSION (simule une publication)
 const serveur = http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
@@ -162,9 +163,9 @@ await test('service worker : installé, version lue, application utilisable HORS
   await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await page.waitForSelector('.carte');
   assert.ok(await page.evaluate(() => !!navigator.serviceWorker.controller), 'la page doit être contrôlée après rechargement');
   const v = await page.evaluate(async () => { const { creerMiseAJour } = await import('/js/maj.js'); return creerMiseAJour().lireVersion(); }).catch(() => null);
-  const noms = await page.evaluate(() => caches.keys()); assert.deepEqual(noms, ['tuteur-cm1-cache-v4a-1']);
+  const noms = await page.evaluate(() => caches.keys()); assert.deepEqual(noms, [`tuteur-cm1-cache-v${V1}`]);
   await ctx.setOffline(true); await page.reload(); await page.waitForSelector('.carte', { timeout: 10000 });
-  await page.waitForFunction(() => document.body.textContent.includes('Version de l\'application : 4a-1'), null, { timeout: 10000 });
+  await page.waitForFunction((v) => document.body.textContent.includes('Version de l\'application : ' + v), V1, { timeout: 10000 });
   await page.click('text=Écrire un essai'); await page.waitForFunction(() => document.querySelector('.msg').textContent.startsWith('Écrit et relu'));      // la base marche aussi hors ligne
   await ctx.setOffline(false); await ctx.close();
 });
@@ -174,20 +175,20 @@ await test('mise à jour : la nouvelle version attend, ne s\'installe pas seule,
   await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await page.waitForSelector('.carte');
   await page.click('text=Écrire un essai'); await page.waitForFunction(() => document.querySelector('.msg').textContent.startsWith('Écrit et relu'));
   await page.evaluate(() => { window.__marque = 'avant'; });
-  versionSw = '4a-2';
+  versionSw = V2;
   await page.click('text=Chercher une mise à jour');
   await page.waitForSelector('.bandeau:not([hidden])', { timeout: 10000 });
   await page.waitForTimeout(800);
   assert.equal(await page.evaluate(() => window.__marque), 'avant', 'la page n\'a pas été rechargée toute seule');
-  assert.match(await page.textContent('body'), /Version de l'application : 4a-1/, 'toujours l\'ancienne version tant qu\'on n\'applique pas');
-  assert.deepEqual((await page.evaluate(() => caches.keys())).sort(), ['tuteur-cm1-cache-v4a-1', 'tuteur-cm1-cache-v4a-2']);
+  assert.ok((await page.textContent('body')).includes('Version de l\'application : ' + V1), 'toujours l\'ancienne version tant qu\'on n\'applique pas');
+  assert.deepEqual((await page.evaluate(() => caches.keys())).sort(), [`tuteur-cm1-cache-v${V1}`, `tuteur-cm1-cache-v${V2}`]);
   await Promise.all([page.waitForEvent('load'), page.click('text=Mettre à jour maintenant')]);
-  await page.waitForSelector('.carte'); await page.waitForFunction(() => document.body.textContent.includes('Version de l\'application : 4a-2'), null, { timeout: 10000 });
+  await page.waitForSelector('.carte'); await page.waitForFunction((v) => document.body.textContent.includes('Version de l\'application : ' + v), V2, { timeout: 10000 });
   assert.equal(await page.evaluate(() => window.__marque), undefined, 'la page a bien été rechargée');
-  assert.deepEqual(await page.evaluate(() => caches.keys()), ['tuteur-cm1-cache-v4a-2'], 'l\'ancien cache est supprimé');
+  assert.deepEqual(await page.evaluate(() => caches.keys()), [`tuteur-cm1-cache-v${V2}`], 'l\'ancien cache est supprimé');
   const donnees = await page.evaluate(async () => { const { ouvrirBase } = await import('/js/db.js'); const { creerDepot } = await import('/js/depot.js'); const c = await creerDepot(await ouvrirBase()).compter(); return c.tentatives; });
   assert.equal(donnees, 1, 'les données survivent à la mise à jour');
-  await ctx.setOffline(true); await page.reload(); await page.waitForFunction(() => document.body.textContent.includes('Version de l\'application : 4a-2'), null, { timeout: 10000 });
+  await ctx.setOffline(true); await page.reload(); await page.waitForFunction((v) => document.body.textContent.includes('Version de l\'application : ' + v), V2, { timeout: 10000 });
   versionSw = null; await ctx.close();
 });
 

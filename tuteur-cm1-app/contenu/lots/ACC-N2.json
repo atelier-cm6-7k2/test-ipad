@@ -1,0 +1,3841 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "ACC-N2-expert-2",
+    "niveau": "ACC-N2",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-08"
+  },
+  "exercices": [
+    {
+      "id": "ACC-N2-0001",
+      "famille_id": "ACC-N2-F01",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les enfants (jouer)",
+      "reponses_acceptees": [
+        "jouent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "joue",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "joues",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les enfants",
+        "forme_juste": "jouent",
+        "forme_singulier": "joue"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes amis coupent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les amis (plier)",
+        "etapes": [
+          "Je cherche le sujet : les amis.",
+          "Les amis désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : plient."
+        ],
+        "resultat": "plient"
+      },
+      "jumeau_id": "ACC-N2-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0002",
+      "famille_id": "ACC-N2-F01",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les oiseaux (chanter)",
+      "reponses_acceptees": [
+        "chantent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chante",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "chantes",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les oiseaux",
+        "forme_juste": "chantent",
+        "forme_singulier": "chante"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les filles collent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les garçons (coller)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : collent."
+        ],
+        "resultat": "collent"
+      },
+      "jumeau_id": "ACC-N2-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0003",
+      "famille_id": "ACC-N2-F02",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les voisins (parler)",
+      "reponses_acceptees": [
+        "parlent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "parle",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "parles",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les voisins",
+        "forme_juste": "parlent",
+        "forme_singulier": "parle"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les garçons cachent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
+        "etapes": [
+          "Je cherche le sujet : mes sœurs.",
+          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N2-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0004",
+      "famille_id": "ACC-N2-F02",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Mes amis (marcher)",
+      "reponses_acceptees": [
+        "marchent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "marche",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "marches",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Mes amis",
+        "forme_juste": "marchent",
+        "forme_singulier": "marche"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tes cousins tirent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les élèves (lancer)",
+        "etapes": [
+          "Je cherche le sujet : les élèves.",
+          "Les élèves désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lancent."
+        ],
+        "resultat": "lancent"
+      },
+      "jumeau_id": "ACC-N2-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0005",
+      "famille_id": "ACC-N2-F03",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les garçons (manger)",
+      "reponses_acceptees": [
+        "mangent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "mange",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "manges",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les garçons",
+        "forme_juste": "mangent",
+        "forme_singulier": "mange"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tes frères (cacher)",
+        "etapes": [
+          "Je cherche le sujet : tes frères.",
+          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : cachent."
+        ],
+        "resultat": "cachent"
+      },
+      "jumeau_id": "ACC-N2-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0006",
+      "famille_id": "ACC-N2-F03",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les filles (sauter)",
+      "reponses_acceptees": [
+        "sautent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "saute",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "sautes",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les filles",
+        "forme_juste": "sautent",
+        "forme_singulier": "saute"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les enfants (pousser)",
+        "etapes": [
+          "Je cherche le sujet : les enfants.",
+          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : poussent."
+        ],
+        "resultat": "poussent"
+      },
+      "jumeau_id": "ACC-N2-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0007",
+      "famille_id": "ACC-N2-F04",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les chats (sauter)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "sautent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "saute",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "c",
+          "texte": "sautes",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les chats",
+        "forme_juste": "sautent",
+        "forme_singulier": "saute"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les élèves lancent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les filles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : les filles.",
+          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N2-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0008",
+      "famille_id": "ACC-N2-F04",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les poissons (nager)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nage",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "b",
+          "texte": "nages",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "c",
+          "texte": "nagent",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les poissons",
+        "forme_juste": "nagent",
+        "forme_singulier": "nage"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes frères posent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes cousins (couper)",
+        "etapes": [
+          "Je cherche le sujet : mes cousins.",
+          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : coupent."
+        ],
+        "resultat": "coupent"
+      },
+      "jumeau_id": "ACC-N2-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0009",
+      "famille_id": "ACC-N2-F05",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Mes frères (porter)",
+      "reponses_acceptees": [
+        "portent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "porte",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "portes",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Mes frères",
+        "forme_juste": "portent",
+        "forme_singulier": "porte"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les cousines lavent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les voisins (laver)",
+        "etapes": [
+          "Je cherche le sujet : les voisins.",
+          "Les voisins désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lavent."
+        ],
+        "resultat": "lavent"
+      },
+      "jumeau_id": "ACC-N2-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0010",
+      "famille_id": "ACC-N2-F05",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tes cousines (danser)",
+      "reponses_acceptees": [
+        "dansent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "danse",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "danses",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Tes cousines",
+        "forme_juste": "dansent",
+        "forme_singulier": "danse"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tes amis collent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les amis (plier)",
+        "etapes": [
+          "Je cherche le sujet : les amis.",
+          "Les amis désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : plient."
+        ],
+        "resultat": "plient"
+      },
+      "jumeau_id": "ACC-N2-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0011",
+      "famille_id": "ACC-N2-F06",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les garçons (regarder)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "regardes",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "b",
+          "texte": "regardent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "regarde",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les garçons",
+        "forme_juste": "regardent",
+        "forme_singulier": "regarde"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chats cachent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les garçons (coller)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : collent."
+        ],
+        "resultat": "collent"
+      },
+      "jumeau_id": "ACC-N2-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0012",
+      "famille_id": "ACC-N2-F06",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les filles (dessiner)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dessinent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "dessine",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "c",
+          "texte": "dessines",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les filles",
+        "forme_juste": "dessinent",
+        "forme_singulier": "dessine"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisins lavent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
+        "etapes": [
+          "Je cherche le sujet : mes sœurs.",
+          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N2-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0013",
+      "famille_id": "ACC-N2-F07",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les élèves (finir) leurs devoirs.",
+      "reponses_acceptees": [
+        "finissent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "finit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "finis",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les élèves",
+        "forme_juste": "finissent",
+        "forme_singulier": "finit",
+        "forme_tu": "finis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes amis coupent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les élèves (lancer)",
+        "etapes": [
+          "Je cherche le sujet : les élèves.",
+          "Les élèves désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lancent."
+        ],
+        "resultat": "lancent"
+      },
+      "jumeau_id": "ACC-N2-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0014",
+      "famille_id": "ACC-N2-F07",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les enfants (choisir) un jeu.",
+      "reponses_acceptees": [
+        "choisissent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "choisit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "choisis",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les enfants",
+        "forme_juste": "choisissent",
+        "forme_singulier": "choisit",
+        "forme_tu": "choisis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les filles collent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tes frères (cacher)",
+        "etapes": [
+          "Je cherche le sujet : tes frères.",
+          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : cachent."
+        ],
+        "resultat": "cachent"
+      },
+      "jumeau_id": "ACC-N2-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0015",
+      "famille_id": "ACC-N2-F08",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les enfants (être) contents.",
+      "reponses_acceptees": [
+        "sont"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "est",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "es",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les enfants",
+        "forme_juste": "sont",
+        "forme_singulier": "est",
+        "forme_tu": "es"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les garçons cachent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les enfants (pousser)",
+        "etapes": [
+          "Je cherche le sujet : les enfants.",
+          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : poussent."
+        ],
+        "resultat": "poussent"
+      },
+      "jumeau_id": "ACC-N2-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0016",
+      "famille_id": "ACC-N2-F08",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les voisins (avoir) un chien.",
+      "reponses_acceptees": [
+        "ont"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "a",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "as",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les voisins",
+        "forme_juste": "ont",
+        "forme_singulier": "a"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tes cousins tirent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les filles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : les filles.",
+          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N2-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0017",
+      "famille_id": "ACC-N2-F09",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les élèves (aller) à la piscine.",
+      "reponses_acceptees": [
+        "vont"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "va",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "vas",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les élèves",
+        "forme_juste": "vont",
+        "forme_singulier": "va"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes cousins (couper)",
+        "etapes": [
+          "Je cherche le sujet : mes cousins.",
+          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : coupent."
+        ],
+        "resultat": "coupent"
+      },
+      "jumeau_id": "ACC-N2-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0018",
+      "famille_id": "ACC-N2-F09",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les filles (faire) un dessin.",
+      "reponses_acceptees": [
+        "font"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "fait",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "fais",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les filles",
+        "forme_juste": "font",
+        "forme_singulier": "fait",
+        "forme_tu": "fais"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les voisins (laver)",
+        "etapes": [
+          "Je cherche le sujet : les voisins.",
+          "Les voisins désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lavent."
+        ],
+        "resultat": "lavent"
+      },
+      "jumeau_id": "ACC-N2-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0019",
+      "famille_id": "ACC-N2-F10",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : La voiture des voisins (rouler) vite.",
+      "reponses_acceptees": [
+        "roule"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "roulent",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "La voiture des voisins",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "roule",
+        "forme_distracteur": "roulent"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Le sac des élèves contient : on parle du sac, pas des élèves."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les fenêtres du salon (s'ouvrir)",
+        "etapes": [
+          "Je me demande qui agit : les fenêtres.",
+          "Le nom chef du groupe s'écrit au pluriel.",
+          "Le verbe s'accorde avec les fenêtres, pas avec le salon.",
+          "J'écris : s'ouvrent."
+        ],
+        "resultat": "s'ouvrent"
+      },
+      "jumeau_id": "ACC-N2-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0020",
+      "famille_id": "ACC-N2-F10",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Le cahier des enfants (tomber) sur le sol.",
+      "reponses_acceptees": [
+        "tombe"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "tombent",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Le cahier des enfants",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "tombe",
+        "forme_distracteur": "tombent"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les cloches de l'église sonnent : on parle des cloches, pas de l'église."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Le toit des maisons (briller)",
+        "etapes": [
+          "Je me demande qui agit : le toit.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec le toit, pas avec les maisons.",
+          "J'écris : brille."
+        ],
+        "resultat": "brille"
+      },
+      "jumeau_id": "ACC-N2-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0021",
+      "famille_id": "ACC-N2-F11",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Les enfants de la voisine (jouer) dehors.",
+      "reponses_acceptees": [
+        "jouent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "joue",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Les enfants de la voisine",
+        "noyau_nombre": "p",
+        "distracteur_nombre": "s",
+        "forme_juste": "jouent",
+        "forme_distracteur": "joue"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Le chien des voisins dort : on parle du chien, pas des voisins."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : La clé des portes (briller)",
+        "etapes": [
+          "Je me demande qui agit : la clé.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec la clé, pas avec les portes.",
+          "J'écris : brille."
+        ],
+        "resultat": "brille"
+      },
+      "jumeau_id": "ACC-N2-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0022",
+      "famille_id": "ACC-N2-F11",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Les amis de ma sœur (chanter) bien.",
+      "reponses_acceptees": [
+        "chantent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chante",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Les amis de ma sœur",
+        "noyau_nombre": "p",
+        "distracteur_nombre": "s",
+        "forme_juste": "chantent",
+        "forme_distracteur": "chante"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les fenêtres du salon s'ouvrent : on parle des fenêtres, pas du salon."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Le drapeau des équipes (flotter)",
+        "etapes": [
+          "Je me demande qui agit : le drapeau.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec le drapeau, pas avec les équipes.",
+          "J'écris : flotte."
+        ],
+        "resultat": "flotte"
+      },
+      "jumeau_id": "ACC-N2-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0023",
+      "famille_id": "ACC-N2-F12",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : La porte des classes (fermer) mal.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ferment",
+          "correct": false,
+          "erreur_type": "ACC-PRE-05"
+        },
+        {
+          "id": "b",
+          "texte": "fermes",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "ferme",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "La porte des classes",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "ferme",
+        "forme_distracteur": "ferment"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Le toit des maisons brille : on parle du toit, pas des maisons."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les fleurs du jardin (pousser)",
+        "etapes": [
+          "Je me demande qui agit : les fleurs.",
+          "Le nom chef du groupe s'écrit au pluriel.",
+          "Le verbe s'accorde avec les fleurs, pas avec le jardin.",
+          "J'écris : poussent."
+        ],
+        "resultat": "poussent"
+      },
+      "jumeau_id": "ACC-N2-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0024",
+      "famille_id": "ACC-N2-F12",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les roues du vélo (grincer) fort.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "grinces",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "grincent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "grince",
+          "correct": false,
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Les roues du vélo",
+        "noyau_nombre": "p",
+        "distracteur_nombre": "s",
+        "forme_juste": "grincent",
+        "forme_distracteur": "grince"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "La clé des portes brille : on parle de la clé, pas des portes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les lumières de la rue (clignoter)",
+        "etapes": [
+          "Je me demande qui agit : les lumières.",
+          "Le nom chef du groupe s'écrit au pluriel.",
+          "Le verbe s'accorde avec les lumières, pas avec la rue.",
+          "J'écris : clignotent."
+        ],
+        "resultat": "clignotent"
+      },
+      "jumeau_id": "ACC-N2-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0025",
+      "famille_id": "ACC-N2-F13",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les enfants (grandir) vite.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "grandit",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "b",
+          "texte": "grandis",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "c",
+          "texte": "grandissent",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les enfants",
+        "forme_juste": "grandissent",
+        "forme_singulier": "grandit",
+        "forme_tu": "grandis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes amis coupent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les filles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : les filles.",
+          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N2-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0026",
+      "famille_id": "ACC-N2-F13",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les élèves (remplir) la boîte.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "remplis",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "b",
+          "texte": "remplissent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "remplit",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les élèves",
+        "forme_juste": "remplissent",
+        "forme_singulier": "remplit",
+        "forme_tu": "remplis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les filles collent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes cousins (couper)",
+        "etapes": [
+          "Je cherche le sujet : mes cousins.",
+          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : coupent."
+        ],
+        "resultat": "coupent"
+      },
+      "jumeau_id": "ACC-N2-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0027",
+      "famille_id": "ACC-N2-F14",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Le frère de mes amis (arriver) demain.",
+      "reponses_acceptees": [
+        "arrive"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivent",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Le frère de mes amis",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "arrive",
+        "forme_distracteur": "arrivent"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les lumières de la rue clignotent : on parle des lumières, pas de la rue."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Le panier des fruits (peser)",
+        "etapes": [
+          "Je me demande qui agit : le panier.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec le panier, pas avec les fruits.",
+          "J'écris : pèse."
+        ],
+        "resultat": "pèse"
+      },
+      "jumeau_id": "ACC-N2-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0028",
+      "famille_id": "ACC-N2-F14",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : La maison des voisins (briller) la nuit.",
+      "reponses_acceptees": [
+        "brille"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "brillent",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "La maison des voisins",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "brille",
+        "forme_distracteur": "brillent"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "La boîte des crayons glisse : on parle de la boîte, pas des crayons."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Le sac des élèves (contenir)",
+        "etapes": [
+          "Je me demande qui agit : le sac.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec le sac, pas avec les élèves.",
+          "J'écris : contient."
+        ],
+        "resultat": "contient"
+      },
+      "jumeau_id": "ACC-N2-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0029",
+      "famille_id": "ACC-N2-F15",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les enfants (venir) tard.",
+      "reponses_acceptees": [
+        "viennent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "vient",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "viens",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les enfants",
+        "forme_juste": "viennent",
+        "forme_singulier": "vient",
+        "forme_tu": "viens"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les garçons (coller)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : collent."
+        ],
+        "resultat": "collent"
+      },
+      "jumeau_id": "ACC-N2-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0030",
+      "famille_id": "ACC-N2-F15",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les voisins (prendre) le train.",
+      "reponses_acceptees": [
+        "prennent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "prend",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "prends",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les voisins",
+        "forme_juste": "prennent",
+        "forme_singulier": "prend"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
+        "etapes": [
+          "Je cherche le sujet : mes sœurs.",
+          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N2-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0031",
+      "famille_id": "ACC-N2-F16",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les élèves (dire) la vérité.",
+      "reponses_acceptees": [
+        "disent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "dis",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les élèves",
+        "forme_juste": "disent",
+        "forme_singulier": "dit",
+        "forme_tu": "dis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les élèves lancent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les élèves (lancer)",
+        "etapes": [
+          "Je cherche le sujet : les élèves.",
+          "Les élèves désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lancent."
+        ],
+        "resultat": "lancent"
+      },
+      "jumeau_id": "ACC-N2-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0032",
+      "famille_id": "ACC-N2-F16",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Mes amis (voir) la mer.",
+      "reponses_acceptees": [
+        "voient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "voit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "vois",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Mes amis",
+        "forme_juste": "voient",
+        "forme_singulier": "voit",
+        "forme_tu": "vois"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes frères posent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tes frères (cacher)",
+        "etapes": [
+          "Je cherche le sujet : tes frères.",
+          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : cachent."
+        ],
+        "resultat": "cachent"
+      },
+      "jumeau_id": "ACC-N2-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0033",
+      "famille_id": "ACC-N2-F17",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les parents (pouvoir) venir.",
+      "reponses_acceptees": [
+        "peuvent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "peut",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "peux",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les parents",
+        "forme_juste": "peuvent",
+        "forme_singulier": "peut",
+        "forme_tu": "peux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les cousines lavent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les enfants (pousser)",
+        "etapes": [
+          "Je cherche le sujet : les enfants.",
+          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : poussent."
+        ],
+        "resultat": "poussent"
+      },
+      "jumeau_id": "ACC-N2-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0034",
+      "famille_id": "ACC-N2-F17",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les enfants (vouloir) jouer.",
+      "reponses_acceptees": [
+        "veulent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "veut",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "veux",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les enfants",
+        "forme_juste": "veulent",
+        "forme_singulier": "veut",
+        "forme_tu": "veux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tes amis collent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les filles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : les filles.",
+          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N2-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0035",
+      "famille_id": "ACC-N2-F18",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Le livre des élèves (être) sur la table.",
+      "reponses_acceptees": [
+        "est"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "sont",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Le livre des élèves",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "est",
+        "forme_distracteur": "sont"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Le toit des maisons brille : on parle du toit, pas des maisons."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les fleurs du jardin (pousser)",
+        "etapes": [
+          "Je me demande qui agit : les fleurs.",
+          "Le nom chef du groupe s'écrit au pluriel.",
+          "Le verbe s'accorde avec les fleurs, pas avec le jardin.",
+          "J'écris : poussent."
+        ],
+        "resultat": "poussent"
+      },
+      "jumeau_id": "ACC-N2-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0036",
+      "famille_id": "ACC-N2-F18",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : L'ami de mes frères (avoir) un vélo.",
+      "reponses_acceptees": [
+        "a"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "ont",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "L'ami de mes frères",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "a",
+        "forme_distracteur": "ont"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "La clé des portes brille : on parle de la clé, pas des portes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les lumières de la rue (clignoter)",
+        "etapes": [
+          "Je me demande qui agit : les lumières.",
+          "Le nom chef du groupe s'écrit au pluriel.",
+          "Le verbe s'accorde avec les lumières, pas avec la rue.",
+          "J'écris : clignotent."
+        ],
+        "resultat": "clignotent"
+      },
+      "jumeau_id": "ACC-N2-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0037",
+      "famille_id": "ACC-N2-F19",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Les parents de l'élève (venir) demain.",
+      "reponses_acceptees": [
+        "viennent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "vient",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Les parents de l'élève",
+        "noyau_nombre": "p",
+        "distracteur_nombre": "s",
+        "forme_juste": "viennent",
+        "forme_distracteur": "vient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Le drapeau des équipes flotte : on parle du drapeau, pas des équipes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : La boîte des crayons (glisser)",
+        "etapes": [
+          "Je me demande qui agit : la boîte.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec la boîte, pas avec les crayons.",
+          "J'écris : glisse."
+        ],
+        "resultat": "glisse"
+      },
+      "jumeau_id": "ACC-N2-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0038",
+      "famille_id": "ACC-N2-F19",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Les voisins de mon ami (prendre) le bus.",
+      "reponses_acceptees": [
+        "prennent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "prend",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Les voisins de mon ami",
+        "noyau_nombre": "p",
+        "distracteur_nombre": "s",
+        "forme_juste": "prennent",
+        "forme_distracteur": "prend"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les fleurs du jardin poussent : on parle des fleurs, pas du jardin."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les oiseaux de la forêt (siffler)",
+        "etapes": [
+          "Je me demande qui agit : les oiseaux.",
+          "Le nom chef du groupe s'écrit au pluriel.",
+          "Le verbe s'accorde avec les oiseaux, pas avec la forêt.",
+          "J'écris : sifflent."
+        ],
+        "resultat": "sifflent"
+      },
+      "jumeau_id": "ACC-N2-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0039",
+      "famille_id": "ACC-N2-F20",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Le professeur des élèves (aller) à la cantine.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "va",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "vont",
+          "correct": false,
+          "erreur_type": "ACC-PRE-05"
+        },
+        {
+          "id": "c",
+          "texte": "vas",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Le professeur des élèves",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "va",
+        "forme_distracteur": "vont"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les lumières de la rue clignotent : on parle des lumières, pas de la rue."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Le panier des fruits (peser)",
+        "etapes": [
+          "Je me demande qui agit : le panier.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec le panier, pas avec les fruits.",
+          "J'écris : pèse."
+        ],
+        "resultat": "pèse"
+      },
+      "jumeau_id": "ACC-N2-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0040",
+      "famille_id": "ACC-N2-F20",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Les élèves de la classe (aller) en sortie.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "va",
+          "correct": false,
+          "erreur_type": "ACC-PRE-05"
+        },
+        {
+          "id": "b",
+          "texte": "vas",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "vont",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Les élèves de la classe",
+        "noyau_nombre": "p",
+        "distracteur_nombre": "s",
+        "forme_juste": "vont",
+        "forme_distracteur": "va"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "La boîte des crayons glisse : on parle de la boîte, pas des crayons."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Le sac des élèves (contenir)",
+        "etapes": [
+          "Je me demande qui agit : le sac.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec le sac, pas avec les élèves.",
+          "J'écris : contient."
+        ],
+        "resultat": "contient"
+      },
+      "jumeau_id": "ACC-N2-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0041",
+      "famille_id": "ACC-N2-F21",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les enfants (danser)",
+      "reponses_acceptees": [
+        "dansent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "danse",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "danses",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les enfants",
+        "forme_juste": "dansent",
+        "forme_singulier": "danse"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tes frères (cacher)",
+        "etapes": [
+          "Je cherche le sujet : tes frères.",
+          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : cachent."
+        ],
+        "resultat": "cachent"
+      },
+      "jumeau_id": "ACC-N2-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0042",
+      "famille_id": "ACC-N2-F21",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les garçons (chanter)",
+      "reponses_acceptees": [
+        "chantent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chante",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "chantes",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les garçons",
+        "forme_juste": "chantent",
+        "forme_singulier": "chante"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les enfants (pousser)",
+        "etapes": [
+          "Je cherche le sujet : les enfants.",
+          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : poussent."
+        ],
+        "resultat": "poussent"
+      },
+      "jumeau_id": "ACC-N2-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0043",
+      "famille_id": "ACC-N2-F22",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les voisins (dessiner)",
+      "reponses_acceptees": [
+        "dessinent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dessine",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "dessines",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les voisins",
+        "forme_juste": "dessinent",
+        "forme_singulier": "dessine"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les élèves lancent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les filles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : les filles.",
+          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N2-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0044",
+      "famille_id": "ACC-N2-F22",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les élèves (parler)",
+      "reponses_acceptees": [
+        "parlent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "parle",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "parles",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les élèves",
+        "forme_juste": "parlent",
+        "forme_singulier": "parle"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes frères posent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes cousins (couper)",
+        "etapes": [
+          "Je cherche le sujet : mes cousins.",
+          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : coupent."
+        ],
+        "resultat": "coupent"
+      },
+      "jumeau_id": "ACC-N2-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0045",
+      "famille_id": "ACC-N2-F23",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : Le chat des voisins (grimper) au mur.",
+      "reponses_acceptees": [
+        "grimpe"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "grimpent",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "Le chat des voisins",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "grimpe",
+        "forme_distracteur": "grimpent"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Le chien des voisins dort : on parle du chien, pas des voisins."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : La clé des portes (briller)",
+        "etapes": [
+          "Je me demande qui agit : la clé.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec la clé, pas avec les portes.",
+          "J'écris : brille."
+        ],
+        "resultat": "brille"
+      },
+      "jumeau_id": "ACC-N2-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0046",
+      "famille_id": "ACC-N2-F23",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T7"
+      ],
+      "consigne": "Écris le verbe au présent : La chaise des élèves (bouger) un peu.",
+      "reponses_acceptees": [
+        "bouge"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "bougent",
+          "erreur_type": "ACC-PRE-05"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-05"
+      ],
+      "donnees": {
+        "modele": "accord_distracteur",
+        "sujet": "La chaise des élèves",
+        "noyau_nombre": "s",
+        "distracteur_nombre": "p",
+        "forme_juste": "bouge",
+        "forme_distracteur": "bougent"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle-t-on surtout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche le nom chef du groupe sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les fenêtres du salon s'ouvrent : on parle des fenêtres, pas du salon."
+        },
+        {
+          "niveau": 4,
+          "texte": "Demande : qui agit ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Le drapeau des équipes (flotter)",
+        "etapes": [
+          "Je me demande qui agit : le drapeau.",
+          "Le nom chef du groupe s'écrit au singulier.",
+          "Le verbe s'accorde avec le drapeau, pas avec les équipes.",
+          "J'écris : flotte."
+        ],
+        "resultat": "flotte"
+      },
+      "jumeau_id": "ACC-N2-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0047",
+      "famille_id": "ACC-N2-F24",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les oiseaux (voler) haut.",
+      "reponses_acceptees": [
+        "volent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "vole",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "voles",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les oiseaux",
+        "forme_juste": "volent",
+        "forme_singulier": "vole"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chats cachent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Les garçons (coller)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : collent."
+        ],
+        "resultat": "collent"
+      },
+      "jumeau_id": "ACC-N2-0048",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N2-0048",
+      "famille_id": "ACC-N2-F24",
+      "competence_id": "ACC-N2",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Les voisins (habiter) ici.",
+      "reponses_acceptees": [
+        "habitent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "habite",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "habites",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Les voisins",
+        "forme_juste": "habitent",
+        "forme_singulier": "habite"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui agit ? Un seul sujet ou plusieurs ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisins lavent : sujet au pluriel, verbe terminé par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
+        "etapes": [
+          "Je cherche le sujet : mes sœurs.",
+          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N2-0047",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}

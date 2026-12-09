@@ -17,3 +17,64 @@ h2 { font-size: 21px; margin: 0 0 6px; }
 pre.detail { white-space: pre-wrap; word-break: break-word; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px; margin: 8px 0; font: 14px/1.4 ui-monospace, Menlo, monospace; }
 input[type=file] { font: inherit; max-width: 100%; }
 .bandeau { background: #fef3c7; border: 2px solid var(--attention); border-radius: 12px; padding: 12px; margin: 12px 0; }
+
+/* ====================== 4b : atelier et composants de l'enfant ====================== */
+main.large { max-width: 1040px; }
+body.en-exercice header { display: none; }
+body { touch-action: manipulation; -webkit-touch-callout: none; }
+.btn.petit { min-height: 44px; padding: 6px 14px; font-size: 16px; }
+.btn[aria-disabled="true"] { background: #94a3b8; }
+.btn.sec[aria-disabled="true"] { background: #fff; color: #64748b; border-color: #94a3b8; }
+.cache { display: none !important; }
+.ligne.haut { align-items: center; }
+.ligne.haut h2 { margin: 0; }
+.choix { display: flex; flex-wrap: wrap; gap: 8px; }
+.choix label { min-height: 48px; padding: 8px 14px; border: 2px solid #94a3b8; border-radius: 12px; background: #fff; display: inline-flex; align-items: center; gap: 8px; }
+.choix input { width: 22px; height: 22px; }
+.champ-id { font: 20px/1.3 ui-monospace, Menlo, monospace; min-height: 48px; padding: 6px 12px; border: 2px solid #334155; border-radius: 10px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.barre-atelier { display: flex; align-items: center; gap: 14px; margin: 4px 0 8px; color: var(--gris); font-size: 15px; }
+
+/* Exercice : en paysage, énoncé à gauche et saisie à droite ; en portrait, tout en colonne. */
+.exercice { --touche: 64px; --ecart: 8px; font-size: 20px; display: grid; grid-template-columns: 1fr; gap: 12px; align-items: start; }
+.exercice.t56 { --touche: 56px; } .exercice.t64 { --touche: 64px; } .exercice.t72 { --touche: 72px; }
+.exercice.f-grande { font-size: 24px; } .exercice.f-tres_grande { font-size: 28px; }
+@media (orientation: landscape) { .exercice { grid-template-columns: minmax(340px, 1fr) auto; column-gap: 40px; } .exercice.g-saisie_texte { grid-template-columns: 1fr; max-width: 720px; margin: 0 auto; } }
+.exercice.exemple { grid-template-columns: 1fr; max-width: 760px; margin: 0 auto; }
+.consigne { font-size: 1.3em; font-weight: 600; margin: 4px 0 8px; line-height: 1.3; }
+.affirmation { font-size: 1.4em; font-weight: 700; color: #1e3a8a; background: #eff6ff; border-radius: 12px; padding: 10px 14px; margin: 6px 0; }
+.figure { display: block; width: 100%; max-width: 560px; height: auto; margin: 6px 0; }
+.fig-contour { stroke: #0f172a; stroke-width: 3; }
+.fig-part { stroke: #0f172a; stroke-width: 2; }
+.fig-fond-colorie { fill: #bfdbfe; } .fig-hachure { stroke: #1d4ed8; }
+.fig-axe { stroke: #0f172a; stroke-width: 4; } .fig-trait { stroke: #0f172a; stroke-width: 3; } .fig-trait-principal { stroke-width: 5; }
+.fig-etiquette { font: 700 28px -apple-system, system-ui, sans-serif; fill: #0f172a; }
+.fig-point { fill: #1d4ed8; stroke: #0f172a; stroke-width: 3; } .fig-fleche { stroke: #1d4ed8; stroke-width: 4; }
+.retour { min-height: 1.6em; font-size: 1.05em; font-weight: 600; margin: 8px 0; padding: 0; }
+.retour.juste { color: var(--ok); border-left: 6px solid var(--ok); padding-left: 10px; }
+.retour.info { color: #1e3a8a; border-left: 6px solid var(--bleu); padding-left: 10px; }
+.aides { margin: 6px 0; padding-left: 22px; font-size: .9em; } .aides li { margin: 4px 0; }
+.etapes li { margin: 6px 0; } .resultat-exemple { font-weight: 700; font-size: 1.2em; }
+
+.reponse { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions .btn { min-height: 56px; font-size: 1em; }
+.actions .valider { flex: 1 1 100%; min-height: 64px; font-size: 1.15em; }
+.affichage { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 4px 0; min-height: 140px; }
+.fraction { display: inline-flex; flex-direction: column; align-items: center; }
+.fraction .barre { width: 150px; border-top: 5px solid #0f172a; margin: 6px 0; }
+.case { width: 140px; height: 60px; font: 700 42px/1 -apple-system, system-ui, sans-serif; color: #0f172a; background: #fff; border: 3px solid #94a3b8; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0; }
+.case.active { border-color: var(--bleu); box-shadow: 0 0 0 4px #bfdbfe; }
+.case .vide { color: #64748b; }
+.clavier { display: grid; grid-template-columns: repeat(3, var(--touche)); grid-auto-rows: var(--touche); gap: var(--ecart); justify-content: center; }
+.clavier.inactif, .saisie-choix.inactif { opacity: .55; pointer-events: none; }
+.touche { width: var(--touche); height: var(--touche); padding: 0; font: 600 30px/1 -apple-system, system-ui, sans-serif; color: #0f172a; background: #fff; border: 2px solid #64748b; border-radius: 14px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.touche:active { background: #dbeafe; } .touche.action { background: #e2e8f0; font-size: 34px; } .touche.vide-cellule { visibility: hidden; }
+.saisie-choix { display: flex; flex-direction: column; gap: 10px; }
+.choix-gros { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 18px; font: 600 1.1em/1.2 -apple-system, system-ui, sans-serif; text-align: left; color: #0f172a; background: #fff; border: 3px solid #64748b; border-radius: 14px; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.choix-gros .coche { flex: none; width: 26px; height: 26px; border: 3px solid #475569; border-radius: 50%; background: #fff; }
+.choix-gros.choisi { border-color: var(--bleu); background: #dbeafe; box-shadow: 0 0 0 4px #bfdbfe; }
+.choix-gros.choisi .coche { background: var(--bleu); border-color: var(--bleu); box-shadow: inset 0 0 0 5px #fff; }
+.champ { font: 28px/1.3 system-ui, -apple-system, sans-serif; width: 100%; padding: 12px 14px; border: 3px solid #334155; border-radius: 12px; margin: 4px 0; }
+.champ:disabled { background: #f1f5f9; }
+.touche:focus-visible, .btn:focus-visible, .case:focus-visible, .choix-gros:focus-visible { outline: 4px solid #f59e0b; outline-offset: 2px; }

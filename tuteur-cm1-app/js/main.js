@@ -1,9 +1,11 @@
-// main.js : page technique de l'étape 4a. Les vrais écrans (E1 à E12) arrivent en 4b à 4d ; ce fichier sera remplacé.
+// main.js : page technique (4a) et accès à l'atelier d'exercices (4b). Les vrais écrans (E1 à E12) arrivent en 4c et 4d.
 import { ouvrirBase } from './db.js';
 import { creerDepot, demanderPersistance, estimerStockage } from './depot.js';
 import { creerHorloge } from './horloge.js';
 import { creerMiseAJour } from './maj.js';
 import { resumerExport, validerExport } from './format.js';
+import { VERSION_APP } from './version.js';
+import { afficherAtelier } from './atelier.js';
 
 const racine = document.getElementById('racine');
 const horloge = creerHorloge();
@@ -17,7 +19,7 @@ const btn = (texte, f, sec = false) => { const b = el('button', { type: 'button'
 let depot = null;
 
 async function afficher() {
-  racine.replaceChildren();
+  racine.replaceChildren(); racine.classList.remove('large'); document.body.classList.remove('en-exercice');
   const infos = el('pre', { class: 'detail' });
   const rafraichir = async () => {
     const lignes = [];
@@ -28,6 +30,7 @@ async function afficher() {
     const e = await estimerStockage(); if (e) lignes.push(`Espace utilisé : ${(e.utilise / 1048576).toFixed(1)} Mo sur ${(e.quota / 1048576).toFixed(0)} Mo`);
     infos.textContent = lignes.join('\n');
   };
+  racine.append(carte('Atelier d’exercices (test)', el('p', { class: 'aide', texte: 'Joue des exercices réels un par un pour tester les écrans et les claviers. Rien n’est enregistré.' }), btn('Ouvrir l’atelier', async () => { globalThis.location.hash = '#atelier'; }, false)));
   racine.append(carte('État', infos, btn('Actualiser', rafraichir, true)));
 
   racine.append(carte('Essai d’écriture',
@@ -73,11 +76,16 @@ async function afficher() {
 async function demarrer() {
   try {
     const db = await ouvrirBase();
-    depot = creerDepot(db, { versionApp: '4a-1', horloge });
+    depot = creerDepot(db, { versionApp: VERSION_APP, horloge });
     await maj.demarrer();
-    await afficher();
+    await route();
   } catch (e) {
     racine.replaceChildren(el('div', { class: 'bandeau' }, el('strong', { texte: 'Le stockage n’est pas disponible. ' }), el('span', { texte: e && e.message ? e.message : String(e) })));
   }
 }
+async function route() {
+  if (globalThis.location.hash === '#atelier') await afficherAtelier({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
+  else await afficher();
+}
+globalThis.addEventListener('hashchange', () => { if (depot) route().catch((e) => dire(e && e.message ? e.message : String(e), 'etat-ko')); });
 demarrer();

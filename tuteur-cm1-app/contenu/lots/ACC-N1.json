@@ -1,0 +1,3768 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "ACC-N1-expert-2",
+    "niveau": "ACC-N1",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-08"
+  },
+  "exercices": [
+    {
+      "id": "ACC-N1-0001",
+      "famille_id": "ACC-N1-F01",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (chanter)",
+      "reponses_acceptees": [
+        "chantes"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chante",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "chanter",
+        "forme_juste": "chantes"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu coupes : avec tu, couper se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (lancer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue lancer avec tu : lance.",
+          "J'ajoute le s à la fin : lances."
+        ],
+        "resultat": "lances"
+      },
+      "jumeau_id": "ACC-N1-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0002",
+      "famille_id": "ACC-N1-F01",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (danser)",
+      "reponses_acceptees": [
+        "danses"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "danse",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "danser",
+        "forme_juste": "danses"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu colles : avec tu, coller se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (poser)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue poser avec tu : pose.",
+          "J'ajoute le s à la fin : poses."
+        ],
+        "resultat": "poses"
+      },
+      "jumeau_id": "ACC-N1-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0003",
+      "famille_id": "ACC-N1-F02",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (sauter)",
+      "reponses_acceptees": [
+        "sautes"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "saute",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "sauter",
+        "forme_juste": "sautes"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu pousses : avec tu, pousser se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (tirer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue tirer avec tu : tire.",
+          "J'ajoute le s à la fin : tires."
+        ],
+        "resultat": "tires"
+      },
+      "jumeau_id": "ACC-N1-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0004",
+      "famille_id": "ACC-N1-F02",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (marcher)",
+      "reponses_acceptees": [
+        "marches"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "marche",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "marcher",
+        "forme_juste": "marches"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu caches : avec tu, cacher se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (fermer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue fermer avec tu : ferme.",
+          "J'ajoute le s à la fin : fermes."
+        ],
+        "resultat": "fermes"
+      },
+      "jumeau_id": "ACC-N1-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0005",
+      "famille_id": "ACC-N1-F03",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (regarder)",
+      "reponses_acceptees": [
+        "regardent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "regarde",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "regardes",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "regardent",
+        "forme_singulier": "regarde"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (plier)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : plient."
+        ],
+        "resultat": "plient"
+      },
+      "jumeau_id": "ACC-N1-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0006",
+      "famille_id": "ACC-N1-F03",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (nager)",
+      "reponses_acceptees": [
+        "nagent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "nage",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "nages",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "nagent",
+        "forme_singulier": "nage"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (lancer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lancent."
+        ],
+        "resultat": "lancent"
+      },
+      "jumeau_id": "ACC-N1-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0007",
+      "famille_id": "ACC-N1-F04",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (ranger)",
+      "reponses_acceptees": [
+        "rangent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "range",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "ranges",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "rangent",
+        "forme_singulier": "range"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (poser)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N1-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0008",
+      "famille_id": "ACC-N1-F04",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (dessiner)",
+      "reponses_acceptees": [
+        "dessinent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dessine",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "dessines",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "dessinent",
+        "forme_singulier": "dessine"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N1-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0009",
+      "famille_id": "ACC-N1-F05",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Ils (manger)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "mangent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "mange",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "c",
+          "texte": "manges",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "mangent",
+        "forme_singulier": "mange"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (fermer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : ferment."
+        ],
+        "resultat": "ferment"
+      },
+      "jumeau_id": "ACC-N1-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0010",
+      "famille_id": "ACC-N1-F05",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Elles (ramasser)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ramasse",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "b",
+          "texte": "ramasses",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "c",
+          "texte": "ramassent",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "ramassent",
+        "forme_singulier": "ramasse"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (plier)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : plient."
+        ],
+        "resultat": "plient"
+      },
+      "jumeau_id": "ACC-N1-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0011",
+      "famille_id": "ACC-N1-F06",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Tu (dessiner)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dessinent",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "dessines",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "dessine",
+          "correct": false,
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "dessiner",
+        "forme_juste": "dessines"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu coupes : avec tu, couper se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (lancer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue lancer avec tu : lance.",
+          "J'ajoute le s à la fin : lances."
+        ],
+        "resultat": "lances"
+      },
+      "jumeau_id": "ACC-N1-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0012",
+      "famille_id": "ACC-N1-F06",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Tu (ranger)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ranges",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "range",
+          "correct": false,
+          "erreur_type": "ACC-PRE-01"
+        },
+        {
+          "id": "c",
+          "texte": "rangent",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "ranger",
+        "forme_juste": "ranges"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu colles : avec tu, coller se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (poser)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue poser avec tu : pose.",
+          "J'ajoute le s à la fin : poses."
+        ],
+        "resultat": "poses"
+      },
+      "jumeau_id": "ACC-N1-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0013",
+      "famille_id": "ACC-N1-F07",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (finir) ton dessin.",
+      "reponses_acceptees": [
+        "finis"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "fini",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "finir",
+        "forme_juste": "finis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu pousses : avec tu, pousser se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (tirer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue tirer avec tu : tire.",
+          "J'ajoute le s à la fin : tires."
+        ],
+        "resultat": "tires"
+      },
+      "jumeau_id": "ACC-N1-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0014",
+      "famille_id": "ACC-N1-F07",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (choisir) un livre.",
+      "reponses_acceptees": [
+        "choisis"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "choisi",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "choisir",
+        "forme_juste": "choisis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu caches : avec tu, cacher se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (fermer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue fermer avec tu : ferme.",
+          "J'ajoute le s à la fin : fermes."
+        ],
+        "resultat": "fermes"
+      },
+      "jumeau_id": "ACC-N1-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0015",
+      "famille_id": "ACC-N1-F08",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (avoir) un beau vélo.",
+      "reponses_acceptees": [
+        "as"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "a",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "avoir",
+        "forme_juste": "as"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu laves : avec tu, laver se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (plier)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue plier avec tu : plie.",
+          "J'ajoute le s à la fin : plies."
+        ],
+        "resultat": "plies"
+      },
+      "jumeau_id": "ACC-N1-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0016",
+      "famille_id": "ACC-N1-F08",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (aller) à l'école.",
+      "reponses_acceptees": [
+        "vas"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "va",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "aller",
+        "forme_juste": "vas"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu coupes : avec tu, couper se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (lancer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue lancer avec tu : lance.",
+          "J'ajoute le s à la fin : lances."
+        ],
+        "resultat": "lances"
+      },
+      "jumeau_id": "ACC-N1-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0017",
+      "famille_id": "ACC-N1-F09",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (pouvoir) m'aider ?",
+      "reponses_acceptees": [
+        "peux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "peus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "peut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "pouvoir",
+        "forme_juste": "peux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu veux manger : vouloir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (vouloir) une pomme ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais vouloir, un verbe spécial avec tu.",
+          "Avec tu, vouloir se termine par x, pas par s.",
+          "J'écris : veux."
+        ],
+        "resultat": "veux"
+      },
+      "jumeau_id": "ACC-N1-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0018",
+      "famille_id": "ACC-N1-F09",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (vouloir) un verre d'eau ?",
+      "reponses_acceptees": [
+        "veux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "veus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "veut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "vouloir",
+        "forme_juste": "veux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu peux lire : pouvoir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (pouvoir) chanter ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais pouvoir, un verbe spécial avec tu.",
+          "Avec tu, pouvoir se termine par x, pas par s.",
+          "J'écris : peux."
+        ],
+        "resultat": "peux"
+      },
+      "jumeau_id": "ACC-N1-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0019",
+      "famille_id": "ACC-N1-F10",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (pouvoir) ouvrir la porte ?",
+      "reponses_acceptees": [
+        "peux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "peus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "peut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "pouvoir",
+        "forme_juste": "peux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu veux sortir : vouloir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (vouloir) un gâteau ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais vouloir, un verbe spécial avec tu.",
+          "Avec tu, vouloir se termine par x, pas par s.",
+          "J'écris : veux."
+        ],
+        "resultat": "veux"
+      },
+      "jumeau_id": "ACC-N1-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0020",
+      "famille_id": "ACC-N1-F10",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (vouloir) lire cette histoire ?",
+      "reponses_acceptees": [
+        "veux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "veus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "veut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "vouloir",
+        "forme_juste": "veux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu peux jouer : pouvoir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (pouvoir) venir demain ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais pouvoir, un verbe spécial avec tu.",
+          "Avec tu, pouvoir se termine par x, pas par s.",
+          "J'écris : peux."
+        ],
+        "resultat": "peux"
+      },
+      "jumeau_id": "ACC-N1-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0021",
+      "famille_id": "ACC-N1-F11",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (finir) leurs devoirs.",
+      "reponses_acceptees": [
+        "finissent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "finit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "finis",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "finissent",
+        "forme_singulier": "finit",
+        "forme_tu": "finis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (lancer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lancent."
+        ],
+        "resultat": "lancent"
+      },
+      "jumeau_id": "ACC-N1-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0022",
+      "famille_id": "ACC-N1-F11",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (choisir) un jeu.",
+      "reponses_acceptees": [
+        "choisissent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "choisit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "choisis",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "choisissent",
+        "forme_singulier": "choisit",
+        "forme_tu": "choisis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (poser)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N1-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0023",
+      "famille_id": "ACC-N1-F12",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (être) contentes.",
+      "reponses_acceptees": [
+        "sont"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "est",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "es",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "sont",
+        "forme_singulier": "est",
+        "forme_tu": "es"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N1-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0024",
+      "famille_id": "ACC-N1-F12",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (avoir) faim.",
+      "reponses_acceptees": [
+        "ont"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "a",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "as",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "ont",
+        "forme_singulier": "a"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (fermer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : ferment."
+        ],
+        "resultat": "ferment"
+      },
+      "jumeau_id": "ACC-N1-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0025",
+      "famille_id": "ACC-N1-F13",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (aller) au parc.",
+      "reponses_acceptees": [
+        "vont"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "va",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "vas",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "vont",
+        "forme_singulier": "va"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (plier)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : plient."
+        ],
+        "resultat": "plient"
+      },
+      "jumeau_id": "ACC-N1-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0026",
+      "famille_id": "ACC-N1-F13",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (faire) un gâteau.",
+      "reponses_acceptees": [
+        "font"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "fait",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "fais",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "font",
+        "forme_singulier": "fait",
+        "forme_tu": "fais"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (lancer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lancent."
+        ],
+        "resultat": "lancent"
+      },
+      "jumeau_id": "ACC-N1-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0027",
+      "famille_id": "ACC-N1-F14",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Elles (grandir) vite.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "grandit",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "b",
+          "texte": "grandis",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "c",
+          "texte": "grandissent",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "grandissent",
+        "forme_singulier": "grandit",
+        "forme_tu": "grandis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (poser)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N1-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0028",
+      "famille_id": "ACC-N1-F14",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Ils (remplir) la boîte.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "remplis",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "b",
+          "texte": "remplissent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "remplit",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "remplissent",
+        "forme_singulier": "remplit",
+        "forme_tu": "remplis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N1-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0029",
+      "famille_id": "ACC-N1-F15",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (venir) demain.",
+      "reponses_acceptees": [
+        "viennent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "vient",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "viens",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "viennent",
+        "forme_singulier": "vient",
+        "forme_tu": "viens"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (fermer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : ferment."
+        ],
+        "resultat": "ferment"
+      },
+      "jumeau_id": "ACC-N1-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0030",
+      "famille_id": "ACC-N1-F15",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (prendre) le bus.",
+      "reponses_acceptees": [
+        "prennent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "prend",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "prends",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "prennent",
+        "forme_singulier": "prend"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (plier)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : plient."
+        ],
+        "resultat": "plient"
+      },
+      "jumeau_id": "ACC-N1-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0031",
+      "famille_id": "ACC-N1-F16",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (dire) bonjour.",
+      "reponses_acceptees": [
+        "disent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "dis",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "disent",
+        "forme_singulier": "dit",
+        "forme_tu": "dis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (lancer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : lancent."
+        ],
+        "resultat": "lancent"
+      },
+      "jumeau_id": "ACC-N1-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0032",
+      "famille_id": "ACC-N1-F16",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (voir) un oiseau.",
+      "reponses_acceptees": [
+        "voient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "voit",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "vois",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "voient",
+        "forme_singulier": "voit",
+        "forme_tu": "vois"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (poser)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N1-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0033",
+      "famille_id": "ACC-N1-F17",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (pouvoir) venir.",
+      "reponses_acceptees": [
+        "peuvent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "peut",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "peux",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "peuvent",
+        "forme_singulier": "peut",
+        "forme_tu": "peux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N1-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0034",
+      "famille_id": "ACC-N1-F17",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (vouloir) jouer.",
+      "reponses_acceptees": [
+        "veulent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "veut",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "veux",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "veulent",
+        "forme_singulier": "veut",
+        "forme_tu": "veux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (fermer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : ferment."
+        ],
+        "resultat": "ferment"
+      },
+      "jumeau_id": "ACC-N1-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0035",
+      "famille_id": "ACC-N1-F18",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (ranger) les livres.",
+      "reponses_acceptees": [
+        "ranges"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "range",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "ranger",
+        "forme_juste": "ranges"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu laves : avec tu, laver se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (plier)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue plier avec tu : plie.",
+          "J'ajoute le s à la fin : plies."
+        ],
+        "resultat": "plies"
+      },
+      "jumeau_id": "ACC-N1-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0036",
+      "famille_id": "ACC-N1-F18",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (regarder) les étoiles.",
+      "reponses_acceptees": [
+        "regardes"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "regarde",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "regarder",
+        "forme_juste": "regardes"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu coupes : avec tu, couper se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (lancer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue lancer avec tu : lance.",
+          "J'ajoute le s à la fin : lances."
+        ],
+        "resultat": "lances"
+      },
+      "jumeau_id": "ACC-N1-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0037",
+      "famille_id": "ACC-N1-F19",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Elles (prendre) leurs manteaux.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "prennent",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "prend",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "c",
+          "texte": "prends",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "prennent",
+        "forme_singulier": "prend"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (poser)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : posent."
+        ],
+        "resultat": "posent"
+      },
+      "jumeau_id": "ACC-N1-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0038",
+      "famille_id": "ACC-N1-F19",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au présent : Ils (dire) merci.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dit",
+          "correct": false,
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "id": "b",
+          "texte": "dis",
+          "correct": false,
+          "erreur_type": "ACC-PRE-04"
+        },
+        {
+          "id": "c",
+          "texte": "disent",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "disent",
+        "forme_singulier": "dit",
+        "forme_tu": "dis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N1-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0039",
+      "famille_id": "ACC-N1-F20",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (pouvoir) jouer dehors, avec tes amis.",
+      "reponses_acceptees": [
+        "peux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "peus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "peut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "pouvoir",
+        "forme_juste": "peux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu veux sortir : vouloir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (vouloir) un gâteau ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais vouloir, un verbe spécial avec tu.",
+          "Avec tu, vouloir se termine par x, pas par s.",
+          "J'écris : veux."
+        ],
+        "resultat": "veux"
+      },
+      "jumeau_id": "ACC-N1-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0040",
+      "famille_id": "ACC-N1-F20",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (vouloir) jouer au ballon, dans le jardin.",
+      "reponses_acceptees": [
+        "veux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "veus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "veut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "vouloir",
+        "forme_juste": "veux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu peux jouer : pouvoir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (pouvoir) venir demain ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais pouvoir, un verbe spécial avec tu.",
+          "Avec tu, pouvoir se termine par x, pas par s.",
+          "J'écris : peux."
+        ],
+        "resultat": "peux"
+      },
+      "jumeau_id": "ACC-N1-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0041",
+      "famille_id": "ACC-N1-F21",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (aimer)",
+      "reponses_acceptees": [
+        "aimes"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "aime",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "aimer",
+        "forme_juste": "aimes"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu coupes : avec tu, couper se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (lancer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue lancer avec tu : lance.",
+          "J'ajoute le s à la fin : lances."
+        ],
+        "resultat": "lances"
+      },
+      "jumeau_id": "ACC-N1-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0042",
+      "famille_id": "ACC-N1-F21",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (porter)",
+      "reponses_acceptees": [
+        "portes"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "porte",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "porter",
+        "forme_juste": "portes"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu colles : avec tu, coller se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (poser)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue poser avec tu : pose.",
+          "J'ajoute le s à la fin : poses."
+        ],
+        "resultat": "poses"
+      },
+      "jumeau_id": "ACC-N1-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0043",
+      "famille_id": "ACC-N1-F22",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Ils (chanter)",
+      "reponses_acceptees": [
+        "chantent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chante",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "chantes",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Ils",
+        "forme_juste": "chantent",
+        "forme_singulier": "chante"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : tirent."
+        ],
+        "resultat": "tirent"
+      },
+      "jumeau_id": "ACC-N1-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0044",
+      "famille_id": "ACC-N1-F22",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Elles (sauter)",
+      "reponses_acceptees": [
+        "sautent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "saute",
+          "erreur_type": "ACC-PRE-03"
+        },
+        {
+          "valeur": "sautes",
+          "erreur_type": "ACC-PRE-04"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-03",
+        "ACC-PRE-04"
+      ],
+      "donnees": {
+        "modele": "accord_pluriel",
+        "sujet": "Elles",
+        "forme_juste": "sautent",
+        "forme_singulier": "saute"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Une personne ou plusieurs agissent ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 3,
+          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Elles (fermer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
+          "Au pluriel, le verbe se termine par nt.",
+          "J'écris : ferment."
+        ],
+        "resultat": "ferment"
+      },
+      "jumeau_id": "ACC-N1-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0045",
+      "famille_id": "ACC-N1-F23",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (vouloir) aller au parc ?",
+      "reponses_acceptees": [
+        "veux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "veus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "veut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "vouloir",
+        "forme_juste": "veux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu peux venir : pouvoir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (pouvoir) fermer la porte ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais pouvoir, un verbe spécial avec tu.",
+          "Avec tu, pouvoir se termine par x, pas par s.",
+          "J'écris : peux."
+        ],
+        "resultat": "peux"
+      },
+      "jumeau_id": "ACC-N1-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0046",
+      "famille_id": "ACC-N1-F23",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (pouvoir) lire ce mot ?",
+      "reponses_acceptees": [
+        "peux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "peus",
+          "erreur_type": "ACC-PRE-02"
+        },
+        {
+          "valeur": "peut",
+          "erreur_type": "ACC-PRE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-02"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "pouvoir",
+        "forme_juste": "peux"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Ce verbe suit-il l'habitude avec tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pouvoir et vouloir ont une lettre spéciale avec tu."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu veux lire : vouloir se termine par x."
+        },
+        {
+          "niveau": 4,
+          "texte": "Trouve le nom du verbe : pouvoir ou vouloir ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (vouloir) un livre ?",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Je reconnais vouloir, un verbe spécial avec tu.",
+          "Avec tu, vouloir se termine par x, pas par s.",
+          "J'écris : veux."
+        ],
+        "resultat": "veux"
+      },
+      "jumeau_id": "ACC-N1-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0047",
+      "famille_id": "ACC-N1-F24",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (grandir) vite.",
+      "reponses_acceptees": [
+        "grandis"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "grandi",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "grandir",
+        "forme_juste": "grandis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu colles : avec tu, coller se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (poser)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue poser avec tu : pose.",
+          "J'ajoute le s à la fin : poses."
+        ],
+        "resultat": "poses"
+      },
+      "jumeau_id": "ACC-N1-0048",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N1-0048",
+      "famille_id": "ACC-N1-F24",
+      "competence_id": "ACC-N1",
+      "code_ref": "ACC-PRE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T6"
+      ],
+      "consigne": "Écris le verbe au présent : Tu (remplir) la boîte.",
+      "reponses_acceptees": [
+        "remplis"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "rempli",
+          "erreur_type": "ACC-PRE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PRE-01"
+      ],
+      "donnees": {
+        "modele": "accord_tu",
+        "verbe": "remplir",
+        "forme_juste": "remplis"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "À qui parle-t-on dans la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec tu, vérifie la lettre à la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu pousses : avec tu, pousser se termine par s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le petit mot sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au présent : Tu (tirer)",
+        "etapes": [
+          "Je cherche le sujet : tu.",
+          "Avec tu, le verbe se termine par s.",
+          "Je conjugue tirer avec tu : tire.",
+          "J'ajoute le s à la fin : tires."
+        ],
+        "resultat": "tires"
+      },
+      "jumeau_id": "ACC-N1-0047",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}

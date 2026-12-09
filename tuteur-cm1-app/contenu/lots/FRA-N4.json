@@ -1,0 +1,3778 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "FRA-N4-expert-1",
+    "niveau": "FRA-N4",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-08"
+  },
+  "exercices": [
+    {
+      "id": "FRA-N4-0001",
+      "famille_id": "FRA-N4-F01",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 2/7 + 3/7",
+      "reponses_acceptees": [
+        "5/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/14",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 2,
+        "b": 7,
+        "c": 3,
+        "d": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/9 + 1/9 = 2/9 : 2 neuvièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/7 + 1/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'additionne les parts : 2 + 1 = 3.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 3/7."
+        ],
+        "resultat": "3/7"
+      },
+      "jumeau_id": "FRA-N4-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0002",
+      "famille_id": "FRA-N4-F01",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/9 + 4/9",
+      "reponses_acceptees": [
+        "5/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/18",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 9,
+        "c": 4,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/7 + 4/7 = 6/7 : 6 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 3/7 + 3/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'additionne les parts : 3 + 3 = 6.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 6/7."
+        ],
+        "resultat": "6/7"
+      },
+      "jumeau_id": "FRA-N4-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0003",
+      "famille_id": "FRA-N4-F02",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 2/5 + 2/5.",
+      "reponses_acceptees": [
+        "4/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/10",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 2,
+        "b": 5,
+        "c": 2,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/7 + 1/7 = 6/7 : 6 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/9 + 2/9",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 9.",
+          "J'additionne les parts : 2 + 2 = 4.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 4/9."
+        ],
+        "resultat": "4/9"
+      },
+      "jumeau_id": "FRA-N4-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0004",
+      "famille_id": "FRA-N4-F02",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 2/9 + 5/9.",
+      "reponses_acceptees": [
+        "7/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/18",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 2,
+        "b": 9,
+        "c": 5,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 + 1/5 = 2/5 : 2 cinquièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/5 + 1/5",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 5.",
+          "J'additionne les parts : 2 + 1 = 3.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 3/5."
+        ],
+        "resultat": "3/5"
+      },
+      "jumeau_id": "FRA-N4-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0005",
+      "famille_id": "FRA-N4-F03",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 5/7 - 2/7",
+      "reponses_acceptees": [
+        "3/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/14",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 5,
+        "b": 7,
+        "c": 2,
+        "d": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/5 - 3/5 = 1/5 : 1 cinquième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 4/7 - 2/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'enlève les parts : 4 - 2 = 2.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 2/7."
+        ],
+        "resultat": "2/7"
+      },
+      "jumeau_id": "FRA-N4-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0006",
+      "famille_id": "FRA-N4-F03",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 7/9 - 2/9",
+      "reponses_acceptees": [
+        "5/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/18",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 7,
+        "b": 9,
+        "c": 2,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/7 - 2/7 = 2/7 : 2 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 5/7 - 3/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'enlève les parts : 5 - 3 = 2.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 2/7."
+        ],
+        "resultat": "2/7"
+      },
+      "jumeau_id": "FRA-N4-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0007",
+      "famille_id": "FRA-N4-F04",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 4/5 - 2/5.",
+      "reponses_acceptees": [
+        "2/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/10",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 4,
+        "b": 5,
+        "c": 2,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/7 - 3/7 = 3/7 : 3 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/9 - 1/9",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 9.",
+          "J'enlève les parts : 2 - 1 = 1.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 1/9."
+        ],
+        "resultat": "1/9"
+      },
+      "jumeau_id": "FRA-N4-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0008",
+      "famille_id": "FRA-N4-F04",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 8/9 - 1/9.",
+      "reponses_acceptees": [
+        "7/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/18",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 8,
+        "b": 9,
+        "c": 1,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/3 - 1/3 = 1/3 : 1 tiers."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 8/9 - 4/9",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 9.",
+          "J'enlève les parts : 8 - 4 = 4.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 4/9."
+        ],
+        "resultat": "4/9"
+      },
+      "jumeau_id": "FRA-N4-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0009",
+      "famille_id": "FRA-N4-F05",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/5 + 2/5 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3/5",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "3/10",
+          "correct": false,
+          "erreur_type": "FRA-08"
+        },
+        {
+          "id": "c",
+          "texte": "4/5",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 5,
+        "c": 2,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 + 1/7 = 2/7 : 2 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/7 + 2/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'additionne les parts : 1 + 2 = 3.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 3/7."
+        ],
+        "resultat": "3/7"
+      },
+      "jumeau_id": "FRA-N4-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0010",
+      "famille_id": "FRA-N4-F05",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/7 + 4/7 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "5/14",
+          "correct": false,
+          "erreur_type": "FRA-08"
+        },
+        {
+          "id": "b",
+          "texte": "6/7",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "5/7",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 7,
+        "c": 4,
+        "d": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/9 + 7/9 = 8/9 : 8 neuvièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/7 + 2/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'additionne les parts : 2 + 2 = 4.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 4/7."
+        ],
+        "resultat": "4/7"
+      },
+      "jumeau_id": "FRA-N4-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0011",
+      "famille_id": "FRA-N4-F06",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 4/5 - 1/5 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "4/5",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "3/5",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "3/10",
+          "correct": false,
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 4,
+        "b": 5,
+        "c": 1,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/7 - 3/7 = 2/7 : 2 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 6/7 - 3/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'enlève les parts : 6 - 3 = 3.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 3/7."
+        ],
+        "resultat": "3/7"
+      },
+      "jumeau_id": "FRA-N4-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0012",
+      "famille_id": "FRA-N4-F06",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 6/7 - 2/7 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "4/7",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "4/14",
+          "correct": false,
+          "erreur_type": "FRA-10"
+        },
+        {
+          "id": "c",
+          "texte": "5/7",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 6,
+        "b": 7,
+        "c": 2,
+        "d": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/9 - 1/9 = 1/9 : 1 neuvième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 7/9 - 5/9",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 9.",
+          "J'enlève les parts : 7 - 5 = 2.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 2/9."
+        ],
+        "resultat": "2/9"
+      },
+      "jumeau_id": "FRA-N4-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0013",
+      "famille_id": "FRA-N4-F07",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 4/11 + 3/11",
+      "reponses_acceptees": [
+        "7/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/22",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 4,
+        "b": 11,
+        "c": 3,
+        "d": 11
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/7 + 1/7 = 4/7 : 4 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 3/11 + 3/11",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 11.",
+          "J'additionne les parts : 3 + 3 = 6.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 6/11."
+        ],
+        "resultat": "6/11"
+      },
+      "jumeau_id": "FRA-N4-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0014",
+      "famille_id": "FRA-N4-F07",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Combien font 6/11 + 2/11 ? Écris une fraction.",
+      "reponses_acceptees": [
+        "8/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "8/22",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 6,
+        "b": 11,
+        "c": 2,
+        "d": 11
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/9 + 2/9 = 4/9 : 4 neuvièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 4/11 + 5/11",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 11.",
+          "J'additionne les parts : 4 + 5 = 9.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 9/11."
+        ],
+        "resultat": "9/11"
+      },
+      "jumeau_id": "FRA-N4-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0015",
+      "famille_id": "FRA-N4-F08",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 9/11 - 4/11",
+      "reponses_acceptees": [
+        "5/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/22",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 9,
+        "b": 11,
+        "c": 4,
+        "d": 11
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "8/9 - 4/9 = 4/9 : 4 neuvièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 9/11 - 6/11",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 11.",
+          "J'enlève les parts : 9 - 6 = 3.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 3/11."
+        ],
+        "resultat": "3/11"
+      },
+      "jumeau_id": "FRA-N4-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0016",
+      "famille_id": "FRA-N4-F08",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Combien font 10/11 - 3/11 ? Écris une fraction.",
+      "reponses_acceptees": [
+        "7/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/22",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 10,
+        "b": 11,
+        "c": 3,
+        "d": 11
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/5 - 1/5 = 1/5 : 1 cinquième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 10/11 - 5/11",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 11.",
+          "J'enlève les parts : 10 - 5 = 5.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 5/11."
+        ],
+        "resultat": "5/11"
+      },
+      "jumeau_id": "FRA-N4-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0017",
+      "famille_id": "FRA-N4-F09",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/4 + 1/8",
+      "reponses_acceptees": [
+        "3/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/12",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "2/4",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "2/8",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 4,
+        "c": 1,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 + 1/10 : 2/10 + 1/10 = 3/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/12 + 5/6",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 12 et 6.",
+          "Je recoupe les grandes parts : 5/6 = 10/12.",
+          "J'additionne les parts : 1 + 10 = 11.",
+          "Le résultat est 11/12."
+        ],
+        "resultat": "11/12"
+      },
+      "jumeau_id": "FRA-N4-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0018",
+      "famille_id": "FRA-N4-F09",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/2 + 1/8",
+      "reponses_acceptees": [
+        "5/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/10",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "2/2",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "2/8",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/5 + 1/10 : 6/10 + 1/10 = 7/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/3 + 1/9",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 3 et 9.",
+          "Je recoupe les grandes parts : 1/3 = 3/9.",
+          "J'additionne les parts : 3 + 1 = 4.",
+          "Le résultat est 4/9."
+        ],
+        "resultat": "4/9"
+      },
+      "jumeau_id": "FRA-N4-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0019",
+      "famille_id": "FRA-N4-F10",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 2/3 + 1/6.",
+      "reponses_acceptees": [
+        "5/6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/9",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "3/3",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "3/6",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 2,
+        "b": 3,
+        "c": 1,
+        "d": 6
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/8 + 1/2 : 3/8 + 4/8 = 7/8."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/3 + 1/12",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 3 et 12.",
+          "Je recoupe les grandes parts : 1/3 = 4/12.",
+          "J'additionne les parts : 4 + 1 = 5.",
+          "Le résultat est 5/12."
+        ],
+        "resultat": "5/12"
+      },
+      "jumeau_id": "FRA-N4-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0020",
+      "famille_id": "FRA-N4-F10",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 1/3 + 2/9.",
+      "reponses_acceptees": [
+        "5/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/12",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "3/3",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "3/9",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 3,
+        "c": 2,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/9 + 2/3 : 2/9 + 6/9 = 8/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/5 + 1/10",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 5 et 10.",
+          "Je recoupe les grandes parts : 1/5 = 2/10.",
+          "J'additionne les parts : 2 + 1 = 3.",
+          "Le résultat est 3/10."
+        ],
+        "resultat": "3/10"
+      },
+      "jumeau_id": "FRA-N4-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0021",
+      "famille_id": "FRA-N4-F11",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 3/4 - 1/8",
+      "reponses_acceptees": [
+        "5/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/12",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "2/4",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "2/8",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 3,
+        "b": 4,
+        "c": 1,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "9/10 - 3/5 : 9/10 - 6/10 = 3/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 5/12 - 1/3",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 12 et 3.",
+          "Je recoupe les grandes parts : 1/3 = 4/12.",
+          "J'enlève les parts : 5 - 4 = 1.",
+          "Le résultat est 1/12."
+        ],
+        "resultat": "1/12"
+      },
+      "jumeau_id": "FRA-N4-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0022",
+      "famille_id": "FRA-N4-F11",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 2/3 - 1/9",
+      "reponses_acceptees": [
+        "5/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/12",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "1/3",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "1/9",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 2,
+        "b": 3,
+        "c": 1,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/5 - 1/10 : 4/10 - 1/10 = 3/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 5/8 - 1/4",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 8 et 4.",
+          "Je recoupe les grandes parts : 1/4 = 2/8.",
+          "J'enlève les parts : 5 - 2 = 3.",
+          "Le résultat est 3/8."
+        ],
+        "resultat": "3/8"
+      },
+      "jumeau_id": "FRA-N4-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0023",
+      "famille_id": "FRA-N4-F12",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Combien font 4/5 - 1/10 ? Écris une fraction.",
+      "reponses_acceptees": [
+        "7/10"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/15",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "3/5",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "3/10",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 4,
+        "b": 5,
+        "c": 1,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/8 - 1/4 : 5/8 - 2/8 = 3/8."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 7/8 - 1/4",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 8 et 4.",
+          "Je recoupe les grandes parts : 1/4 = 2/8.",
+          "J'enlève les parts : 7 - 2 = 5.",
+          "Le résultat est 5/8."
+        ],
+        "resultat": "5/8"
+      },
+      "jumeau_id": "FRA-N4-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0024",
+      "famille_id": "FRA-N4-F12",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Combien font 5/6 - 2/3 ? Écris une fraction.",
+      "reponses_acceptees": [
+        "1/6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/9",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "3/6",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "3/3",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 5,
+        "b": 6,
+        "c": 2,
+        "d": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/9 - 2/3 : 7/9 - 6/9 = 1/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 8/9 - 2/3",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 9 et 3.",
+          "Je recoupe les grandes parts : 2/3 = 6/9.",
+          "J'enlève les parts : 8 - 6 = 2.",
+          "Le résultat est 2/9."
+        ],
+        "resultat": "2/9"
+      },
+      "jumeau_id": "FRA-N4-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0025",
+      "famille_id": "FRA-N4-F13",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Inès mange 1/2 d'une tarte, puis 3/8 de la même tarte. Quelle fraction de la tarte a été mangée en tout ?",
+      "reponses_acceptees": [
+        "7/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/10",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "4/2",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "4/8",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 + 7/10 : 2/10 + 7/10 = 9/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/2 + 1/12",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 2 et 12.",
+          "Je recoupe les grandes parts : 1/2 = 6/12.",
+          "J'additionne les parts : 6 + 1 = 7.",
+          "Le résultat est 7/12."
+        ],
+        "resultat": "7/12"
+      },
+      "jumeau_id": "FRA-N4-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0026",
+      "famille_id": "FRA-N4-F13",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Un seau contient 1/3 de litre d'eau. On ajoute 5/9 de litre. Quelle fraction de litre contient le seau ?",
+      "reponses_acceptees": [
+        "8/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "6/12",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "6/3",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "6/9",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 3,
+        "c": 5,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/6 + 1/12 : 10/12 + 1/12 = 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/3 + 7/12",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 3 et 12.",
+          "Je recoupe les grandes parts : 1/3 = 4/12.",
+          "J'additionne les parts : 4 + 7 = 11.",
+          "Le résultat est 11/12."
+        ],
+        "resultat": "11/12"
+      },
+      "jumeau_id": "FRA-N4-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0027",
+      "famille_id": "FRA-N4-F14",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 3/8 - 1/4 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "2/8",
+          "correct": false,
+          "erreur_type": "FRA-11"
+        },
+        {
+          "id": "b",
+          "texte": "2/12",
+          "correct": false,
+          "erreur_type": "FRA-10"
+        },
+        {
+          "id": "c",
+          "texte": "1/8",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 3,
+        "b": 8,
+        "c": 1,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/9 - 1/3 : 4/9 - 3/9 = 1/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 5/9 - 1/3",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 9 et 3.",
+          "Je recoupe les grandes parts : 1/3 = 3/9.",
+          "J'enlève les parts : 5 - 3 = 2.",
+          "Le résultat est 2/9."
+        ],
+        "resultat": "2/9"
+      },
+      "jumeau_id": "FRA-N4-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0028",
+      "famille_id": "FRA-N4-F14",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 7/8 - 1/2 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "6/10",
+          "correct": false,
+          "erreur_type": "FRA-10"
+        },
+        {
+          "id": "b",
+          "texte": "3/8",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "6/8",
+          "correct": false,
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 7,
+        "b": 8,
+        "c": 1,
+        "d": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/9 - 1/3 : 5/9 - 3/9 = 2/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 7/9 - 1/3",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 9 et 3.",
+          "Je recoupe les grandes parts : 1/3 = 3/9.",
+          "J'enlève les parts : 7 - 3 = 4.",
+          "Le résultat est 4/9."
+        ],
+        "resultat": "4/9"
+      },
+      "jumeau_id": "FRA-N4-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0029",
+      "famille_id": "FRA-N4-F15",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 7/15 + 4/15",
+      "reponses_acceptees": [
+        "11/15"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "11/30",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 7,
+        "b": 15,
+        "c": 4,
+        "d": 15
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/17 + 8/17 = 12/17 : 12 dix-septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 8/17 + 1/17",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 17.",
+          "J'additionne les parts : 8 + 1 = 9.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 9/17."
+        ],
+        "resultat": "9/17"
+      },
+      "jumeau_id": "FRA-N4-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0030",
+      "famille_id": "FRA-N4-F15",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 8/17 + 6/17.",
+      "reponses_acceptees": [
+        "14/17"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "14/34",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 8,
+        "b": 17,
+        "c": 6,
+        "d": 17
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/19 + 1/19 = 2/19 : 2 dix-neuvièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 8/17 + 8/17",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 17.",
+          "J'additionne les parts : 8 + 8 = 16.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 16/17."
+        ],
+        "resultat": "16/17"
+      },
+      "jumeau_id": "FRA-N4-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0031",
+      "famille_id": "FRA-N4-F16",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 13/17 - 6/17",
+      "reponses_acceptees": [
+        "7/17"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/34",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 13,
+        "b": 17,
+        "c": 6,
+        "d": 17
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/19 - 1/19 = 1/19 : 1 dix-neuvième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 15/17 - 9/17",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 17.",
+          "J'enlève les parts : 15 - 9 = 6.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 6/17."
+        ],
+        "resultat": "6/17"
+      },
+      "jumeau_id": "FRA-N4-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0032",
+      "famille_id": "FRA-N4-F16",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-10",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Combien font 12/13 - 5/13 ? Écris une fraction.",
+      "reponses_acceptees": [
+        "7/13"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/26",
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 12,
+        "b": 13,
+        "c": 5,
+        "d": 13
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts enlèves-tu ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Enlève des parts. Leur nom ne change pas."
+        },
+        {
+          "niveau": 3,
+          "texte": "13/17 - 5/17 = 8/17 : 8 dix-septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dessine les parts que tu as au départ."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 16/17 - 1/17",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 17.",
+          "J'enlève les parts : 16 - 1 = 15.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 15/17."
+        ],
+        "resultat": "15/17"
+      },
+      "jumeau_id": "FRA-N4-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0033",
+      "famille_id": "FRA-N4-F17",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 2/5 + 3/20",
+      "reponses_acceptees": [
+        "11/20"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/25",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "5/5",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "5/20",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 2,
+        "b": 5,
+        "c": 3,
+        "d": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "9/20 + 1/2 : 9/20 + 10/20 = 19/20."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/2 + 3/20",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 2 et 20.",
+          "Je recoupe les grandes parts : 1/2 = 10/20.",
+          "J'additionne les parts : 10 + 3 = 13.",
+          "Le résultat est 13/20."
+        ],
+        "resultat": "13/20"
+      },
+      "jumeau_id": "FRA-N4-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0034",
+      "famille_id": "FRA-N4-F17",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 2/5 + 2/15",
+      "reponses_acceptees": [
+        "8/15"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/20",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "4/5",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "4/15",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 2,
+        "b": 5,
+        "c": 2,
+        "d": 15
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/20 + 3/5 : 7/20 + 12/20 = 19/20."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/3 + 2/9",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 3 et 9.",
+          "Je recoupe les grandes parts : 2/3 = 6/9.",
+          "J'additionne les parts : 6 + 2 = 8.",
+          "Le résultat est 8/9."
+        ],
+        "resultat": "8/9"
+      },
+      "jumeau_id": "FRA-N4-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0035",
+      "famille_id": "FRA-N4-F18",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Écris le résultat de 1/6 + 5/12.",
+      "reponses_acceptees": [
+        "7/12"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "6/18",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "6/6",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "6/12",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 6,
+        "c": 5,
+        "d": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/20 + 3/10 : 1/20 + 6/20 = 7/20."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/3 + 1/15",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 3 et 15.",
+          "Je recoupe les grandes parts : 2/3 = 10/15.",
+          "J'additionne les parts : 10 + 1 = 11.",
+          "Le résultat est 11/15."
+        ],
+        "resultat": "11/15"
+      },
+      "jumeau_id": "FRA-N4-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0036",
+      "famille_id": "FRA-N4-F18",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Combien font 3/8 + 1/16 ? Écris une fraction.",
+      "reponses_acceptees": [
+        "7/16"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/24",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "4/8",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "4/16",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 3,
+        "b": 8,
+        "c": 1,
+        "d": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "11/20 + 1/10 : 11/20 + 2/20 = 13/20."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/3 + 5/18",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 3 et 18.",
+          "Je recoupe les grandes parts : 2/3 = 12/18.",
+          "J'additionne les parts : 12 + 5 = 17.",
+          "Le résultat est 17/18."
+        ],
+        "resultat": "17/18"
+      },
+      "jumeau_id": "FRA-N4-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0037",
+      "famille_id": "FRA-N4-F19",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Un ruban mesure 7/8 de mètre. On en coupe 3/16 de mètre. Quelle fraction de mètre reste-t-il ?",
+      "reponses_acceptees": [
+        "11/16"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/24",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "4/8",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "4/16",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 7,
+        "b": 8,
+        "c": 3,
+        "d": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "15/16 - 3/4 : 15/16 - 12/16 = 3/16."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 17/20 - 1/2",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 20 et 2.",
+          "Je recoupe les grandes parts : 1/2 = 10/20.",
+          "J'enlève les parts : 17 - 10 = 7.",
+          "Le résultat est 7/20."
+        ],
+        "resultat": "7/20"
+      },
+      "jumeau_id": "FRA-N4-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0038",
+      "famille_id": "FRA-N4-F19",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Il reste 4/5 d'une tablette de chocolat. On mange 3/20 de la tablette entière. Quelle fraction de la tablette reste-t-il ?",
+      "reponses_acceptees": [
+        "13/20"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/25",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "1/5",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "1/20",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 4,
+        "b": 5,
+        "c": 3,
+        "d": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "9/16 - 3/8 : 9/16 - 6/16 = 3/16."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 17/20 - 2/5",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 20 et 5.",
+          "Je recoupe les grandes parts : 2/5 = 8/20.",
+          "J'enlève les parts : 17 - 8 = 9.",
+          "Le résultat est 9/20."
+        ],
+        "resultat": "9/20"
+      },
+      "jumeau_id": "FRA-N4-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0039",
+      "famille_id": "FRA-N4-F20",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 5/8 - 1/16 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "4/24",
+          "correct": false,
+          "erreur_type": "FRA-10"
+        },
+        {
+          "id": "b",
+          "texte": "9/16",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "4/16",
+          "correct": false,
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 5,
+        "b": 8,
+        "c": 1,
+        "d": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "15/16 - 1/8 : 15/16 - 2/16 = 13/16."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 3/20 - 1/10",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 20 et 10.",
+          "Je recoupe les grandes parts : 1/10 = 2/20.",
+          "J'enlève les parts : 3 - 2 = 1.",
+          "Le résultat est 1/20."
+        ],
+        "resultat": "1/20"
+      },
+      "jumeau_id": "FRA-N4-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0040",
+      "famille_id": "FRA-N4-F20",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 7/10 - 3/20 Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "11/20",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "4/20",
+          "correct": false,
+          "erreur_type": "FRA-11"
+        },
+        {
+          "id": "c",
+          "texte": "4/30",
+          "correct": false,
+          "erreur_type": "FRA-10"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 7,
+        "b": 10,
+        "c": 3,
+        "d": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "13/18 - 2/3 : 13/18 - 12/18 = 1/18."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 17/20 - 7/10",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 20 et 10.",
+          "Je recoupe les grandes parts : 7/10 = 14/20.",
+          "J'enlève les parts : 17 - 14 = 3.",
+          "Le résultat est 3/20."
+        ],
+        "resultat": "3/20"
+      },
+      "jumeau_id": "FRA-N4-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0041",
+      "famille_id": "FRA-N4-F21",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/3 + 1/3",
+      "reponses_acceptees": [
+        "2/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/6",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 3,
+        "c": 1,
+        "d": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 + 2/7 = 3/7 : 3 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 2/7 + 4/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'additionne les parts : 2 + 4 = 6.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 6/7."
+        ],
+        "resultat": "6/7"
+      },
+      "jumeau_id": "FRA-N4-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0042",
+      "famille_id": "FRA-N4-F21",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-08",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/5 + 3/5",
+      "reponses_acceptees": [
+        "4/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/10",
+          "erreur_type": "FRA-08"
+        }
+      ],
+      "expose": [
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 5,
+        "c": 3,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelles parts mets-tu ensemble ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts ont le même nom, compte-les et garde ce nom."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/7 + 2/7 = 5/7 : 5 septièmes."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis chaque fraction avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 4/7 + 1/7",
+        "etapes": [
+          "Les deux fractions ont le même nom de parts : 7.",
+          "J'additionne les parts : 4 + 1 = 5.",
+          "Le nom des parts ne change pas.",
+          "Le résultat est 5/7."
+        ],
+        "resultat": "5/7"
+      },
+      "jumeau_id": "FRA-N4-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0043",
+      "famille_id": "FRA-N4-F22",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/2 + 1/4",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/6",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "2/2",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "2/4",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/10 + 3/5 : 1/10 + 6/10 = 7/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/6 + 2/3",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 6 et 3.",
+          "Je recoupe les grandes parts : 2/3 = 4/6.",
+          "J'additionne les parts : 1 + 4 = 5.",
+          "Le résultat est 5/6."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N4-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0044",
+      "famille_id": "FRA-N4-F22",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-09",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 1/3 + 4/9",
+      "reponses_acceptees": [
+        "7/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/12",
+          "erreur_type": "FRA-08"
+        },
+        {
+          "valeur": "5/3",
+          "erreur_type": "FRA-09"
+        },
+        {
+          "valeur": "5/9",
+          "erreur_type": "FRA-09"
+        }
+      ],
+      "expose": [
+        "FRA-09",
+        "FRA-08"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "+",
+        "a": 1,
+        "b": 3,
+        "c": 4,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts à réunir ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets d'abord les parts à la même taille, puis compte-les."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/12 + 1/3 : 7/12 + 4/12 = 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 1/8 + 3/4",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 8 et 4.",
+          "Je recoupe les grandes parts : 3/4 = 6/8.",
+          "J'additionne les parts : 1 + 6 = 7.",
+          "Le résultat est 7/8."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N4-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0045",
+      "famille_id": "FRA-N4-F23",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 3/4 - 1/2",
+      "reponses_acceptees": [
+        "1/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/6",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "2/4",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "2/2",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 3,
+        "b": 4,
+        "c": 1,
+        "d": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/8 - 3/4 : 7/8 - 6/8 = 1/8."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 4/9 - 1/3",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 9 et 3.",
+          "Je recoupe les grandes parts : 1/3 = 3/9.",
+          "J'enlève les parts : 4 - 3 = 1.",
+          "Le résultat est 1/9."
+        ],
+        "resultat": "1/9"
+      },
+      "jumeau_id": "FRA-N4-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N4-0046",
+      "famille_id": "FRA-N4-F23",
+      "competence_id": "FRA-N4",
+      "code_ref": "FRA-11",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T4"
+      ],
+      "consigne": "Calcule : 5/8 - 1/2",
+      "reponses_acceptees": [
+        "1/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/10",
+          "erreur_type": "FRA-10"
+        },
+        {
+          "valeur": "4/8",
+          "erreur_type": "FRA-11"
+        },
+        {
+          "valeur": "4/2",
+          "erreur_type": "FRA-11"
+        }
+      ],
+      "expose": [
+        "FRA-11",
+        "FRA-10"
+      ],
+      "donnees": {
+        "modele": "operation_fractions",
+        "op": "-",
+        "a": 5,
+        "b": 8,
+        "c": 1,
+        "d": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu enlever une petite part à des grandes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Mets les parts à la même taille avant d'enlever."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/9 - 1/3 : 7/9 - 3/9 = 4/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Recoupe les parts les plus grandes."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule : 7/9 - 2/3",
+        "etapes": [
+          "Les parts n'ont pas la même taille : 9 et 3.",
+          "Je recoupe les grandes parts : 2/3 = 6/9.",
+          "J'enlève les parts : 7 - 6 = 1.",
+          "Le résultat est 1/9."
+        ],
+        "resultat": "1/9"
+      },
+      "jumeau_id": "FRA-N4-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}
