@@ -1,0 +1,9 @@
+{
+  "name": "tuteur-cm1-app",
+  "version": "4a-1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/tests_noeud.mjs && node tests/tests_navigateur.mjs"
+  }
+}

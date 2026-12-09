@@ -1,0 +1,53 @@
+:root { --bleu: #1d4ed8; --bleu-fonce: #1e3a8a; --gris: #475569; --fond: #f1f5f9; --ok: #15803d; --ko: #b91c1c; --touche: 64px; --ecart: 8px; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 20px/1.4 -apple-system, "SF Pro Text", system-ui, sans-serif; background: var(--fond); color: #0f172a;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  touch-action: manipulation; -webkit-touch-callout: none; }
+main { max-width: 1040px; margin: 0 auto; padding: 12px 20px; }
+h1 { font-size: 28px; margin: 4px 0 8px; }
+.carte { background: #fff; border-radius: 16px; padding: 16px; margin: 12px 0; box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
+.aide { color: var(--gris); font-size: 17px; margin: 6px 0; }
+.ligne { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; align-items: center; }
+.btn { min-height: 52px; min-width: 52px; padding: 10px 22px; font: inherit; font-weight: 600; color: #fff; background: var(--bleu); border: 0; border-radius: 12px; }
+.btn.sec { color: var(--bleu); background: #fff; border: 2px solid var(--bleu); }
+.choix { display: flex; flex-wrap: wrap; gap: 8px; }
+.choix label { min-height: 48px; padding: 10px 16px; border: 2px solid #94a3b8; border-radius: 12px; background: #fff; display: inline-flex; align-items: center; gap: 8px; }
+.choix input { width: 22px; height: 22px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+pre.detail { white-space: pre-wrap; word-break: break-word; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; font: 15px/1.45 ui-monospace, Menlo, monospace; user-select: text; -webkit-user-select: text; }
+
+/* Épreuve : en paysage, énoncé à gauche et clavier à droite ; en portrait, tout en colonne. */
+.epreuve { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
+@media (orientation: landscape) { .epreuve { grid-template-columns: minmax(380px, 1fr) auto; justify-content: center; column-gap: 48px; } }
+.progression { color: var(--gris); font-size: 17px; margin: 0 0 6px; }
+.consigne { font-size: 26px; font-weight: 600; margin: 4px 0 10px; }
+.cible { font-size: 40px; font-weight: 700; color: var(--bleu-fonce); min-height: 120px; display: flex; align-items: center; }
+.pile { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.1; }
+.pile .trait { align-self: stretch; border-top: 4px solid currentColor; margin: 4px 0; }
+.affichage { display: flex; align-items: center; gap: 16px; margin: 12px 0; min-height: 150px; }
+.fraction { display: inline-flex; flex-direction: column; align-items: center; }
+.fraction .barre { width: 150px; border-top: 5px solid #0f172a; margin: 6px 0; }
+.case { width: 140px; height: 64px; font: 700 44px/1 -apple-system, system-ui, sans-serif; color: #0f172a; background: #fff; border: 3px solid #94a3b8; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0; }
+.case.active { border-color: var(--bleu); box-shadow: 0 0 0 4px #bfdbfe; }
+.case .vide { color: #94a3b8; }
+.message { min-height: 1.5em; font-size: 19px; font-weight: 600; margin: 6px 0; }
+.message.ko { color: var(--ko); } .message.ok { color: var(--ok); }
+
+.clavier { display: grid; grid-template-columns: repeat(3, var(--touche)); grid-auto-rows: var(--touche); gap: var(--ecart); justify-content: center; }
+.touche { width: var(--touche); height: var(--touche); padding: 0; font: 600 30px/1 -apple-system, system-ui, sans-serif; color: #0f172a; background: #fff; border: 2px solid #64748b; border-radius: 14px;
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.touche:active, .touche.appuyee { background: #dbeafe; }
+.touche.action { background: #e2e8f0; font-size: 34px; }
+.touche.vide-cellule { visibility: hidden; }
+.touche:focus-visible, .btn:focus-visible, .case:focus-visible { outline: 4px solid #f59e0b; outline-offset: 2px; }
+.valider { margin-top: 12px; width: 100%; min-height: 64px; font-size: 24px; }
+.valider[aria-disabled="true"] { background: #94a3b8; }
+.t56 { --touche: 56px; } .t64 { --touche: 64px; } .t72 { --touche: 72px; }
+table.res { border-collapse: collapse; width: 100%; font-size: 17px; } table.res td, table.res th { border-bottom: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; }
+
+/* Épreuve texte : champ de saisie (police 28 px : au moins 16 px pour que Safari ne zoome pas au focus) */
+.champ { font: 28px/1.3 system-ui, -apple-system, sans-serif; width: 100%; box-sizing: border-box; padding: 12px 14px; border: 3px solid #334155; border-radius: 12px; margin: 8px 0; }
+.champ:disabled { background: #f1f5f9; }
+.cache { display: none; }
+.texte .epreuve { display: block; max-width: 640px; margin: 0 auto; }
