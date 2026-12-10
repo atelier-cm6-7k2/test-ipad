@@ -1,0 +1,24 @@
+{
+ "format": "tuteur-cm1-manifeste-donnees",
+ "version": 1,
+ "donnees": [
+  {
+   "cle": "referentiel",
+   "fichier": "referentiel_codes.json",
+   "octets": 2690,
+   "sha256": "699e53effd34abbabae802e6b2c3eeb3adbc7840e15b184e2dc308d93b290b3b"
+  },
+  {
+   "cle": "prerequis",
+   "fichier": "prerequis.json",
+   "octets": 16493,
+   "sha256": "ca64c41f56569ad6700001d67d1f4fe007d494a7543a38dd5c0cc64e09ff9570"
+  },
+  {
+   "cle": "messages",
+   "fichier": "messages.json",
+   "octets": 20404,
+   "sha256": "848aadfc8896aa10527d22eb8d5d670c8726d73df8ac0559edaf0fd8f44b3300"
+  }
+ ]
+}

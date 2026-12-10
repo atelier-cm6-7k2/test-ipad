@@ -1,4 +1,4 @@
-// main.js : page technique (4a) et accès à l'atelier d'exercices (4b). Les vrais écrans (E1 à E12) arrivent en 4c et 4d.
+// main.js : page technique (4a), atelier d'exercices (4b) et séance technique (4c-1). Les vrais écrans (E1 à E12) arrivent en 4c et 4d.
 import { ouvrirBase } from './db.js';
 import { creerDepot, demanderPersistance, estimerStockage } from './depot.js';
 import { creerHorloge } from './horloge.js';
@@ -6,6 +6,9 @@ import { creerMiseAJour } from './maj.js';
 import { resumerExport, validerExport } from './format.js';
 import { VERSION_APP } from './version.js';
 import { afficherAtelier } from './atelier.js';
+import { afficherSeanceTechnique } from './seance_technique.js';
+import { afficherSeanceEnfant } from './seance_enfant.js';
+import { preparerEtatTest } from './etat_test.js';
 
 const racine = document.getElementById('racine');
 const horloge = creerHorloge();
@@ -19,7 +22,7 @@ const btn = (texte, f, sec = false) => { const b = el('button', { type: 'button'
 let depot = null;
 
 async function afficher() {
-  racine.replaceChildren(); racine.classList.remove('large'); document.body.classList.remove('en-exercice');
+  racine.replaceChildren(); racine.classList.remove('large'); document.body.classList.remove('en-exercice', 'enfant');
   const infos = el('pre', { class: 'detail' });
   const rafraichir = async () => {
     const lignes = [];
@@ -30,17 +33,26 @@ async function afficher() {
     const e = await estimerStockage(); if (e) lignes.push(`Espace utilisé : ${(e.utilise / 1048576).toFixed(1)} Mo sur ${(e.quota / 1048576).toFixed(0)} Mo`);
     infos.textContent = lignes.join('\n');
   };
+  racine.append(carte('Séance de l’enfant (4c-2)', el('p', { class: 'aide', texte: 'Les vrais écrans : accueil, ordre des blocs, exercices, révisions, point fragile, fin. Une vraie séance, enregistrée sur cet iPad.' }), btn('Ouvrir la séance', async () => { globalThis.location.hash = '#seance'; }, false)));
+  racine.append(carte('Séance technique (4c-1)', el('p', { class: 'aide', texte: 'Joue une vraie séance, enregistrée sur cet iPad, avec des écrans minimaux. Les écrans de l’enfant arrivent en 4c-2.' }), btn('Ouvrir la séance technique', async () => { globalThis.location.hash = '#seance-technique'; }, false)));
   racine.append(carte('Atelier d’exercices (test)', el('p', { class: 'aide', texte: 'Joue des exercices réels un par un pour tester les écrans et les claviers. Rien n’est enregistré.' }), btn('Ouvrir l’atelier', async () => { globalThis.location.hash = '#atelier'; }, false)));
-  racine.append(carte('État', infos, btn('Actualiser', rafraichir, true)));
-
-  racine.append(carte('Essai d’écriture',
-    el('p', { class: 'aide', texte: 'Écrit une tentative d’essai et l’état de séance dans la même transaction, puis relit la valeur.' }),
-    btn('Écrire un essai', async () => {
-      const t = horloge.maintenant();
-      await depot.enregistrerExercice({ tentative: { seance_id: 'essai', competence_id: 'ESSAI', date: new Date(t).toISOString().slice(0, 10), ms: t }, etatMoteur: { essai: t }, seance: { id: 'essai', date: new Date(t).toISOString().slice(0, 10) } });
-      const relu = await depot.lireMeta('etat_moteur'); await rafraichir();
-      dire(relu && relu.essai === t ? 'Écrit et relu : ' + new Date(t).toLocaleTimeString('fr-FR') : 'Relecture différente !', relu && relu.essai === t ? 'etat-ok' : 'etat-ko');
-    })));
+  const titreEtat = el('h2', { texte: 'État' }); let appuis = 0; const outilsTest = el('section', { class: 'carte', id: 'outils-test', hidden: '' }, el('h2', { texte: 'Outils de test (cachés)' }),
+    el('p', { class: 'aide', texte: 'Efface TOUTES les données de cet iPad (une copie de sécurité est gardée) et prépare un état de test où le point à renforcer existe.' }),
+    btn('Préparer un état de test', async () => {
+      if (!confirm('Effacer TOUTES les données de cet iPad et préparer un état de test ? Une copie de sécurité est gardée. Exportez d’abord si ce sont des données réelles.')) { dire('Annulé.', 'etat-att'); return; }
+      const r = await preparerEtatTest({ depot, horloge }); await rafraichir(); dire(`État de test prêt (erreur retenue : ${r.code}). Ouvrez la séance de l’enfant : l’écran de choix de l’ordre doit apparaître.`, 'etat-ok');
+    }, true),
+    btn('Préparer un état de test avec un défi du Gardien', async () => {
+      if (!confirm('Effacer TOUTES les données de cet iPad et préparer un état de test avec un défi du Gardien prêt ? Une copie de sécurité est gardée. Exportez d’abord si ce sont des données réelles.')) { dire('Annulé.', 'etat-att'); return; }
+      await preparerEtatTest({ depot, horloge, defi: 'A' }); await rafraichir(); dire('État de test prêt (défi du Gardien, série A). Ouvrez la séance de l’enfant : le défi est proposé après les révisions.', 'etat-ok');
+    }, true),
+    btn('Préparer un état de test d’entretien libre', async () => {
+      if (!confirm('Effacer TOUTES les données de cet iPad et préparer un état de test où il n’y a rien à travailler (entretien libre) ? Une copie de sécurité est gardée. Exportez d’abord si ce sont des données réelles.')) { dire('Annulé.', 'etat-att'); return; }
+      await preparerEtatTest({ depot, horloge, defi: 'entretien' }); await rafraichir(); dire('État de test prêt (entretien libre). Ouvrez la séance de l’enfant : quelques questions de révision libre sont proposées.', 'etat-ok');
+    }, true));
+  titreEtat.addEventListener('click', () => { appuis += 1; if (appuis >= 5) outilsTest.hidden = false; });
+  const carteEtat = carte('État', infos, btn('Actualiser', rafraichir, true)); carteEtat.replaceChild(titreEtat, carteEtat.firstChild);
+  racine.append(carteEtat, outilsTest);
 
   const fichier = el('input', { type: 'file', accept: 'application/json,.json', 'aria-label': 'Fichier de sauvegarde à importer' });
   racine.append(carte('Sauvegarde (export et import)',
@@ -85,6 +97,8 @@ async function demarrer() {
 }
 async function route() {
   if (globalThis.location.hash === '#atelier') await afficherAtelier({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
+  else if (globalThis.location.hash === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; } });
+  else if (globalThis.location.hash === '#seance-technique') await afficherSeanceTechnique({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
   else await afficher();
 }
 globalThis.addEventListener('hashchange', () => { if (depot) route().catch((e) => dire(e && e.message ? e.message : String(e), 'etat-ko')); });

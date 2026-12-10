@@ -81,3 +81,23 @@ export const lireParFetch = async (chemin) => {
   if (!chemin.startsWith('./')) throw new Error('chemin non autorisé : ' + chemin);
   const r = await fetch(chemin); if (!r.ok) throw new Error('HTTP ' + r.status); return new Uint8Array(await r.arrayBuffer());
 };
+
+// ---------- Données hors lots : référentiel, prérequis, messages (4c-1) ----------
+// Même contrôle d'intégrité que les lots : empreinte SHA-256 du manifeste de données, puis JSON lisible, puis forme minimale.
+export async function chargerDonnees({ lire, base = './contenu/', subtle } = {}) {
+  let m;
+  try { m = JSON.parse(new TextDecoder('utf-8').decode(await lire(base + 'manifeste_donnees.json'))); } catch (e) { refuser('manifeste_donnees_illisible', 'Le manifeste des données est illisible.'); }
+  if (!m || m.format !== 'tuteur-cm1-manifeste-donnees' || m.version !== 1 || !Array.isArray(m.donnees)) refuser('manifeste_donnees_invalide', 'Le manifeste des données n’a pas la forme attendue.');
+  const sortie = {};
+  for (const d of m.donnees) {
+    let octets; try { octets = await lire(base + d.fichier); } catch (_) { refuser('donnee_introuvable', `${d.fichier} : fichier introuvable ou illisible.`); }
+    const vue = octets instanceof Uint8Array ? octets : new Uint8Array(octets);
+    if (vue.length !== d.octets || (await empreinte(vue, subtle)) !== d.sha256) refuser('empreinte_differente', `${d.fichier} : le contenu a été modifié ou abîmé (empreinte différente).`);
+    try { sortie[d.cle] = JSON.parse(new TextDecoder('utf-8').decode(vue)); } catch (_) { refuser('donnee_illisible', `${d.fichier} : JSON illisible.`); }
+  }
+  for (const cle of ['referentiel', 'prerequis', 'messages']) if (!sortie[cle]) refuser('donnee_absente', `donnée « ${cle} » absente du manifeste.`);
+  if (!sortie.referentiel.competences || !sortie.referentiel.prerequis) refuser('referentiel_invalide', 'référentiel invalide.');
+  if (!sortie.prerequis.en_tete || sortie.prerequis.en_tete.format !== 'tuteur-cm1-prerequis' || !Array.isArray(sortie.prerequis.prerequis)) refuser('prerequis_invalides', 'fichier de prérequis invalide.');
+  if (!sortie.messages.messages || typeof sortie.messages.messages !== 'object') refuser('messages_invalides', 'fichier de messages invalide.');
+  return sortie;
+}

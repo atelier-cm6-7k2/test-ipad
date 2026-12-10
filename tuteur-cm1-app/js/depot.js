@@ -20,6 +20,24 @@ export function creerDepot(db, { versionApp = '0', horloge = null } = {}) {
     });
   }
 
+  // ---- 4c : un pas de séance (exercice, question de prérequis ou de défi, proposition, exemple, fin) = UNE transaction ----
+  // Tout ou rien : tentative(s), état du moteur, séance, petites valeurs (meta) et journaux d'événements (statuts, défis terminés, refus, erreurs retenues).
+  async function enregistrerPas({ tentatives = [], etatMoteur, seance, meta = {}, statuts = [], defis = [], refus = [], erreursRetenues = [] }) {
+    await transaction(db, ['tentatives', 'meta', 'seances', 'statuts', 'defis', 'refus_defis', 'erreurs_retenues'], 'readwrite', async (s) => {
+      for (const t of tentatives) await promesse(s.tentatives.add(t));
+      if (etatMoteur !== undefined) await promesse(s.meta.put({ cle: 'etat_moteur', valeur: etatMoteur }));
+      for (const [cle, valeur] of Object.entries(meta)) await promesse(s.meta.put({ cle, valeur }));
+      if (seance) await promesse(s.seances.put(seance));
+      for (const x of statuts) await promesse(s.statuts.add(x));
+      for (const x of defis) await promesse(s.defis.put(x));
+      for (const x of refus) await promesse(s.refus_defis.add(x));
+      for (const x of erreursRetenues) await promesse(s.erreurs_retenues.put(x));
+    });
+  }
+  async function lireSeance(id) { return transaction(db, ['seances'], 'readonly', (s) => promesse(s.seances.get(id))); }
+  async function lireSeancesDuJour(date) { return transaction(db, ['seances'], 'readonly', (s) => promesse(s.seances.index('date').getAll(date))); }
+  async function lireTentativesSeance(id) { return transaction(db, ['tentatives'], 'readonly', (s) => promesse(s.tentatives.index('seance_id').getAll(id))); }
+
   // ---- Export : tout le contenu des stores, avec empreinte ----
   async function lireTout(noms = NOMS_STORES) {
     return transaction(db, noms, 'readonly', async (s) => {
@@ -59,7 +77,13 @@ export function creerDepot(db, { versionApp = '0', horloge = null } = {}) {
 
   async function compter() { return transaction(db, NOMS_STORES, 'readonly', async (s) => { const r = {}; for (const n of NOMS_STORES) r[n] = await promesse(s[n].count()); return r; }); }
 
-  return { lireMeta, ecrireMeta, enregistrerExercice, exporter, importer, importerTexte, lireTout, compter, ajouterSauvegardeAuto, listerSauvegardesAuto };
+  // Efface TOUTES les données (outil de test caché). Une copie de sécurité est gardée avant, hors export.
+  async function reinitialiser(raison = 'avant_reinitialisation') {
+    await ajouterSauvegardeAuto(await exporter(), raison);
+    await transaction(db, NOMS_STORES, 'readwrite', async (s) => { for (const n of NOMS_STORES) await promesse(s[n].clear()); });
+  }
+
+  return { reinitialiser, lireMeta, ecrireMeta, enregistrerExercice, enregistrerPas, lireSeance, lireSeancesDuJour, lireTentativesSeance, exporter, importer, importerTexte, lireTout, compter, ajouterSauvegardeAuto, listerSauvegardesAuto };
 }
 
 // ---- Stockage persistant : la réponse est notée, jamais supposée ----

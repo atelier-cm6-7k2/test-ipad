@@ -1,0 +1,746 @@
+{
+ "en_tete": {
+  "format": "tuteur-cm1-prerequis",
+  "schema_version": 2,
+  "version_lot": "prerequis-N1-N3-expert-3+N5-N6-expert-1",
+  "auteur": "Expert programme et pédagogie",
+  "date": "2026-12-10"
+ },
+ "prerequis": [
+  {
+   "code": "FRA-P1",
+   "des": "FRA-N1",
+   "question": "Une tarte est coupée en 2 parts : une grande et une petite. Chaque part est-elle un demi ? Réponds oui ou non.",
+   "reponses_acceptees": [
+    "non"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Une pizza est coupée en 2 parts de même taille. Chaque part est-elle un demi ? Réponds oui ou non.",
+     "reponses_acceptees": [
+      "oui"
+     ]
+    },
+    {
+     "question": "Une tarte est coupée en 3 parts : deux petites et une grande. Les 3 parts sont-elles égales ? Réponds oui ou non.",
+     "reponses_acceptees": [
+      "non"
+     ]
+    },
+    {
+     "question": "Une barre de chocolat est coupée en 4 morceaux de même taille. Les 4 morceaux sont-ils égaux ? Réponds oui ou non.",
+     "reponses_acceptees": [
+      "oui"
+     ]
+    },
+    {
+     "question": "Un gâteau est coupé en 2 parts : une très grande et une toute petite. Chaque part est-elle un demi ? Réponds oui ou non.",
+     "reponses_acceptees": [
+      "non"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "FRA-P2",
+   "des": "FRA-N1",
+   "question": "Une bande est coupée en 5 parts égales. 2 parts sont coloriées. Quelle fraction est coloriée ?",
+   "reponses_acceptees": [
+    "2/5"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Une bande est coupée en 6 parts égales. 5 parts sont coloriées. Quelle fraction est coloriée ?",
+     "reponses_acceptees": [
+      "5/6"
+     ]
+    },
+    {
+     "question": "Une bande est coupée en 3 parts égales. 2 parts sont coloriées. Quelle fraction est coloriée ?",
+     "reponses_acceptees": [
+      "2/3"
+     ]
+    },
+    {
+     "question": "Une bande est coupée en 8 parts égales. 7 parts sont coloriées. Quelle fraction est coloriée ?",
+     "reponses_acceptees": [
+      "7/8"
+     ]
+    },
+    {
+     "question": "Une bande est coupée en 5 parts égales. 4 parts sont coloriées. Quelle fraction est coloriée ?",
+     "reponses_acceptees": [
+      "4/5"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "FRA-P3",
+   "des": "FRA-N1",
+   "question": "Dans la fraction 3/8, quel est le nombre du bas (le dénominateur) ?",
+   "reponses_acceptees": [
+    "8"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Dans la fraction 5/9, quel est le nombre du bas (le dénominateur) ?",
+     "reponses_acceptees": [
+      "9"
+     ]
+    },
+    {
+     "question": "Dans la fraction 2/7, quel est le nombre du bas (le dénominateur) ?",
+     "reponses_acceptees": [
+      "7"
+     ]
+    },
+    {
+     "question": "Dans la fraction 4/11, quel est le nombre du bas (le dénominateur) ?",
+     "reponses_acceptees": [
+      "11"
+     ]
+    },
+    {
+     "question": "Dans la fraction 1/6, quel est le nombre du bas (le dénominateur) ?",
+     "reponses_acceptees": [
+      "6"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-10"
+   }
+  },
+  {
+   "code": "FRA-P4",
+   "des": "FRA-N2",
+   "question": "Combien de quarts y a-t-il dans 1 entier ?",
+   "reponses_acceptees": [
+    "4"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Combien de tiers y a-t-il dans 1 entier ?",
+     "reponses_acceptees": [
+      "3"
+     ]
+    },
+    {
+     "question": "Combien de cinquièmes y a-t-il dans 1 entier ?",
+     "reponses_acceptees": [
+      "5"
+     ]
+    },
+    {
+     "question": "Combien de huitièmes y a-t-il dans 1 entier ?",
+     "reponses_acceptees": [
+      "8"
+     ]
+    },
+    {
+     "question": "Combien de sixièmes y a-t-il dans 1 entier ?",
+     "reponses_acceptees": [
+      "6"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "FRA-P5",
+   "des": "FRA-N2",
+   "question": "Une demi-droite graduée va de 0 à 1 avec 3 espaces égaux. Quelle fraction représente un espace ?",
+   "reponses_acceptees": [
+    "1/3"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Une demi-droite graduée va de 0 à 1 avec 4 espaces égaux. Quelle fraction représente un espace ?",
+     "reponses_acceptees": [
+      "1/4"
+     ]
+    },
+    {
+     "question": "Une demi-droite graduée va de 0 à 1 avec 5 espaces égaux. Quelle fraction représente un espace ?",
+     "reponses_acceptees": [
+      "1/5"
+     ]
+    },
+    {
+     "question": "Une demi-droite graduée va de 0 à 1 avec 6 espaces égaux. Quelle fraction représente un espace ?",
+     "reponses_acceptees": [
+      "1/6"
+     ]
+    },
+    {
+     "question": "Une demi-droite graduée va de 0 à 1 avec 8 espaces égaux. Quelle fraction représente un espace ?",
+     "reponses_acceptees": [
+      "1/8"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "FRA-P6",
+   "des": "FRA-N2",
+   "question": "Combien font 3 x 4 ?",
+   "reponses_acceptees": [
+    "12"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Combien font 6 x 5 ?",
+     "reponses_acceptees": [
+      "30"
+     ]
+    },
+    {
+     "question": "Combien font 7 x 3 ?",
+     "reponses_acceptees": [
+      "21"
+     ]
+    },
+    {
+     "question": "Combien font 8 x 4 ?",
+     "reponses_acceptees": [
+      "32"
+     ]
+    },
+    {
+     "question": "Combien font 9 x 2 ?",
+     "reponses_acceptees": [
+      "18"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "FRA-P7",
+   "des": "FRA-N3",
+   "question": "Combien de quarts valent autant que 1/2 ?",
+   "reponses_acceptees": [
+    "2"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Combien de huitièmes valent autant que 1/2 ?",
+     "reponses_acceptees": [
+      "4"
+     ]
+    },
+    {
+     "question": "Combien de sixièmes valent autant que 1/3 ?",
+     "reponses_acceptees": [
+      "2"
+     ]
+    },
+    {
+     "question": "Combien de dixièmes valent autant que 1/5 ?",
+     "reponses_acceptees": [
+      "2"
+     ]
+    },
+    {
+     "question": "Combien de sixièmes valent autant que 1/2 ?",
+     "reponses_acceptees": [
+      "3"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "ACC-P1",
+   "des": "ACC-N1",
+   "question": "Quel est le verbe dans la phrase « Le chat dort » ?",
+   "reponses_acceptees": [
+    "dort"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Quel est le verbe dans la phrase « Les enfants chantent » ?",
+     "reponses_acceptees": [
+      "chantent"
+     ]
+    },
+    {
+     "question": "Quel est le verbe dans la phrase « Tom lit un livre » ?",
+     "reponses_acceptees": [
+      "lit"
+     ]
+    },
+    {
+     "question": "Quel est le verbe dans la phrase « Nous jouons dehors » ?",
+     "reponses_acceptees": [
+      "jouons"
+     ]
+    },
+    {
+     "question": "Quel est le verbe dans la phrase « La cloche sonne » ?",
+     "reponses_acceptees": [
+      "sonne"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "ACC-P2",
+   "des": "ACC-N1",
+   "question": "Dans la phrase « Nadia chante », qui chante ?",
+   "reponses_acceptees": [
+    "nadia"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Dans la phrase « Hugo court vite », qui court ?",
+     "reponses_acceptees": [
+      "hugo"
+     ]
+    },
+    {
+     "question": "Dans la phrase « Les enfants jouent », qui joue ?",
+     "reponses_acceptees": [
+      "les enfants",
+      "enfants"
+     ]
+    },
+    {
+     "question": "Dans la phrase « Mon frère dessine », qui dessine ?",
+     "reponses_acceptees": [
+      "mon frère",
+      "frère"
+     ]
+    },
+    {
+     "question": "Dans la phrase « Les oiseaux chantent », qui chante ?",
+     "reponses_acceptees": [
+      "les oiseaux",
+      "oiseaux"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "ACC-P3",
+   "des": "ACC-N1",
+   "question": "« les chiens » : un ou plusieurs ?",
+   "reponses_acceptees": [
+    "plusieurs"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "« la fleur » : un ou plusieurs ?",
+     "reponses_acceptees": [
+      "un",
+      "un seul",
+      "une",
+      "une seule"
+     ]
+    },
+    {
+     "question": "« des livres » : un ou plusieurs ?",
+     "reponses_acceptees": [
+      "plusieurs"
+     ]
+    },
+    {
+     "question": "« mon voisin » : un ou plusieurs ?",
+     "reponses_acceptees": [
+      "un",
+      "un seul"
+     ]
+    },
+    {
+     "question": "« les filles » : un ou plusieurs ?",
+     "reponses_acceptees": [
+      "plusieurs"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "ACC-P4",
+   "des": "ACC-N1",
+   "question": "Remplace « les filles » par un pronom : il, elle, ils ou elles ?",
+   "reponses_acceptees": [
+    "elles"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Remplace « les garçons » par un pronom : il, elle, ils ou elles ?",
+     "reponses_acceptees": [
+      "ils"
+     ]
+    },
+    {
+     "question": "Remplace « ma sœur » par un pronom : il, elle, ils ou elles ?",
+     "reponses_acceptees": [
+      "elle"
+     ]
+    },
+    {
+     "question": "Remplace « le chat » par un pronom : il, elle, ils ou elles ?",
+     "reponses_acceptees": [
+      "il"
+     ]
+    },
+    {
+     "question": "Remplace « les voitures » par un pronom : il, elle, ils ou elles ?",
+     "reponses_acceptees": [
+      "elles"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "ACC-P5",
+   "des": "ACC-N1",
+   "question": "Quel est l'infinitif de « nous jouons » ?",
+   "reponses_acceptees": [
+    "jouer"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Quel est l'infinitif de « ils finissent » ?",
+     "reponses_acceptees": [
+      "finir"
+     ]
+    },
+    {
+     "question": "Quel est l'infinitif de « tu chantes » ?",
+     "reponses_acceptees": [
+      "chanter"
+     ]
+    },
+    {
+     "question": "Quel est l'infinitif de « il prend » ?",
+     "reponses_acceptees": [
+      "prendre"
+     ]
+    },
+    {
+     "question": "Quel est l'infinitif de « nous allons » ?",
+     "reponses_acceptees": [
+      "aller"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "ACC-P6",
+   "des": "ACC-N3",
+   "question": "« demain » : est-ce avant ou après aujourd'hui ? Réponds avant ou après.",
+   "reponses_acceptees": [
+    "après",
+    "apres"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "« hier » : est-ce avant ou après aujourd'hui ? Réponds avant ou après.",
+     "reponses_acceptees": [
+      "avant"
+     ]
+    },
+    {
+     "question": "« la semaine prochaine » : est-ce avant ou après aujourd'hui ? Réponds avant ou après.",
+     "reponses_acceptees": [
+      "après",
+      "apres"
+     ]
+    },
+    {
+     "question": "« l'année dernière » : est-ce avant ou après aujourd'hui ? Réponds avant ou après.",
+     "reponses_acceptees": [
+      "avant"
+     ]
+    },
+    {
+     "question": "« dans deux jours » : est-ce avant ou après aujourd'hui ? Réponds avant ou après.",
+     "reponses_acceptees": [
+      "après",
+      "apres"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "code": "FRA-P8",
+   "des": "FRA-N5",
+   "question": "12 billes sont rangées en 3 paquets égaux. Combien de billes y a-t-il dans un paquet ?",
+   "reponses_acceptees": [
+    "4"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "15 billes sont rangées en 5 paquets égaux. Combien de billes y a-t-il dans un paquet ?",
+     "reponses_acceptees": [
+      "3"
+     ]
+    },
+    {
+     "question": "20 cartes sont rangées en 4 tas égaux. Combien de cartes y a-t-il dans un tas ?",
+     "reponses_acceptees": [
+      "5"
+     ]
+    },
+    {
+     "question": "18 jetons sont rangés en 3 sacs égaux. Combien de jetons y a-t-il dans un sac ?",
+     "reponses_acceptees": [
+      "6"
+     ]
+    },
+    {
+     "question": "10 crayons sont rangés en 2 boîtes égales. Combien de crayons y a-t-il dans une boîte ?",
+     "reponses_acceptees": [
+      "5"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "code": "ACC-P7",
+   "des": "ACC-N5",
+   "question": "Dans « il a ri », quel verbe aide ? Réponds avoir ou être.",
+   "reponses_acceptees": [
+    "avoir"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "Dans « elle est tombée », quel verbe aide ? Réponds avoir ou être.",
+     "reponses_acceptees": [
+      "être",
+      "etre"
+     ]
+    },
+    {
+     "question": "Dans « nous avons chanté », quel verbe aide ? Réponds avoir ou être.",
+     "reponses_acceptees": [
+      "avoir"
+     ]
+    },
+    {
+     "question": "Dans « ils sont allés », quel verbe aide ? Réponds avoir ou être.",
+     "reponses_acceptees": [
+      "être",
+      "etre"
+     ]
+    },
+    {
+     "question": "Dans « j'ai mangé », quel verbe aide ? Réponds avoir ou être.",
+     "reponses_acceptees": [
+      "avoir"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "code": "ACC-P8",
+   "des": "ACC-N6",
+   "question": "« la voisine » : quel est le genre ? Réponds masculin ou féminin.",
+   "reponses_acceptees": [
+    "féminin",
+    "feminin"
+   ],
+   "tolerances": {
+    "casse": true,
+    "espaces": true,
+    "accents": true,
+    "decimal": true
+   },
+   "variantes": [
+    {
+     "question": "« le voisin » : quel est le genre ? Réponds masculin ou féminin.",
+     "reponses_acceptees": [
+      "masculin"
+     ]
+    },
+    {
+     "question": "« une amie » : quel est le genre ? Réponds masculin ou féminin.",
+     "reponses_acceptees": [
+      "féminin",
+      "feminin"
+     ]
+    },
+    {
+     "question": "« un garçon » : quel est le genre ? Réponds masculin ou féminin.",
+     "reponses_acceptees": [
+      "masculin"
+     ]
+    },
+    {
+     "question": "« ma cousine » : quel est le genre ? Réponds masculin ou féminin.",
+     "reponses_acceptees": [
+      "féminin",
+      "feminin"
+     ]
+    }
+   ],
+   "statut_contenu": "valide",
+   "validation": {
+    "par": "expert",
+    "date": "2026-12-09"
+   }
+  }
+ ]
+}

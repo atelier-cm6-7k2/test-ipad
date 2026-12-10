@@ -1,0 +1,3410 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "FRA-N5-expert-2",
+    "niveau": "FRA-N5",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-10"
+  },
+  "exercices": [
+    {
+      "id": "FRA-N5-0001",
+      "famille_id": "FRA-N5-F01",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/2 de 10.",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "8",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 2,
+        "quantite": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 de 6 cartes : 3 paquets de 2, donc 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/3 de 18.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 3 : je fais 3 paquets égaux.",
+          "Je partage 18 en 3 paquets égaux : 6 dans chaque paquet.",
+          "1/3 de 18, c'est un seul paquet : 6."
+        ],
+        "resultat": "6"
+      },
+      "jumeau_id": "FRA-N5-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0002",
+      "famille_id": "FRA-N5-F01",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/3 de 12.",
+      "reponses_acceptees": [
+        "4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "9",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 3,
+        "quantite": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 10 jetons : 5 paquets de 2, donc 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/5 de 15.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 5 : je fais 5 paquets égaux.",
+          "Je partage 15 en 5 paquets égaux : 3 dans chaque paquet.",
+          "1/5 de 15, c'est un seul paquet : 3."
+        ],
+        "resultat": "3"
+      },
+      "jumeau_id": "FRA-N5-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0003",
+      "famille_id": "FRA-N5-F02",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/5 de 20.",
+      "reponses_acceptees": [
+        "4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "15",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 5,
+        "quantite": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 de 30 crayons : 3 paquets de 10, donc 10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 6.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 6 en 2 paquets égaux : 3 dans chaque paquet.",
+          "1/2 de 6, c'est un seul paquet : 3."
+        ],
+        "resultat": "3"
+      },
+      "jumeau_id": "FRA-N5-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0004",
+      "famille_id": "FRA-N5-F02",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/4 de 20.",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "16",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 4,
+        "quantite": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 6 stickers : 2 paquets de 3, donc 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 8.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 8 en 2 paquets égaux : 4 dans chaque paquet.",
+          "1/2 de 8, c'est un seul paquet : 4."
+        ],
+        "resultat": "4"
+      },
+      "jumeau_id": "FRA-N5-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0005",
+      "famille_id": "FRA-N5-F03",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/2 de 18.",
+      "reponses_acceptees": [
+        "9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "16",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 2,
+        "quantite": 18
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 de 18 perles : 3 paquets de 6, donc 6."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/3 de 6.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 3 : je fais 3 paquets égaux.",
+          "Je partage 6 en 3 paquets égaux : 2 dans chaque paquet.",
+          "1/3 de 6, c'est un seul paquet : 2."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N5-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0006",
+      "famille_id": "FRA-N5-F03",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/3 de 15.",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "12",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 3,
+        "quantite": 15
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 26 timbres : 2 paquets de 13, donc 13."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 28.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 28 en 2 paquets égaux : 14 dans chaque paquet.",
+          "1/2 de 28, c'est un seul paquet : 14."
+        ],
+        "resultat": "14"
+      },
+      "jumeau_id": "FRA-N5-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0007",
+      "famille_id": "FRA-N5-F04",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/4 de 16.",
+      "reponses_acceptees": [
+        "4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "12",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 4,
+        "quantite": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 de 21 pions : 3 paquets de 7, donc 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/3 de 27.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 3 : je fais 3 paquets égaux.",
+          "Je partage 27 en 3 paquets égaux : 9 dans chaque paquet.",
+          "1/3 de 27, c'est un seul paquet : 9."
+        ],
+        "resultat": "9"
+      },
+      "jumeau_id": "FRA-N5-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0008",
+      "famille_id": "FRA-N5-F04",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/5 de 30.",
+      "reponses_acceptees": [
+        "6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "25",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 5,
+        "quantite": 30
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 de 12 billes : 4 paquets de 3, donc 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 16.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 16 en 2 paquets égaux : 8 dans chaque paquet.",
+          "1/2 de 16, c'est un seul paquet : 8."
+        ],
+        "resultat": "8"
+      },
+      "jumeau_id": "FRA-N5-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0009",
+      "famille_id": "FRA-N5-F05",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/2 de 14. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "7",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "12",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        },
+        {
+          "id": "c",
+          "texte": "2",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 2,
+        "quantite": 14
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 de 27 cartes : 3 paquets de 9, donc 9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/3 de 30.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 3 : je fais 3 paquets égaux.",
+          "Je partage 30 en 3 paquets égaux : 10 dans chaque paquet.",
+          "1/3 de 30, c'est un seul paquet : 10."
+        ],
+        "resultat": "10"
+      },
+      "jumeau_id": "FRA-N5-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0010",
+      "famille_id": "FRA-N5-F05",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/3 de 24. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "21",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        },
+        {
+          "id": "b",
+          "texte": "3",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "8",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 3,
+        "quantite": 24
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 20 jetons : 2 paquets de 10, donc 10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 22.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 22 en 2 paquets égaux : 11 dans chaque paquet.",
+          "1/2 de 22, c'est un seul paquet : 11."
+        ],
+        "resultat": "11"
+      },
+      "jumeau_id": "FRA-N5-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0011",
+      "famille_id": "FRA-N5-F06",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/4 de 24. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "4",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "6",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "20",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 4,
+        "quantite": 24
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 28 crayons : 2 paquets de 14, donc 14."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/3 de 21.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 3 : je fais 3 paquets égaux.",
+          "Je partage 21 en 3 paquets égaux : 7 dans chaque paquet.",
+          "1/3 de 21, c'est un seul paquet : 7."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N5-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0012",
+      "famille_id": "FRA-N5-F06",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/5 de 25. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "5",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "20",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        },
+        {
+          "id": "c",
+          "texte": "6",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 5,
+        "quantite": 25
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 de 8 stickers : 4 paquets de 2, donc 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/4 de 12.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 4 : je fais 4 paquets égaux.",
+          "Je partage 12 en 4 paquets égaux : 3 dans chaque paquet.",
+          "1/4 de 12, c'est un seul paquet : 3."
+        ],
+        "resultat": "3"
+      },
+      "jumeau_id": "FRA-N5-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0013",
+      "famille_id": "FRA-N5-F07",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/6 de 30.",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "24",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 6,
+        "quantite": 30
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 de 52 perles : 4 paquets de 13, donc 13."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/7 de 14.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : je fais 7 paquets égaux.",
+          "Je partage 14 en 7 paquets égaux : 2 dans chaque paquet.",
+          "1/7 de 14, c'est un seul paquet : 2."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N5-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0014",
+      "famille_id": "FRA-N5-F07",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/7 de 35.",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "28",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 7,
+        "quantite": 35
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 de 80 timbres : 4 paquets de 20, donc 20."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/6 de 72.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : je fais 6 paquets égaux.",
+          "Je partage 72 en 6 paquets égaux : 12 dans chaque paquet.",
+          "1/6 de 72, c'est un seul paquet : 12."
+        ],
+        "resultat": "12"
+      },
+      "jumeau_id": "FRA-N5-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0015",
+      "famille_id": "FRA-N5-F08",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/8 de 40.",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "32",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 8,
+        "quantite": 40
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 de 12 pions : 6 paquets de 2, donc 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/7 de 28.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : je fais 7 paquets égaux.",
+          "Je partage 28 en 7 paquets égaux : 4 dans chaque paquet.",
+          "1/7 de 28, c'est un seul paquet : 4."
+        ],
+        "resultat": "4"
+      },
+      "jumeau_id": "FRA-N5-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0016",
+      "famille_id": "FRA-N5-F08",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/9 de 36.",
+      "reponses_acceptees": [
+        "4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "27",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 9,
+        "quantite": 36
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 50 billes : 5 paquets de 10, donc 10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/7 de 77.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : je fais 7 paquets égaux.",
+          "Je partage 77 en 7 paquets égaux : 11 dans chaque paquet.",
+          "1/7 de 77, c'est un seul paquet : 11."
+        ],
+        "resultat": "11"
+      },
+      "jumeau_id": "FRA-N5-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0017",
+      "famille_id": "FRA-N5-F09",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/10 de 70.",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "60",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 10,
+        "quantite": 70
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 85 cartes : 5 paquets de 17, donc 17."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/8 de 64.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : je fais 8 paquets égaux.",
+          "Je partage 64 en 8 paquets égaux : 8 dans chaque paquet.",
+          "1/8 de 64, c'est un seul paquet : 8."
+        ],
+        "resultat": "8"
+      },
+      "jumeau_id": "FRA-N5-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0018",
+      "famille_id": "FRA-N5-F09",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/6 de 42.",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "36",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 6,
+        "quantite": 42
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/8 de 16 jetons : 8 paquets de 2, donc 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/8 de 96.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : je fais 8 paquets égaux.",
+          "Je partage 96 en 8 paquets égaux : 12 dans chaque paquet.",
+          "1/8 de 96, c'est un seul paquet : 12."
+        ],
+        "resultat": "12"
+      },
+      "jumeau_id": "FRA-N5-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0019",
+      "famille_id": "FRA-N5-F10",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Un sac contient 45 billes. On sait que 1/3 des billes sont rouges. Combien y a-t-il de billes rouges ?",
+      "reponses_acceptees": [
+        "15"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "42",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 3,
+        "quantite": 45
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 de 72 crayons : 6 paquets de 12, donc 12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/9 de 72.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 9 : je fais 9 paquets égaux.",
+          "Je partage 72 en 9 paquets égaux : 8 dans chaque paquet.",
+          "1/9 de 72, c'est un seul paquet : 8."
+        ],
+        "resultat": "8"
+      },
+      "jumeau_id": "FRA-N5-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0020",
+      "famille_id": "FRA-N5-F10",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Un sac contient 36 billes. On sait que 1/4 des billes sont rouges. Combien y a-t-il de billes rouges ?",
+      "reponses_acceptees": [
+        "9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "32",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 4,
+        "quantite": 36
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 de 28 stickers : 7 paquets de 4, donc 4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/10 de 50.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 10 : je fais 10 paquets égaux.",
+          "Je partage 50 en 10 paquets égaux : 5 dans chaque paquet.",
+          "1/10 de 50, c'est un seul paquet : 5."
+        ],
+        "resultat": "5"
+      },
+      "jumeau_id": "FRA-N5-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0021",
+      "famille_id": "FRA-N5-F11",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Une tirelire contient 45 euros. On en dépense 1/5. Combien d'euros dépense-t-on ?",
+      "reponses_acceptees": [
+        "9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "40",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 5,
+        "quantite": 45
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 de 77 perles : 7 paquets de 11, donc 11."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 20.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 20 en 2 paquets égaux : 10 dans chaque paquet.",
+          "1/2 de 20, c'est un seul paquet : 10."
+        ],
+        "resultat": "10"
+      },
+      "jumeau_id": "FRA-N5-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0022",
+      "famille_id": "FRA-N5-F11",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Une tirelire contient 80 euros. On en dépense 1/10. Combien d'euros dépense-t-on ?",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "70",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 10,
+        "quantite": 80
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/9 de 18 timbres : 9 paquets de 2, donc 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 24.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 24 en 2 paquets égaux : 12 dans chaque paquet.",
+          "1/2 de 24, c'est un seul paquet : 12."
+        ],
+        "resultat": "12"
+      },
+      "jumeau_id": "FRA-N5-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0023",
+      "famille_id": "FRA-N5-F12",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Un ruban mesure 56 mètres. On en coupe 1/8. Combien de mètres coupe-t-on ?",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "48",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 8,
+        "quantite": 56
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/9 de 27 pions : 9 paquets de 3, donc 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 36.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 36 en 2 paquets égaux : 18 dans chaque paquet.",
+          "1/2 de 36, c'est un seul paquet : 18."
+        ],
+        "resultat": "18"
+      },
+      "jumeau_id": "FRA-N5-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0024",
+      "famille_id": "FRA-N5-F12",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Un ruban mesure 48 mètres. On en coupe 1/6. Combien de mètres coupe-t-on ?",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "42",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 6,
+        "quantite": 48
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/9 de 81 billes : 9 paquets de 9, donc 9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 50.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 50 en 2 paquets égaux : 25 dans chaque paquet.",
+          "1/2 de 50, c'est un seul paquet : 25."
+        ],
+        "resultat": "25"
+      },
+      "jumeau_id": "FRA-N5-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0025",
+      "famille_id": "FRA-N5-F13",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/2 de 86.",
+      "reponses_acceptees": [
+        "43"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "84",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 2,
+        "quantite": 86
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/10 de 50 cartes : 10 paquets de 5, donc 5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/3 de 33.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 3 : je fais 3 paquets égaux.",
+          "Je partage 33 en 3 paquets égaux : 11 dans chaque paquet.",
+          "1/3 de 33, c'est un seul paquet : 11."
+        ],
+        "resultat": "11"
+      },
+      "jumeau_id": "FRA-N5-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0026",
+      "famille_id": "FRA-N5-F13",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/5 de 65.",
+      "reponses_acceptees": [
+        "13"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "60",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 5,
+        "quantite": 65
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 8 jetons : 2 paquets de 4, donc 4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 78.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 78 en 2 paquets égaux : 39 dans chaque paquet.",
+          "1/2 de 78, c'est un seul paquet : 39."
+        ],
+        "resultat": "39"
+      },
+      "jumeau_id": "FRA-N5-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0027",
+      "famille_id": "FRA-N5-F14",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/9 de 63. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "54",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        },
+        {
+          "id": "b",
+          "texte": "9",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "7",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 9,
+        "quantite": 63
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 22 crayons : 2 paquets de 11, donc 11."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 92.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 92 en 2 paquets égaux : 46 dans chaque paquet.",
+          "1/2 de 92, c'est un seul paquet : 46."
+        ],
+        "resultat": "46"
+      },
+      "jumeau_id": "FRA-N5-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0028",
+      "famille_id": "FRA-N5-F14",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/7 de 56. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "7",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "8",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "49",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 7,
+        "quantite": 56
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 36 stickers : 2 paquets de 18, donc 18."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/3 de 36.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 3 : je fais 3 paquets égaux.",
+          "Je partage 36 en 3 paquets égaux : 12 dans chaque paquet.",
+          "1/3 de 36, c'est un seul paquet : 12."
+        ],
+        "resultat": "12"
+      },
+      "jumeau_id": "FRA-N5-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0029",
+      "famille_id": "FRA-N5-F15",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/12 de 60.",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "48",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 12,
+        "quantite": 60
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 de 168 perles : 4 paquets de 42, donc 42."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/6 de 12.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : je fais 6 paquets égaux.",
+          "Je partage 12 en 6 paquets égaux : 2 dans chaque paquet.",
+          "1/6 de 12, c'est un seul paquet : 2."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N5-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0030",
+      "famille_id": "FRA-N5-F15",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/11 de 77.",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "66",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 11,
+        "quantite": 77
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 de 196 timbres : 4 paquets de 49, donc 49."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/5 de 175.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 5 : je fais 5 paquets égaux.",
+          "Je partage 175 en 5 paquets égaux : 35 dans chaque paquet.",
+          "1/5 de 175, c'est un seul paquet : 35."
+        ],
+        "resultat": "35"
+      },
+      "jumeau_id": "FRA-N5-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0031",
+      "famille_id": "FRA-N5-F16",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/15 de 90.",
+      "reponses_acceptees": [
+        "6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "75",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 15,
+        "quantite": 90
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 40 pions : 5 paquets de 8, donc 8."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/7 de 21.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : je fais 7 paquets égaux.",
+          "Je partage 21 en 7 paquets égaux : 3 dans chaque paquet.",
+          "1/7 de 21, c'est un seul paquet : 3."
+        ],
+        "resultat": "3"
+      },
+      "jumeau_id": "FRA-N5-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0032",
+      "famille_id": "FRA-N5-F16",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/20 de 140.",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "120",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 20,
+        "quantite": 140
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 70 billes : 5 paquets de 14, donc 14."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/6 de 60.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : je fais 6 paquets égaux.",
+          "Je partage 60 en 6 paquets égaux : 10 dans chaque paquet.",
+          "1/6 de 60, c'est un seul paquet : 10."
+        ],
+        "resultat": "10"
+      },
+      "jumeau_id": "FRA-N5-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0033",
+      "famille_id": "FRA-N5-F17",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/12 de 96.",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "84",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 12,
+        "quantite": 96
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 105 cartes : 5 paquets de 21, donc 21."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/6 de 102.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : je fais 6 paquets égaux.",
+          "Je partage 102 en 6 paquets égaux : 17 dans chaque paquet.",
+          "1/6 de 102, c'est un seul paquet : 17."
+        ],
+        "resultat": "17"
+      },
+      "jumeau_id": "FRA-N5-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0034",
+      "famille_id": "FRA-N5-F17",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Trouve 1/4 de 200.",
+      "reponses_acceptees": [
+        "50"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "196",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 4,
+        "quantite": 200
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 140 jetons : 5 paquets de 28, donc 28."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/6 de 144.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : je fais 6 paquets égaux.",
+          "Je partage 144 en 6 paquets égaux : 24 dans chaque paquet.",
+          "1/6 de 144, c'est un seul paquet : 24."
+        ],
+        "resultat": "24"
+      },
+      "jumeau_id": "FRA-N5-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0035",
+      "famille_id": "FRA-N5-F18",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Un paquet contient 108 bonbons. 1/12 des bonbons sont à la fraise. Combien y a-t-il de bonbons à la fraise ?",
+      "reponses_acceptees": [
+        "9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "96",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 12,
+        "quantite": 108
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 175 crayons : 5 paquets de 35, donc 35."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/6 de 186.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : je fais 6 paquets égaux.",
+          "Je partage 186 en 6 paquets égaux : 31 dans chaque paquet.",
+          "1/6 de 186, c'est un seul paquet : 31."
+        ],
+        "resultat": "31"
+      },
+      "jumeau_id": "FRA-N5-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0036",
+      "famille_id": "FRA-N5-F18",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Un paquet contient 120 bonbons. 1/15 des bonbons sont à la fraise. Combien y a-t-il de bonbons à la fraise ?",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "105",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 15,
+        "quantite": 120
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 de 18 stickers : 6 paquets de 3, donc 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/7 de 42.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : je fais 7 paquets égaux.",
+          "Je partage 42 en 7 paquets égaux : 6 dans chaque paquet.",
+          "1/7 de 42, c'est un seul paquet : 6."
+        ],
+        "resultat": "6"
+      },
+      "jumeau_id": "FRA-N5-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0037",
+      "famille_id": "FRA-N5-F19",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Une bibliothèque range 90 livres. 1/18 des livres sont des albums. Combien d'albums y a-t-il ?",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "72",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 18,
+        "quantite": 90
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 de 60 perles : 6 paquets de 10, donc 10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/7 de 91.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : je fais 7 paquets égaux.",
+          "Je partage 91 en 7 paquets égaux : 13 dans chaque paquet.",
+          "1/7 de 91, c'est un seul paquet : 13."
+        ],
+        "resultat": "13"
+      },
+      "jumeau_id": "FRA-N5-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0038",
+      "famille_id": "FRA-N5-F19",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Une bibliothèque range 160 livres. 1/20 des livres sont des albums. Combien d'albums y a-t-il ?",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "140",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 20,
+        "quantite": 160
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 de 102 timbres : 6 paquets de 17, donc 17."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/7 de 147.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : je fais 7 paquets égaux.",
+          "Je partage 147 en 7 paquets égaux : 21 dans chaque paquet.",
+          "1/7 de 147, c'est un seul paquet : 21."
+        ],
+        "resultat": "21"
+      },
+      "jumeau_id": "FRA-N5-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0039",
+      "famille_id": "FRA-N5-F20",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/13 de 91. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "7",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "78",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        },
+        {
+          "id": "c",
+          "texte": "13",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 13,
+        "quantite": 91
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 de 144 pions : 6 paquets de 24, donc 24."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/8 de 16.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : je fais 8 paquets égaux.",
+          "Je partage 16 en 8 paquets égaux : 2 dans chaque paquet.",
+          "1/8 de 16, c'est un seul paquet : 2."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N5-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0040",
+      "famille_id": "FRA-N5-F20",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/17 de 102. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "17",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "6",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "85",
+          "correct": false,
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 17,
+        "quantite": 102
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 de 14 billes : 7 paquets de 2, donc 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/8 de 72.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : je fais 8 paquets égaux.",
+          "Je partage 72 en 8 paquets égaux : 9 dans chaque paquet.",
+          "1/8 de 72, c'est un seul paquet : 9."
+        ],
+        "resultat": "9"
+      },
+      "jumeau_id": "FRA-N5-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0041",
+      "famille_id": "FRA-N5-F21",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/2 de 12.",
+      "reponses_acceptees": [
+        "6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "10",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 2,
+        "quantite": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 15 cartes : 5 paquets de 3, donc 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/4 de 8.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 4 : je fais 4 paquets égaux.",
+          "Je partage 8 en 4 paquets égaux : 2 dans chaque paquet.",
+          "1/4 de 8, c'est un seul paquet : 2."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N5-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0042",
+      "famille_id": "FRA-N5-F21",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/3 de 9.",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "6",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 3,
+        "quantite": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 de 16 jetons : 2 paquets de 8, donc 8."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/2 de 26.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 2 : je fais 2 paquets égaux.",
+          "Je partage 26 en 2 paquets égaux : 13 dans chaque paquet.",
+          "1/2 de 26, c'est un seul paquet : 13."
+        ],
+        "resultat": "13"
+      },
+      "jumeau_id": "FRA-N5-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0043",
+      "famille_id": "FRA-N5-F22",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Un sac contient 28 billes. On sait que 1/4 des billes sont rouges. Combien y a-t-il de billes rouges ?",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "24",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 4,
+        "quantite": 28
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 de 90 crayons : 5 paquets de 18, donc 18."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/8 de 80.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : je fais 8 paquets égaux.",
+          "Je partage 80 en 8 paquets égaux : 10 dans chaque paquet.",
+          "1/8 de 80, c'est un seul paquet : 10."
+        ],
+        "resultat": "10"
+      },
+      "jumeau_id": "FRA-N5-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0044",
+      "famille_id": "FRA-N5-F22",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Une tirelire contient 35 euros. On en dépense 1/5. Combien d'euros dépense-t-on ?",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "30",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 5,
+        "quantite": 35
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 de 54 stickers : 6 paquets de 9, donc 9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/9 de 18.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 9 : je fais 9 paquets égaux.",
+          "Je partage 18 en 9 paquets égaux : 2 dans chaque paquet.",
+          "1/9 de 18, c'est un seul paquet : 2."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N5-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0045",
+      "famille_id": "FRA-N5-F23",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/6 de 36.",
+      "reponses_acceptees": [
+        "6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "30",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 6,
+        "quantite": 36
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 de 21 perles : 7 paquets de 3, donc 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/9 de 81.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 9 : je fais 9 paquets égaux.",
+          "Je partage 81 en 9 paquets égaux : 9 dans chaque paquet.",
+          "1/9 de 81, c'est un seul paquet : 9."
+        ],
+        "resultat": "9"
+      },
+      "jumeau_id": "FRA-N5-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N5-0046",
+      "famille_id": "FRA-N5-F23",
+      "competence_id": "FRA-N5",
+      "code_ref": "FRA-12",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T5"
+      ],
+      "consigne": "Calcule 1/8 de 48.",
+      "reponses_acceptees": [
+        "6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "40",
+          "erreur_type": "FRA-12"
+        }
+      ],
+      "expose": [
+        "FRA-12"
+      ],
+      "donnees": {
+        "modele": "fraction_de_quantite",
+        "denominateur": 8,
+        "quantite": 48
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Que veut dire prendre une part du groupe ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Fais des paquets égaux, puis prends un seul paquet."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 de 49 timbres : 7 paquets de 7, donc 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Regarde le nombre du bas (dénominateur) : combien de paquets faut-il ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Calcule 1/10 de 90.",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 10 : je fais 10 paquets égaux.",
+          "Je partage 90 en 10 paquets égaux : 9 dans chaque paquet.",
+          "1/10 de 90, c'est un seul paquet : 9."
+        ],
+        "resultat": "9"
+      },
+      "jumeau_id": "FRA-N5-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    }
+  ]
+}

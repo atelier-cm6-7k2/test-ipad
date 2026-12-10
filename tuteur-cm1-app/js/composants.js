@@ -4,8 +4,10 @@
 import { etatVide, appliquer, complet, manque, valeur, annonce } from './etat_clavier.js';
 import { appliquerFlux, etatInitial, dureeEssai, resultat as resultatFlux, NIVEAUX_AIDE } from './flux.js';
 import { dessinerFigure } from './figures.js';
-import { MESSAGES, BOUTONS } from './messages.js';
+import { MESSAGES, BOUTONS, typo, reponseEtait } from './messages.js';
 import { classerReponse } from './moteur/classification.mjs';
+import { adapterReponse } from './tolerances.mjs';
+import { marqueDeAide } from './habillage.mjs';
 import { presenterExercice } from './moteur/qcm.mjs';
 
 export function el(nom, props = {}, ...enfants) {
@@ -65,7 +67,7 @@ export function creerChoix({ choix, reglages, surChoix, groupe }) {
   const boites = el('div', { classe: 'saisie saisie-choix', role: 'radiogroup', 'aria-label': groupe });
   const boutons = choix.map((c) => {
     const b = el('button', { type: 'button', classe: 'choix-gros', role: 'radio', 'aria-checked': 'false', 'data-choix': String(c.id) });
-    b.append(el('span', { classe: 'coche', 'aria-hidden': 'true' }), el('span', { classe: 'choix-texte', texte: c.texte }));
+    b.append(el('span', { classe: 'coche', 'aria-hidden': 'true' }), el('span', { classe: 'choix-texte', texte: typo(c.texte) }));
     brancher(b, () => { if (!actif) return; courant = c.id; for (const x of boutons) { const sel = x.getAttribute('data-choix') === String(courant); x.setAttribute('aria-checked', sel ? 'true' : 'false'); x.classList.toggle('choisi', sel); } surChoix && surChoix(c.id); }, reglages.declenchement);
     return b;
   });
@@ -75,7 +77,13 @@ export function creerChoix({ choix, reglages, surChoix, groupe }) {
 
 // ---------- Exercice complet : énoncé, saisie, retour, aides, « Je passe », fin ----------
 // options : { ex, config, rng, horloge, reglages, surEvenement(e), surFin(resultat) }
-export function creerExercice({ ex, config, rng, horloge, reglages, surEvenement, surFin }) {
+// Décision PM Q-H1 : après « Je passe », une phrase « La réponse était … » (sans le calcul), jamais dans les questions de défi (option montrerReponse).
+export function reponseAttendue(ex) {
+  if (ex.gabarit === 'qcm_texte') { const c = (ex.choix || []).find((x) => x.correct); return c ? c.texte : null; }
+  if (ex.gabarit === 'vrai_faux' || ex.type === 'vrai_faux') return ex.reponse_attendue === true ? 'vrai' : 'faux';
+  return ex.reponses_acceptees && ex.reponses_acceptees.length ? ex.reponses_acceptees[0] : null;
+}
+export function creerExercice({ ex, config, rng, horloge, reglages, surEvenement, surFin, montrerReponse = false }) {
   const presente = presenterExercice(ex, { rng, config });      // QCM : ordre des choix tiré ici ; l'exercice d'origine n'est pas modifié
   const gabarit = presente.gabarit;
   const racine = el('section', { classe: `exercice t${reglages.taille_touche} f-${reglages.police} g-${gabarit}`, 'data-exercice': presente.id, 'data-gabarit': gabarit });
@@ -83,8 +91,16 @@ export function creerExercice({ ex, config, rng, horloge, reglages, surEvenement
   const emettre = (type, detail) => { if (surEvenement) surEvenement({ type, ms: horloge.maintenant(), exercice: presente.id, ...(detail || {}) }); };
 
   // Énoncé
-  const enonce = el('div', { classe: 'enonce' }, el('p', { classe: 'consigne', texte: presente.consigne }));
-  if (presente.type === 'vrai_faux') enonce.append(el('p', { classe: 'affirmation', texte: presente.affirmation }));
+  const consigneEl = el('p', { classe: 'consigne', texte: typo(presente.consigne) });
+  // Habillage « Souligne / Entoure » : le mot visé est marqué dans la consigne (forme + trait, jamais la couleur seule) ; sans repère sûr, l'indice reste en texte.
+  function afficherConsigne(marque) {
+    if (!marque) { consigneEl.textContent = typo(presente.consigne); consigneEl.removeAttribute('data-marque'); return; }
+    const c = presente.consigne; vider(consigneEl);
+    consigneEl.append(document.createTextNode(typo(c.slice(0, marque.debut))), el('span', { classe: `marque marque-${marque.mode}`, 'data-marque': marque.mode, texte: typo(c.slice(marque.debut, marque.fin)) }), document.createTextNode(typo(c.slice(marque.fin))));
+    consigneEl.setAttribute('data-marque', marque.mode);
+  }
+  const enonce = el('div', { classe: 'enonce' }, consigneEl);
+  if (presente.type === 'vrai_faux') enonce.append(el('p', { classe: 'affirmation', texte: typo(presente.affirmation) }));
   if (presente.figure) enonce.append(dessinerFigure(presente.figure));
   const retour = el('p', { classe: 'retour', role: 'status', 'aria-live': 'polite' });
   const aides = el('ol', { classe: 'aides', 'aria-label': 'Indices' });
@@ -111,17 +127,19 @@ export function creerExercice({ ex, config, rng, horloge, reglages, surEvenement
     return saisie.valeur();                                   // fraction « a/b », nombre, texte brut, id de choix : transmis tels quels au classement
   }
   function afficherRetour() {
-    retour.textContent = flux.message ? MESSAGES[flux.message] : '';
+    retour.textContent = flux.message ? typo(MESSAGES[flux.message]) : '';
     retour.className = 'retour' + (flux.juste ? ' juste' : flux.message ? ' info' : '');
   }
   function afficherAides() {
     vider(aides);
-    for (let i = 0; i < flux.aide; i++) { const a = presente.aides[i]; aides.append(el('li', {}, el('strong', { texte: `Indice ${a.niveau} sur ${NIVEAUX_AIDE} : ` }), document.createTextNode(a.texte))); }
+    for (let i = 0; i < flux.aide; i++) { const a = presente.aides[i]; aides.append(el('li', {}, el('strong', { texte: typo(`Indice ${a.niveau} sur ${NIVEAUX_AIDE} : `) }), document.createTextNode(typo(a.texte)))); }
+    let marque = null; for (let i = 0; i < flux.aide; i++) marque = marqueDeAide(presente.aides[i].texte, presente.consigne) || marque;
+    afficherConsigne(marque);
     bIndice.textContent = flux.aide === 0 ? BOUTONS.indice : `${BOUTONS.indice} (${flux.aide} sur ${NIVEAUX_AIDE})`;
     bIndice.setAttribute('aria-disabled', flux.aide >= NIVEAUX_AIDE ? 'true' : 'false');
   }
   function afficherFin() {
-    saisie.desactiver(); valider.classList.add('cache'); bPasse.classList.add('cache'); bSuivant.classList.remove('cache');
+    saisie.desactiver(); if (gabarit === 'saisie_fraction' || gabarit === 'saisie_nombre') saisie.noeud.classList.add('clavier-masque'); valider.classList.add('cache'); bPasse.classList.add('cache'); bSuivant.classList.remove('cache');
     if (flux.juste || flux.passe) bIndice.classList.add('cache');
     racine.classList.add('termine'); termine = true; bSuivant.focus && bSuivant.focus({ preventScroll: true });
   }
@@ -129,16 +147,19 @@ export function creerExercice({ ex, config, rng, horloge, reglages, surEvenement
     if (termine || flux.phase === 'termine') return;
     if (!saisie.complet()) { retour.textContent = saisie.manque(); retour.className = 'retour info'; emettre('valider_refuse'); return; }
     const ms = horloge.maintenant();
-    const classement = classerReponse(presente, reponseDonnee(), { dureeMs: dureeEssai(flux, ms), config });
-    const r = appliquerFlux(flux, { type: 'valider', classement, ms }); flux = r.etat;
-    emettre('valider', { effet: r.effet, resultat_classement: classement.resultat, code: classement.code });
+    const brute = reponseDonnee();
+    // Tolérances de forme (pronom, auxiliaire, encadrement, fraction équivalente) : le classement reçoit la réponse attendue si elle n'en diffère que par la forme ; la réponse BRUTE reste enregistrée.
+    const adaptee = adapterReponse(presente, brute);
+    const classement = classerReponse(presente, adaptee.reponse, { dureeMs: dureeEssai(flux, ms), config });
+    const r = appliquerFlux(flux, { type: 'valider', classement, reponse: brute, ms, tolerance: adaptee.regle }); flux = r.etat;
+    emettre('valider', { effet: r.effet, resultat_classement: classement.resultat, code: classement.code, tolerance: adaptee.regle });
     afficherRetour(); afficherAides();
     if (flux.phase === 'termine') afficherFin();
     else if (gabarit === 'saisie_texte' && saisie.focus) saisie.focus();
   }
   brancher(valider, tenterValider, reglages.declenchement);
   brancher(bIndice, () => { if (flux.aide >= NIVEAUX_AIDE) return; const r = appliquerFlux(flux, { type: 'aide' }); flux = r.etat; emettre('aide', { niveau: flux.aide }); afficherAides(); }, reglages.declenchement);
-  brancher(bPasse, () => { if (flux.phase === 'termine') return; const ms = horloge.maintenant(); flux = appliquerFlux(flux, { type: 'passe', ms }).etat; emettre('passe'); afficherRetour(); afficherAides(); afficherFin(); }, reglages.declenchement);
+  brancher(bPasse, () => { if (flux.phase === 'termine') return; const ms = horloge.maintenant(); flux = appliquerFlux(flux, { type: 'passe', ms }).etat; emettre('passe'); afficherRetour(); afficherAides(); if (montrerReponse) { const r = reponseAttendue(presente); if (r !== null) enonce.append(el('p', { classe: 'reponse-etait', role: 'status', texte: typo(reponseEtait(r)) })); } afficherFin(); }, reglages.declenchement);
   bSuivant.addEventListener('click', () => { if (surFin) surFin(resultatFlux(flux), presente); });
   afficherAides();
   return { noeud: racine, exercice: presente, flux: () => flux, resultat: () => resultatFlux(flux), focus: () => { if (saisie.focus) saisie.focus(); } };
@@ -148,8 +169,8 @@ export function creerExercice({ ex, config, rng, horloge, reglages, surEvenement
 export function creerExempleTravaille({ ex, reglages, surCompris }) {
   const w = ex.exemple_travaille;
   const racine = el('section', { classe: `exercice exemple f-${reglages.police}`, 'data-exemple': ex.id });
-  const etapes = el('ol', { classe: 'etapes' }); for (const t of w.etapes) etapes.append(el('li', { texte: t }));
+  const etapes = el('ol', { classe: 'etapes' }); for (const t of w.etapes) etapes.append(el('li', { texte: typo(t) }));
   const b = el('button', { type: 'button', classe: 'btn', texte: BOUTONS.compris }); b.addEventListener('click', () => surCompris && surCompris());
-  racine.append(el('div', { classe: 'enonce' }, el('h2', { texte: 'Un exemple résolu' }), el('p', { classe: 'consigne', texte: w.enonce }), etapes, el('p', { classe: 'resultat-exemple', texte: 'Résultat : ' + w.resultat }), el('div', { classe: 'actions' }, b)));
+  racine.append(el('div', { classe: 'enonce' }, el('h2', { texte: 'Un exemple résolu' }), el('p', { classe: 'consigne', texte: typo(w.enonce) }), etapes, el('p', { classe: 'resultat-exemple', texte: typo('Résultat : ' + w.resultat) }), el('div', { classe: 'actions' }, b)));
   return { noeud: racine };
 }

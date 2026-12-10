@@ -14,7 +14,7 @@ export const UNE_SEULE_TENTATIVE = (ex) => ex.type === 'qcm' || ex.type === 'vra
 export function etatInitial(ex, msDebut) {
   return Object.freeze({
     une_seule: UNE_SEULE_TENTATIVE(ex), phase: 'repondre',   // 'repondre' | 'termine'
-    tentatives: 0, aide: 0, juste: false, passe: false,
+    tentatives: 0, aide: 0, juste: false, passe: false, reponses: [], tolerances: [],
     message: null, indice_propose: false, classements: [],
     debut_ms: msDebut, debut_essai_ms: msDebut, fin_ms: null,
   });
@@ -31,14 +31,14 @@ export function appliquerFlux(e, action) {
   switch (action.type) {
     case 'valider': {
       const c = action.classement; if (!c || (c.resultat !== 'juste' && c.resultat !== 'faux')) return { etat: e, effet: 'ignore_classement_invalide' };
-      const tentatives = e.tentatives + 1; const classements = [...e.classements, c];
+      const tentatives = e.tentatives + 1; const classements = [...e.classements, c]; const reponses = [...e.reponses, action.reponse === undefined ? null : action.reponse]; const tolerances = [...(e.tolerances || []), action.tolerance || null];
       if (c.resultat === 'juste') {
         const message = tentatives === 1 && e.aide === 0 ? 'juste' : e.aide > 0 ? 'juste_apres_indice' : 'juste_apres_correction';
-        return { etat: Object.freeze({ ...e, tentatives, classements, juste: true, phase: 'termine', message, fin_ms: action.ms }), effet: 'juste' };
+        return { etat: Object.freeze({ ...e, tentatives, classements, reponses, tolerances, juste: true, phase: 'termine', message, fin_ms: action.ms }), effet: 'juste' };
       }
-      if (e.une_seule) return { etat: Object.freeze({ ...e, tentatives, classements, phase: 'termine', message: 'erreur_qcm', indice_propose: true, fin_ms: action.ms }), effet: 'faux_definitif' };
+      if (e.une_seule) return { etat: Object.freeze({ ...e, tentatives, classements, reponses, tolerances, phase: 'termine', message: 'erreur_qcm', indice_propose: true, fin_ms: action.ms }), effet: 'faux_definitif' };
       const premiere = tentatives === 1;
-      return { etat: Object.freeze({ ...e, tentatives, classements, message: premiere ? 'erreur_1' : 'erreur_2', indice_propose: !premiere, debut_essai_ms: action.ms }), effet: premiere ? 'faux_1' : 'faux_2' };
+      return { etat: Object.freeze({ ...e, tentatives, classements, reponses, tolerances, message: premiere ? 'erreur_1' : 'erreur_2', indice_propose: !premiere, debut_essai_ms: action.ms }), effet: premiere ? 'faux_1' : 'faux_2' };
     }
     case 'aide': {
       if (e.aide >= NIVEAUX_AIDE) return { etat: e, effet: 'ignore_plus_de_niveau' };
@@ -56,6 +56,6 @@ export function resultat(e) {
   return {
     sans_aide: e.juste && e.tentatives === 1 && e.aide === 0, juste: e.juste, passe: e.passe,
     niveau_aide_max: e.aide, tentatives: e.tentatives, duree_ms: e.fin_ms - e.debut_ms,
-    classement: e.classements.length ? e.classements[e.classements.length - 1] : null, classements: e.classements,
+    classement: e.classements.length ? e.classements[e.classements.length - 1] : null, classements: e.classements, reponses: e.reponses, tolerances: e.tolerances || [],
   };
 }

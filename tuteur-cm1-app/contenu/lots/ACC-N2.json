@@ -2,10 +2,10 @@
   "en_tete": {
     "format": "tuteur-cm1-lot",
     "schema_version": 2,
-    "version_lot": "ACC-N2-expert-2",
+    "version_lot": "ACC-N2-expert-3",
     "niveau": "ACC-N2",
     "auteur": "Expert programme et pédagogie",
-    "date": "2026-12-08"
+    "date": "2026-12-10"
   },
   "exercices": [
     {
@@ -60,11 +60,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Mes amis coupent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Mes amis coupent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -75,8 +75,8 @@
         "enonce": "Écris le verbe au présent : Les amis (plier)",
         "etapes": [
           "Je cherche le sujet : les amis.",
-          "Les amis désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les amis » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : plient."
         ],
         "resultat": "plient"
@@ -85,7 +85,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -140,11 +140,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les filles collent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les filles collent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -155,8 +155,8 @@
         "enonce": "Écris le verbe au présent : Les garçons (coller)",
         "etapes": [
           "Je cherche le sujet : les garçons.",
-          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les garçons » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : collent."
         ],
         "resultat": "collent"
@@ -165,7 +165,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -220,11 +220,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les garçons cachent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les garçons cachent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -235,8 +235,8 @@
         "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
         "etapes": [
           "Je cherche le sujet : mes sœurs.",
-          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes sœurs » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -245,7 +245,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -300,11 +300,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Tes cousins tirent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Tes cousins tirent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -315,8 +315,8 @@
         "enonce": "Écris le verbe au présent : Les élèves (lancer)",
         "etapes": [
           "Je cherche le sujet : les élèves.",
-          "Les élèves désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les élèves » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lancent."
         ],
         "resultat": "lancent"
@@ -325,7 +325,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -380,11 +380,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les parents plient : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -395,8 +395,8 @@
         "enonce": "Écris le verbe au présent : Tes frères (cacher)",
         "etapes": [
           "Je cherche le sujet : tes frères.",
-          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Tes frères » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : cachent."
         ],
         "resultat": "cachent"
@@ -405,7 +405,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -460,11 +460,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les fleurs poussent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -475,8 +475,8 @@
         "enonce": "Écris le verbe au présent : Les enfants (pousser)",
         "etapes": [
           "Je cherche le sujet : les enfants.",
-          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les enfants » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : poussent."
         ],
         "resultat": "poussent"
@@ -485,7 +485,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -541,11 +541,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les élèves lancent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les élèves lancent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -556,8 +556,8 @@
         "enonce": "Écris le verbe au présent : Les filles (tirer)",
         "etapes": [
           "Je cherche le sujet : les filles.",
-          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les filles » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -566,7 +566,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -622,11 +622,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Mes frères posent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Mes frères posent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -637,8 +637,8 @@
         "enonce": "Écris le verbe au présent : Mes cousins (couper)",
         "etapes": [
           "Je cherche le sujet : mes cousins.",
-          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes cousins » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : coupent."
         ],
         "resultat": "coupent"
@@ -647,7 +647,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -702,11 +702,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les cousines lavent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les cousines lavent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -717,8 +717,8 @@
         "enonce": "Écris le verbe au présent : Les voisins (laver)",
         "etapes": [
           "Je cherche le sujet : les voisins.",
-          "Les voisins désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les voisins » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lavent."
         ],
         "resultat": "lavent"
@@ -727,7 +727,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -782,11 +782,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Tes amis collent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Tes amis collent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -797,8 +797,8 @@
         "enonce": "Écris le verbe au présent : Les amis (plier)",
         "etapes": [
           "Je cherche le sujet : les amis.",
-          "Les amis désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les amis » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : plient."
         ],
         "resultat": "plient"
@@ -807,7 +807,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -863,11 +863,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les chats cachent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les chats cachent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -878,8 +878,8 @@
         "enonce": "Écris le verbe au présent : Les garçons (coller)",
         "etapes": [
           "Je cherche le sujet : les garçons.",
-          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les garçons » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : collent."
         ],
         "resultat": "collent"
@@ -888,7 +888,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -944,11 +944,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les voisins lavent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les voisins lavent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -959,8 +959,8 @@
         "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
         "etapes": [
           "Je cherche le sujet : mes sœurs.",
-          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes sœurs » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -969,7 +969,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1025,11 +1025,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Mes amis coupent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Mes amis coupent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -1040,8 +1040,8 @@
         "enonce": "Écris le verbe au présent : Les élèves (lancer)",
         "etapes": [
           "Je cherche le sujet : les élèves.",
-          "Les élèves désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les élèves » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lancent."
         ],
         "resultat": "lancent"
@@ -1050,7 +1050,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1106,11 +1106,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les filles collent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les filles collent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -1121,8 +1121,8 @@
         "enonce": "Écris le verbe au présent : Tes frères (cacher)",
         "etapes": [
           "Je cherche le sujet : tes frères.",
-          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Tes frères » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : cachent."
         ],
         "resultat": "cachent"
@@ -1131,7 +1131,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1187,11 +1187,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les garçons cachent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les garçons cachent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -1202,8 +1202,8 @@
         "enonce": "Écris le verbe au présent : Les enfants (pousser)",
         "etapes": [
           "Je cherche le sujet : les enfants.",
-          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les enfants » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : poussent."
         ],
         "resultat": "poussent"
@@ -1212,7 +1212,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1267,11 +1267,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Tes cousins tirent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Tes cousins tirent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -1282,8 +1282,8 @@
         "enonce": "Écris le verbe au présent : Les filles (tirer)",
         "etapes": [
           "Je cherche le sujet : les filles.",
-          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les filles » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -1292,7 +1292,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1347,11 +1347,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les parents plient : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -1362,8 +1362,8 @@
         "enonce": "Écris le verbe au présent : Mes cousins (couper)",
         "etapes": [
           "Je cherche le sujet : mes cousins.",
-          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes cousins » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : coupent."
         ],
         "resultat": "coupent"
@@ -1372,7 +1372,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1428,11 +1428,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les fleurs poussent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -1443,8 +1443,8 @@
         "enonce": "Écris le verbe au présent : Les voisins (laver)",
         "etapes": [
           "Je cherche le sujet : les voisins.",
-          "Les voisins désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les voisins » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lavent."
         ],
         "resultat": "lavent"
@@ -1453,7 +1453,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1982,11 +1982,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Mes amis coupent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Mes amis coupent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -1997,8 +1997,8 @@
         "enonce": "Écris le verbe au présent : Les filles (tirer)",
         "etapes": [
           "Je cherche le sujet : les filles.",
-          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les filles » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -2007,7 +2007,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2064,11 +2064,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les filles collent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les filles collent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -2079,8 +2079,8 @@
         "enonce": "Écris le verbe au présent : Mes cousins (couper)",
         "etapes": [
           "Je cherche le sujet : mes cousins.",
-          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes cousins » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : coupent."
         ],
         "resultat": "coupent"
@@ -2089,7 +2089,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2299,11 +2299,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les parents plient : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -2314,8 +2314,8 @@
         "enonce": "Écris le verbe au présent : Les garçons (coller)",
         "etapes": [
           "Je cherche le sujet : les garçons.",
-          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les garçons » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : collent."
         ],
         "resultat": "collent"
@@ -2324,7 +2324,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2379,11 +2379,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les fleurs poussent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -2394,8 +2394,8 @@
         "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
         "etapes": [
           "Je cherche le sujet : mes sœurs.",
-          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes sœurs » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -2404,7 +2404,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2460,11 +2460,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les élèves lancent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les élèves lancent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -2475,8 +2475,8 @@
         "enonce": "Écris le verbe au présent : Les élèves (lancer)",
         "etapes": [
           "Je cherche le sujet : les élèves.",
-          "Les élèves désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les élèves » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lancent."
         ],
         "resultat": "lancent"
@@ -2485,7 +2485,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2541,11 +2541,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Mes frères posent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Mes frères posent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -2556,8 +2556,8 @@
         "enonce": "Écris le verbe au présent : Tes frères (cacher)",
         "etapes": [
           "Je cherche le sujet : tes frères.",
-          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Tes frères » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : cachent."
         ],
         "resultat": "cachent"
@@ -2566,7 +2566,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2622,11 +2622,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les cousines lavent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les cousines lavent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -2637,8 +2637,8 @@
         "enonce": "Écris le verbe au présent : Les enfants (pousser)",
         "etapes": [
           "Je cherche le sujet : les enfants.",
-          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les enfants » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : poussent."
         ],
         "resultat": "poussent"
@@ -2647,7 +2647,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2703,11 +2703,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Tes amis collent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Tes amis collent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -2718,8 +2718,8 @@
         "enonce": "Écris le verbe au présent : Les filles (tirer)",
         "etapes": [
           "Je cherche le sujet : les filles.",
-          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les filles » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -2728,7 +2728,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3255,11 +3255,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les parents plient : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les parents plient : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -3270,8 +3270,8 @@
         "enonce": "Écris le verbe au présent : Tes frères (cacher)",
         "etapes": [
           "Je cherche le sujet : tes frères.",
-          "Tes frères désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Tes frères » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : cachent."
         ],
         "resultat": "cachent"
@@ -3280,7 +3280,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3335,11 +3335,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les fleurs poussent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les fleurs poussent : avec elles, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -3350,8 +3350,8 @@
         "enonce": "Écris le verbe au présent : Les enfants (pousser)",
         "etapes": [
           "Je cherche le sujet : les enfants.",
-          "Les enfants désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les enfants » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : poussent."
         ],
         "resultat": "poussent"
@@ -3360,7 +3360,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3415,11 +3415,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les élèves lancent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les élèves lancent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -3430,8 +3430,8 @@
         "enonce": "Écris le verbe au présent : Les filles (tirer)",
         "etapes": [
           "Je cherche le sujet : les filles.",
-          "Les filles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les filles » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -3440,7 +3440,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3495,11 +3495,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Mes frères posent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Mes frères posent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -3510,8 +3510,8 @@
         "enonce": "Écris le verbe au présent : Mes cousins (couper)",
         "etapes": [
           "Je cherche le sujet : mes cousins.",
-          "Mes cousins désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes cousins » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : coupent."
         ],
         "resultat": "coupent"
@@ -3520,7 +3520,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3729,11 +3729,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les chats cachent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les chats cachent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -3744,8 +3744,8 @@
         "enonce": "Écris le verbe au présent : Les garçons (coller)",
         "etapes": [
           "Je cherche le sujet : les garçons.",
-          "Les garçons désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Les garçons » désigne plusieurs personnes : je remplace par ils.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : collent."
         ],
         "resultat": "collent"
@@ -3754,7 +3754,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3809,11 +3809,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. S'il désigne plusieurs personnes ou choses, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Remplace-le par ils ou elles : le verbe se termine alors par nt."
         },
         {
           "niveau": 3,
-          "texte": "Les voisins lavent : sujet au pluriel, verbe terminé par nt."
+          "texte": "Les voisins lavent : avec ils, verbe terminé par nt."
         },
         {
           "niveau": 4,
@@ -3824,8 +3824,8 @@
         "enonce": "Écris le verbe au présent : Mes sœurs (poser)",
         "etapes": [
           "Je cherche le sujet : mes sœurs.",
-          "Mes sœurs désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "« Mes sœurs » désigne plusieurs personnes : je remplace par elles.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -3834,7 +3834,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     }
   ]

@@ -15,3 +15,8 @@ export const BOUTONS = Object.freeze({
   indice: 'Un indice', je_passe: 'Je passe', suivant: 'Suivant', valider: 'Valider', vrai: 'Vrai', faux: 'Faux',
   compris: 'J’ai compris',
 });
+
+// Typographie française à l'AFFICHAGE seulement (remarque 1 du PM) : espace insécable avant « ? » et « : ». Les lots ne sont jamais modifiés.
+export const typo = (t) => String(t == null ? '' : t).replace(/[ \t]+([?:])/g, '\u00a0$1');
+// Texte provisoire (décision PM Q-H1) : phrase affichée après « Je passe », hors questions de défi. Hors MESSAGES : elle contient la réponse à dessein. Final à l'étape 5.
+export const reponseEtait = (r) => `La réponse était ${r}.`;

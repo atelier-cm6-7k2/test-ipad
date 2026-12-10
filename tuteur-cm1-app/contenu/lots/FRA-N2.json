@@ -2,10 +2,10 @@
   "en_tete": {
     "format": "tuteur-cm1-lot",
     "schema_version": 2,
-    "version_lot": "FRA-N2-expert-2",
+    "version_lot": "FRA-N2-expert-5",
     "niveau": "FRA-N2",
     "auteur": "Expert programme et pédagogie",
-    "date": "2026-12-08"
+    "date": "2026-12-10"
   },
   "exercices": [
     {
@@ -23,7 +23,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "La demi-droite graduée de 0 à 1 est partagée en 3 espaces égaux. Le point est placé après 2 espaces. Quelle fraction représente-t-il ?",
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
       "figure": {
         "type": "demi_droite",
         "espaces": 3,
@@ -67,7 +67,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -84,7 +84,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -102,7 +102,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "La demi-droite graduée de 0 à 1 est partagée en 5 espaces égaux. Le point est placé après 2 espaces. Quelle fraction représente-t-il ?",
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ?",
       "figure": {
         "type": "demi_droite",
         "espaces": 5,
@@ -146,7 +146,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -163,7 +163,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -181,7 +181,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "Entre 0 et 1, il y a 4 espaces égaux. Le point est à 3 espaces de 0. Écris la fraction qui repère ce point.",
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1.",
       "figure": {
         "type": "demi_droite",
         "espaces": 4,
@@ -225,7 +225,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -242,7 +242,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -260,7 +260,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "Entre 0 et 1, il y a 6 espaces égaux. Le point est à 5 espaces de 0. Écris la fraction qui repère ce point.",
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
       "figure": {
         "type": "demi_droite",
         "espaces": 6,
@@ -304,7 +304,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -321,7 +321,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -339,7 +339,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "La demi-droite graduée de 0 à 1 est partagée en 4 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ? Choisis la bonne réponse.",
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ? Choisis la bonne réponse.",
       "figure": {
         "type": "demi_droite",
         "espaces": 4,
@@ -388,7 +388,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -405,7 +405,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -423,7 +423,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "La demi-droite graduée de 0 à 1 est partagée en 5 espaces égaux. Le point est placé après 3 espaces. Quelle fraction représente-t-il ? Choisis la bonne réponse.",
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1. Choisis la bonne réponse.",
       "figure": {
         "type": "demi_droite",
         "espaces": 5,
@@ -472,7 +472,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -489,7 +489,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -657,7 +657,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "Complète : 1 + 2/3 = ?/3 Choisis la bonne réponse.",
+      "consigne": "Complète : 1 + 2/3 = ?/3. Choisis la bonne réponse.",
       "choix": [
         {
           "id": "a",
@@ -737,7 +737,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "Complète : 2 + 1/4 = ?/4 Choisis la bonne réponse.",
+      "consigne": "Complète : 2 + 1/4 = ?/4. Choisis la bonne réponse.",
       "choix": [
         {
           "id": "a",
@@ -967,7 +967,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "Sur cette demi-droite graduée, le point est placé après 3 espaces en partant de 0. Il y a 7 espaces égaux entre 0 et 1. Quelle est sa fraction ?",
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
       "figure": {
         "type": "demi_droite",
         "espaces": 7,
@@ -1011,7 +1011,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -1028,7 +1028,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1046,7 +1046,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "Sur cette demi-droite graduée, le point est placé après 5 espaces en partant de 0. Il y a 8 espaces égaux entre 0 et 1. Quelle est sa fraction ?",
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ?",
       "figure": {
         "type": "demi_droite",
         "espaces": 8,
@@ -1090,7 +1090,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -1107,7 +1107,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2179,7 +2179,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "La demi-droite graduée de 0 à 1 est partagée en 11 espaces égaux. Le point est placé après 4 espaces. Quelle fraction représente-t-il ?",
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1.",
       "figure": {
         "type": "demi_droite",
         "espaces": 11,
@@ -2223,7 +2223,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -2240,7 +2240,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2258,7 +2258,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "Entre 0 et 1, il y a 14 espaces égaux. Le point est à 9 espaces de 0. Écris la fraction qui repère ce point.",
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
       "figure": {
         "type": "demi_droite",
         "espaces": 14,
@@ -2302,7 +2302,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -2319,7 +2319,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3093,7 +3093,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "La demi-droite graduée de 0 à 1 est partagée en 2 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ?",
       "figure": {
         "type": "demi_droite",
         "espaces": 2,
@@ -3137,7 +3137,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -3154,7 +3154,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3172,7 +3172,7 @@
       "themes": [
         "T2"
       ],
-      "consigne": "La demi-droite graduée de 0 à 1 est partagée en 5 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1.",
       "figure": {
         "type": "demi_droite",
         "espaces": 5,
@@ -3216,7 +3216,7 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine un arc sur chaque espace."
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
         }
       ],
       "exemple_travaille": {
@@ -3233,7 +3233,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {

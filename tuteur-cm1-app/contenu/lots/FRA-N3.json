@@ -2,10 +2,10 @@
   "en_tete": {
     "format": "tuteur-cm1-lot",
     "schema_version": 2,
-    "version_lot": "FRA-N3-expert-1",
+    "version_lot": "FRA-N3-expert-3",
     "niveau": "FRA-N3",
     "auteur": "Expert programme et pédagogie",
-    "date": "2026-12-08"
+    "date": "2026-12-10"
   },
   "exercices": [
     {
@@ -64,14 +64,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/5 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 5 et 7.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 5 et 7.",
           "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 5 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/5."
         ],
@@ -81,7 +81,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -140,14 +140,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 2/5 ou 2/7 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 2.",
-          "Je regarde les nombres du bas : 5 et 7.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 2.",
+          "Je regarde les nombres du bas (dénominateurs) : 5 et 7.",
           "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 5 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 2/5."
         ],
@@ -157,7 +157,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -216,14 +216,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/4 ou 1/2 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 2 et 4.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 2 et 4.",
           "Quand on coupe en 4 parts, chaque part est plus petite que quand on coupe en 2 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/2."
         ],
@@ -233,7 +233,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -292,14 +292,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/3 ou 1/6 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 3 et 6.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 6.",
           "Quand on coupe en 6 parts, chaque part est plus petite que quand on coupe en 3 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
         ],
@@ -309,7 +309,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -374,8 +374,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/8 ou 3/8 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 8. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 3.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 3.",
           "3 parts, c'est plus que 1 part.",
           "La plus grande fraction est 3/8."
         ],
@@ -385,7 +385,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -450,8 +450,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 2/3 ou 1/3 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 3. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 2.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 3. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 2.",
           "2 parts, c'est plus que 1 part.",
           "La plus grande fraction est 2/3."
         ],
@@ -461,7 +461,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -526,8 +526,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/8 ou 5/8 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 8. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 5.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 5.",
           "5 parts, c'est plus que 1 part.",
           "La plus grande fraction est 5/8."
         ],
@@ -537,7 +537,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -602,8 +602,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/5 ou 1/5 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 5. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 3.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 3.",
           "3 parts, c'est plus que 1 part.",
           "La plus grande fraction est 3/5."
         ],
@@ -613,7 +613,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -677,14 +677,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/6 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 6 et 7.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 6 et 7.",
           "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 6 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/6."
         ],
@@ -694,7 +694,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -758,14 +758,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/2 ou 1/7 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 2 et 7.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 2 et 7.",
           "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 2 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/2."
         ],
@@ -775,7 +775,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -845,8 +845,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/8 ou 7/8 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 8. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 7.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 7.",
           "7 parts, c'est plus que 1 part.",
           "La plus grande fraction est 7/8."
         ],
@@ -856,7 +856,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -926,8 +926,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 4/5 ou 1/5 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 5. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 4.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 4.",
           "4 parts, c'est plus que 1 part.",
           "La plus grande fraction est 4/5."
         ],
@@ -937,7 +937,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -996,14 +996,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/9 ou 1/3 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 3 et 9.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 9.",
           "Quand on coupe en 9 parts, chaque part est plus petite que quand on coupe en 3 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
         ],
@@ -1013,7 +1013,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1072,14 +1072,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/4 ou 1/9 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 4 et 9.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 4 et 9.",
           "Quand on coupe en 9 parts, chaque part est plus petite que quand on coupe en 4 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/4."
         ],
@@ -1089,7 +1089,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1154,8 +1154,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 2/9 ou 8/9 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 9. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 2 et 8.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 9. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 8.",
           "8 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 8/9."
         ],
@@ -1165,7 +1165,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1230,8 +1230,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/5 ou 2/5 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 5. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 2 et 3.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 3.",
           "3 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 3/5."
         ],
@@ -1241,7 +1241,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1306,7 +1306,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 9/10 ou 1/5 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 5 et 10.",
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
           "Je recoupe les grandes parts : 1/5 = 2/10.",
           "Je compare 2/10 et 9/10 : 9 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 9/10."
@@ -1317,7 +1317,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1382,7 +1382,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/6 ou 5/12 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 6 et 12.",
+          "Les nombres du bas (dénominateurs) sont différents : 6 et 12.",
           "Je recoupe les grandes parts : 1/6 = 2/12.",
           "Je compare 2/12 et 5/12 : 5 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 5/12."
@@ -1393,7 +1393,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1458,7 +1458,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 5/6 ou 1/2 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 2 et 6.",
+          "Les nombres du bas (dénominateurs) sont différents : 2 et 6.",
           "Je recoupe les grandes parts : 1/2 = 3/6.",
           "Je compare 3/6 et 5/6 : 5 parts, c'est plus que 3 parts.",
           "La plus grande fraction est 5/6."
@@ -1469,7 +1469,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1534,7 +1534,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/3 ou 5/6 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 3 et 6.",
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 6.",
           "Je recoupe les grandes parts : 1/3 = 2/6.",
           "Je compare 2/6 et 5/6 : 5 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 5/6."
@@ -1545,7 +1545,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1610,7 +1610,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/8 ou 1/4 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 4 et 8.",
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 8.",
           "Je recoupe les grandes parts : 1/4 = 2/8.",
           "Je compare 2/8 et 3/8 : 3 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 3/8."
@@ -1621,7 +1621,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1686,7 +1686,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/4 ou 7/8 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 4 et 8.",
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 8.",
           "Je recoupe les grandes parts : 3/4 = 6/8.",
           "Je compare 6/8 et 7/8 : 7 parts, c'est plus que 6 parts.",
           "La plus grande fraction est 7/8."
@@ -1697,7 +1697,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1767,7 +1767,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 7/10 ou 2/5 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 5 et 10.",
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
           "Je recoupe les grandes parts : 2/5 = 4/10.",
           "Je compare 4/10 et 7/10 : 7 parts, c'est plus que 4 parts.",
           "La plus grande fraction est 7/10."
@@ -1778,7 +1778,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1848,7 +1848,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/5 ou 3/10 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 5 et 10.",
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
           "Je recoupe les grandes parts : 1/5 = 2/10.",
           "Je compare 2/10 et 3/10 : 3 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 3/10."
@@ -1859,7 +1859,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1929,8 +1929,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/5 ou 4/5 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 5. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 3 et 4.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 3 et 4.",
           "4 parts, c'est plus que 3 parts.",
           "La plus grande fraction est 4/5."
         ],
@@ -1940,7 +1940,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2010,8 +2010,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/7 ou 2/7 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 7. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 2 et 3.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 7. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 3.",
           "3 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 3/7."
         ],
@@ -2021,7 +2021,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2086,8 +2086,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/8 ou 5/8 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 8. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 3 et 5.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 3 et 5.",
           "5 parts, c'est plus que 3 parts.",
           "La plus grande fraction est 5/8."
         ],
@@ -2097,7 +2097,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2162,8 +2162,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 7/8 ou 5/8 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 8. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 5 et 7.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 5 et 7.",
           "7 parts, c'est plus que 5 parts.",
           "La plus grande fraction est 7/8."
         ],
@@ -2173,7 +2173,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2232,14 +2232,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/3 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 3 et 7.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 7.",
           "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 3 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
         ],
@@ -2249,7 +2249,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2308,14 +2308,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 2/3 ou 2/9 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 2.",
-          "Je regarde les nombres du bas : 3 et 9.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 2.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 9.",
           "Quand on coupe en 9 parts, chaque part est plus petite que quand on coupe en 3 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 2/3."
         ],
@@ -2325,7 +2325,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2390,8 +2390,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/9 ou 2/9 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 9. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 2.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 9. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 2.",
           "2 parts, c'est plus que 1 part.",
           "La plus grande fraction est 2/9."
         ],
@@ -2401,7 +2401,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2466,8 +2466,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 5/9 ou 1/9 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 9. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 5.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 9. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 5.",
           "5 parts, c'est plus que 1 part.",
           "La plus grande fraction est 5/9."
         ],
@@ -2477,7 +2477,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2542,7 +2542,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/14 ou 2/7 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 7 et 14.",
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
           "Je recoupe les grandes parts : 2/7 = 4/14.",
           "Je compare 4/14 et 3/14 : 4 parts, c'est plus que 3 parts.",
           "La plus grande fraction est 2/7."
@@ -2553,7 +2553,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2618,7 +2618,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 4/7 ou 5/14 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 7 et 14.",
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
           "Je recoupe les grandes parts : 4/7 = 8/14.",
           "Je compare 8/14 et 5/14 : 8 parts, c'est plus que 5 parts.",
           "La plus grande fraction est 4/7."
@@ -2629,7 +2629,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2694,7 +2694,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 9/14 ou 6/7 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 7 et 14.",
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
           "Je recoupe les grandes parts : 6/7 = 12/14.",
           "Je compare 12/14 et 9/14 : 12 parts, c'est plus que 9 parts.",
           "La plus grande fraction est 6/7."
@@ -2705,7 +2705,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2770,7 +2770,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/8 ou 5/16 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 8 et 16.",
+          "Les nombres du bas (dénominateurs) sont différents : 8 et 16.",
           "Je recoupe les grandes parts : 3/8 = 6/16.",
           "Je compare 6/16 et 5/16 : 6 parts, c'est plus que 5 parts.",
           "La plus grande fraction est 3/8."
@@ -2781,7 +2781,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2846,7 +2846,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 9/16 ou 5/8 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 8 et 16.",
+          "Les nombres du bas (dénominateurs) sont différents : 8 et 16.",
           "Je recoupe les grandes parts : 5/8 = 10/16.",
           "Je compare 10/16 et 9/16 : 10 parts, c'est plus que 9 parts.",
           "La plus grande fraction est 5/8."
@@ -2857,7 +2857,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2922,7 +2922,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 2/3 ou 4/15 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 3 et 15.",
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 15.",
           "Je recoupe les grandes parts : 2/3 = 10/15.",
           "Je compare 10/15 et 4/15 : 10 parts, c'est plus que 4 parts.",
           "La plus grande fraction est 2/3."
@@ -2933,7 +2933,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3003,7 +3003,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 2/15 ou 1/3 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 3 et 15.",
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 15.",
           "Je recoupe les grandes parts : 1/3 = 5/15.",
           "Je compare 5/15 et 2/15 : 5 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 1/3."
@@ -3014,7 +3014,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3084,7 +3084,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/3 ou 4/15 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 3 et 15.",
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 15.",
           "Je recoupe les grandes parts : 1/3 = 5/15.",
           "Je compare 5/15 et 4/15 : 5 parts, c'est plus que 4 parts.",
           "La plus grande fraction est 1/3."
@@ -3095,7 +3095,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3154,14 +3154,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/4 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 4 et 7.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 4 et 7.",
           "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 4 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/4."
         ],
@@ -3171,7 +3171,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3230,14 +3230,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine deux bandes de même longueur."
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
         }
       ],
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/3 ou 1/7 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en haut : 1.",
-          "Je regarde les nombres du bas : 3 et 7.",
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 7.",
           "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 3 parts.",
           "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
         ],
@@ -3247,7 +3247,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3312,8 +3312,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 2/7 ou 4/7 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 7. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 2 et 4.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 7. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 4.",
           "4 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 4/7."
         ],
@@ -3323,7 +3323,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3388,8 +3388,8 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/8 ou 1/8 ?",
         "etapes": [
-          "Les deux fractions ont le même nombre en bas : 8. Les parts ont la même taille.",
-          "Je compare les nombres du haut : 1 et 3.",
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 3.",
           "3 parts, c'est plus que 1 part.",
           "La plus grande fraction est 3/8."
         ],
@@ -3399,7 +3399,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3464,7 +3464,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 5/12 ou 1/4 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 4 et 12.",
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 12.",
           "Je recoupe les grandes parts : 1/4 = 3/12.",
           "Je compare 3/12 et 5/12 : 5 parts, c'est plus que 3 parts.",
           "La plus grande fraction est 5/12."
@@ -3475,7 +3475,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3540,7 +3540,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/5 ou 7/10 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 5 et 10.",
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
           "Je recoupe les grandes parts : 1/5 = 2/10.",
           "Je compare 2/10 et 7/10 : 7 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 7/10."
@@ -3551,7 +3551,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3616,7 +3616,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 9/10 ou 4/5 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 5 et 10.",
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
           "Je recoupe les grandes parts : 4/5 = 8/10.",
           "Je compare 8/10 et 9/10 : 9 parts, c'est plus que 8 parts.",
           "La plus grande fraction est 9/10."
@@ -3627,7 +3627,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3692,7 +3692,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/2 ou 5/6 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 2 et 6.",
+          "Les nombres du bas (dénominateurs) sont différents : 2 et 6.",
           "Je recoupe les grandes parts : 1/2 = 3/6.",
           "Je compare 3/6 et 5/6 : 5 parts, c'est plus que 3 parts.",
           "La plus grande fraction est 5/6."
@@ -3703,7 +3703,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3760,7 +3760,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 5/6 ou 1/3 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 3 et 6.",
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 6.",
           "Je recoupe les grandes parts : 1/3 = 2/6.",
           "Je compare 2/6 et 5/6 : 5 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 5/6."
@@ -3771,7 +3771,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3828,7 +3828,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 1/3 ou 5/6 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 3 et 6.",
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 6.",
           "Je recoupe les grandes parts : 1/3 = 2/6.",
           "Je compare 2/6 et 5/6 : 5 parts, c'est plus que 2 parts.",
           "La plus grande fraction est 5/6."
@@ -3839,7 +3839,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3896,7 +3896,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 11/12 ou 1/3 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 3 et 12.",
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 12.",
           "Je recoupe les grandes parts : 1/3 = 4/12.",
           "Je compare 4/12 et 11/12 : 11 parts, c'est plus que 4 parts.",
           "La plus grande fraction est 11/12."
@@ -3907,7 +3907,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3964,7 +3964,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 3/4 ou 7/8 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 4 et 8.",
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 8.",
           "Je recoupe les grandes parts : 3/4 = 6/8.",
           "Je compare 6/8 et 7/8 : 7 parts, c'est plus que 6 parts.",
           "La plus grande fraction est 7/8."
@@ -3975,7 +3975,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -4032,7 +4032,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 5/14 ou 3/7 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 7 et 14.",
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
           "Je recoupe les grandes parts : 3/7 = 6/14.",
           "Je compare 6/14 et 5/14 : 6 parts, c'est plus que 5 parts.",
           "La plus grande fraction est 3/7."
@@ -4043,7 +4043,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -4100,7 +4100,7 @@
       "exemple_travaille": {
         "enonce": "Quelle fraction est la plus grande : 6/7 ou 11/14 ?",
         "etapes": [
-          "Les nombres du bas sont différents : 7 et 14.",
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
           "Je recoupe les grandes parts : 6/7 = 12/14.",
           "Je compare 12/14 et 11/14 : 12 parts, c'est plus que 11 parts.",
           "La plus grande fraction est 6/7."
@@ -4111,7 +4111,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     }
   ]

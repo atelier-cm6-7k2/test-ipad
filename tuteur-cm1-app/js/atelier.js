@@ -15,6 +15,7 @@ const LIBELLES = { touche_barre: ['Touche barre', { '↓': '↓ (passe au dénom
 export function ligneJournal(r, ex, ms) {
   const c = r.classement;
   return `${hms(ms)}  ${ex.id}  ${ex.gabarit}  ` + (r.passe ? 'PASSÉ' : r.juste ? 'juste' : 'faux') + `  sans_aide=${r.sans_aide ? 'oui' : 'non'}  aide_max=${r.niveau_aide_max}  tentatives=${r.tentatives}  durée=${r.duree_ms} ms`
+    + (r.reponses && r.reponses.length ? '  réponses=[' + r.reponses.map(String).join(' | ') + ']' : '')
     + (r.classements.length ? '  classements=[' + r.classements.map((x) => x.resultat + (x.code ? ':' + x.code : '') + (x.rapide ? ':rapide' : '')).join(', ') + ']' : '') + (c && c.code && r.passe === false ? '' : '');
 }
 
@@ -76,7 +77,7 @@ export async function afficherAtelier({ racine, depot, horloge, version, retour 
   }
   function jouer(ex) {
     document.body.classList.add('en-exercice'); vider(racine); dernier = ex;
-    const c = creerExercice({ ex, config: CONFIG_DEFAUT, rng: rngSysteme, horloge, reglages, surEvenement: () => {},
+    const c = creerExercice({ ex, config: CONFIG_DEFAUT, rng: rngSysteme, horloge, reglages, surEvenement: () => {}, montrerReponse: true,
       surFin: (resultat, presente) => { journal.push(ligneJournal(resultat, presente, horloge.maintenant())); apres(presente, resultat); } });
     racine.append(barreAtelier(ex), c.noeud); c.focus();
   }

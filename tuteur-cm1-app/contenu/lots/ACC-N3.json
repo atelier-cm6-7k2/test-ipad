@@ -2,10 +2,10 @@
   "en_tete": {
     "format": "tuteur-cm1-lot",
     "schema_version": 2,
-    "version_lot": "ACC-N3-expert-2",
+    "version_lot": "ACC-N3-expert-3",
     "niveau": "ACC-N3",
     "auteur": "Expert programme et pédagogie",
-    "date": "2026-12-08"
+    "date": "2026-12-10"
   },
   "exercices": [
     {
@@ -70,7 +70,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : rangeaient."
         ],
         "resultat": "rangeaient"
@@ -79,7 +79,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -144,7 +144,7 @@
         "etapes": [
           "Je cherche le sujet : les oiseaux.",
           "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : brossaient."
         ],
         "resultat": "brossaient"
@@ -153,7 +153,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -218,7 +218,7 @@
         "etapes": [
           "Je cherche le sujet : ils.",
           "Le sujet « ils » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : lavaient."
         ],
         "resultat": "lavaient"
@@ -227,7 +227,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -292,7 +292,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : cachaient."
         ],
         "resultat": "cachaient"
@@ -301,7 +301,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -371,7 +371,7 @@
         "etapes": [
           "Je cherche le sujet : les enfants.",
           "Le sujet « les enfants » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les enfants » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : tombaient."
         ],
         "resultat": "tombaient"
@@ -380,7 +380,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -450,7 +450,7 @@
         "etapes": [
           "Je cherche le sujet : mes amis.",
           "Le sujet « mes amis » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « mes amis » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : cuisinaient."
         ],
         "resultat": "cuisinaient"
@@ -459,7 +459,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -984,7 +984,7 @@
         "etapes": [
           "Je cherche le sujet : les ouvriers.",
           "Le sujet « les ouvriers » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les ouvriers » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : roulaient."
         ],
         "resultat": "roulaient"
@@ -993,7 +993,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1058,7 +1058,7 @@
         "etapes": [
           "Je cherche le sujet : les voisins.",
           "Le sujet « les voisins » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les voisins » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : réussissaient."
         ],
         "resultat": "réussissaient"
@@ -1067,7 +1067,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1132,7 +1132,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Le sujet « elles » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : coupaient."
         ],
         "resultat": "coupaient"
@@ -1141,7 +1141,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1206,7 +1206,7 @@
         "etapes": [
           "Je cherche le sujet : les oiseaux.",
           "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : tiraient."
         ],
         "resultat": "tiraient"
@@ -1215,7 +1215,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1280,7 +1280,7 @@
         "etapes": [
           "Je cherche le sujet : les chiens.",
           "Le sujet « les chiens » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les chiens » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : bondissaient."
         ],
         "resultat": "bondissaient"
@@ -1289,7 +1289,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1354,7 +1354,7 @@
         "etapes": [
           "Je cherche le sujet : les voisins.",
           "Le sujet « les voisins » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les voisins » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : collaient."
         ],
         "resultat": "collaient"
@@ -1363,7 +1363,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1428,7 +1428,7 @@
         "etapes": [
           "Je cherche le sujet : mes amis.",
           "Le sujet « mes amis » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « mes amis » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : poussaient."
         ],
         "resultat": "poussaient"
@@ -1437,7 +1437,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1502,7 +1502,7 @@
         "etapes": [
           "Je cherche le sujet : les filles.",
           "Le sujet « les filles » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les filles » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : posaient."
         ],
         "resultat": "posaient"
@@ -1511,7 +1511,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1711,7 +1711,7 @@
         },
         {
           "niveau": 2,
-          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+          "texte": "Avec vous, ces verbes se retiennent : faites devient faisiez, dites devient disiez. Le verbe être aussi : cherche sa forme."
         },
         {
           "niveau": 3,
@@ -1736,7 +1736,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2036,7 +2036,7 @@
         "etapes": [
           "Je cherche le sujet : ils.",
           "Le sujet « ils » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : lavaient."
         ],
         "resultat": "lavaient"
@@ -2045,7 +2045,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2110,7 +2110,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : cachaient."
         ],
         "resultat": "cachaient"
@@ -2119,7 +2119,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2184,7 +2184,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : rangeaient."
         ],
         "resultat": "rangeaient"
@@ -2193,7 +2193,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2258,7 +2258,7 @@
         "etapes": [
           "Je cherche le sujet : les oiseaux.",
           "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : brossaient."
         ],
         "resultat": "brossaient"
@@ -2267,7 +2267,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2332,7 +2332,7 @@
         "etapes": [
           "Je cherche le sujet : ils.",
           "Le sujet « ils » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : lavaient."
         ],
         "resultat": "lavaient"
@@ -2341,7 +2341,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2406,7 +2406,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : cachaient."
         ],
         "resultat": "cachaient"
@@ -2415,7 +2415,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2485,7 +2485,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : rangeaient."
         ],
         "resultat": "rangeaient"
@@ -2494,7 +2494,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2564,7 +2564,7 @@
         "etapes": [
           "Je cherche le sujet : les oiseaux.",
           "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : brossaient."
         ],
         "resultat": "brossaient"
@@ -2573,7 +2573,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2698,7 +2698,7 @@
         },
         {
           "niveau": 2,
-          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+          "texte": "Avec vous, ces verbes se retiennent : êtes devient étiez, dites devient disiez. Le verbe faire aussi : cherche sa forme."
         },
         {
           "niveau": 3,
@@ -2723,7 +2723,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2773,7 +2773,7 @@
         },
         {
           "niveau": 2,
-          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+          "texte": "Avec vous, ces verbes se retiennent : êtes devient étiez, faites devient faisiez. Le verbe dire aussi : cherche sa forme."
         },
         {
           "niveau": 3,
@@ -2798,7 +2798,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3098,7 +3098,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : rangeaient."
         ],
         "resultat": "rangeaient"
@@ -3107,7 +3107,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3172,7 +3172,7 @@
         "etapes": [
           "Je cherche le sujet : les oiseaux.",
           "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : brossaient."
         ],
         "resultat": "brossaient"
@@ -3181,7 +3181,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3396,7 +3396,7 @@
         "etapes": [
           "Je cherche le sujet : les garçons.",
           "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : rangeaient."
         ],
         "resultat": "rangeaient"
@@ -3405,7 +3405,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3470,7 +3470,7 @@
         "etapes": [
           "Je cherche le sujet : les oiseaux.",
           "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
-          "À l'imparfait, avec un sujet pluriel, la fin du verbe est aient.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
           "J'écris : brossaient."
         ],
         "resultat": "brossaient"
@@ -3479,7 +3479,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {

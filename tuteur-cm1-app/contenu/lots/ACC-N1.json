@@ -2,10 +2,10 @@
   "en_tete": {
     "format": "tuteur-cm1-lot",
     "schema_version": 2,
-    "version_lot": "ACC-N1-expert-2",
+    "version_lot": "ACC-N1-expert-3",
     "niveau": "ACC-N1",
     "auteur": "Expert programme et pédagogie",
-    "date": "2026-12-08"
+    "date": "2026-12-10"
   },
   "exercices": [
     {
@@ -70,8 +70,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue lancer avec tu : lance.",
-          "J'ajoute le s à la fin : lances."
+          "Le radical, c'est le verbe sans er : lanc.",
+          "J'ajoute es avec tu : lances."
         ],
         "resultat": "lances"
       },
@@ -79,7 +79,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -144,8 +144,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue poser avec tu : pose.",
-          "J'ajoute le s à la fin : poses."
+          "Le radical, c'est le verbe sans er : pos.",
+          "J'ajoute es avec tu : poses."
         ],
         "resultat": "poses"
       },
@@ -153,7 +153,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -218,8 +218,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue tirer avec tu : tire.",
-          "J'ajoute le s à la fin : tires."
+          "Le radical, c'est le verbe sans er : tir.",
+          "J'ajoute es avec tu : tires."
         ],
         "resultat": "tires"
       },
@@ -227,7 +227,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -292,8 +292,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue fermer avec tu : ferme.",
-          "J'ajoute le s à la fin : fermes."
+          "Le radical, c'est le verbe sans er : ferm.",
+          "J'ajoute es avec tu : fermes."
         ],
         "resultat": "fermes"
       },
@@ -301,7 +301,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -356,11 +356,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles lavent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -372,7 +372,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : plient."
         ],
         "resultat": "plient"
@@ -381,7 +381,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -436,11 +436,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles coupent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -452,7 +452,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lancent."
         ],
         "resultat": "lancent"
@@ -461,7 +461,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -516,11 +516,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles collent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -532,7 +532,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -541,7 +541,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -596,11 +596,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles poussent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -612,7 +612,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -621,7 +621,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -677,11 +677,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles cachent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -693,7 +693,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : ferment."
         ],
         "resultat": "ferment"
@@ -702,7 +702,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -758,11 +758,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles lavent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -774,7 +774,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : plient."
         ],
         "resultat": "plient"
@@ -783,7 +783,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -853,8 +853,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue lancer avec tu : lance.",
-          "J'ajoute le s à la fin : lances."
+          "Le radical, c'est le verbe sans er : lanc.",
+          "J'ajoute es avec tu : lances."
         ],
         "resultat": "lances"
       },
@@ -862,7 +862,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -932,8 +932,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue poser avec tu : pose.",
-          "J'ajoute le s à la fin : poses."
+          "Le radical, c'est le verbe sans er : pos.",
+          "J'ajoute es avec tu : poses."
         ],
         "resultat": "poses"
       },
@@ -941,7 +941,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1006,8 +1006,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue tirer avec tu : tire.",
-          "J'ajoute le s à la fin : tires."
+          "Le radical, c'est le verbe sans er : tir.",
+          "J'ajoute es avec tu : tires."
         ],
         "resultat": "tires"
       },
@@ -1015,7 +1015,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1080,8 +1080,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue fermer avec tu : ferme.",
-          "J'ajoute le s à la fin : fermes."
+          "Le radical, c'est le verbe sans er : ferm.",
+          "J'ajoute es avec tu : fermes."
         ],
         "resultat": "fermes"
       },
@@ -1089,7 +1089,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1154,8 +1154,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue plier avec tu : plie.",
-          "J'ajoute le s à la fin : plies."
+          "Le radical, c'est le verbe sans er : pli.",
+          "J'ajoute es avec tu : plies."
         ],
         "resultat": "plies"
       },
@@ -1163,7 +1163,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1228,8 +1228,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue lancer avec tu : lance.",
-          "J'ajoute le s à la fin : lances."
+          "Le radical, c'est le verbe sans er : lanc.",
+          "J'ajoute es avec tu : lances."
         ],
         "resultat": "lances"
       },
@@ -1237,7 +1237,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1605,11 +1605,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles coupent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -1621,7 +1621,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lancent."
         ],
         "resultat": "lancent"
@@ -1630,7 +1630,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1686,11 +1686,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles collent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -1702,7 +1702,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -1711,7 +1711,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1767,11 +1767,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles poussent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -1783,7 +1783,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -1792,7 +1792,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1847,11 +1847,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles cachent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -1863,7 +1863,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : ferment."
         ],
         "resultat": "ferment"
@@ -1872,7 +1872,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1927,11 +1927,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles lavent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -1943,7 +1943,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : plient."
         ],
         "resultat": "plient"
@@ -1952,7 +1952,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2008,11 +2008,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles coupent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2024,7 +2024,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lancent."
         ],
         "resultat": "lancent"
@@ -2033,7 +2033,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2090,11 +2090,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles collent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2106,7 +2106,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -2115,7 +2115,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2172,11 +2172,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles poussent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2188,7 +2188,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -2197,7 +2197,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2253,11 +2253,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles cachent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2269,7 +2269,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : ferment."
         ],
         "resultat": "ferment"
@@ -2278,7 +2278,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2333,11 +2333,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles lavent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles lavent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2349,7 +2349,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : plient."
         ],
         "resultat": "plient"
@@ -2358,7 +2358,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2414,11 +2414,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles coupent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles coupent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2430,7 +2430,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : lancent."
         ],
         "resultat": "lancent"
@@ -2439,7 +2439,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2495,11 +2495,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles collent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2511,7 +2511,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -2520,7 +2520,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2576,11 +2576,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles poussent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2592,7 +2592,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -2601,7 +2601,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2657,11 +2657,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles cachent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2673,7 +2673,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : ferment."
         ],
         "resultat": "ferment"
@@ -2682,7 +2682,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2747,8 +2747,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue plier avec tu : plie.",
-          "J'ajoute le s à la fin : plies."
+          "Le radical, c'est le verbe sans er : pli.",
+          "J'ajoute es avec tu : plies."
         ],
         "resultat": "plies"
       },
@@ -2756,7 +2756,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2821,8 +2821,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue lancer avec tu : lance.",
-          "J'ajoute le s à la fin : lances."
+          "Le radical, c'est le verbe sans er : lanc.",
+          "J'ajoute es avec tu : lances."
         ],
         "resultat": "lances"
       },
@@ -2830,7 +2830,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2886,11 +2886,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles collent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles collent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2902,7 +2902,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : posent."
         ],
         "resultat": "posent"
@@ -2911,7 +2911,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2968,11 +2968,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles poussent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -2984,7 +2984,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -2993,7 +2993,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3214,8 +3214,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue lancer avec tu : lance.",
-          "J'ajoute le s à la fin : lances."
+          "Le radical, c'est le verbe sans er : lanc.",
+          "J'ajoute es avec tu : lances."
         ],
         "resultat": "lances"
       },
@@ -3223,7 +3223,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3288,8 +3288,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue poser avec tu : pose.",
-          "J'ajoute le s à la fin : poses."
+          "Le radical, c'est le verbe sans er : pos.",
+          "J'ajoute es avec tu : poses."
         ],
         "resultat": "poses"
       },
@@ -3297,7 +3297,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3352,11 +3352,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles poussent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles poussent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -3368,7 +3368,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : tirent."
         ],
         "resultat": "tirent"
@@ -3377,7 +3377,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3432,11 +3432,11 @@
         },
         {
           "niveau": 2,
-          "texte": "Trouve le sujet. Si le sujet désigne plusieurs personnes, le verbe se termine par nt."
+          "texte": "Trouve le sujet. Avec ils ou elles, le verbe se termine par nt."
         },
         {
           "niveau": 3,
-          "texte": "Elles cachent : plusieurs personnes, le verbe se termine par nt."
+          "texte": "Elles cachent : avec elles, le verbe se termine par nt."
         },
         {
           "niveau": 4,
@@ -3448,7 +3448,7 @@
         "etapes": [
           "Je cherche le sujet : elles.",
           "Elles désigne plusieurs personnes : le verbe se met au pluriel.",
-          "Au pluriel, le verbe se termine par nt.",
+          "Avec ils ou elles, le verbe se termine par nt.",
           "J'écris : ferment."
         ],
         "resultat": "ferment"
@@ -3457,7 +3457,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3678,8 +3678,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue poser avec tu : pose.",
-          "J'ajoute le s à la fin : poses."
+          "Le radical, c'est le verbe sans er : pos.",
+          "J'ajoute es avec tu : poses."
         ],
         "resultat": "poses"
       },
@@ -3687,7 +3687,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3752,8 +3752,8 @@
         "etapes": [
           "Je cherche le sujet : tu.",
           "Avec tu, le verbe se termine par s.",
-          "Je conjugue tirer avec tu : tire.",
-          "J'ajoute le s à la fin : tires."
+          "Le radical, c'est le verbe sans er : tir.",
+          "J'ajoute es avec tu : tires."
         ],
         "resultat": "tires"
       },
@@ -3761,7 +3761,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     }
   ]

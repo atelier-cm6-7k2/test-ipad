@@ -2,10 +2,10 @@
   "en_tete": {
     "format": "tuteur-cm1-lot",
     "schema_version": 2,
-    "version_lot": "FRA-N1-expert-2",
+    "version_lot": "FRA-N1-expert-4",
     "niveau": "FRA-N1",
     "auteur": "Expert programme et pédagogie",
-    "date": "2026-12-08"
+    "date": "2026-12-10"
   },
   "exercices": [
     {
@@ -64,7 +64,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -89,7 +89,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -148,7 +148,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -173,7 +173,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -232,7 +232,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -257,7 +257,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -316,7 +316,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -341,7 +341,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -400,7 +400,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -425,7 +425,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -484,7 +484,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -509,7 +509,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -569,7 +569,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -594,7 +594,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -654,7 +654,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -679,7 +679,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -733,22 +733,22 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
-          "texte": "11/4 : il faut 4 parts pour faire 1 entier, j'en ai 11 : 1 entier et il en reste 7."
+          "texte": "7/4 : il faut 4 parts pour faire 1 entier, j'en ai 7 : 1 entier et il en reste 3."
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 2/7 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 7 : il faut 7 parts pour faire 1 entier.",
-          "Le nombre du haut est 2 : j'ai 2 parts.",
+          "Le nombre du bas (dénominateur) est 7 : il faut 7 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 2 : j'ai 2 parts.",
           "2 est plus petit que 7 : il me manque des parts pour 1 entier."
         ],
         "resultat": "plus petite que 1"
@@ -757,7 +757,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -811,7 +811,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -819,14 +819,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 6/11 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 11 : il faut 11 parts pour faire 1 entier.",
-          "Le nombre du haut est 6 : j'ai 6 parts.",
+          "Le nombre du bas (dénominateur) est 11 : il faut 11 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 6 : j'ai 6 parts.",
           "6 est plus petit que 11 : il me manque des parts pour 1 entier."
         ],
         "resultat": "plus petite que 1"
@@ -835,7 +835,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -887,7 +887,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -895,14 +895,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 15/14 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 14 : il faut 14 parts pour faire 1 entier.",
-          "Le nombre du haut est 15 : j'ai 15 parts.",
+          "Le nombre du bas (dénominateur) est 14 : il faut 14 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 15 : j'ai 15 parts.",
           "15 est plus grand que 14 : j'ai plus que 1 entier."
         ],
         "resultat": "plus grande que 1"
@@ -911,7 +911,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -963,7 +963,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -971,14 +971,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 11/4 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 4 : il faut 4 parts pour faire 1 entier.",
-          "Le nombre du haut est 11 : j'ai 11 parts.",
+          "Le nombre du bas (dénominateur) est 4 : il faut 4 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 11 : j'ai 11 parts.",
           "11 est plus grand que 4 : j'ai plus que 1 entier."
         ],
         "resultat": "plus grande que 1"
@@ -987,7 +987,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1046,7 +1046,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -1071,7 +1071,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1130,7 +1130,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -1155,7 +1155,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1214,7 +1214,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -1239,7 +1239,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1298,7 +1298,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -1323,7 +1323,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1382,7 +1382,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -1407,7 +1407,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1466,7 +1466,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -1491,7 +1491,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1545,7 +1545,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -1561,7 +1561,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 13.",
           "Je cherche combien de parts Sam mange : 12.",
-          "Le nombre du bas est 13, le nombre du haut est 12."
+          "Le nombre du bas (dénominateur) est 13, le nombre du haut (numérateur) est 12."
         ],
         "resultat": "12/13"
       },
@@ -1569,7 +1569,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1623,7 +1623,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -1639,7 +1639,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 15.",
           "Je cherche combien de parts Sam mange : 14.",
-          "Le nombre du bas est 15, le nombre du haut est 14."
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
         ],
         "resultat": "14/15"
       },
@@ -1647,7 +1647,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1701,7 +1701,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -1717,7 +1717,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 6.",
           "Je cherche combien de parts Sam mange : 5.",
-          "Le nombre du bas est 6, le nombre du haut est 5."
+          "Le nombre du bas (dénominateur) est 6, le nombre du haut (numérateur) est 5."
         ],
         "resultat": "5/6"
       },
@@ -1725,7 +1725,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1779,7 +1779,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -1795,7 +1795,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 9.",
           "Je cherche combien de parts Sam mange : 8.",
-          "Le nombre du bas est 9, le nombre du haut est 8."
+          "Le nombre du bas (dénominateur) est 9, le nombre du haut (numérateur) est 8."
         ],
         "resultat": "8/9"
       },
@@ -1803,7 +1803,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1857,7 +1857,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -1873,7 +1873,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 3.",
           "Je cherche combien de parts Sam mange : 2.",
-          "Le nombre du bas est 3, le nombre du haut est 2."
+          "Le nombre du bas (dénominateur) est 3, le nombre du haut (numérateur) est 2."
         ],
         "resultat": "2/3"
       },
@@ -1881,7 +1881,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1935,7 +1935,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -1951,7 +1951,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 5.",
           "Je cherche combien de parts Sam mange : 4.",
-          "Le nombre du bas est 5, le nombre du haut est 4."
+          "Le nombre du bas (dénominateur) est 5, le nombre du haut (numérateur) est 4."
         ],
         "resultat": "4/5"
       },
@@ -1959,7 +1959,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2013,7 +2013,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -2021,14 +2021,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 9/9 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 9 : il faut 9 parts pour faire 1 entier.",
-          "Le nombre du haut est 9 : j'ai 9 parts.",
+          "Le nombre du bas (dénominateur) est 9 : il faut 9 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 9 : j'ai 9 parts.",
           "9 est égal à 9 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -2037,7 +2037,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2091,7 +2091,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -2099,14 +2099,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 12/12 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 12 : il faut 12 parts pour faire 1 entier.",
-          "Le nombre du haut est 12 : j'ai 12 parts.",
+          "Le nombre du bas (dénominateur) est 12 : il faut 12 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 12 : j'ai 12 parts.",
           "12 est égal à 12 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -2115,7 +2115,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2179,7 +2179,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -2187,14 +2187,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 5/5 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 5 : il faut 5 parts pour faire 1 entier.",
-          "Le nombre du haut est 5 : j'ai 5 parts.",
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 5 : j'ai 5 parts.",
           "5 est égal à 5 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -2203,7 +2203,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2267,7 +2267,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -2275,14 +2275,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 8/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 8 : il faut 8 parts pour faire 1 entier.",
-          "Le nombre du haut est 8 : j'ai 8 parts.",
+          "Le nombre du bas (dénominateur) est 8 : il faut 8 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 8 : j'ai 8 parts.",
           "8 est égal à 8 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -2291,7 +2291,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2350,7 +2350,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -2375,7 +2375,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2434,7 +2434,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -2459,7 +2459,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2518,7 +2518,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -2543,7 +2543,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2602,7 +2602,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -2627,7 +2627,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2681,7 +2681,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -2697,7 +2697,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 5.",
           "Je cherche combien de parts Sam mange : 4.",
-          "Le nombre du bas est 5, le nombre du haut est 4."
+          "Le nombre du bas (dénominateur) est 5, le nombre du haut (numérateur) est 4."
         ],
         "resultat": "4/5"
       },
@@ -2705,7 +2705,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2759,7 +2759,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -2775,7 +2775,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 8.",
           "Je cherche combien de parts Sam mange : 7.",
-          "Le nombre du bas est 8, le nombre du haut est 7."
+          "Le nombre du bas (dénominateur) est 8, le nombre du haut (numérateur) est 7."
         ],
         "resultat": "7/8"
       },
@@ -2783,7 +2783,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2837,7 +2837,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -2853,7 +2853,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 13.",
           "Je cherche combien de parts Sam mange : 12.",
-          "Le nombre du bas est 13, le nombre du haut est 12."
+          "Le nombre du bas (dénominateur) est 13, le nombre du haut (numérateur) est 12."
         ],
         "resultat": "12/13"
       },
@@ -2861,7 +2861,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2915,7 +2915,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -2931,7 +2931,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 15.",
           "Je cherche combien de parts Sam mange : 14.",
-          "Le nombre du bas est 15, le nombre du haut est 14."
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
         ],
         "resultat": "14/15"
       },
@@ -2939,7 +2939,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2993,7 +2993,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3001,14 +3001,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 5/5 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 5 : il faut 5 parts pour faire 1 entier.",
-          "Le nombre du haut est 5 : j'ai 5 parts.",
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 5 : j'ai 5 parts.",
           "5 est égal à 5 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -3017,7 +3017,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3071,7 +3071,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3079,14 +3079,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 8/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 8 : il faut 8 parts pour faire 1 entier.",
-          "Le nombre du haut est 8 : j'ai 8 parts.",
+          "Le nombre du bas (dénominateur) est 8 : il faut 8 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 8 : j'ai 8 parts.",
           "8 est égal à 8 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -3095,7 +3095,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3159,7 +3159,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3167,14 +3167,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 6/6 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 6 : il faut 6 parts pour faire 1 entier.",
-          "Le nombre du haut est 6 : j'ai 6 parts.",
+          "Le nombre du bas (dénominateur) est 6 : il faut 6 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 6 : j'ai 6 parts.",
           "6 est égal à 6 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -3183,7 +3183,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3247,7 +3247,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3255,14 +3255,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 9/9 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 9 : il faut 9 parts pour faire 1 entier.",
-          "Le nombre du haut est 9 : j'ai 9 parts.",
+          "Le nombre du bas (dénominateur) est 9 : il faut 9 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 9 : j'ai 9 parts.",
           "9 est égal à 9 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -3271,7 +3271,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3330,7 +3330,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -3355,7 +3355,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3414,7 +3414,7 @@
         },
         {
           "niveau": 2,
-          "texte": "En bas, tu écris toutes les parts égales. En haut, tu écris les parts coloriées."
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
         },
         {
           "niveau": 3,
@@ -3439,7 +3439,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3493,7 +3493,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3501,14 +3501,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 8/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 8 : il faut 8 parts pour faire 1 entier.",
-          "Le nombre du haut est 8 : j'ai 8 parts.",
+          "Le nombre du bas (dénominateur) est 8 : il faut 8 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 8 : j'ai 8 parts.",
           "8 est égal à 8 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -3517,7 +3517,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3571,7 +3571,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3579,14 +3579,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 6/6 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
         "etapes": [
-          "Le nombre du bas est 6 : il faut 6 parts pour faire 1 entier.",
-          "Le nombre du haut est 6 : j'ai 6 parts.",
+          "Le nombre du bas (dénominateur) est 6 : il faut 6 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 6 : j'ai 6 parts.",
           "6 est égal à 6 : j'ai exactement 1 entier."
         ],
         "resultat": "égale à 1"
@@ -3595,7 +3595,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3649,7 +3649,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -3665,7 +3665,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 6.",
           "Je cherche combien de parts Sam mange : 5.",
-          "Le nombre du bas est 6, le nombre du haut est 5."
+          "Le nombre du bas (dénominateur) est 6, le nombre du haut (numérateur) est 5."
         ],
         "resultat": "5/6"
       },
@@ -3673,7 +3673,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3727,7 +3727,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -3743,7 +3743,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 9.",
           "Je cherche combien de parts Sam mange : 8.",
-          "Le nombre du bas est 9, le nombre du haut est 8."
+          "Le nombre du bas (dénominateur) est 9, le nombre du haut (numérateur) est 8."
         ],
         "resultat": "8/9"
       },
@@ -3751,7 +3751,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3788,7 +3788,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3796,14 +3796,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 5/12 est plus petite que 1. Vrai ou faux ?",
         "etapes": [
-          "Le nombre du bas est 12 : il faut 12 parts pour faire 1 entier.",
-          "Le nombre du haut est 5 : j'ai 5 parts.",
+          "Le nombre du bas (dénominateur) est 12 : il faut 12 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 5 : j'ai 5 parts.",
           "5 est plus petit que 12 : il me manque des parts pour 1 entier."
         ],
         "resultat": "vrai"
@@ -3812,7 +3812,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3849,7 +3849,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3857,14 +3857,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 4/5 est plus petite que 1. Vrai ou faux ?",
         "etapes": [
-          "Le nombre du bas est 5 : il faut 5 parts pour faire 1 entier.",
-          "Le nombre du haut est 4 : j'ai 4 parts.",
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 4 : j'ai 4 parts.",
           "4 est plus petit que 5 : il me manque des parts pour 1 entier."
         ],
         "resultat": "vrai"
@@ -3873,7 +3873,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3908,7 +3908,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3916,14 +3916,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 9/5 est plus petite que 1. Vrai ou faux ?",
         "etapes": [
-          "Le nombre du bas est 5 : il faut 5 parts pour faire 1 entier.",
-          "Le nombre du haut est 9 : j'ai 9 parts.",
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 9 : j'ai 9 parts.",
           "9 est plus grand que 5 : j'ai plus que 1 entier."
         ],
         "resultat": "faux"
@@ -3932,7 +3932,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -3967,7 +3967,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Compare le nombre du haut au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
         },
         {
           "niveau": 3,
@@ -3975,14 +3975,14 @@
         },
         {
           "niveau": 4,
-          "texte": "Dessine une bande entière et coupe-la comme le dit le nombre du bas."
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
         }
       ],
       "exemple_travaille": {
         "enonce": "La fraction 10/7 est plus petite que 1. Vrai ou faux ?",
         "etapes": [
-          "Le nombre du bas est 7 : il faut 7 parts pour faire 1 entier.",
-          "Le nombre du haut est 10 : j'ai 10 parts.",
+          "Le nombre du bas (dénominateur) est 7 : il faut 7 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 10 : j'ai 10 parts.",
           "10 est plus grand que 7 : j'ai plus que 1 entier."
         ],
         "resultat": "faux"
@@ -3991,7 +3991,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -4045,7 +4045,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -4061,7 +4061,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 15.",
           "Je cherche combien de parts Sam mange : 14.",
-          "Le nombre du bas est 15, le nombre du haut est 14."
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
         ],
         "resultat": "14/15"
       },
@@ -4069,7 +4069,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -4123,7 +4123,7 @@
         },
         {
           "niveau": 2,
-          "texte": "Le nombre du bas dit en combien de parts égales le tout est coupé. Le nombre du haut dit combien tu en prends."
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
         },
         {
           "niveau": 3,
@@ -4139,7 +4139,7 @@
         "etapes": [
           "Je cherche en combien de parts égales la pizza est coupée : 15.",
           "Je cherche combien de parts Sam mange : 14.",
-          "Le nombre du bas est 15, le nombre du haut est 14."
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
         ],
         "resultat": "14/15"
       },
@@ -4147,7 +4147,7 @@
       "statut_contenu": "valide",
       "validation": {
         "par": "expert",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     }
   ]
