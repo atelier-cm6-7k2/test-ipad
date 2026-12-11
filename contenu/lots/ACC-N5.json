@@ -1,0 +1,3576 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "ACC-N5-expert-5",
+    "niveau": "ACC-N5",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-10"
+  },
+  "exercices": [
+    {
+      "id": "ACC-N5-0001",
+      "famille_id": "ACC-N5-F01",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, il a (jouer)",
+      "reponses_acceptees": [
+        "joué"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "jouer",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "jouer",
+        "participe": "joué",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai coupé : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (goûter)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : goûté."
+        ],
+        "resultat": "goûté"
+      },
+      "jumeau_id": "ACC-N5-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0002",
+      "famille_id": "ACC-N5-F01",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, j'ai (parler)",
+      "reponses_acceptees": [
+        "parlé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "parler",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "parler",
+        "participe": "parlé",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai collé : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (tracer)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : tracé."
+        ],
+        "resultat": "tracé"
+      },
+      "jumeau_id": "ACC-N5-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0003",
+      "famille_id": "ACC-N5-F02",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, tu as (marcher)",
+      "reponses_acceptees": [
+        "marché"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "marcher",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "marcher",
+        "participe": "marché",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai caché : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (creuser)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : creusé."
+        ],
+        "resultat": "creusé"
+      },
+      "jumeau_id": "ACC-N5-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0004",
+      "famille_id": "ACC-N5-F02",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, nous avons (danser)",
+      "reponses_acceptees": [
+        "dansé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "danser",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "danser",
+        "participe": "dansé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai tiré : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (trouver)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : trouvé."
+        ],
+        "resultat": "trouvé"
+      },
+      "jumeau_id": "ACC-N5-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0005",
+      "famille_id": "ACC-N5-F03",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Elles ont (chanter)",
+      "reponses_acceptees": [
+        "chanté"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chantées",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "chanter",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "chanter",
+        "participe": "chanté",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisines ont poussé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Mes frères ont (fermer)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : fermé."
+        ],
+        "resultat": "fermé"
+      },
+      "jumeau_id": "ACC-N5-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0006",
+      "famille_id": "ACC-N5-F03",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ils ont (sauter)",
+      "reponses_acceptees": [
+        "sauté"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "sautés",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "sauter",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "sauter",
+        "participe": "sauté",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les filles ont brossé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Tes cousines ont (sauver)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : sauvé."
+        ],
+        "resultat": "sauvé"
+      },
+      "jumeau_id": "ACC-N5-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0007",
+      "famille_id": "ACC-N5-F04",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elle a (porter)",
+      "reponses_acceptees": [
+        "porté"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "portée",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "porter",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "porter",
+        "participe": "porté",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les garçons ont plié : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisins ont (visiter)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : visité."
+        ],
+        "resultat": "visité"
+      },
+      "jumeau_id": "ACC-N5-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0008",
+      "famille_id": "ACC-N5-F04",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, les filles ont (regarder)",
+      "reponses_acceptees": [
+        "regardé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "regardées",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "regarder",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "regarder",
+        "participe": "regardé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes frères ont frotté : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisines ont (pêcher)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : pêché."
+        ],
+        "resultat": "pêché"
+      },
+      "jumeau_id": "ACC-N5-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0009",
+      "famille_id": "ACC-N5-F05",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Ce matin, j'ai (manger)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "mangé",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "manger",
+          "correct": false,
+          "erreur_type": "ACC-PCA-02"
+        },
+        {
+          "id": "c",
+          "texte": "mangeait",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "manger",
+        "participe": "mangé",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai goûté : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (fêter)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : fêté."
+        ],
+        "resultat": "fêté"
+      },
+      "jumeau_id": "ACC-N5-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0010",
+      "famille_id": "ACC-N5-F05",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Ce matin, on a (dessiner)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dessiner",
+          "correct": false,
+          "erreur_type": "ACC-PCA-02"
+        },
+        {
+          "id": "b",
+          "texte": "dessinait",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "dessiné",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "dessiner",
+        "participe": "dessiné",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai tracé : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (signer)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : signé."
+        ],
+        "resultat": "signé"
+      },
+      "jumeau_id": "ACC-N5-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0011",
+      "famille_id": "ACC-N5-F06",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Elles ont (danser)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "danser",
+          "correct": false,
+          "erreur_type": "ACC-PCA-02"
+        },
+        {
+          "id": "b",
+          "texte": "dansé",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "dansées",
+          "correct": false,
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02",
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "danser",
+        "participe": "dansé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisines ont creusé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Mes frères ont (couper)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : coupé."
+        ],
+        "resultat": "coupé"
+      },
+      "jumeau_id": "ACC-N5-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0012",
+      "famille_id": "ACC-N5-F06",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Ils ont (dessiner)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dessiné",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "dessinés",
+          "correct": false,
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "id": "c",
+          "texte": "dessiner",
+          "correct": false,
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "dessiner",
+        "participe": "dessiné",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les filles ont montré : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Tes cousines ont (coller)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : collé."
+        ],
+        "resultat": "collé"
+      },
+      "jumeau_id": "ACC-N5-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0013",
+      "famille_id": "ACC-N5-F07",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, vous avez (ramasser) des feuilles.",
+      "reponses_acceptees": [
+        "ramassé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "ramasser",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "ramasser",
+        "participe": "ramassé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai trouvé : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (laver)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : lavé."
+        ],
+        "resultat": "lavé"
+      },
+      "jumeau_id": "ACC-N5-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0014",
+      "famille_id": "ACC-N5-F07",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, j'ai (écouter) la radio.",
+      "reponses_acceptees": [
+        "écouté"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "écouter",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "écouter",
+        "participe": "écouté",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai planté : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (cacher)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : caché."
+        ],
+        "resultat": "caché"
+      },
+      "jumeau_id": "ACC-N5-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0015",
+      "famille_id": "ACC-N5-F08",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, les garçons ont (nager) longtemps.",
+      "reponses_acceptees": [
+        "nagé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "nagés",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "nager",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "nager",
+        "participe": "nagé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tes cousines ont sauvé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les filles ont (poser)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : posé."
+        ],
+        "resultat": "posé"
+      },
+      "jumeau_id": "ACC-N5-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0016",
+      "famille_id": "ACC-N5-F08",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, ma sœur a (lancer) la balle.",
+      "reponses_acceptees": [
+        "lancé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "lancée",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "lancer",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "lancer",
+        "participe": "lancé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisins ont visité : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les garçons ont (brosser)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : brossé."
+        ],
+        "resultat": "brossé"
+      },
+      "jumeau_id": "ACC-N5-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0017",
+      "famille_id": "ACC-N5-F09",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, les voisins ont (bouger) la table.",
+      "reponses_acceptees": [
+        "bougé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "bougés",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "bouger",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "bouger",
+        "participe": "bougé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisines ont pêché : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Mes frères ont (plier)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : plié."
+        ],
+        "resultat": "plié"
+      },
+      "jumeau_id": "ACC-N5-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0018",
+      "famille_id": "ACC-N5-F09",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, la voisine a (porter) un sac.",
+      "reponses_acceptees": [
+        "porté"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "portée",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "porter",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "porter",
+        "participe": "porté",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les filles ont signé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Tes cousines ont (frotter)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : frotté."
+        ],
+        "resultat": "frotté"
+      },
+      "jumeau_id": "ACC-N5-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0019",
+      "famille_id": "ACC-N5-F10",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elles ont (finir) leur dessin.",
+      "reponses_acceptees": [
+        "fini"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "finies",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "finir",
+        "participe": "fini",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les filles ont bondi : « ont vendu » va, « ont bondir » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les filles ont (montrer)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : montré."
+        ],
+        "resultat": "montré"
+      },
+      "jumeau_id": "ACC-N5-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0020",
+      "famille_id": "ACC-N5-F10",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, ils ont (choisir) un livre.",
+      "reponses_acceptees": [
+        "choisi"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "choisis",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "choisir",
+        "participe": "choisi",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisines ont guéri : « ont vendu » va, « ont guérir » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les filles ont (planter)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : planté."
+        ],
+        "resultat": "planté"
+      },
+      "jumeau_id": "ACC-N5-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0021",
+      "famille_id": "ACC-N5-F11",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Cette année, les filles ont (grandir) vite.",
+      "reponses_acceptees": [
+        "grandi"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "grandies",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "grandir",
+        "participe": "grandi",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisins ont puni : « ont vendu » va, « ont punir » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les filles ont (tirer)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : tiré."
+        ],
+        "resultat": "tiré"
+      },
+      "jumeau_id": "ACC-N5-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0022",
+      "famille_id": "ACC-N5-F11",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, tes cousines ont (remplir) la boîte.",
+      "reponses_acceptees": [
+        "rempli"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "remplies",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "remplir",
+        "participe": "rempli",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tes cousines ont applaudi : « ont vendu » va, « ont applaudir » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les filles ont (pousser)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : poussé."
+        ],
+        "resultat": "poussé"
+      },
+      "jumeau_id": "ACC-N5-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0023",
+      "famille_id": "ACC-N5-F12",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, tu as (regarder) un film.",
+      "reponses_acceptees": [
+        "regardé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "regarder",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "regarder",
+        "participe": "regardé",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu as coupé : « tu as vendu » va, « tu as vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, tu as (goûter)",
+        "etapes": [
+          "Je teste avec vendre : « tu as vendre » ne va pas.",
+          "Je teste avec vendu : « tu as vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : goûté."
+        ],
+        "resultat": "goûté"
+      },
+      "jumeau_id": "ACC-N5-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0024",
+      "famille_id": "ACC-N5-F12",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, nous avons (sauter) haut.",
+      "reponses_acceptees": [
+        "sauté"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "sauter",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "sauter",
+        "participe": "sauté",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu as collé : « tu as vendu » va, « tu as vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, tu as (tracer)",
+        "etapes": [
+          "Je teste avec vendre : « tu as vendre » ne va pas.",
+          "Je teste avec vendu : « tu as vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : tracé."
+        ],
+        "resultat": "tracé"
+      },
+      "jumeau_id": "ACC-N5-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0025",
+      "famille_id": "ACC-N5-F13",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elle a (voler) très haut.",
+      "reponses_acceptees": [
+        "volé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "volée",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "voler",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "voler",
+        "participe": "volé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les garçons ont brossé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisins ont (sauver)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : sauvé."
+        ],
+        "resultat": "sauvé"
+      },
+      "jumeau_id": "ACC-N5-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0026",
+      "famille_id": "ACC-N5-F13",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Samedi, elles ont (marcher) dans la forêt.",
+      "reponses_acceptees": [
+        "marché"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "marchées",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "marcher",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "marcher",
+        "participe": "marché",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes frères ont plié : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisines ont (visiter)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : visité."
+        ],
+        "resultat": "visité"
+      },
+      "jumeau_id": "ACC-N5-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0027",
+      "famille_id": "ACC-N5-F14",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Hier, mes frères ont (jouer) dehors.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "joués",
+          "correct": false,
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "id": "b",
+          "texte": "jouer",
+          "correct": false,
+          "erreur_type": "ACC-PCA-02"
+        },
+        {
+          "id": "c",
+          "texte": "joué",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "jouer",
+        "participe": "joué",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Tes cousines ont frotté : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les filles ont (fêter)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : fêté."
+        ],
+        "resultat": "fêté"
+      },
+      "jumeau_id": "ACC-N5-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0028",
+      "famille_id": "ACC-N5-F14",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Hier, tes cousines ont (parler) longtemps.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "parler",
+          "correct": false,
+          "erreur_type": "ACC-PCA-02"
+        },
+        {
+          "id": "b",
+          "texte": "parlé",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "parlées",
+          "correct": false,
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02",
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "parler",
+        "participe": "parlé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les voisins ont goûté : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les garçons ont (signer)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : signé."
+        ],
+        "resultat": "signé"
+      },
+      "jumeau_id": "ACC-N5-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0029",
+      "famille_id": "ACC-N5-F15",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elles ont (faire) un gâteau.",
+      "reponses_acceptees": [
+        "fait"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "faites",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "faire",
+        "participe": "fait",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour prendre, je dis « il a pris » : les filles ont pris."
+        },
+        {
+          "niveau": 4,
+          "texte": "Au féminin, on entend la lettre muette : « la tarte est … ». Écris ce mot, puis enlève le e."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisines ont (prendre)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : prise.",
+          "J'écris le participe sans e ni s : pris."
+        ],
+        "resultat": "pris"
+      },
+      "jumeau_id": "ACC-N5-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0030",
+      "famille_id": "ACC-N5-F15",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, ils ont (dire) bonjour.",
+      "reponses_acceptees": [
+        "dit"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dits",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "dire",
+        "participe": "dit",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour voir, je dis « il a vu » : les voisins ont vu."
+        },
+        {
+          "niveau": 4,
+          "texte": "Au féminin, on entend la lettre muette : « la phrase est … ». Écris ce mot, puis enlève le e."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Mes frères ont (faire)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : faite.",
+          "J'écris le participe sans e ni s : fait."
+        ],
+        "resultat": "fait"
+      },
+      "jumeau_id": "ACC-N5-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0031",
+      "famille_id": "ACC-N5-F16",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Samedi, elles ont (prendre) le train.",
+      "reponses_acceptees": [
+        "pris"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "prises",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "prendre",
+        "participe": "pris",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour pouvoir, je dis « il a pu » : mes frères ont pu."
+        },
+        {
+          "niveau": 4,
+          "texte": "Au féminin, on entend la lettre muette : « la décision est … ». Écris ce mot, puis enlève le e."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Tes cousines ont (dire)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : dite.",
+          "J'écris le participe sans e ni s : dit."
+        ],
+        "resultat": "dit"
+      },
+      "jumeau_id": "ACC-N5-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0032",
+      "famille_id": "ACC-N5-F16",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Cet été, ils ont (voir) la mer.",
+      "reponses_acceptees": [
+        "vu"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "vus",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "voir",
+        "participe": "vu",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour dire, je dis « il a dit » : les garçons ont dit."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dis la phrase à voix haute avec « il a ». Quel mot entends-tu à la place du verbe ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les garçons ont (prendre)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : prise.",
+          "J'écris le participe sans e ni s : pris."
+        ],
+        "resultat": "pris"
+      },
+      "jumeau_id": "ACC-N5-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0033",
+      "famille_id": "ACC-N5-F17",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, les filles ont (vouloir) jouer.",
+      "reponses_acceptees": [
+        "voulu"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "voulues",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "vouloir",
+        "participe": "voulu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour faire, je dis « il a fait » : tes cousines ont fait."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dis la phrase à voix haute avec « il a ». Quel mot entends-tu à la place du verbe ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les filles ont (dire)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : dite.",
+          "J'écris le participe sans e ni s : dit."
+        ],
+        "resultat": "dit"
+      },
+      "jumeau_id": "ACC-N5-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0034",
+      "famille_id": "ACC-N5-F17",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Samedi, mes frères ont (pouvoir) venir.",
+      "reponses_acceptees": [
+        "pu"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "pus",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "pouvoir",
+        "participe": "pu",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour avoir, je dis « il a eu » : les voisines ont eu."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dis la phrase à voix haute avec « il a ». Quel mot entends-tu à la place du verbe ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Mes sœurs ont (faire)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : faite.",
+          "J'écris le participe sans e ni s : fait."
+        ],
+        "resultat": "fait"
+      },
+      "jumeau_id": "ACC-N5-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0035",
+      "famille_id": "ACC-N5-F18",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, la voisine a (voir) un oiseau.",
+      "reponses_acceptees": [
+        "vu"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "vue",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "voir",
+        "participe": "vu",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour prendre, je dis « il a pris » : mon ami a pris."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dis la phrase à voix haute avec « il a ». Quel mot entends-tu à la place du verbe ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisins ont (prendre)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : prise.",
+          "J'écris le participe sans e ni s : pris."
+        ],
+        "resultat": "pris"
+      },
+      "jumeau_id": "ACC-N5-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0036",
+      "famille_id": "ACC-N5-F18",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier soir, elles ont (avoir) très peur.",
+      "reponses_acceptees": [
+        "eu"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "eues",
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "avoir",
+        "participe": "eu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour vouloir, je dis « il a voulu » : les voisins ont voulu."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dis la phrase à voix haute avec « il a ». Quel mot entends-tu à la place du verbe ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Ma voisine a (dire)",
+        "etapes": [
+          "Je cherche le verbe qui aide : a. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : dite.",
+          "J'écris le participe sans e ni s : dit."
+        ],
+        "resultat": "dit"
+      },
+      "jumeau_id": "ACC-N5-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0037",
+      "famille_id": "ACC-N5-F19",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier soir, j'ai (cuisiner) un gâteau pour tout le monde.",
+      "reponses_acceptees": [
+        "cuisiné"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "cuisiner",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "cuisiner",
+        "participe": "cuisiné",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Tu as planté : « tu as vendu » va, « tu as vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (coller)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : collé."
+        ],
+        "resultat": "collé"
+      },
+      "jumeau_id": "ACC-N5-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0038",
+      "famille_id": "ACC-N5-F19",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : La semaine dernière, nous avons (ranger) toute la classe.",
+      "reponses_acceptees": [
+        "rangé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "ranger",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "ranger",
+        "participe": "rangé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai fermé : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, tu as (cacher)",
+        "etapes": [
+          "Je teste avec vendre : « tu as vendre » ne va pas.",
+          "Je teste avec vendu : « tu as vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : caché."
+        ],
+        "resultat": "caché"
+      },
+      "jumeau_id": "ACC-N5-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0039",
+      "famille_id": "ACC-N5-F20",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Hier, elles ont (voir) un film.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "vu",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "vues",
+          "correct": false,
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "id": "c",
+          "texte": "voit",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "voir",
+        "participe": "vu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour dire, je dis « il a dit » : mes frères ont dit."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dis la phrase à voix haute avec « il a ». Quel mot entends-tu à la place du verbe ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Mon cousin a (faire)",
+        "etapes": [
+          "Je cherche le verbe qui aide : a. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : faite.",
+          "J'écris le participe sans e ni s : fait."
+        ],
+        "resultat": "fait"
+      },
+      "jumeau_id": "ACC-N5-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0040",
+      "famille_id": "ACC-N5-F20",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Hier, les voisines ont (vouloir) partir.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "veut",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "voulu",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "voulues",
+          "correct": false,
+          "erreur_type": "ACC-PCA-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "vouloir",
+        "participe": "voulu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Pour faire, je dis « il a fait » : les garçons ont fait."
+        },
+        {
+          "niveau": 4,
+          "texte": "Dis la phrase à voix haute avec « il a ». Quel mot entends-tu à la place du verbe ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Ta sœur a (prendre)",
+        "etapes": [
+          "Je cherche le verbe qui aide : a. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "Je cherche la lettre muette. Au féminin, j'entends la lettre : prise.",
+          "J'écris le participe sans e ni s : pris."
+        ],
+        "resultat": "pris"
+      },
+      "jumeau_id": "ACC-N5-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N5-0041",
+      "famille_id": "ACC-N5-F21",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, tu as (aimer)",
+      "reponses_acceptees": [
+        "aimé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "aimer",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "aimer",
+        "participe": "aimé",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai pêché : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (poser)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : posé."
+        ],
+        "resultat": "posé"
+      },
+      "jumeau_id": "ACC-N5-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0042",
+      "famille_id": "ACC-N5-F21",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, il a (chanter)",
+      "reponses_acceptees": [
+        "chanté"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chanter",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "chanter",
+        "participe": "chanté",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "J'ai fêté : « j'ai vendu » va, « j'ai vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, j'ai (brosser)",
+        "etapes": [
+          "Je teste avec vendre : « j'ai vendre » ne va pas.",
+          "Je teste avec vendu : « j'ai vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : brossé."
+        ],
+        "resultat": "brossé"
+      },
+      "jumeau_id": "ACC-N5-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0043",
+      "famille_id": "ACC-N5-F22",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elles ont (nager) beaucoup.",
+      "reponses_acceptees": [
+        "nagé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "nagées",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "nager",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "nager",
+        "participe": "nagé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les garçons ont posé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisins ont (fermer)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : fermé."
+        ],
+        "resultat": "fermé"
+      },
+      "jumeau_id": "ACC-N5-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0044",
+      "famille_id": "ACC-N5-F22",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, ils ont (grimper) au mur.",
+      "reponses_acceptees": [
+        "grimpé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "grimpés",
+          "erreur_type": "ACC-PCA-01"
+        },
+        {
+          "valeur": "grimper",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-01",
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "grimper",
+        "participe": "grimpé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel petit verbe aide ici : être ou avoir ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec avoir, le participe ne s'accorde pas avec le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Mes frères ont brossé : « ont vendu » va, « ont vendre » non. Pas de e ni de s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le verbe qui aide."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les voisines ont (sauver)",
+        "etapes": [
+          "Je cherche le verbe qui aide : ont. C'est le verbe avoir.",
+          "Avec avoir, le participe ne s'accorde pas avec le sujet.",
+          "J'écris le participe sans e ni s : sauvé."
+        ],
+        "resultat": "sauvé"
+      },
+      "jumeau_id": "ACC-N5-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0045",
+      "famille_id": "ACC-N5-F23",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, vous avez (dessiner) un chat.",
+      "reponses_acceptees": [
+        "dessiné"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dessiner",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "dessiner",
+        "participe": "dessiné",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Il a coupé : « il a vendu » va, « il a vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, il a (goûter)",
+        "etapes": [
+          "Je teste avec vendre : « il a vendre » ne va pas.",
+          "Je teste avec vendu : « il a vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : goûté."
+        ],
+        "resultat": "goûté"
+      },
+      "jumeau_id": "ACC-N5-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N5-0046",
+      "famille_id": "ACC-N5-F23",
+      "competence_id": "ACC-N5",
+      "code_ref": "ACC-PCA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, on a (lancer) la balle.",
+      "reponses_acceptees": [
+        "lancé"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "lancer",
+          "erreur_type": "ACC-PCA-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCA-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_avoir",
+        "infinitif": "lancer",
+        "participe": "lancé",
+        "sujet_genre": "m",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "L'action est-elle déjà faite ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Essaie vendre ou vendu à la place. Lequel sonne bien ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Il a collé : « il a vendu » va, « il a vendre » non."
+        },
+        {
+          "niveau": 4,
+          "texte": "Remplace le verbe par vendre ou vendu."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Hier, il a (tracer)",
+        "etapes": [
+          "Je teste avec vendre : « il a vendre » ne va pas.",
+          "Je teste avec vendu : « il a vendu » va bien.",
+          "Donc j'écris le participe, qui finit par é : tracé."
+        ],
+        "resultat": "tracé"
+      },
+      "jumeau_id": "ACC-N5-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    }
+  ]
+}

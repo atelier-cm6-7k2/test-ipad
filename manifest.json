@@ -1,8 +1,8 @@
 {
-  "name": "Test iPad",
-  "short_name": "Test iPad",
+  "name": "Tuteur CM1",
+  "short_name": "Tuteur CM1",
   "lang": "fr",
-  "id": "/test-ipad/",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

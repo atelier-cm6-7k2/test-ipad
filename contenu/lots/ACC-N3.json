@@ -1,0 +1,3636 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "ACC-N3-expert-3",
+    "niveau": "ACC-N3",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-10"
+  },
+  "exercices": [
+    {
+      "id": "ACC-N3-0001",
+      "famille_id": "ACC-N3-F01",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, ils (jouer)",
+      "reponses_acceptees": [
+        "jouaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "jouait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "ils",
+        "forme_juste": "jouaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons cachaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (ranger)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : rangeaient."
+        ],
+        "resultat": "rangeaient"
+      },
+      "jumeau_id": "ACC-N3-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0002",
+      "famille_id": "ACC-N3-F01",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, elles (chanter)",
+      "reponses_acceptees": [
+        "chantaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chantait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "elles",
+        "forme_juste": "chantaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons rangeaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les oiseaux (brosser)",
+        "etapes": [
+          "Je cherche le sujet : les oiseaux.",
+          "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : brossaient."
+        ],
+        "resultat": "brossaient"
+      },
+      "jumeau_id": "ACC-N3-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0003",
+      "famille_id": "ACC-N3-F02",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les enfants (parler)",
+      "reponses_acceptees": [
+        "parlaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "parlait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les enfants",
+        "forme_juste": "parlaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les oiseaux brossaient : avec les oiseaux, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, ils (laver)",
+        "etapes": [
+          "Je cherche le sujet : ils.",
+          "Le sujet « ils » désigne plusieurs personnes ou choses.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : lavaient."
+        ],
+        "resultat": "lavaient"
+      },
+      "jumeau_id": "ACC-N3-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0004",
+      "famille_id": "ACC-N3-F02",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Autrefois, les oiseaux (voler)",
+      "reponses_acceptees": [
+        "volaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "volait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les oiseaux",
+        "forme_juste": "volaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, ils lavaient : avec ils, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (cacher)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : cachaient."
+        ],
+        "resultat": "cachaient"
+      },
+      "jumeau_id": "ACC-N3-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0005",
+      "famille_id": "ACC-N3-F03",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, ils (regarder)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "regardaient",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "regardait",
+          "correct": false,
+          "erreur_type": "ACC-IMP-01"
+        },
+        {
+          "id": "c",
+          "texte": "regardent",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "ils",
+        "forme_juste": "regardaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les oiseaux tiraient : avec les oiseaux, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les enfants (tomber)",
+        "etapes": [
+          "Je cherche le sujet : les enfants.",
+          "Le sujet « les enfants » désigne plusieurs personnes ou choses.",
+          "Je remplace « les enfants » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : tombaient."
+        ],
+        "resultat": "tombaient"
+      },
+      "jumeau_id": "ACC-N3-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0006",
+      "famille_id": "ACC-N3-F03",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, elles (marcher)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "marchait",
+          "correct": false,
+          "erreur_type": "ACC-IMP-01"
+        },
+        {
+          "id": "b",
+          "texte": "marchent",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "marchaient",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "elles",
+        "forme_juste": "marchaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les enfants tombaient : avec les enfants, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, mes amis (cuisiner)",
+        "etapes": [
+          "Je cherche le sujet : mes amis.",
+          "Le sujet « mes amis » désigne plusieurs personnes ou choses.",
+          "Je remplace « mes amis » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : cuisinaient."
+        ],
+        "resultat": "cuisinaient"
+      },
+      "jumeau_id": "ACC-N3-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0007",
+      "famille_id": "ACC-N3-F04",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (chanter)",
+      "reponses_acceptees": [
+        "chantiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chantez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "chantiez",
+        "forme_presente": "chantez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous rangiez. Maintenant, vous rangez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (laver)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : laviez."
+        ],
+        "resultat": "laviez"
+      },
+      "jumeau_id": "ACC-N3-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0008",
+      "famille_id": "ACC-N3-F04",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (jouer)",
+      "reponses_acceptees": [
+        "jouiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "jouez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "jouiez",
+        "forme_presente": "jouez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous laviez. Maintenant, vous lavez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (ranger)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : rangiez."
+        ],
+        "resultat": "rangiez"
+      },
+      "jumeau_id": "ACC-N3-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0009",
+      "famille_id": "ACC-N3-F05",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (parler)",
+      "reponses_acceptees": [
+        "parliez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "parlez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "parliez",
+        "forme_presente": "parlez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous tombiez. Maintenant, vous tombez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (couper)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : coupiez."
+        ],
+        "resultat": "coupiez"
+      },
+      "jumeau_id": "ACC-N3-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0010",
+      "famille_id": "ACC-N3-F05",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Autrefois, vous (porter)",
+      "reponses_acceptees": [
+        "portiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "portez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "portiez",
+        "forme_presente": "portez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous coupiez. Maintenant, vous coupez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (tomber)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : tombiez."
+        ],
+        "resultat": "tombiez"
+      },
+      "jumeau_id": "ACC-N3-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0011",
+      "famille_id": "ACC-N3-F06",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, vous (sauter)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "sautaient",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "sautiez",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "sautez",
+          "correct": false,
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "sautiez",
+        "forme_presente": "sautez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous rouliez. Maintenant, vous roulez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (coller)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : colliez."
+        ],
+        "resultat": "colliez"
+      },
+      "jumeau_id": "ACC-N3-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0012",
+      "famille_id": "ACC-N3-F06",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, vous (regarder)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "regardiez",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "regardez",
+          "correct": false,
+          "erreur_type": "ACC-IMP-02"
+        },
+        {
+          "id": "c",
+          "texte": "regardaient",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "regardiez",
+        "forme_presente": "regardez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous colliez. Maintenant, vous collez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (rouler)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : rouliez."
+        ],
+        "resultat": "rouliez"
+      },
+      "jumeau_id": "ACC-N3-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0013",
+      "famille_id": "ACC-N3-F07",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les élèves (finir) leurs devoirs.",
+      "reponses_acceptees": [
+        "finissaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "finissait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les élèves",
+        "forme_juste": "finissaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, mes amis poussaient : avec mes amis, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les ouvriers (rouler)",
+        "etapes": [
+          "Je cherche le sujet : les ouvriers.",
+          "Le sujet « les ouvriers » désigne plusieurs personnes ou choses.",
+          "Je remplace « les ouvriers » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : roulaient."
+        ],
+        "resultat": "roulaient"
+      },
+      "jumeau_id": "ACC-N3-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0014",
+      "famille_id": "ACC-N3-F07",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, ils (choisir) un jeu.",
+      "reponses_acceptees": [
+        "choisissaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "choisissait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "ils",
+        "forme_juste": "choisissaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les ouvriers roulaient : avec les ouvriers, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les voisins (réussir)",
+        "etapes": [
+          "Je cherche le sujet : les voisins.",
+          "Le sujet « les voisins » désigne plusieurs personnes ou choses.",
+          "Je remplace « les voisins » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : réussissaient."
+        ],
+        "resultat": "réussissaient"
+      },
+      "jumeau_id": "ACC-N3-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0015",
+      "famille_id": "ACC-N3-F08",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les enfants (être) contents.",
+      "reponses_acceptees": [
+        "étaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "était",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les enfants",
+        "forme_juste": "étaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, elles cuisinaient : avec elles, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, elles (couper)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes ou choses.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : coupaient."
+        ],
+        "resultat": "coupaient"
+      },
+      "jumeau_id": "ACC-N3-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0016",
+      "famille_id": "ACC-N3-F08",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, elles (avoir) un chien.",
+      "reponses_acceptees": [
+        "avaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "avait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "elles",
+        "forme_juste": "avaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, mes amis coupaient : avec mes amis, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les oiseaux (tirer)",
+        "etapes": [
+          "Je cherche le sujet : les oiseaux.",
+          "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : tiraient."
+        ],
+        "resultat": "tiraient"
+      },
+      "jumeau_id": "ACC-N3-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0017",
+      "famille_id": "ACC-N3-F09",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les arbres (grandir) vite.",
+      "reponses_acceptees": [
+        "grandissaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "grandissait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les arbres",
+        "forme_juste": "grandissaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les filles posaient : avec les filles, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les chiens (bondir)",
+        "etapes": [
+          "Je cherche le sujet : les chiens.",
+          "Le sujet « les chiens » désigne plusieurs personnes ou choses.",
+          "Je remplace « les chiens » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : bondissaient."
+        ],
+        "resultat": "bondissaient"
+      },
+      "jumeau_id": "ACC-N3-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0018",
+      "famille_id": "ACC-N3-F09",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les élèves (remplir) la boîte.",
+      "reponses_acceptees": [
+        "remplissaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "remplissait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les élèves",
+        "forme_juste": "remplissaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les voisins réussissaient : avec les voisins, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les voisins (coller)",
+        "etapes": [
+          "Je cherche le sujet : les voisins.",
+          "Le sujet « les voisins » désigne plusieurs personnes ou choses.",
+          "Je remplace « les voisins » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : collaient."
+        ],
+        "resultat": "collaient"
+      },
+      "jumeau_id": "ACC-N3-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0019",
+      "famille_id": "ACC-N3-F10",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les garçons (manger) des pommes.",
+      "reponses_acceptees": [
+        "mangeaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "mangeait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les garçons",
+        "forme_juste": "mangeaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les chiens bondissaient : avec les chiens, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, mes amis (pousser)",
+        "etapes": [
+          "Je cherche le sujet : mes amis.",
+          "Le sujet « mes amis » désigne plusieurs personnes ou choses.",
+          "Je remplace « mes amis » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : poussaient."
+        ],
+        "resultat": "poussaient"
+      },
+      "jumeau_id": "ACC-N3-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0020",
+      "famille_id": "ACC-N3-F10",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, elles (lancer) la balle.",
+      "reponses_acceptees": [
+        "lançaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "lançait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "elles",
+        "forme_juste": "lançaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les voisins collaient : avec les voisins, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les filles (poser)",
+        "etapes": [
+          "Je cherche le sujet : les filles.",
+          "Le sujet « les filles » désigne plusieurs personnes ou choses.",
+          "Je remplace « les filles » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : posaient."
+        ],
+        "resultat": "posaient"
+      },
+      "jumeau_id": "ACC-N3-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0021",
+      "famille_id": "ACC-N3-F11",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (finir) vos devoirs.",
+      "reponses_acceptees": [
+        "finissiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "finissez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "finissiez",
+        "forme_presente": "finissez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous brossiez. Maintenant, vous brossez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (cacher)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : cachiez."
+        ],
+        "resultat": "cachiez"
+      },
+      "jumeau_id": "ACC-N3-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0022",
+      "famille_id": "ACC-N3-F11",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Autrefois, vous (choisir) un livre.",
+      "reponses_acceptees": [
+        "choisissiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "choisissez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "choisissiez",
+        "forme_presente": "choisissez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous cachiez. Maintenant, vous cachez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (brosser)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : brossiez."
+        ],
+        "resultat": "brossiez"
+      },
+      "jumeau_id": "ACC-N3-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0023",
+      "famille_id": "ACC-N3-F12",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (être) contents.",
+      "reponses_acceptees": [
+        "étiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "êtes",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "étiez",
+        "forme_presente": "êtes"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec vous, ces verbes se retiennent : faites devient faisiez, dites devient disiez. Le verbe être aussi : cherche sa forme."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous cuisiniez. Maintenant, vous cuisinez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (tirer)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : tiriez."
+        ],
+        "resultat": "tiriez"
+      },
+      "jumeau_id": "ACC-N3-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0024",
+      "famille_id": "ACC-N3-F12",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (avoir) un chat.",
+      "reponses_acceptees": [
+        "aviez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "avez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "aviez",
+        "forme_presente": "avez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous tiriez. Maintenant, vous tirez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (cuisiner)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : cuisiniez."
+        ],
+        "resultat": "cuisiniez"
+      },
+      "jumeau_id": "ACC-N3-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0025",
+      "famille_id": "ACC-N3-F13",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, vous (grandir) vite.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "grandissez",
+          "correct": false,
+          "erreur_type": "ACC-IMP-02"
+        },
+        {
+          "id": "b",
+          "texte": "grandissaient",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "grandissiez",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "grandissiez",
+        "forme_presente": "grandissez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous réussissiez. Maintenant, vous réussissez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (pousser)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : poussiez."
+        ],
+        "resultat": "poussiez"
+      },
+      "jumeau_id": "ACC-N3-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0026",
+      "famille_id": "ACC-N3-F13",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, vous (remplir) la boîte.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "remplissaient",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "remplissiez",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "remplissez",
+          "correct": false,
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "remplissiez",
+        "forme_presente": "remplissez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous poussiez. Maintenant, vous poussez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (réussir)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : réussissiez."
+        ],
+        "resultat": "réussissiez"
+      },
+      "jumeau_id": "ACC-N3-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0027",
+      "famille_id": "ACC-N3-F14",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Autrefois, les fermiers (ramasser) les pommes.",
+      "reponses_acceptees": [
+        "ramassaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "ramassait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les fermiers",
+        "forme_juste": "ramassaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les oiseaux brossaient : avec les oiseaux, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, ils (laver)",
+        "etapes": [
+          "Je cherche le sujet : ils.",
+          "Le sujet « ils » désigne plusieurs personnes ou choses.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : lavaient."
+        ],
+        "resultat": "lavaient"
+      },
+      "jumeau_id": "ACC-N3-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0028",
+      "famille_id": "ACC-N3-F14",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Autrefois, les marins (regarder) la mer.",
+      "reponses_acceptees": [
+        "regardaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "regardait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les marins",
+        "forme_juste": "regardaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, ils lavaient : avec ils, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (cacher)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : cachaient."
+        ],
+        "resultat": "cachaient"
+      },
+      "jumeau_id": "ACC-N3-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0029",
+      "famille_id": "ACC-N3-F15",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, ils (aller) à l'école.",
+      "reponses_acceptees": [
+        "allaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "ils",
+        "forme_juste": "allaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons cachaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (ranger)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : rangeaient."
+        ],
+        "resultat": "rangeaient"
+      },
+      "jumeau_id": "ACC-N3-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0030",
+      "famille_id": "ACC-N3-F15",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, elles (faire) du sport.",
+      "reponses_acceptees": [
+        "faisaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "faisait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "elles",
+        "forme_juste": "faisaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons rangeaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les oiseaux (brosser)",
+        "etapes": [
+          "Je cherche le sujet : les oiseaux.",
+          "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : brossaient."
+        ],
+        "resultat": "brossaient"
+      },
+      "jumeau_id": "ACC-N3-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0031",
+      "famille_id": "ACC-N3-F16",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les élèves (dire) la vérité.",
+      "reponses_acceptees": [
+        "disaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "disait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les élèves",
+        "forme_juste": "disaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les oiseaux brossaient : avec les oiseaux, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, ils (laver)",
+        "etapes": [
+          "Je cherche le sujet : ils.",
+          "Le sujet « ils » désigne plusieurs personnes ou choses.",
+          "À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : lavaient."
+        ],
+        "resultat": "lavaient"
+      },
+      "jumeau_id": "ACC-N3-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0032",
+      "famille_id": "ACC-N3-F16",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les voisins (venir) souvent.",
+      "reponses_acceptees": [
+        "venaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les voisins",
+        "forme_juste": "venaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, ils lavaient : avec ils, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (cacher)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : cachaient."
+        ],
+        "resultat": "cachaient"
+      },
+      "jumeau_id": "ACC-N3-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0033",
+      "famille_id": "ACC-N3-F17",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, ils (voir) la mer.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "voient",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "voyaient",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "voyait",
+          "correct": false,
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "ils",
+        "forme_juste": "voyaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons cachaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (ranger)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : rangeaient."
+        ],
+        "resultat": "rangeaient"
+      },
+      "jumeau_id": "ACC-N3-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0034",
+      "famille_id": "ACC-N3-F17",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, elles (prendre) le bus.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "prenaient",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "prenait",
+          "correct": false,
+          "erreur_type": "ACC-IMP-01"
+        },
+        {
+          "id": "c",
+          "texte": "prennent",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "elles",
+        "forme_juste": "prenaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons rangeaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les oiseaux (brosser)",
+        "etapes": [
+          "Je cherche le sujet : les oiseaux.",
+          "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : brossaient."
+        ],
+        "resultat": "brossaient"
+      },
+      "jumeau_id": "ACC-N3-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0035",
+      "famille_id": "ACC-N3-F18",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (aller) au parc.",
+      "reponses_acceptees": [
+        "alliez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "alliez",
+        "forme_presente": "allez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous bondissiez. Maintenant, vous bondissez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (poser)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : posiez."
+        ],
+        "resultat": "posiez"
+      },
+      "jumeau_id": "ACC-N3-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0036",
+      "famille_id": "ACC-N3-F18",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (faire) un gâteau.",
+      "reponses_acceptees": [
+        "faisiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "faites",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "faisiez",
+        "forme_presente": "faites"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec vous, ces verbes se retiennent : êtes devient étiez, dites devient disiez. Le verbe faire aussi : cherche sa forme."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous posiez. Maintenant, vous posez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (bondir)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : bondissiez."
+        ],
+        "resultat": "bondissiez"
+      },
+      "jumeau_id": "ACC-N3-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0037",
+      "famille_id": "ACC-N3-F19",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (dire) bonjour.",
+      "reponses_acceptees": [
+        "disiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dites",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "disiez",
+        "forme_presente": "dites"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec vous, ces verbes se retiennent : êtes devient étiez, faites devient faisiez. Le verbe dire aussi : cherche sa forme."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous rangiez. Maintenant, vous rangez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (laver)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : laviez."
+        ],
+        "resultat": "laviez"
+      },
+      "jumeau_id": "ACC-N3-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0038",
+      "famille_id": "ACC-N3-F19",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (venir) tôt.",
+      "reponses_acceptees": [
+        "veniez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "veniez",
+        "forme_presente": "venez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous laviez. Maintenant, vous lavez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (ranger)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : rangiez."
+        ],
+        "resultat": "rangiez"
+      },
+      "jumeau_id": "ACC-N3-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0039",
+      "famille_id": "ACC-N3-F20",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, vous (pouvoir) venir.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "pouvez",
+          "correct": false,
+          "erreur_type": "ACC-IMP-02"
+        },
+        {
+          "id": "b",
+          "texte": "pouvaient",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "pouviez",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "pouviez",
+        "forme_presente": "pouvez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous rangiez. Maintenant, vous rangez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (laver)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : laviez."
+        ],
+        "resultat": "laviez"
+      },
+      "jumeau_id": "ACC-N3-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0040",
+      "famille_id": "ACC-N3-F20",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Choisis la bonne forme du verbe à l'imparfait : Avant, vous (vouloir) jouer.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "voulaient",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "vouliez",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "voulez",
+          "correct": false,
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "vouliez",
+        "forme_presente": "voulez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous laviez. Maintenant, vous lavez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (ranger)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : rangiez."
+        ],
+        "resultat": "rangiez"
+      },
+      "jumeau_id": "ACC-N3-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0041",
+      "famille_id": "ACC-N3-F21",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, ils (dessiner)",
+      "reponses_acceptees": [
+        "dessinaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dessinait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "ils",
+        "forme_juste": "dessinaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons cachaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (ranger)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : rangeaient."
+        ],
+        "resultat": "rangeaient"
+      },
+      "jumeau_id": "ACC-N3-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0042",
+      "famille_id": "ACC-N3-F21",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, elles (écouter)",
+      "reponses_acceptees": [
+        "écoutaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "écoutait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "elles",
+        "forme_juste": "écoutaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons rangeaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les oiseaux (brosser)",
+        "etapes": [
+          "Je cherche le sujet : les oiseaux.",
+          "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : brossaient."
+        ],
+        "resultat": "brossaient"
+      },
+      "jumeau_id": "ACC-N3-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0043",
+      "famille_id": "ACC-N3-F22",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (danser)",
+      "reponses_acceptees": [
+        "dansiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dansez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "dansiez",
+        "forme_presente": "dansez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous rangiez. Maintenant, vous rangez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (laver)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : laviez."
+        ],
+        "resultat": "laviez"
+      },
+      "jumeau_id": "ACC-N3-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0044",
+      "famille_id": "ACC-N3-F22",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (dessiner)",
+      "reponses_acceptees": [
+        "dessiniez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dessinez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "dessiniez",
+        "forme_presente": "dessinez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous laviez. Maintenant, vous lavez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (ranger)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : rangiez."
+        ],
+        "resultat": "rangiez"
+      },
+      "jumeau_id": "ACC-N3-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0045",
+      "famille_id": "ACC-N3-F23",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les chats (grimper) au mur.",
+      "reponses_acceptees": [
+        "grimpaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "grimpait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les chats",
+        "forme_juste": "grimpaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons cachaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les garçons (ranger)",
+        "etapes": [
+          "Je cherche le sujet : les garçons.",
+          "Le sujet « les garçons » désigne plusieurs personnes ou choses.",
+          "Je remplace « les garçons » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : rangeaient."
+        ],
+        "resultat": "rangeaient"
+      },
+      "jumeau_id": "ACC-N3-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0046",
+      "famille_id": "ACC-N3-F23",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, les enfants (bouger) beaucoup.",
+      "reponses_acceptees": [
+        "bougeaient"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "bougeait",
+          "erreur_type": "ACC-IMP-01"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-01"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "les enfants",
+        "forme_juste": "bougeaient"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de personnes agissaient ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait, regarde le sujet pour choisir la fin du verbe."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, les garçons rangeaient : avec les garçons, la fin est aient."
+        },
+        {
+          "niveau": 4,
+          "texte": "Souligne le sujet et compte."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, les oiseaux (brosser)",
+        "etapes": [
+          "Je cherche le sujet : les oiseaux.",
+          "Le sujet « les oiseaux » désigne plusieurs personnes ou choses.",
+          "Je remplace « les oiseaux » par ils ou elles. À l'imparfait, avec ils ou elles, la fin du verbe est aient.",
+          "J'écris : brossaient."
+        ],
+        "resultat": "brossaient"
+      },
+      "jumeau_id": "ACC-N3-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N3-0047",
+      "famille_id": "ACC-N3-F24",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (porter) la table.",
+      "reponses_acceptees": [
+        "portiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "portez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "portiez",
+        "forme_presente": "portez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous rangiez. Maintenant, vous rangez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (laver)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : laviez."
+        ],
+        "resultat": "laviez"
+      },
+      "jumeau_id": "ACC-N3-0048",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N3-0048",
+      "famille_id": "ACC-N3-F24",
+      "competence_id": "ACC-N3",
+      "code_ref": "ACC-IMP-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T8"
+      ],
+      "consigne": "Écris le verbe à l'imparfait : Avant, vous (manger) tôt.",
+      "reponses_acceptees": [
+        "mangiez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "mangez",
+          "erreur_type": "ACC-IMP-02"
+        }
+      ],
+      "expose": [
+        "ACC-IMP-02"
+      ],
+      "donnees": {
+        "modele": "imparfait",
+        "sujet": "vous",
+        "forme_juste": "mangiez",
+        "forme_presente": "mangez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Est-ce que cela se passe maintenant ou avant ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "À l'imparfait avec vous, un i se glisse avant ez."
+        },
+        {
+          "niveau": 3,
+          "texte": "Avant, vous laviez. Maintenant, vous lavez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le mot qui dit quand."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe à l'imparfait : Avant, vous (ranger)",
+        "etapes": [
+          "Je cherche le sujet : vous.",
+          "Le mot « avant » dit que c'est passé : j'écris à l'imparfait.",
+          "Avec vous, la fin du verbe est iez.",
+          "J'écris : rangiez."
+        ],
+        "resultat": "rangiez"
+      },
+      "jumeau_id": "ACC-N3-0047",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4154 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "FRA-N1-expert-4",
+    "niveau": "FRA-N1",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-10"
+  },
+  "exercices": [
+    {
+      "id": "FRA-N1-0001",
+      "famille_id": "FRA-N1-F01",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 5,
+        "p": 2
+      },
+      "reponses_acceptees": [
+        "2/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/3",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "5/2",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 5,
+        "p": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 9 parts égales, 8 coloriées : j'écris 8/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 8 parts égales. 7 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 8.",
+          "Je compte les parts coloriées : 7.",
+          "J'écris en bas le nombre de toutes les parts : 8.",
+          "J'écris en haut le nombre de parts coloriées : 7."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N1-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0002",
+      "famille_id": "FRA-N1-F01",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 7,
+        "p": 3
+      },
+      "reponses_acceptees": [
+        "3/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/4",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "7/3",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 7,
+        "p": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 6 parts égales, 5 coloriées : j'écris 5/6."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 8 parts égales. 7 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 8.",
+          "Je compte les parts coloriées : 7.",
+          "J'écris en bas le nombre de toutes les parts : 8.",
+          "J'écris en haut le nombre de parts coloriées : 7."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N1-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0003",
+      "famille_id": "FRA-N1-F02",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Écris la fraction qui représente la partie coloriée.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 4,
+        "p": 1
+      },
+      "reponses_acceptees": [
+        "1/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/3",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "4/1",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 4,
+        "p": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 10 parts égales, 9 coloriées : j'écris 9/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 13 parts égales. 12 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 13.",
+          "Je compte les parts coloriées : 12.",
+          "J'écris en bas le nombre de toutes les parts : 13.",
+          "J'écris en haut le nombre de parts coloriées : 12."
+        ],
+        "resultat": "12/13"
+      },
+      "jumeau_id": "FRA-N1-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0004",
+      "famille_id": "FRA-N1-F02",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Écris la fraction qui représente la partie coloriée.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 8,
+        "p": 3
+      },
+      "reponses_acceptees": [
+        "3/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "8/3",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 8,
+        "p": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 4 parts égales, 3 coloriées : j'écris 3/4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 15 parts égales. 14 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 15.",
+          "Je compte les parts coloriées : 14.",
+          "J'écris en bas le nombre de toutes les parts : 15.",
+          "J'écris en haut le nombre de parts coloriées : 14."
+        ],
+        "resultat": "14/15"
+      },
+      "jumeau_id": "FRA-N1-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0005",
+      "famille_id": "FRA-N1-F03",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La bande est coupée en parts égales. Quelle fraction est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 7,
+        "p": 2
+      },
+      "reponses_acceptees": [
+        "2/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "7/2",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 7,
+        "p": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 12 parts égales, 11 coloriées : j'écris 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 6 parts égales. 5 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 6.",
+          "Je compte les parts coloriées : 5.",
+          "J'écris en bas le nombre de toutes les parts : 6.",
+          "J'écris en haut le nombre de parts coloriées : 5."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N1-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0006",
+      "famille_id": "FRA-N1-F03",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La bande est coupée en parts égales. Quelle fraction est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 8,
+        "p": 5
+      },
+      "reponses_acceptees": [
+        "5/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/3",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "8/5",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 8,
+        "p": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 12 parts égales, 11 coloriées : j'écris 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 9 parts égales. 8 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 9.",
+          "Je compte les parts coloriées : 8.",
+          "J'écris en bas le nombre de toutes les parts : 9.",
+          "J'écris en haut le nombre de parts coloriées : 8."
+        ],
+        "resultat": "8/9"
+      },
+      "jumeau_id": "FRA-N1-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0007",
+      "famille_id": "FRA-N1-F04",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ? Choisis la bonne réponse.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 5,
+        "p": 1
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "1/5",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "1/4",
+          "correct": false,
+          "erreur_type": "FRA-01"
+        },
+        {
+          "id": "c",
+          "texte": "5/1",
+          "correct": false,
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 5,
+        "p": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 14 parts égales, 13 coloriées : j'écris 13/14."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 3 parts égales. 2 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 3.",
+          "Je compte les parts coloriées : 2.",
+          "J'écris en bas le nombre de toutes les parts : 3.",
+          "J'écris en haut le nombre de parts coloriées : 2."
+        ],
+        "resultat": "2/3"
+      },
+      "jumeau_id": "FRA-N1-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0008",
+      "famille_id": "FRA-N1-F04",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ? Choisis la bonne réponse.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 7,
+        "p": 4
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "4/3",
+          "correct": false,
+          "erreur_type": "FRA-01"
+        },
+        {
+          "id": "b",
+          "texte": "7/4",
+          "correct": false,
+          "erreur_type": "FRA-13"
+        },
+        {
+          "id": "c",
+          "texte": "4/7",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 7,
+        "p": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 3 parts égales, 2 coloriées : j'écris 2/3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 11 parts égales. 10 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 11.",
+          "Je compte les parts coloriées : 10.",
+          "J'écris en bas le nombre de toutes les parts : 11.",
+          "J'écris en haut le nombre de parts coloriées : 10."
+        ],
+        "resultat": "10/11"
+      },
+      "jumeau_id": "FRA-N1-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0009",
+      "famille_id": "FRA-N1-F05",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 4/4 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        },
+        {
+          "id": "b",
+          "texte": "égale à 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "plus grande que 1",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 4,
+        "denominateur": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/4 : il faut 4 parts pour faire 1 entier, j'en ai 7 : 1 entier et il en reste 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 2/7 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : il faut 7 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 2 : j'ai 2 parts.",
+          "2 est plus petit que 7 : il me manque des parts pour 1 entier."
+        ],
+        "resultat": "plus petite que 1"
+      },
+      "jumeau_id": "FRA-N1-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0010",
+      "famille_id": "FRA-N1-F05",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 7/7 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "égale à 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "plus grande que 1",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 7,
+        "denominateur": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/6 : il faut 6 parts pour faire 1 entier, j'en ai 7 : 1 entier et il en reste 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 6/11 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 11 : il faut 11 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 6 : j'ai 6 parts.",
+          "6 est plus petit que 11 : il me manque des parts pour 1 entier."
+        ],
+        "resultat": "plus petite que 1"
+      },
+      "jumeau_id": "FRA-N1-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0011",
+      "famille_id": "FRA-N1-F06",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 3/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus grande que 1",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "plus petite que 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 3,
+        "denominateur": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/6 : il faut 6 parts pour faire 1 entier, j'en ai 6 : exactement 1 entier."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 15/14 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 14 : il faut 14 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 15 : j'ai 15 parts.",
+          "15 est plus grand que 14 : j'ai plus que 1 entier."
+        ],
+        "resultat": "plus grande que 1"
+      },
+      "jumeau_id": "FRA-N1-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0012",
+      "famille_id": "FRA-N1-F06",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 5/9 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus petite que 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "plus grande que 1",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 5,
+        "denominateur": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "9/9 : il faut 9 parts pour faire 1 entier, j'en ai 9 : exactement 1 entier."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 11/4 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 4 : il faut 4 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 11 : j'ai 11 parts.",
+          "11 est plus grand que 4 : j'ai plus que 1 entier."
+        ],
+        "resultat": "plus grande que 1"
+      },
+      "jumeau_id": "FRA-N1-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0013",
+      "famille_id": "FRA-N1-F07",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 9,
+        "p": 4
+      },
+      "reponses_acceptees": [
+        "4/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "9/4",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 9,
+        "p": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 7 parts égales, 6 coloriées : j'écris 6/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 6 parts égales. 5 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 6.",
+          "Je compte les parts coloriées : 5.",
+          "J'écris en bas le nombre de toutes les parts : 6.",
+          "J'écris en haut le nombre de parts coloriées : 5."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N1-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0014",
+      "famille_id": "FRA-N1-F07",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 10,
+        "p": 7
+      },
+      "reponses_acceptees": [
+        "7/10"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/3",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "10/7",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 10,
+        "p": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 12 parts égales, 11 coloriées : j'écris 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 9 parts égales. 8 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 9.",
+          "Je compte les parts coloriées : 8.",
+          "J'écris en bas le nombre de toutes les parts : 9.",
+          "J'écris en haut le nombre de parts coloriées : 8."
+        ],
+        "resultat": "8/9"
+      },
+      "jumeau_id": "FRA-N1-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0015",
+      "famille_id": "FRA-N1-F08",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Écris la fraction qui représente la partie coloriée.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 11,
+        "p": 3
+      },
+      "reponses_acceptees": [
+        "3/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/8",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "11/3",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 11,
+        "p": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 14 parts égales, 13 coloriées : j'écris 13/14."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 3 parts égales. 2 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 3.",
+          "Je compte les parts coloriées : 2.",
+          "J'écris en bas le nombre de toutes les parts : 3.",
+          "J'écris en haut le nombre de parts coloriées : 2."
+        ],
+        "resultat": "2/3"
+      },
+      "jumeau_id": "FRA-N1-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0016",
+      "famille_id": "FRA-N1-F08",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Écris la fraction qui représente la partie coloriée.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 12,
+        "p": 5
+      },
+      "reponses_acceptees": [
+        "5/12"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/7",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "12/5",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 12,
+        "p": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 3 parts égales, 2 coloriées : j'écris 2/3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 11 parts égales. 10 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 11.",
+          "Je compte les parts coloriées : 10.",
+          "J'écris en bas le nombre de toutes les parts : 11.",
+          "J'écris en haut le nombre de parts coloriées : 10."
+        ],
+        "resultat": "10/11"
+      },
+      "jumeau_id": "FRA-N1-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0017",
+      "famille_id": "FRA-N1-F09",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La bande est coupée en parts égales. Quelle fraction est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 11,
+        "p": 6
+      },
+      "reponses_acceptees": [
+        "6/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "6/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "11/6",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 11,
+        "p": 6
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 9 parts égales, 8 coloriées : j'écris 8/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 5 parts égales. 4 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 5.",
+          "Je compte les parts coloriées : 4.",
+          "J'écris en bas le nombre de toutes les parts : 5.",
+          "J'écris en haut le nombre de parts coloriées : 4."
+        ],
+        "resultat": "4/5"
+      },
+      "jumeau_id": "FRA-N1-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0018",
+      "famille_id": "FRA-N1-F09",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La bande est coupée en parts égales. Quelle fraction est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 13,
+        "p": 4
+      },
+      "reponses_acceptees": [
+        "4/13"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/9",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "13/4",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 13,
+        "p": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 6 parts égales, 5 coloriées : j'écris 5/6."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 8 parts égales. 7 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 8.",
+          "Je compte les parts coloriées : 7.",
+          "J'écris en bas le nombre de toutes les parts : 8.",
+          "J'écris en haut le nombre de parts coloriées : 7."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N1-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0019",
+      "famille_id": "FRA-N1-F10",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Une tarte est coupée en 7 parts égales. Amir en mange 2. Quelle fraction de la tarte est mangée ?",
+      "reponses_acceptees": [
+        "2/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "7/2",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 7,
+        "p": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 10 parts égales, Sam en mange 9 : j'écris 9/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 13 parts égales. Sam en mange 12. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 13.",
+          "Je cherche combien de parts Sam mange : 12.",
+          "Le nombre du bas (dénominateur) est 13, le nombre du haut (numérateur) est 12."
+        ],
+        "resultat": "12/13"
+      },
+      "jumeau_id": "FRA-N1-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0020",
+      "famille_id": "FRA-N1-F10",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Une tarte est coupée en 9 parts égales. Inès en mange 5. Quelle fraction de la tarte est mangée ?",
+      "reponses_acceptees": [
+        "5/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/4",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "9/5",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 9,
+        "p": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 4 parts égales, Sam en mange 3 : j'écris 3/4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 15 parts égales. Sam en mange 14. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 15.",
+          "Je cherche combien de parts Sam mange : 14.",
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
+        ],
+        "resultat": "14/15"
+      },
+      "jumeau_id": "FRA-N1-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0021",
+      "famille_id": "FRA-N1-F11",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Une plaque de chocolat est partagée en 12 carrés égaux. Yanis en mange 7. Quelle fraction de la plaque est mangée ?",
+      "reponses_acceptees": [
+        "7/12"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "12/7",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 12,
+        "p": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 7 parts égales, Sam en mange 6 : j'écris 6/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 6 parts égales. Sam en mange 5. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 6.",
+          "Je cherche combien de parts Sam mange : 5.",
+          "Le nombre du bas (dénominateur) est 6, le nombre du haut (numérateur) est 5."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N1-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0022",
+      "famille_id": "FRA-N1-F11",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Une plaque de chocolat est partagée en 10 carrés égaux. Chloé en mange 3. Quelle fraction de la plaque est mangée ?",
+      "reponses_acceptees": [
+        "3/10"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/7",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "10/3",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 10,
+        "p": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 12 parts égales, Sam en mange 11 : j'écris 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 9 parts égales. Sam en mange 8. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 9.",
+          "Je cherche combien de parts Sam mange : 8.",
+          "Le nombre du bas (dénominateur) est 9, le nombre du haut (numérateur) est 8."
+        ],
+        "resultat": "8/9"
+      },
+      "jumeau_id": "FRA-N1-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0023",
+      "famille_id": "FRA-N1-F12",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un jardin est partagé en 9 parcelles égales. Noé plante des fleurs sur 2 parcelles. Quelle fraction du jardin est plantée de fleurs ?",
+      "reponses_acceptees": [
+        "2/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/7",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "9/2",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 9,
+        "p": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 14 parts égales, Sam en mange 13 : j'écris 13/14."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 3 parts égales. Sam en mange 2. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 3.",
+          "Je cherche combien de parts Sam mange : 2.",
+          "Le nombre du bas (dénominateur) est 3, le nombre du haut (numérateur) est 2."
+        ],
+        "resultat": "2/3"
+      },
+      "jumeau_id": "FRA-N1-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0024",
+      "famille_id": "FRA-N1-F12",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un jardin est partagé en 11 parcelles égales. Mina plante des fleurs sur 4 parcelles. Quelle fraction du jardin est plantée de fleurs ?",
+      "reponses_acceptees": [
+        "4/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/7",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "11/4",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 11,
+        "p": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 3 parts égales, Sam en mange 2 : j'écris 2/3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 5 parts égales. Sam en mange 4. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 5.",
+          "Je cherche combien de parts Sam mange : 4.",
+          "Le nombre du bas (dénominateur) est 5, le nombre du haut (numérateur) est 4."
+        ],
+        "resultat": "4/5"
+      },
+      "jumeau_id": "FRA-N1-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0025",
+      "famille_id": "FRA-N1-F13",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 5/4 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "plus grande que 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 5,
+        "denominateur": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/5 : il faut 5 parts pour faire 1 entier, j'en ai 4 : il m'en manque 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 9/9 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 9 : il faut 9 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 9 : j'ai 9 parts.",
+          "9 est égal à 9 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0026",
+      "famille_id": "FRA-N1-F13",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 8/5 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus grande que 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        },
+        {
+          "id": "c",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 8,
+        "denominateur": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/7 : il faut 7 parts pour faire 1 entier, j'en ai 2 : il m'en manque 5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 12/12 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 12 : il faut 12 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 12 : j'ai 12 parts.",
+          "12 est égal à 12 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0027",
+      "famille_id": "FRA-N1-F14",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 9/7 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ? Écris : plus petite, égale ou plus grande.",
+      "reponses_acceptees": [
+        "plus grande",
+        "plus grande que 1",
+        "plus grand",
+        "plus grand que 1"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "plus petite",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petite que 1",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit que 1",
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 9,
+        "denominateur": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/11 : il faut 11 parts pour faire 1 entier, j'en ai 6 : il m'en manque 5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 5/5 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 5 : j'ai 5 parts.",
+          "5 est égal à 5 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0028",
+      "famille_id": "FRA-N1-F14",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 11/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ? Écris : plus petite, égale ou plus grande.",
+      "reponses_acceptees": [
+        "plus grande",
+        "plus grande que 1",
+        "plus grand",
+        "plus grand que 1"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "plus petite",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petite que 1",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit que 1",
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 11,
+        "denominateur": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/10 : il faut 10 parts pour faire 1 entier, j'en ai 3 : il m'en manque 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 8/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : il faut 8 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 8 : j'ai 8 parts.",
+          "8 est égal à 8 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0029",
+      "famille_id": "FRA-N1-F15",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 14,
+        "p": 5
+      },
+      "reponses_acceptees": [
+        "5/14"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/9",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "14/5",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 14,
+        "p": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 7 parts égales, 6 coloriées : j'écris 6/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 6 parts égales. 5 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 6.",
+          "Je compte les parts coloriées : 5.",
+          "J'écris en bas le nombre de toutes les parts : 6.",
+          "J'écris en haut le nombre de parts coloriées : 5."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N1-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0030",
+      "famille_id": "FRA-N1-F15",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 15,
+        "p": 8
+      },
+      "reponses_acceptees": [
+        "8/15"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "8/7",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "15/8",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 15,
+        "p": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 12 parts égales, 11 coloriées : j'écris 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 9 parts égales. 8 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 9.",
+          "Je compte les parts coloriées : 8.",
+          "J'écris en bas le nombre de toutes les parts : 9.",
+          "J'écris en haut le nombre de parts coloriées : 8."
+        ],
+        "resultat": "8/9"
+      },
+      "jumeau_id": "FRA-N1-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0031",
+      "famille_id": "FRA-N1-F16",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Écris la fraction qui représente la partie coloriée.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 17,
+        "p": 6
+      },
+      "reponses_acceptees": [
+        "6/17"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "6/11",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "17/6",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 17,
+        "p": 6
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 14 parts égales, 13 coloriées : j'écris 13/14."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 3 parts égales. 2 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 3.",
+          "Je compte les parts coloriées : 2.",
+          "J'écris en bas le nombre de toutes les parts : 3.",
+          "J'écris en haut le nombre de parts coloriées : 2."
+        ],
+        "resultat": "2/3"
+      },
+      "jumeau_id": "FRA-N1-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0032",
+      "famille_id": "FRA-N1-F16",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Écris la fraction qui représente la partie coloriée.",
+      "figure": {
+        "type": "bande_parts",
+        "n": 20,
+        "p": 9
+      },
+      "reponses_acceptees": [
+        "9/20"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "9/11",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "20/9",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 20,
+        "p": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 3 parts égales, 2 coloriées : j'écris 2/3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 11 parts égales. 10 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 11.",
+          "Je compte les parts coloriées : 10.",
+          "J'écris en bas le nombre de toutes les parts : 11.",
+          "J'écris en haut le nombre de parts coloriées : 10."
+        ],
+        "resultat": "10/11"
+      },
+      "jumeau_id": "FRA-N1-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0033",
+      "famille_id": "FRA-N1-F17",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Une feuille est découpée en 15 bandes égales. Hugo en colorie 7. Quelle fraction de la feuille est coloriée ?",
+      "reponses_acceptees": [
+        "7/15"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/8",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "15/7",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 15,
+        "p": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 9 parts égales, Sam en mange 8 : j'écris 8/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 5 parts égales. Sam en mange 4. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 5.",
+          "Je cherche combien de parts Sam mange : 4.",
+          "Le nombre du bas (dénominateur) est 5, le nombre du haut (numérateur) est 4."
+        ],
+        "resultat": "4/5"
+      },
+      "jumeau_id": "FRA-N1-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0034",
+      "famille_id": "FRA-N1-F17",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Une feuille est découpée en 13 bandes égales. Aya en colorie 6. Quelle fraction de la feuille est coloriée ?",
+      "reponses_acceptees": [
+        "6/13"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "6/7",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "13/6",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 13,
+        "p": 6
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 6 parts égales, Sam en mange 5 : j'écris 5/6."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 8 parts égales. Sam en mange 7. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 8.",
+          "Je cherche combien de parts Sam mange : 7.",
+          "Le nombre du bas (dénominateur) est 8, le nombre du haut (numérateur) est 7."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N1-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0035",
+      "famille_id": "FRA-N1-F18",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un gâteau rectangulaire est coupé en 18 parts égales. Samuel en mange 5. Quelle fraction du gâteau est mangée ?",
+      "reponses_acceptees": [
+        "5/18"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/13",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "18/5",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 18,
+        "p": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 10 parts égales, Sam en mange 9 : j'écris 9/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 13 parts égales. Sam en mange 12. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 13.",
+          "Je cherche combien de parts Sam mange : 12.",
+          "Le nombre du bas (dénominateur) est 13, le nombre du haut (numérateur) est 12."
+        ],
+        "resultat": "12/13"
+      },
+      "jumeau_id": "FRA-N1-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0036",
+      "famille_id": "FRA-N1-F18",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un gâteau rectangulaire est coupé en 20 parts égales. Lola en mange 7. Quelle fraction du gâteau est mangée ?",
+      "reponses_acceptees": [
+        "7/20"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/13",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "20/7",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 20,
+        "p": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 4 parts égales, Sam en mange 3 : j'écris 3/4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 15 parts égales. Sam en mange 14. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 15.",
+          "Je cherche combien de parts Sam mange : 14.",
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
+        ],
+        "resultat": "14/15"
+      },
+      "jumeau_id": "FRA-N1-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0037",
+      "famille_id": "FRA-N1-F19",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 13/10 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        },
+        {
+          "id": "b",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "plus grande que 1",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 13,
+        "denominateur": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/11 : il faut 11 parts pour faire 1 entier, j'en ai 6 : il m'en manque 5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 5/5 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 5 : j'ai 5 parts.",
+          "5 est égal à 5 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0038",
+      "famille_id": "FRA-N1-F19",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 19/12 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "plus grande que 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 19,
+        "denominateur": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/10 : il faut 10 parts pour faire 1 entier, j'en ai 3 : il m'en manque 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 8/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : il faut 8 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 8 : j'ai 8 parts.",
+          "8 est égal à 8 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0039",
+      "famille_id": "FRA-N1-F20",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 17/16 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ? Écris : plus petite, égale ou plus grande.",
+      "reponses_acceptees": [
+        "plus grande",
+        "plus grande que 1",
+        "plus grand",
+        "plus grand que 1"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "plus petite",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petite que 1",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit que 1",
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 17,
+        "denominateur": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/12 : il faut 12 parts pour faire 1 entier, j'en ai 5 : il m'en manque 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 6/6 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : il faut 6 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 6 : j'ai 6 parts.",
+          "6 est égal à 6 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0040",
+      "famille_id": "FRA-N1-F20",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 21/20 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ? Écris : plus petite, égale ou plus grande.",
+      "reponses_acceptees": [
+        "plus grande",
+        "plus grande que 1",
+        "plus grand",
+        "plus grand que 1"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "plus petite",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petite que 1",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit",
+          "erreur_type": "FRA-14"
+        },
+        {
+          "valeur": "plus petit que 1",
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 21,
+        "denominateur": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/5 : il faut 5 parts pour faire 1 entier, j'en ai 4 : il m'en manque 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 9/9 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 9 : il faut 9 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 9 : j'ai 9 parts.",
+          "9 est égal à 9 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0041",
+      "famille_id": "FRA-N1-F21",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 3,
+        "p": 1
+      },
+      "reponses_acceptees": [
+        "1/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/2",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "3/1",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 3,
+        "p": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 9 parts égales, 8 coloriées : j'écris 8/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 5 parts égales. 4 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 5.",
+          "Je compte les parts coloriées : 4.",
+          "J'écris en bas le nombre de toutes les parts : 5.",
+          "J'écris en haut le nombre de parts coloriées : 4."
+        ],
+        "resultat": "4/5"
+      },
+      "jumeau_id": "FRA-N1-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0042",
+      "famille_id": "FRA-N1-F21",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Quelle fraction de la bande est coloriée ?",
+      "figure": {
+        "type": "bande_parts",
+        "n": 6,
+        "p": 1
+      },
+      "reponses_acceptees": [
+        "1/6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "6/1",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 6,
+        "p": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Regarde le dessin : en combien de parts égales est-il coupé ? Combien sont coloriées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "En bas (dénominateur), tu écris toutes les parts égales. En haut (numérateur), tu écris les parts coloriées."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une bande coupée en 10 parts égales, 9 coloriées : j'écris 9/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte toutes les parts égales de la bande, coloriées ou non."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une bande est coupée en 8 parts égales. 7 parts coloriées. Quelle fraction est coloriée ?",
+        "etapes": [
+          "Je compte toutes les parts égales : 8.",
+          "Je compte les parts coloriées : 7.",
+          "J'écris en bas le nombre de toutes les parts : 8.",
+          "J'écris en haut le nombre de parts coloriées : 7."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N1-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0043",
+      "famille_id": "FRA-N1-F22",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 3/2 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus grande que 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        },
+        {
+          "id": "c",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 3,
+        "denominateur": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/10 : il faut 10 parts pour faire 1 entier, j'en ai 3 : il m'en manque 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 8/8 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 8 : il faut 8 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 8 : j'ai 8 parts.",
+          "8 est égal à 8 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0044",
+      "famille_id": "FRA-N1-F22",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "La fraction 4/3 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "égale à 1",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "plus grande que 1",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "plus petite que 1",
+          "correct": false,
+          "erreur_type": "FRA-14"
+        }
+      ],
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 4,
+        "denominateur": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/12 : il faut 12 parts pour faire 1 entier, j'en ai 5 : il m'en manque 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 6/6 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 6 : il faut 6 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 6 : j'ai 6 parts.",
+          "6 est égal à 6 : j'ai exactement 1 entier."
+        ],
+        "resultat": "égale à 1"
+      },
+      "jumeau_id": "FRA-N1-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0045",
+      "famille_id": "FRA-N1-F23",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un ruban est coupé en 9 morceaux égaux. Tom en utilise 7. Quelle fraction du ruban est utilisée ?",
+      "reponses_acceptees": [
+        "7/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/2",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "9/7",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 9,
+        "p": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 7 parts égales, Sam en mange 6 : j'écris 6/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 6 parts égales. Sam en mange 5. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 6.",
+          "Je cherche combien de parts Sam mange : 5.",
+          "Le nombre du bas (dénominateur) est 6, le nombre du haut (numérateur) est 5."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N1-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0046",
+      "famille_id": "FRA-N1-F23",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un ruban est coupé en 11 morceaux égaux. Zoé en utilise 8. Quelle fraction du ruban est utilisée ?",
+      "reponses_acceptees": [
+        "8/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "8/3",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "11/8",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 11,
+        "p": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 12 parts égales, Sam en mange 11 : j'écris 11/12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 9 parts égales. Sam en mange 8. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 9.",
+          "Je cherche combien de parts Sam mange : 8.",
+          "Le nombre du bas (dénominateur) est 9, le nombre du haut (numérateur) est 8."
+        ],
+        "resultat": "8/9"
+      },
+      "jumeau_id": "FRA-N1-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0047",
+      "famille_id": "FRA-N1-F24",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "vrai_faux",
+      "gabarit": "vrai_faux",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Dis si l'affirmation est vraie ou fausse.",
+      "affirmation": "La fraction 7/7 est plus petite que 1.",
+      "reponse_attendue": false,
+      "erreur_type_si_erreur": "FRA-14",
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 7,
+        "denominateur": 7,
+        "affirme": "plus_petit"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "10/7 : il faut 7 parts pour faire 1 entier, j'en ai 10 : 1 entier et il en reste 3."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 5/12 est plus petite que 1. Vrai ou faux ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 12 : il faut 12 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 5 : j'ai 5 parts.",
+          "5 est plus petit que 12 : il me manque des parts pour 1 entier."
+        ],
+        "resultat": "vrai"
+      },
+      "jumeau_id": "FRA-N1-0048",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0048",
+      "famille_id": "FRA-N1-F24",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 2,
+      "type": "vrai_faux",
+      "gabarit": "vrai_faux",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Dis si l'affirmation est vraie ou fausse.",
+      "affirmation": "La fraction 9/9 est plus petite que 1.",
+      "reponse_attendue": false,
+      "erreur_type_si_erreur": "FRA-14",
+      "expose": [
+        "FRA-14"
+      ],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 9,
+        "denominateur": 9,
+        "affirme": "plus_petit"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "15/14 : il faut 14 parts pour faire 1 entier, j'en ai 15 : 1 entier et il en reste 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 4/5 est plus petite que 1. Vrai ou faux ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 4 : j'ai 4 parts.",
+          "4 est plus petit que 5 : il me manque des parts pour 1 entier."
+        ],
+        "resultat": "vrai"
+      },
+      "jumeau_id": "FRA-N1-0047",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0049",
+      "famille_id": "FRA-N1-F25",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 3,
+      "type": "vrai_faux",
+      "gabarit": "vrai_faux",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Dis si l'affirmation est vraie ou fausse.",
+      "affirmation": "La fraction 2/9 est plus petite que 1.",
+      "reponse_attendue": true,
+      "erreur_type_si_erreur": null,
+      "expose": [],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 2,
+        "denominateur": 9,
+        "affirme": "plus_petit"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/5 : il faut 5 parts pour faire 1 entier, j'en ai 5 : exactement 1 entier."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 9/5 est plus petite que 1. Vrai ou faux ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 5 : il faut 5 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 9 : j'ai 9 parts.",
+          "9 est plus grand que 5 : j'ai plus que 1 entier."
+        ],
+        "resultat": "faux"
+      },
+      "jumeau_id": "FRA-N1-0050",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0050",
+      "famille_id": "FRA-N1-F25",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-14",
+      "difficulte": 3,
+      "type": "vrai_faux",
+      "gabarit": "vrai_faux",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Dis si l'affirmation est vraie ou fausse.",
+      "affirmation": "La fraction 3/10 est plus petite que 1.",
+      "reponse_attendue": true,
+      "erreur_type_si_erreur": null,
+      "expose": [],
+      "donnees": {
+        "modele": "comparaison_a_un",
+        "numerateur": 3,
+        "denominateur": 10,
+        "affirme": "plus_petit"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts faut-il pour refaire un entier complet ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compare le nombre du haut (numérateur) au nombre du bas. Quand ils sont égaux, tu as exactement un entier."
+        },
+        {
+          "niveau": 3,
+          "texte": "8/8 : il faut 8 parts pour faire 1 entier, j'en ai 8 : exactement 1 entier."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine une bande entière et coupe-la comme le dit le nombre du bas (dénominateur)."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La fraction 10/7 est plus petite que 1. Vrai ou faux ?",
+        "etapes": [
+          "Le nombre du bas (dénominateur) est 7 : il faut 7 parts pour faire 1 entier.",
+          "Le nombre du haut (numérateur) est 10 : j'ai 10 parts.",
+          "10 est plus grand que 7 : j'ai plus que 1 entier."
+        ],
+        "resultat": "faux"
+      },
+      "jumeau_id": "FRA-N1-0049",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0051",
+      "famille_id": "FRA-N1-F26",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un jardin est partagé en 13 parcelles égales. Nathan plante des fleurs sur 4 parcelles. Quelle fraction du jardin est plantée de fleurs ?",
+      "reponses_acceptees": [
+        "4/13"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/9",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "13/4",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 13,
+        "p": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 10 parts égales, Sam en mange 9 : j'écris 9/10."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 15 parts égales. Sam en mange 14. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 15.",
+          "Je cherche combien de parts Sam mange : 14.",
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
+        ],
+        "resultat": "14/15"
+      },
+      "jumeau_id": "FRA-N1-0052",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N1-0052",
+      "famille_id": "FRA-N1-F26",
+      "competence_id": "FRA-N1",
+      "code_ref": "FRA-13",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T1"
+      ],
+      "consigne": "Un jardin est partagé en 9 parcelles égales. Camille plante des fleurs sur 4 parcelles. Quelle fraction du jardin est plantée de fleurs ?",
+      "reponses_acceptees": [
+        "4/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/5",
+          "erreur_type": "FRA-01"
+        },
+        {
+          "valeur": "9/4",
+          "erreur_type": "FRA-13"
+        }
+      ],
+      "expose": [
+        "FRA-01",
+        "FRA-13"
+      ],
+      "donnees": {
+        "modele": "fraction_coloriee",
+        "n": 9,
+        "p": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Dans combien de parts égales le tout est-il coupé ? Combien de parts sont concernées ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Le nombre du bas (dénominateur) dit en combien de parts égales le tout est coupé. Le nombre du haut (numérateur) dit combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "Une pizza est coupée en 4 parts égales, Sam en mange 3 : j'écris 3/4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Repère le nombre de parts égales dans l'énoncé et écris-le en bas."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Une pizza est coupée en 15 parts égales. Sam en mange 14. Quelle fraction de la pizza est mangée ?",
+        "etapes": [
+          "Je cherche en combien de parts égales la pizza est coupée : 15.",
+          "Je cherche combien de parts Sam mange : 14.",
+          "Le nombre du bas (dénominateur) est 15, le nombre du haut (numérateur) est 14."
+        ],
+        "resultat": "14/15"
+      },
+      "jumeau_id": "FRA-N1-0051",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    }
+  ]
+}
