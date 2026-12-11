@@ -9,6 +9,7 @@ import { dateLocale } from './session.js';
 import { VERSION_APP, VERSION_MOTEUR } from './version.js';
 import { chargerDonnees, lireParFetch } from './chargeur_lots.js';
 import { rngSysteme } from './moteur/rng.mjs';
+import { ouvrirNiveau } from './moteur/statuts.mjs';
 import { calculParent, rappelSauvegarde, tableauNiveaux, reponsesToleres, messageStockage, premiereDate, CLE_DERNIER_EXPORT, CLE_PERSISTANCE, SEUIL_RAPPEL_JOURS } from './parent.mjs';
 
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
@@ -100,11 +101,20 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, rng =
 
     // Tableau simple
     const lignes = tableauNiveaux({ etat: donnees.etat, tentatives: donnees.tentatives, statutsAffiches });
+    const zoneOuverture = el('div', { id: 'zone-ouverture' });
+    const demanderOuverture = async (n) => {
+      const ok = await confirmer(zoneOuverture, { id: 'confirmer-ouverture', oui: 'Oui, ouvrir', texte: `Ouvrir « ${n.nom} » dès maintenant, sans attendre que le niveau précédent soit réussi ? L’enfant le verra à sa prochaine séance.` });
+      if (!ok) { dire('Ouverture annulée.', 'etat-att'); return; }
+      const lu = await depot.lireMeta('etat_moteur');
+      if (!lu || !lu.niveaux || !lu.niveaux[n.id]) { dire('Aucun état à modifier.', 'etat-ko'); return; }
+      const r = ouvrirNiveau({}, lu, n.id, { date: dateLocale(horloge.maintenant()) });
+      await depot.ecrireMeta('etat_moteur', r.etat); await rafraichirAffichage(); dire(`« ${n.nom} » est ouvert.`, 'etat-ok');
+    };
     const tab = el('table', { id: 'tableau-niveaux', classe: 'tableau' }, el('caption', { texte: 'Où en est l’enfant' }),
-      el('thead', {}, el('tr', {}, ...['Niveau', 'Statut', 'Dernière séance', 'Forme tolérée'].map((t) => el('th', { scope: 'col', texte: t })))),
-      el('tbody', {}, ...lignes.map((n) => el('tr', { 'data-niveau': n.id }, el('th', { scope: 'row', texte: n.nom }), el('td', { classe: 'statut', texte: n.libelle + (n.ouvert_par_parent ? ' (ouvert à la main)' : '') }), el('td', { texte: jjmm(n.derniere_date) }), el('td', { texte: n.nb_toleres ? String(n.nb_toleres) : '—' })))));
+      el('thead', {}, el('tr', {}, ...['Niveau', 'Statut', 'Dernière séance', 'Forme tolérée', 'Action'].map((t) => el('th', { scope: 'col', texte: t })))),
+      el('tbody', {}, ...lignes.map((n) => el('tr', { 'data-niveau': n.id }, el('th', { scope: 'row', texte: n.nom }), el('td', { classe: 'statut', texte: n.libelle + (n.ouvert_par_parent ? ' (ouvert à la main)' : '') }), el('td', { texte: jjmm(n.derniere_date) }), el('td', { texte: n.nb_toleres ? String(n.nb_toleres) : '—' }), el('td', {}, ...(n.ouvrable ? [btn('Ouvrir', () => demanderOuverture(n), { id: 'ouvrir-' + n.id, sec: true, petit: true })] : []))))));
     const tol = reponsesToleres(donnees.tentatives, 10);
-    conteneur.append(carte('Niveaux', 'carte-niveaux', lignes.length ? tab : el('p', { id: 'aucun-niveau', classe: 'aide', texte: 'Aucune séance enregistrée pour l’instant : le tableau apparaît après la première séance.' }),
+    conteneur.append(carte('Niveaux', 'carte-niveaux', lignes.length ? el('div', {}, tab, zoneOuverture) : el('p', { id: 'aucun-niveau', classe: 'aide', texte: 'Aucune séance enregistrée pour l’instant : le tableau apparaît après la première séance.' }),
       el('h3', { texte: 'Réponses acceptées en forme tolérée' }),
       el('p', { classe: 'aide', texte: 'Ces réponses ont été comptées justes, sans message à l’enfant : par exemple « ils jouent » pour « jouent », ou 4/8 pour 2/4. Les 10 plus récentes :' }),
       tol.length ? el('ul', { id: 'toleres' }, ...tol.map((t) => el('li', { texte: `${jjmm(t.date)} · ${t.competence_id} · réponse « ${t.reponse} » · ${t.regle_libelle}` }))) : el('p', { id: 'aucune-tolerance', classe: 'aide', texte: 'Aucune pour l’instant.' })));

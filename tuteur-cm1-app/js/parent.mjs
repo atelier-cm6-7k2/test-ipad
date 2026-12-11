@@ -45,7 +45,11 @@ export function tableauNiveaux({ etat, tentatives = [], statutsAffiches = {} }) 
     if (t.contexte !== 'prerequis' && t.date && (!derniere.has(t.competence_id) || t.date > derniere.get(t.competence_id))) derniere.set(t.competence_id, t.date);
     if (t.tolerance) toleres.set(t.competence_id, (toleres.get(t.competence_id) || 0) + 1);
   }
+  // Ouverture à la main (D4 réduite) : seulement le PROCHAIN niveau fermé de chaque matière (jamais un saut de plusieurs niveaux).
+  const prochain = new Map();
+  for (const n of Object.values(etat.niveaux)) if (!n.ouvert && (!prochain.has(n.matiere) || n.rang < prochain.get(n.matiere))) prochain.set(n.matiere, n.rang);
   return Object.values(etat.niveaux).sort((x, y) => (x.matiere === y.matiere ? x.rang - y.rang : x.matiere === 'FRA' ? -1 : 1)).map((n) => ({
+    ouvrable: !n.ouvert && prochain.get(n.matiere) === n.rang,
     id: n.competence_id, matiere: n.matiere, rang: n.rang, nom: `${NOM_MATIERE[n.matiere] || n.matiere}, niveau ${n.rang}`,
     ouvert: !!n.ouvert, statut: n.statut,
     libelle: !n.ouvert ? 'Pas encore ouvert' : (statutsAffiches[n.statut] || n.statut),
