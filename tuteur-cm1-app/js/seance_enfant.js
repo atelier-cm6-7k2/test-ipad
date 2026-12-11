@@ -5,7 +5,7 @@ import { chargerLots, chargerDonnees, lireParFetch } from './chargeur_lots.js';
 import { creerContexteMoteur } from './contexte.js';
 import { creerSession } from './session.js';
 import { capturerInteractions } from './interactions.js';
-import { creerExercice, creerExempleTravaille, creerClavier, creerChampTexte, brancher, el } from './composants.js';
+import { creerExercice, creerExempleTravaille, creerClavier, creerChampTexte, creerChoix, brancher, el } from './composants.js';
 import { lireReglages } from './reglages.js';
 import { CONFIG_DEFAUT } from './moteur/config.mjs';
 import { rngSysteme } from './moteur/rng.mjs';
@@ -19,7 +19,7 @@ const TITRE_DEFI = { A: 'Défi du Gardien', B: 'Défi du Gardien', C1: 'Visite d
 const MESSAGE_BLOC = { revisions: 'bloc_revisions', theme: 'bloc_theme', fragile: 'bloc_fragile', entretien: 'entretien_libre_debut' };
 let arreterCapture = null;
 
-export async function afficherSeanceEnfant({ racine, depot, horloge, retour }) {
+export async function afficherSeanceEnfant({ racine, depot, horloge, retour, ouvrirParent = null }) {
   vider(racine); racine.classList.add('large'); document.body.classList.add('enfant'); document.body.classList.remove('en-exercice');
   if (arreterCapture) { arreterCapture(); arreterCapture = null; }
   let ctx; let donnees;
@@ -31,6 +31,7 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour }) {
   const msg = (id, rang = 0) => texteMessage(donnees.messages, id, rang);
   let dernierBloc = null; let defiAnnonce = null;   // défi dont l'enfant a vu l'invitation (acceptée ou reprise)
   const INVIT = { A: 'gardien_invitation', B: 'gardien_serie_b', C1: 'visite_invitation', C2: 'visite_invitation' };
+  const RAPPEL = { A: 'defi_rappel_A', B: 'defi_rappel_B', C1: 'defi_rappel_C', C2: 'defi_rappel_C' };   // défi déjà accepté : une phrase, aucune question
   const FOND = { terminer: 'Terminer pour aujourd’hui', oui: 'Oui', pas_aujourdhui: 'Pas aujourd’hui' };
   const bt = (k) => typo(((donnees.messages && donnees.messages.boutons) || {})[k] || FOND[k]);   // libellés de messages.json (BOUTONS de messages.js n'a que ceux des exercices)
 
@@ -47,14 +48,24 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour }) {
   }
 
   // ---- E1 : accueil ----
+  // Entrée de la zone parent : un coin SANS libellé, appui long de 1,5 s (sur l'accueil seulement). Le calcul de contrôle se fait dans la zone parent.
+  const coinParent = () => {
+    if (!ouvrirParent) return null;
+    const c = el('button', { type: 'button', id: 'coin-parent', classe: 'coin-parent', 'aria-label': 'Zone parent (appui long)' }); let t = null;
+    const stop = () => { if (t) { clearTimeout(t); t = null; } };
+    c.addEventListener('pointerdown', () => { stop(); t = setTimeout(() => { t = null; ouvrirParent(); }, 1500); });
+    for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) c.addEventListener(ev, stop);
+    c.addEventListener('contextmenu', (e) => e.preventDefault());
+    return c;
+  };
   async function accueil() {
     if (arreterCapture) { arreterCapture(); arreterCapture = null; }
     let sit = await session.charger();
     if (sit.type === 'ancienne') { await session.cloturerAncienne(); sit = await session.charger(); }       // décision PM Q-C7 : l'enfant n'a rien à décider
     const carteMatiere = (m) => el('div', { classe: 'carte carte-matiere', id: 'carte-matiere' }, el('p', { classe: 'etiquette', texte: 'Aujourd’hui' }), el('h2', { texte: NOM_MATIERE[m] }));
-    if (sit.type === 'reprise') return ecran(el('h1', { texte: 'On continue !' }), carteMatiere(sit.seance.matiere), gros('Reprendre', () => demarrerCapture().then(avancer), { id: 'reprendre' }));
-    if (sit.type === 'terminee_aujourdhui') return ecran(el('div', { classe: 'carte' }, el('p', { classe: 'grand', id: 'limite-jour', texte: sit.bonus_fait ? msg('limite_jour') : msg('limite_jour_une_seance') })), gros('Fermer', async () => retour(), { id: 'fermer', sec: true }));
-    return ecran(el('h1', { id: 'texte-accueil', texte: msg('accueil') }), carteMatiere(sit.matiere), gros('Commencer', async () => { const o = await session.commencer(); demarrerCapture(); await ecranMessages('Le Gardien', textesDe(o.messages), avancer); }, { id: 'commencer' }));
+    if (sit.type === 'reprise') return ecran(el('h1', { texte: 'On continue !' }), carteMatiere(sit.seance.matiere), gros('Reprendre', () => demarrerCapture().then(avancer), { id: 'reprendre' }), coinParent());
+    if (sit.type === 'terminee_aujourdhui') return ecran(el('div', { classe: 'carte' }, el('p', { classe: 'grand', id: 'limite-jour', texte: sit.bonus_fait ? msg('limite_jour') : sit.seance && sit.seance.fin === 'terminee_par_enfant' ? msg('limite_jour_interrompue') : msg('limite_jour_une_seance') })), gros('Fermer', async () => retour(), { id: 'fermer', sec: true }), coinParent());
+    return ecran(el('h1', { id: 'texte-accueil', texte: msg('accueil') }), carteMatiere(sit.matiere), gros('Commencer', async () => { const o = await session.commencer(); demarrerCapture(); await ecranMessages('Le Gardien', textesDe((o.messages || []).filter((m) => !(o.reprises || []).some((r) => r.competence_id === m.competence_id && m.message === INVIT[r.type_defi]))), avancer); }, { id: 'commencer' }), coinParent());   // défi repris : pas de nouvelle invitation, l'écran de rappel s'en charge
   }
   const demarrerCapture = async () => { if (arreterCapture) arreterCapture(); arreterCapture = capturerInteractions(session); };
 
@@ -86,7 +97,7 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour }) {
     const echec = (e) => erreur(e);
     if (et.kind === 'defi_question' && defiAnnonce !== `${et.competence_id}|${et.type_defi}`) {          // défi repris (D10) ou séance rouverte : on rappelle de quoi il s'agit
       defiAnnonce = `${et.competence_id}|${et.type_defi}`;
-      const textes = [INVIT[et.type_defi], et.type_defi === 'A' || et.type_defi === 'B' ? 'gardien_indice' : null].filter(Boolean).map((id) => texteMessage(donnees.messages, id)).filter(Boolean);
+      const textes = [RAPPEL[et.type_defi], et.type_defi === 'A' || et.type_defi === 'B' ? 'gardien_indice' : null].filter(Boolean).map((id) => texteMessage(donnees.messages, id)).filter(Boolean);
       return ecranMessages(TITRE_DEFI[et.type_defi] || 'Le Gardien', textes, () => montrer(et));
     }
     if (et.kind === 'exercice' || et.kind === 'defi_question') {
@@ -119,13 +130,14 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour }) {
     const bP = el('button', { type: 'button', classe: 'btn sec passe', id: 'passer-prerequis', texte: BOUTONS.je_passe });
     const majV = () => bV.setAttribute('aria-disabled', saisie && saisie.complet() ? 'false' : 'true');
     if (g === 'saisie_fraction' || g === 'saisie_nombre') saisie = creerClavier({ mode: g === 'saisie_fraction' ? 'fraction' : 'nombre', reglages, surChange: () => majV() });
+    else if (g === 'oui_non') saisie = creerChoix({ choix: [{ id: 'oui', texte: 'Oui' }, { id: 'non', texte: 'Non' }], reglages, groupe: 'Oui ou non', surChoix: () => majV() });   // deux boutons : aucune saisie absurde possible
     else saisie = creerChampTexte({ surSaisie: () => majV(), surEntree: () => valider() });
     let pris = false;
     const valider = () => { if (pris || !saisie.complet()) return; pris = true; saisie.desactiver(); termine({ reponse: saisie.valeur() }); };
     brancher(bV, valider, reglages.declenchement); brancher(bP, () => { if (pris) return; pris = true; termine({ passe: true }); }, reglages.declenchement);
     majV();
     racine.append(el('section', { classe: `exercice t${reglages.taille_touche} f-${reglages.police} g-${g}`, 'data-prerequis': et.code, 'data-gabarit': g },
-      el('div', { classe: 'enonce' }, el('p', { classe: 'consigne', id: 'question-prerequis', texte: typo(et.question) })), saisie.noeud, el('div', { classe: 'actions ligne' }, bV, bP)), piedTerminer());
+      el('div', { classe: 'enonce' }, el('p', { classe: 'consigne', id: 'question-prerequis', texte: typo(et.question) }), el('p', { classe: 'aide', id: 'prerequis-sans-indice', texte: texteMessage(donnees.messages, 'prerequis_sans_indice') })), saisie.noeud, el('div', { classe: 'actions ligne' }, bV, bP)), piedTerminer());
     if (saisie.focus) saisie.focus();
   }
 

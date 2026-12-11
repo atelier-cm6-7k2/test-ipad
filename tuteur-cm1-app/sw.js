@@ -1,7 +1,7 @@
 'use strict';
 // Service worker de l'application. Tout est préfixé « tuteur-cm1- » (dépôt GitHub Pages partagé).
 // VERSION : à changer à CHAQUE publication (le test tests_noeud.mjs vérifie que la liste ci-dessous est complète).
-var VERSION = '4c-4';
+var VERSION = '4d-1';
 var CACHE = 'tuteur-cm1-cache-v' + VERSION;
 var FICHIERS = [
   './',
@@ -67,6 +67,8 @@ var FICHIERS = [
   './js/etat_test.js',
   './js/tolerances.mjs',
   './js/habillage.mjs',
+  './js/parent.mjs',
+  './js/zone_parent.js',
   './js/seance_enfant.js',
   './js/seance_technique.js',
   './js/session.js',

@@ -97,3 +97,12 @@ body { touch-action: manipulation; -webkit-touch-callout: none; }
 .pied-terminer { justify-content: center; margin-top: 28px; }
 .pied-terminer .btn { min-height: 48px; min-width: 48px; font-size: 1em; }
 body.enfant header { display: none; }
+
+/* 4d-1 : zone parent et coin d'entrée (sans libellé visible, appui long) */
+.coin-parent { position: fixed; right: 0; bottom: 0; width: 72px; height: 72px; background: transparent; border: 0; padding: 0; opacity: 0; -webkit-touch-callout: none; user-select: none; touch-action: none; }
+.tableau { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 17px; } .tableau caption { text-align: left; font-weight: 700; padding: 4px 0; font-size: 18px; }
+.tableau th, .tableau td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #cbd5e1; } .tableau thead th { border-bottom: 2px solid #475569; }
+.grand { font-size: 20px; line-height: 1.4; } #contenu-parent h3 { font-size: 18px; margin: 14px 0 4px; }
+#calcul-reponse { font-size: 28px; min-height: 56px; width: 100%; max-width: 280px; padding: 6px 12px; margin: 8px 0; box-sizing: border-box; }
+body.parent header { display: none; } #carte-sauvegarde .ligne { align-items: center; }
+#fichier-import { min-height: 48px; font-size: 16px; }

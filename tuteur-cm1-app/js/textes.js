@@ -7,6 +7,11 @@ export const TEXTES_PROVISOIRES = Object.freeze({
   entretien_libre_debut: 'Quelques questions pour garder tout bien en tête.',   // provisoire (4c-3), définitif à l'étape 5
   defi_interrompu: 'Ton défi est gardé pour la prochaine fois.',   // provisoire (4c-3), définitif à l'étape 5
   rien_a_travailler: 'Rien de nouveau à travailler pour l’instant. À bientôt !',   // provisoire (E12 enfant), définitif à l'étape 5
+  limite_jour_interrompue: 'C’est noté pour aujourd’hui. À demain !',   // 4c-5 : séance arrêtée par l'enfant en cours de route (PM, test iPad 4c-4) : jamais « Mission faite »
+  defi_rappel_A: 'Ton défi du Gardien continue.',   // 4c-5 : rappel sans question (le défi est déjà accepté)
+  defi_rappel_B: 'La deuxième série du Gardien continue.',
+  defi_rappel_C: 'La visite du Gardien continue.',
+  prerequis_sans_indice: 'Celle-ci est sans indice.',   // 4c-5 : dit à l'enfant qu'il n'y a pas de bouton Indice sur cette question
   limite_jour_une_seance: 'Mission du jour faite ! Le bonus est facultatif. À demain !',   // décision PM Q2 : après une seule séance (bonus non fait)
 });
 const sansPseudo = (t) => String(t).replace(/\s*\{pseudo\}/g, "").replace(/\s{2,}/g, ' ').trim();

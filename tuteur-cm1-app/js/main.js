@@ -9,6 +9,8 @@ import { afficherAtelier } from './atelier.js';
 import { afficherSeanceTechnique } from './seance_technique.js';
 import { afficherSeanceEnfant } from './seance_enfant.js';
 import { preparerEtatTest } from './etat_test.js';
+import { afficherZoneParent } from './zone_parent.js';
+import { CLE_PERSISTANCE } from './parent.mjs';
 
 const racine = document.getElementById('racine');
 const horloge = creerHorloge();
@@ -33,6 +35,7 @@ async function afficher() {
     const e = await estimerStockage(); if (e) lignes.push(`Espace utilisé : ${(e.utilise / 1048576).toFixed(1)} Mo sur ${(e.quota / 1048576).toFixed(0)} Mo`);
     infos.textContent = lignes.join('\n');
   };
+  racine.append(carte('Zone parent (4d-1)', el('p', { class: 'aide', texte: 'Sauvegarde, tableau des niveaux, remise à zéro, versions. Depuis l’accueil de l’enfant : appui long dans le coin en bas à droite.' }), btn('Ouvrir la zone parent', async () => { globalThis.location.hash = '#parent'; }, false)));
   racine.append(carte('Séance de l’enfant (4c-2)', el('p', { class: 'aide', texte: 'Les vrais écrans : accueil, ordre des blocs, exercices, révisions, point fragile, fin. Une vraie séance, enregistrée sur cet iPad.' }), btn('Ouvrir la séance', async () => { globalThis.location.hash = '#seance'; }, false)));
   racine.append(carte('Séance technique (4c-1)', el('p', { class: 'aide', texte: 'Joue une vraie séance, enregistrée sur cet iPad, avec des écrans minimaux. Les écrans de l’enfant arrivent en 4c-2.' }), btn('Ouvrir la séance technique', async () => { globalThis.location.hash = '#seance-technique'; }, false)));
   racine.append(carte('Atelier d’exercices (test)', el('p', { class: 'aide', texte: 'Joue des exercices réels un par un pour tester les écrans et les claviers. Rien n’est enregistré.' }), btn('Ouvrir l’atelier', async () => { globalThis.location.hash = '#atelier'; }, false)));
@@ -90,14 +93,18 @@ async function demarrer() {
     const db = await ouvrirBase();
     depot = creerDepot(db, { versionApp: VERSION_APP, horloge });
     await maj.demarrer();
+    // Protection du stockage demandée à chaque ouverture ; la réponse est notée (jamais supposée) et lue dans la zone parent.
+    demanderPersistance().then((p) => depot.ecrireMeta(CLE_PERSISTANCE, { ...p, date: new Date(horloge.maintenant()).toISOString() })).catch(() => {});
     await route();
   } catch (e) {
     racine.replaceChildren(el('div', { class: 'bandeau' }, el('strong', { texte: 'Le stockage n’est pas disponible. ' }), el('span', { texte: e && e.message ? e.message : String(e) })));
   }
 }
 async function route() {
+  document.body.classList.remove('parent');   // la zone parent masque l'en-tête technique ; les autres écrans le retrouvent
   if (globalThis.location.hash === '#atelier') await afficherAtelier({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
-  else if (globalThis.location.hash === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; } });
+  else if (globalThis.location.hash === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; }, ouvrirParent: () => { globalThis.location.hash = '#parent'; } });
+  else if (globalThis.location.hash === '#parent') await afficherZoneParent({ racine, depot, horloge, maj, retour: () => { globalThis.location.hash = '#seance'; } });
   else if (globalThis.location.hash === '#seance-technique') await afficherSeanceTechnique({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
   else await afficher();
 }

@@ -23,6 +23,9 @@ const CONTEXTE_DEFI = { A: 'gardien', B: 'gardien', R1: 'revision', C1: 'visite'
 // Les prérequis n'ont pas de gabarit (question-réponse) : on le déduit de la forme de la réponse attendue (décision PM Q-C4).
 export function gabaritPrerequis(etape) {
   const r = String((etape.reponses_acceptees || [])[0] ?? '').trim();
+  // Question à réponse oui / non (toutes les réponses acceptées sont « oui » ou « non », exactement) : deux boutons, jamais de saisie libre (PM, test iPad 4c-4).
+  const acc = (etape.reponses_acceptees || []).map((x) => String(x).trim().toLowerCase());
+  if (acc.length && acc.every((x) => x === 'oui' || x === 'non')) return 'oui_non';
   if (/^\d+\s*\/\s*\d+$/.test(r)) return 'saisie_fraction';
   if (/^\d+$/.test(r)) return 'saisie_nombre';
   return 'saisie_texte';
