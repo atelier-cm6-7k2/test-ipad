@@ -106,3 +106,10 @@ body.enfant header { display: none; }
 #calcul-reponse { font-size: 28px; min-height: 56px; width: 100%; max-width: 280px; padding: 6px 12px; margin: 8px 0; box-sizing: border-box; }
 body.parent header { display: none; } #carte-sauvegarde .ligne { align-items: center; }
 #fichier-import { min-height: 48px; font-size: 16px; }
+
+/* 4e-1 : « Ma carte » (liste en lecture seule) */
+.region-carte { margin-bottom: 16px; }
+.liste-carte { list-style: none; margin: 0; padding: 0; }
+.liste-carte li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 4px; border-bottom: 1px solid #d8dee9; font-size: 22px; }
+.liste-carte li:last-child { border-bottom: 0; }
+.statut-carte { font-weight: 600; text-align: right; }

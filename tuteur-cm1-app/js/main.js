@@ -1,11 +1,10 @@
-// main.js : page technique (4a), atelier d'exercices (4b) et séance technique (4c-1). Les vrais écrans (E1 à E12) arrivent en 4c et 4d.
+// main.js : page technique (4a), séance technique (4c-1), séance de l'enfant et zone parent. L'atelier d'exercices (4b) est retiré de la version pilote (décision PM 19/12).
 import { ouvrirBase } from './db.js';
 import { creerDepot, demanderPersistance, estimerStockage } from './depot.js';
 import { creerHorloge } from './horloge.js';
 import { creerMiseAJour } from './maj.js';
 import { resumerExport, validerExport } from './format.js';
 import { VERSION_APP } from './version.js';
-import { afficherAtelier } from './atelier.js';
 import { afficherSeanceTechnique } from './seance_technique.js';
 import { afficherSeanceEnfant } from './seance_enfant.js';
 import { preparerEtatTest } from './etat_test.js';
@@ -38,7 +37,6 @@ async function afficher() {
   racine.append(carte('Zone parent (4d-1)', el('p', { class: 'aide', texte: 'Sauvegarde, tableau des niveaux, remise à zéro, versions. Depuis l’accueil de l’enfant : appui long dans le coin en bas à droite.' }), btn('Ouvrir la zone parent', async () => { globalThis.location.hash = '#parent'; }, false)));
   racine.append(carte('Séance de l’enfant (4c-2)', el('p', { class: 'aide', texte: 'Les vrais écrans : accueil, ordre des blocs, exercices, révisions, point fragile, fin. Une vraie séance, enregistrée sur cet iPad.' }), btn('Ouvrir la séance', async () => { globalThis.location.hash = '#seance'; }, false)));
   racine.append(carte('Séance technique (4c-1)', el('p', { class: 'aide', texte: 'Joue une vraie séance, enregistrée sur cet iPad, avec des écrans minimaux. Les écrans de l’enfant arrivent en 4c-2.' }), btn('Ouvrir la séance technique', async () => { globalThis.location.hash = '#seance-technique'; }, false)));
-  racine.append(carte('Atelier d’exercices (test)', el('p', { class: 'aide', texte: 'Joue des exercices réels un par un pour tester les écrans et les claviers. Rien n’est enregistré.' }), btn('Ouvrir l’atelier', async () => { globalThis.location.hash = '#atelier'; }, false)));
   const titreEtat = el('h2', { texte: 'État' }); let appuis = 0; const outilsTest = el('section', { class: 'carte', id: 'outils-test', hidden: '' }, el('h2', { texte: 'Outils de test (cachés)' }),
     el('p', { class: 'aide', texte: 'Efface TOUTES les données de cet iPad (une copie de sécurité est gardée) et prépare un état de test où le point à renforcer existe.' }),
     btn('Préparer un état de test', async () => {
@@ -74,7 +72,7 @@ async function afficher() {
         const f = fichier.files && fichier.files[0]; if (!f) { dire('Choisissez d’abord un fichier.', 'etat-att'); return; }
         let obj; try { obj = JSON.parse(await f.text()); } catch (_) { dire('Ce fichier n’est pas lisible.', 'etat-ko'); return; }
         await validerExport(obj); const r = resumerExport(obj);
-        const ok = confirm(`Remplacer TOUTES les données de cet iPad par cette sauvegarde du ${r.date.slice(0, 10)} (${r.tentatives} tentatives, ${r.seances} séances) ? Une copie de sécurité de l’état actuel est faite avant.`);
+        const ok = confirm(`Remplacer TOUTES les données de cet iPad par cette sauvegarde du ${r.date.slice(0, 10)} (${r.tentatives} tentative(s), ${r.seances} séance(s)) ? Une copie de sécurité de l’état actuel est faite avant.`);
         if (!ok) { dire('Importation annulée.', 'etat-att'); return; }
         await depot.importer(obj); await rafraichir(); dire('Sauvegarde importée. Une copie de sécurité de l’état précédent a été gardée.', 'etat-ok');
       }, true))));
@@ -102,8 +100,7 @@ async function demarrer() {
 }
 async function route() {
   document.body.classList.remove('parent');   // la zone parent masque l'en-tête technique ; les autres écrans le retrouvent
-  if (globalThis.location.hash === '#atelier') await afficherAtelier({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
-  else if (globalThis.location.hash === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; }, ouvrirParent: () => { globalThis.location.hash = '#parent'; } });
+  if (globalThis.location.hash === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; }, ouvrirParent: () => { globalThis.location.hash = '#parent'; } });
   else if (globalThis.location.hash === '#parent') await afficherZoneParent({ racine, depot, horloge, maj, retour: () => { globalThis.location.hash = '#seance'; } });
   else if (globalThis.location.hash === '#seance-technique') await afficherSeanceTechnique({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
   else await afficher();

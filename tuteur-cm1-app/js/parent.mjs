@@ -77,3 +77,53 @@ export function premiereDate(seances = [], tentatives = []) {
   const ds = [...seances.map((s) => s.date), ...tentatives.map((t) => t.date)].filter(Boolean).sort();
   return ds[0] || null;
 }
+
+// Accord du pluriel en français : 0 et 1 au singulier.
+export const compteur = (n, un, plusieurs) => `${n} ${n < 2 ? un : plusieurs}`;
+
+// ---- 4d-3 : « Aujourd'hui : rien à travailler » (D5), indicateurs de contenu (Q79), alerte « la date a reculé » (D6) ----
+const nomNiveau = (id) => { const m = /^([A-Z]+)-N(\d+)$/.exec(String(id)); return m ? `${NOM_MATIERE[m[1]] || m[1]}, niveau ${m[2]}` : String(id); };
+export const nomsNiveaux = (ids) => (ids || []).map(nomNiveau).join(' ; ');
+const jjmmaaaa = (d) => (d ? `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}` : '');
+
+// La séance du jour qui s'est terminée « vide » (hors bonus), ou null.
+export function seanceVideDuJour(seances, aujourdhui) {
+  return (seances || []).find((s) => s && s.date === aujourdhui && !s.bonus && s.fin_detail && s.fin_detail.vide) || null;
+}
+
+// Raisons pour lesquelles il n'y avait rien à travailler, calculées depuis l'état (jamais stockées). Une liste : plusieurs peuvent s'appliquer.
+// entree : { seanceVide, etat, alertes, restants, aujourdhui }. Renvoie null s'il n'y a pas de séance vide aujourd'hui.
+export function rienATravailler({ seanceVide, etat, alertes = [], restants = null, aujourdhui }) {
+  if (!seanceVide) return null;
+  const code = seanceVide.fin_detail.raison_vide || null; const raisons = [];
+  if (code === 'desactive') raisons.push({ cle: 'entretien_desactive', texte: 'L’entretien libre est désactivé : il aurait pu compléter une séance sans contenu à servir.' });
+  else if (code === 'deja_fait') raisons.push({ cle: 'entretien_deja_fait', texte: 'L’entretien libre a déjà eu lieu aujourd’hui (une fois par jour) : il ne se représente pas.' });
+  else if (code === 'aucun_niveau') raisons.push({ cle: 'entretien_aucun_niveau', texte: 'L’entretien libre n’a pas pu être proposé : aucun niveau de cette matière n’est encore réussi.' });
+  else if (code === 'pas_assez_exercices') raisons.push({ cle: 'entretien_pas_assez', texte: 'L’entretien libre n’a pas pu être proposé : moins de 3 exercices disponibles dans les niveaux réussis.' });
+  const manquant = alertes.filter((a) => a.type === 'prerequis_contenu_manquant');
+  const sansContenu = restants && restants.sans_contenu ? restants.sans_contenu : [];
+  if (manquant.length || sansContenu.length) {
+    const ids = [...new Set([...manquant.map((a) => a.competence_id), ...sansContenu])];
+    raisons.push({ cle: 'attente_contenu', texte: `C’est le contenu qui manque, pas l’enfant : ${nomsNiveaux(ids)} attend des exercices validés.` });
+  }
+  const attentes = Object.values((etat && etat.niveaux) || {}).filter((n) => n.defi && n.defi.etat === 'ATTENTE' && !n.defi.bloque_contenu && n.defi.prete && n.defi.prete > aujourdhui).map((n) => n.defi.prete).sort();
+  if (attentes.length) raisons.push({ cle: 'attente_date', texte: `Un défi est en attente jusqu’au ${jjmmaaaa(attentes[0])}.` });
+  if (restants && restants.nombre === 0 && !sansContenu.length) raisons.push({ cle: 'tout_acquis', texte: 'Tous les niveaux qui ont du contenu sont consolidés : l’enfant a tout réussi pour l’instant.' });
+  return { code, raisons: raisons.length ? raisons : [{ cle: 'aucune_precision', texte: 'La séance du jour n’avait rien à proposer.' }] };
+}
+
+// Deux chiffres séparés (Q79).
+export function indicateursContenu(restants) {
+  if (!restants) return null;
+  return { restants: restants.nombre, par_matiere: restants.par_matiere || {}, sans_contenu: restants.sans_contenu || [], nombre_sans_contenu: restants.nombre_sans_contenu || 0 };
+}
+
+// D6 : la date de l'iPad est antérieure à la dernière date enregistrée (séance, tentative ou création de l'état). Renvoie null si tout va bien.
+export function dateReculee({ aujourdhui, seances = [], tentatives = [], etat = null }) {
+  let derniere = null;
+  const voir = (d) => { if (typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && (!derniere || d > derniere)) derniere = d; };
+  for (const s of seances) voir(s && s.date);
+  for (const t of tentatives) voir(t && t.date);
+  if (etat) voir(etat.cree_le);
+  return derniere && aujourdhui < derniere ? { aujourdhui, derniere } : null;
+}

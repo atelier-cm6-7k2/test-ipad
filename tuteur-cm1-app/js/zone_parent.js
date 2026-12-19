@@ -7,10 +7,12 @@ import { demanderPersistance, estimerStockage } from './depot.js';
 import { validerExport, resumerExport, VERSION_FORMAT } from './format.js';
 import { dateLocale } from './session.js';
 import { VERSION_APP, VERSION_MOTEUR } from './version.js';
-import { chargerDonnees, lireParFetch } from './chargeur_lots.js';
+import { chargerLots, chargerDonnees, lireParFetch } from './chargeur_lots.js';
 import { rngSysteme } from './moteur/rng.mjs';
 import { ouvrirNiveau } from './moteur/statuts.mjs';
-import { calculParent, rappelSauvegarde, tableauNiveaux, reponsesToleres, messageStockage, premiereDate, CLE_DERNIER_EXPORT, CLE_PERSISTANCE, SEUIL_RAPPEL_JOURS } from './parent.mjs';
+import { alertesParent, niveauxRestants } from './moteur/alertes.mjs';
+import { creerContexteMoteur } from './contexte.js';
+import { compteur, seanceVideDuJour, rienATravailler, indicateursContenu, dateReculee, nomsNiveaux, calculParent, rappelSauvegarde, tableauNiveaux, reponsesToleres, messageStockage, premiereDate, CLE_DERNIER_EXPORT, CLE_PERSISTANCE, SEUIL_RAPPEL_JOURS } from './parent.mjs';
 
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
 const jjmm = (d) => (d ? `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}` : '—');
@@ -73,10 +75,27 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, rng =
 
   async function rafraichirAffichage() {
     donnees = await lire(); const aujourdhui = dateLocale(horloge.maintenant());
-    const statutsAffiches = (await chargerDonnees({ lire: lireParFetch }).catch(() => ({}))).messages?.statuts_affiches || {};
+    const donneesContenu = await chargerDonnees({ lire: lireParFetch }).catch(() => ({}));
+    const statutsAffiches = donneesContenu.messages?.statuts_affiches || {};
+    // Contexte du moteur (lecture seule : alertes et niveaux restants). Illisible : les cartes qui en dépendent n'apparaissent pas.
+    let alertes = []; let restants = null;
+    if (donnees.etat) { try { const l = await chargerLots({ lire: lireParFetch }); const ctx = creerContexteMoteur({ lots: l.lots, donnees: donneesContenu }); alertes = alertesParent(ctx, donnees.etat); restants = niveauxRestants(ctx, donnees.etat); } catch (_) { alertes = []; restants = null; } }
     const rap = rappelSauvegarde({ dernierExport: donnees.dernierExport, premiereDate: premiereDate(donnees.seances, donnees.tentatives), aujourdhui });
     const p = await demanderPersistance(); await depot.ecrireMeta(CLE_PERSISTANCE, { ...p, date: maintenantIso() }); const ms = messageStockage(p); const est = await estimerStockage();
     vider(conteneur);
+
+    // D6 : la date de l'iPad a reculé (aucune alerte côté enfant ; rien n'est bloqué ni effacé).
+    const recul = dateReculee({ aujourdhui, seances: donnees.seances, tentatives: donnees.tentatives, etat: donnees.etat });
+    if (recul) conteneur.append(carte('La date de l’iPad semble fausse', 'alerte-date', el('p', { classe: 'grand etat-att', id: 'texte-alerte-date', texte: `La date de l’iPad (${jjmm(recul.aujourdhui)}) est antérieure à la dernière séance enregistrée (${jjmm(recul.derniere)}).` }),
+      el('p', { classe: 'aide', texte: 'Vérifiez Réglages > Général > Date et heure, et activez « Régler automatiquement ». Tant que la date n’est pas corrigée, les séances et les défis peuvent se comporter de façon inattendue. Rien n’est effacé.' })));
+
+    // D5 : « Aujourd'hui : rien à travailler » (la séance du jour est restée vide) et les deux indicateurs de contenu (Q79).
+    const rien = rienATravailler({ seanceVide: seanceVideDuJour(donnees.seances, aujourdhui), etat: donnees.etat, alertes, restants, aujourdhui });
+    if (rien) conteneur.append(carte('Aujourd’hui : rien à travailler', 'carte-rien', el('p', { classe: 'aide', texte: 'L’enfant a vu un message court et positif. Voici pourquoi il n’y avait rien à lui proposer :' }), el('ul', { id: 'raisons-rien' }, ...rien.raisons.map((r) => el('li', { 'data-raison': r.cle, texte: r.texte })))));
+    const ind = indicateursContenu(restants);
+    if (ind) conteneur.append(carte('Contenu disponible', 'carte-contenu', el('p', { id: 'ind-restants', classe: 'grand', texte: `Niveaux restants avec contenu : ${ind.restants}` + (ind.restants ? ' (' + Object.entries(ind.par_matiere).map(([m, n]) => `${m} ${n}`).join(', ') + ')' : '') }),
+      el('p', { id: 'ind-sans-contenu', classe: 'grand', texte: `Niveaux sans contenu en attente : ${ind.nombre_sans_contenu}` + (ind.nombre_sans_contenu ? ' (' + nomsNiveaux(ind.sans_contenu) + ')' : '') }),
+      el('p', { classe: 'aide', texte: 'Un niveau « sans contenu » n’a pas encore d’exercices validés : l’enfant n’y est pour rien.' })));
 
     if (rap.afficher) conteneur.append(carte('Pensez à sauvegarder', 'rappel-sauvegarde', el('p', { classe: 'grand', texte: rap.texte }), el('p', { classe: 'aide', texte: `Cela fait ${SEUIL_RAPPEL_JOURS} jours ou plus. Exportez la sauvegarde (bouton ci-dessous) et gardez le fichier hors de l’iPad.` })));
 
@@ -91,7 +110,7 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, rng =
         let obj; try { obj = JSON.parse(await f.text()); } catch (_) { dire('Ce fichier n’est pas lisible.', 'etat-ko'); return; }
         try { await validerExport(obj); } catch (e) { dire(e && e.message ? e.message : 'Ce fichier n’est pas une sauvegarde valide.', 'etat-ko'); return; }
         const r = resumerExport(obj);
-        const ok = await confirmer(zoneImport, { id: 'confirmer-import', oui: 'Oui, remplacer', texte: `Remplacer TOUTES les données de cet iPad par cette sauvegarde du ${jjmm(r.date.slice(0, 10))} (${r.tentatives} tentatives, ${r.seances} séances) ? Une copie de sécurité de l’état actuel est gardée avant.` });
+        const ok = await confirmer(zoneImport, { id: 'confirmer-import', oui: 'Oui, remplacer', texte: `Remplacer TOUTES les données de cet iPad par cette sauvegarde du ${jjmm(r.date.slice(0, 10))} (${compteur(r.tentatives, 'tentative', 'tentatives')}, ${compteur(r.seances, 'séance', 'séances')}) ? Une copie de sécurité de l’état actuel est gardée avant.` });
         if (!ok) { dire('Importation annulée.', 'etat-att'); return; }
         await depot.importer(obj); await depot.ecrireMeta(CLE_DERNIER_EXPORT, obj.date); await rafraichirAffichage(); dire('Sauvegarde importée. Une copie de sécurité de l’état précédent a été gardée.', 'etat-ok');
       }, { id: 'importer', sec: true })), zoneImport));
