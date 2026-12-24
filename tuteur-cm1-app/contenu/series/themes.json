@@ -1,0 +1,29 @@
+{
+  "en_tete": { "format": "tuteur-cm1-themes", "schema_version": 1 },
+  "themes": [
+    {
+      "id": "TH-TRAIN",
+      "titre": "Un voyage en train",
+      "introduction": [
+        "Ce matin, tu pars en voyage en train.",
+        "Chaque mission t’aide à préparer le trajet."
+      ]
+    },
+    {
+      "id": "TH-ENQUETE",
+      "titre": "Une enquête à la bibliothèque",
+      "introduction": [
+        "Un livre précieux a disparu de la bibliothèque du quartier.",
+        "Résous les missions pour trouver les indices de l’enquête."
+      ]
+    },
+    {
+      "id": "TH-JARDIN",
+      "titre": "Un jardin à préparer",
+      "introduction": [
+        "Tu prépares un grand jardin pour le printemps.",
+        "Chaque mission t’aide à planter, mesurer et compter."
+      ]
+    }
+  ]
+}

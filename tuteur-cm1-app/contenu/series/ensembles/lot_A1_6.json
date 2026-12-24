@@ -1,0 +1,48 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-06",
+    "version_ensemble": 2,
+    "titre": "Lot A1, paquet 6 : missions papier neutres",
+    "domaine_principal": "multi"
+  },
+  "exercices": [
+    {
+      "id": "S-MGEO-0011",
+      "type": "mission_papier",
+      "etiquette": "M-GEO",
+      "sous_domaine": "périmètre sur feuille",
+      "niveau": 1,
+      "consigne": "Sur ta feuille, dessine un rectangle de 6 cm sur 4 cm avec ta règle. Calcule ensuite son périmètre et écris-le à côté du dessin.",
+      "explication_adulte": true,
+      "duree_indicative_min": 10,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FECR-0011",
+      "type": "mission_papier",
+      "etiquette": "F-ECR",
+      "sous_domaine": "écriture",
+      "niveau": 1,
+      "consigne": "Sur ta feuille, écris quatre phrases pour décrire ton animal préféré. Relis-toi : chaque phrase commence par une majuscule et finit par un point.",
+      "explication_adulte": false,
+      "duree_indicative_min": 10,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0020",
+      "type": "mission_papier",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 2,
+      "consigne": "Sur ta feuille, invente une suite de cinq nombres avec une règle secrète. Montre la suite à un adulte sans dire la règle. Puis explique-lui ta règle.",
+      "explication_adulte": false,
+      "duree_indicative_min": 10,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

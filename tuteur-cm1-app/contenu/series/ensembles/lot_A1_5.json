@@ -1,0 +1,285 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-05",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 5 : nature des mots",
+    "domaine_principal": "francais"
+  },
+  "exercices": [
+    {
+      "id": "S-FNAT-0011",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 1,
+      "consigne": "Dans la phrase « Le chat dort. », quelle est la nature du mot « chat » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nom",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "verbe"
+        },
+        {
+          "id": "c",
+          "texte": "adjectif"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0012",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 1,
+      "consigne": "Quelle est la nature du mot « courir » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "verbe",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "adjectif"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0013",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 1,
+      "consigne": "Quel mot est un nom ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "table",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "chanter"
+        },
+        {
+          "id": "c",
+          "texte": "joli"
+        },
+        {
+          "id": "d",
+          "texte": "le"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0014",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 2,
+      "consigne": "Dans la phrase « La petite fille chante. », quelle est la nature du mot « petite » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "adjectif",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "verbe"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "indice": "Il dit comment est la fille.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0015",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 2,
+      "consigne": "Dans la phrase « Mon frère mange une pomme. », quelle est la nature du mot « mon » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "déterminant",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "verbe"
+        },
+        {
+          "id": "d",
+          "texte": "adjectif"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0016",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 2,
+      "consigne": "Dans « Les enfants jouent dans le jardin. », quel mot est un verbe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "jouent",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "enfants"
+        },
+        {
+          "id": "c",
+          "texte": "jardin"
+        },
+        {
+          "id": "d",
+          "texte": "les"
+        }
+      ],
+      "melanger": true,
+      "indice": "Il dit ce que font les enfants.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0017",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 3,
+      "consigne": "Dans « Un grand arbre pousse devant la maison. », quel mot est un adjectif ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "grand",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "arbre"
+        },
+        {
+          "id": "c",
+          "texte": "pousse"
+        },
+        {
+          "id": "d",
+          "texte": "maison"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0018",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 3,
+      "consigne": "Dans la phrase « Ces fleurs sentent bon. », quelle est la nature du mot « ces » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "déterminant",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "verbe"
+        },
+        {
+          "id": "d",
+          "texte": "adjectif"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0019",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 3,
+      "consigne": "Dans la phrase « Le vent souffle fort. », quelle est la nature du mot « souffle » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "verbe",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "adjectif"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "indice": "Peut-on dire « il souffle » ?",
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

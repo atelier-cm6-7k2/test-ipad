@@ -1,0 +1,546 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-04",
+    "version_ensemble": 2,
+    "titre": "Lot A1, paquet 4 : périmètres, proportionnalité, données",
+    "domaine_principal": "maths"
+  },
+  "exercices": [
+    {
+      "id": "S-MPER-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 1,
+      "consigne": "Un carré a un côté de 6 cm. Quel est son périmètre, en cm ?",
+      "reponses_acceptees": [
+        "24"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "indice": "Un carré a 4 côtés égaux.",
+      "verif": {
+        "calcul": "6 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 1,
+      "consigne": "Un rectangle mesure 8 cm de longueur et 3 cm de largeur. Quel est son périmètre, en cm ?",
+      "reponses_acceptees": [
+        "22"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "indice": "Un rectangle a 2 longueurs et 2 largeurs.",
+      "verif": {
+        "calcul": "2 × (8 + 3)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "aire par pavage",
+      "niveau": 1,
+      "consigne": "Un rectangle est pavé avec 3 rangées de 5 carreaux de 1 cm². Quelle est son aire, en cm² ?",
+      "reponses_acceptees": [
+        "15"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm²",
+      "verif": {
+        "calcul": "3 × 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 2,
+      "consigne": "Un carré a un périmètre de 36 m. Quelle est la longueur d’un côté, en m ?",
+      "reponses_acceptees": [
+        "9"
+      ],
+      "chiffres_max": 3,
+      "unite": "m",
+      "indice": "Un carré a 4 côtés égaux.",
+      "verif": {
+        "calcul": "36 ÷ 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "aire par pavage",
+      "niveau": 2,
+      "consigne": "Un rectangle est pavé avec 8 rangées de 12 carreaux de 1 cm². Quelle est son aire, en cm² ?",
+      "reponses_acceptees": [
+        "96"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm²",
+      "verif": {
+        "calcul": "8 × 12"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 2,
+      "consigne": "Un rectangle a 15 cm de longueur et 9 cm de largeur. Quel est son périmètre, en cm ?",
+      "reponses_acceptees": [
+        "48"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "verif": {
+        "calcul": "2 × (15 + 9)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "aire par pavage",
+      "niveau": 3,
+      "consigne": "Une grille est pavée avec 9 rangées de 15 carreaux de 1 cm². Quelle est son aire, en cm² ?",
+      "reponses_acceptees": [
+        "135"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm²",
+      "indice": "Calcule 9 × 10, puis 9 × 5.",
+      "verif": {
+        "calcul": "9 × 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0018",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 3,
+      "consigne": "Un jardin rectangulaire mesure 30 m sur 20 m. On pose une clôture tout autour. Quelle longueur de clôture faut-il, en m ?",
+      "reponses_acceptees": [
+        "100"
+      ],
+      "chiffres_max": 3,
+      "unite": "m",
+      "verif": {
+        "calcul": "2 × (30 + 20)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 3,
+      "consigne": "Un carré a un côté de 14 cm. Quel est son périmètre, en cm ?",
+      "reponses_acceptees": [
+        "56"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "indice": "Pense à 10 × 4, puis ajoute 4 × 4.",
+      "verif": {
+        "calcul": "14 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "prix",
+      "niveau": 1,
+      "consigne": "Un cahier coûte 2 euros. Combien coûtent 5 cahiers ?",
+      "reponses_acceptees": [
+        "10"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "verif": {
+        "calcul": "2 × 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "valeur d’une unité",
+      "niveau": 1,
+      "consigne": "4 stylos identiques coûtent 8 euros. Combien coûte 1 stylo ?",
+      "reponses_acceptees": [
+        "2"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Partage 8 euros en 4 parts égales.",
+      "verif": {
+        "calcul": "8 ÷ 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "recette",
+      "niveau": 1,
+      "consigne": "Une recette utilise 3 œufs pour 1 gâteau. Combien d’œufs faut-il pour 4 gâteaux ?",
+      "reponses_acceptees": [
+        "12"
+      ],
+      "chiffres_max": 3,
+      "unite": "œufs",
+      "verif": {
+        "calcul": "3 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "prix",
+      "niveau": 2,
+      "consigne": "3 croissants coûtent 6 euros. Combien coûtent 5 croissants ?",
+      "reponses_acceptees": [
+        "10"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Cherche d’abord le prix d’un croissant.",
+      "verif": {
+        "calcul": "6 ÷ 3 × 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "recette",
+      "niveau": 2,
+      "consigne": "Pour 4 personnes, il faut 200 g de riz. Combien de grammes faut-il pour 6 personnes ?",
+      "reponses_acceptees": [
+        "300"
+      ],
+      "chiffres_max": 3,
+      "unite": "g",
+      "indice": "Cherche d’abord la quantité pour 1 personne.",
+      "verif": {
+        "calcul": "200 ÷ 4 × 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "vitesse constante",
+      "niveau": 2,
+      "consigne": "Un cycliste roule 15 km en 1 heure, toujours à la même vitesse. Combien de km fait-il en 4 heures ?",
+      "reponses_acceptees": [
+        "60"
+      ],
+      "chiffres_max": 3,
+      "unite": "km",
+      "verif": {
+        "calcul": "15 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "prix",
+      "niveau": 3,
+      "consigne": "8 crayons identiques coûtent 12 euros. Combien coûtent 12 de ces crayons ?",
+      "reponses_acceptees": [
+        "18"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Pense à 4 crayons : ils coûtent la moitié de 8 crayons.",
+      "verif": {
+        "calcul": "12 × 12 ÷ 8"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0018",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "production",
+      "niveau": 3,
+      "consigne": "En 3 jours, une machine fabrique 90 jouets. Combien en fabrique-t-elle en 5 jours, au même rythme ?",
+      "reponses_acceptees": [
+        "150"
+      ],
+      "chiffres_max": 3,
+      "unite": "jouets",
+      "indice": "Cherche d’abord combien de jouets en 1 jour.",
+      "verif": {
+        "calcul": "90 ÷ 3 × 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "prix",
+      "niveau": 3,
+      "consigne": "5 kg de pommes coûtent 15 euros. Combien coûtent 8 kg de pommes ?",
+      "reponses_acceptees": [
+        "24"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Cherche d’abord le prix de 1 kg.",
+      "verif": {
+        "calcul": "15 ÷ 5 × 8"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 1,
+      "consigne": "Lundi, il y a eu 12 visiteurs ; mardi, 8 visiteurs. Combien de visiteurs y a-t-il eu en tout ces deux jours ?",
+      "reponses_acceptees": [
+        "20"
+      ],
+      "chiffres_max": 3,
+      "unite": "visiteurs",
+      "verif": {
+        "calcul": "12 + 8"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0012",
+      "type": "qcm",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 1,
+      "consigne": "Votes pour le fruit préféré : pommes 9, poires 14, bananes 6, cerises 11. Quel fruit a le plus de votes ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "les poires",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "les pommes"
+        },
+        {
+          "id": "c",
+          "texte": "les bananes"
+        },
+        {
+          "id": "d",
+          "texte": "les cerises"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "comparer des données",
+      "niveau": 1,
+      "consigne": "Dans un vote, les pommes ont 9 votes et les bananes ont 6 votes. Combien de votes de plus ont les pommes ?",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "chiffres_max": 3,
+      "unite": "votes",
+      "verif": {
+        "calcul": "9 − 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un graphique",
+      "niveau": 2,
+      "consigne": "Livres lus : lundi 5, mardi 9, mercredi 7, jeudi 12. Combien de livres ont été lus en tout ?",
+      "reponses_acceptees": [
+        "33"
+      ],
+      "chiffres_max": 3,
+      "unite": "livres",
+      "verif": {
+        "calcul": "5 + 9 + 7 + 12"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0015",
+      "type": "qcm",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un graphique",
+      "niveau": 2,
+      "consigne": "Livres lus : lundi 5, mardi 9, mercredi 7, jeudi 12. Quel jour a-t-on lu le moins de livres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "lundi",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "mardi"
+        },
+        {
+          "id": "c",
+          "texte": "mercredi"
+        },
+        {
+          "id": "d",
+          "texte": "jeudi"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "comparer des données",
+      "niveau": 2,
+      "consigne": "Livres lus : lundi 5, jeudi 12. Combien de livres de plus a-t-on lus jeudi que lundi ?",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "chiffres_max": 3,
+      "unite": "livres",
+      "verif": {
+        "calcul": "12 − 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 3,
+      "consigne": "Températures : à 7 h, 6 degrés ; à midi, 15 degrés ; à 18 h, 10 degrés. De combien de degrés la température a-t-elle monté entre 7 h et midi ?",
+      "reponses_acceptees": [
+        "9"
+      ],
+      "chiffres_max": 3,
+      "unite": "degrés",
+      "verif": {
+        "calcul": "15 − 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0018",
+      "type": "qcm",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 3,
+      "consigne": "Élèves par classe : la classe A en a 24, la classe B en a 27, la classe C en a 25. Quelle classe a le plus d’élèves ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la classe B",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "la classe A"
+        },
+        {
+          "id": "c",
+          "texte": "la classe C"
+        },
+        {
+          "id": "d",
+          "texte": "elles en ont autant"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 3,
+      "consigne": "Un sondage : 45 élèves choisissent le sport, 30 la musique et 25 le dessin. Combien d’élèves ont répondu en tout ?",
+      "reponses_acceptees": [
+        "100"
+      ],
+      "chiffres_max": 3,
+      "unite": "élèves",
+      "indice": "Additionne les trois nombres.",
+      "verif": {
+        "calcul": "45 + 30 + 25"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

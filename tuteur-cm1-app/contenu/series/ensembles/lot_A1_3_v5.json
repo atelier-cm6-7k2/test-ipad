@@ -1,0 +1,624 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-03",
+    "version_ensemble": 5,
+    "titre": "Lot A1, paquet 3 : logique, opérations, grands nombres",
+    "domaine_principal": "multi"
+  },
+  "exercices": [
+    {
+      "id": "S-LLOG-0011",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 1,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          2,
+          4,
+          6,
+          8,
+          null
+        ],
+        "alt": "Suite de nombres : 2, 4, 6, 8, puis une case vide.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": 2
+        }
+      },
+      "reponses_acceptees": [
+        "10"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0012",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 1,
+      "variante": "intrus",
+      "consigne": "Quel mot n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "chaise",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "rouge"
+        },
+        {
+          "id": "c",
+          "texte": "bleu"
+        },
+        {
+          "id": "d",
+          "texte": "vert"
+        }
+      ],
+      "melanger": true,
+      "regle_intrus": "Les autres mots sont des couleurs.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0013",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 1,
+      "consigne": "Quel nombre manque dans la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          10,
+          20,
+          30,
+          null,
+          50
+        ],
+        "alt": "Suite de nombres : 10, 20, 30, une case vide, 50.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": 10
+        }
+      },
+      "reponses_acceptees": [
+        "40"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0014",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 2,
+      "consigne": "Quel nombre manque dans la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          2,
+          6,
+          18,
+          null,
+          162
+        ],
+        "alt": "Suite de nombres : 2, 6, 18, une case vide, 162.",
+        "regle_verif": {
+          "genre": "geometrique",
+          "raison": 3
+        }
+      },
+      "reponses_acceptees": [
+        "54"
+      ],
+      "chiffres_max": 3,
+      "indice": "Regarde comment on passe du premier nombre au deuxième.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0015",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 2,
+      "variante": "intrus",
+      "consigne": "Quel nombre n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "30",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "32"
+        },
+        {
+          "id": "c",
+          "texte": "24"
+        },
+        {
+          "id": "d",
+          "texte": "40"
+        }
+      ],
+      "melanger": true,
+      "regle_intrus": "Les autres nombres sont des multiples de 8.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0016",
+      "type": "vrai_faux",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 2,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "Dans la suite 5, 10, 15, 20, on ajoute 5 à chaque fois.",
+      "reponse_attendue": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0017",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 3,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          1,
+          2,
+          4,
+          7,
+          11,
+          null
+        ],
+        "alt": "Suite de nombres : 1, 2, 4, 7, 11, puis une case vide.",
+        "regle_verif": {
+          "genre": "ecarts_progression",
+          "premier_ecart": 1,
+          "increment": 1
+        }
+      },
+      "reponses_acceptees": [
+        "16"
+      ],
+      "chiffres_max": 3,
+      "indice": "Regarde de combien on avance à chaque fois.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0018",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 3,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          1,
+          4,
+          2,
+          5,
+          3,
+          null
+        ],
+        "alt": "Suite de nombres : 1, 4, 2, 5, 3, puis une case vide.",
+        "regle_verif": {
+          "genre": "alternance",
+          "pas_1": 3,
+          "pas_2": -2
+        }
+      },
+      "reponses_acceptees": [
+        "6"
+      ],
+      "chiffres_max": 3,
+      "indice": "On ajoute, puis on enlève, puis on ajoute…",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0019",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "analogie",
+      "niveau": 3,
+      "variante": "analogie",
+      "consigne": "Le pied va avec la chaussure comme la main va avec… ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "le gant",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "la bague"
+        },
+        {
+          "id": "c",
+          "texte": "le bras"
+        },
+        {
+          "id": "d",
+          "texte": "le doigt"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "addition posée",
+      "niveau": 1,
+      "consigne": "Calcule : 346 + 253.",
+      "reponses_acceptees": [
+        "599"
+      ],
+      "chiffres_max": 3,
+      "indice": "Additionne les unités, puis les dizaines, puis les centaines.",
+      "verif": {
+        "calcul": "346 + 253"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "soustraction posée",
+      "niveau": 1,
+      "consigne": "Calcule : 785 − 432.",
+      "reponses_acceptees": [
+        "353"
+      ],
+      "chiffres_max": 3,
+      "indice": "Soustrais les unités, puis les dizaines, puis les centaines.",
+      "verif": {
+        "calcul": "785 − 432"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Calcule : 24 × 3.",
+      "reponses_acceptees": [
+        "72"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à 20 × 3, puis ajoute 4 × 3.",
+      "verif": {
+        "calcul": "24 × 3"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "addition posée",
+      "niveau": 2,
+      "consigne": "Calcule : 475 + 268.",
+      "reponses_acceptees": [
+        "743"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à la retenue des unités.",
+      "verif": {
+        "calcul": "475 + 268"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "soustraction posée",
+      "niveau": 2,
+      "consigne": "Calcule : 602 − 357.",
+      "reponses_acceptees": [
+        "245"
+      ],
+      "chiffres_max": 3,
+      "indice": "Il faut une retenue pour les unités et pour les dizaines.",
+      "verif": {
+        "calcul": "602 − 357"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Calcule : 34 × 12.",
+      "reponses_acceptees": [
+        "408"
+      ],
+      "chiffres_max": 3,
+      "indice": "Calcule 34 × 10, puis 34 × 2, puis additionne.",
+      "verif": {
+        "calcul": "34 × 12"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "multiplication",
+      "niveau": 3,
+      "consigne": "Calcule : 56 × 15.",
+      "reponses_acceptees": [
+        "840"
+      ],
+      "chiffres_max": 3,
+      "indice": "Calcule 56 × 10, puis 56 × 5, puis additionne.",
+      "verif": {
+        "calcul": "56 × 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0018",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "division",
+      "niveau": 3,
+      "consigne": "Calcule : 864 ÷ 6.",
+      "reponses_acceptees": [
+        "144"
+      ],
+      "chiffres_max": 3,
+      "indice": "Cherche d’abord combien de fois 6 entre dans 8, puis dans 26, puis dans 24.",
+      "verif": {
+        "calcul": "864 ÷ 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "division avec reste",
+      "niveau": 3,
+      "consigne": "On range 100 œufs dans des boîtes de 7 œufs. Combien de boîtes pleines peut-on remplir ?",
+      "reponses_acceptees": [
+        "14"
+      ],
+      "chiffres_max": 3,
+      "indice": "Cherche le plus grand nombre de fois que 7 entre dans 100.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "valeur des chiffres",
+      "niveau": 1,
+      "consigne": "Quel est le chiffre des dizaines dans 4 275 ?",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "chiffres_max": 3,
+      "indice": "Dans 4 275, les unités sont à la fin.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0012",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "comparer",
+      "niveau": 1,
+      "consigne": "Quel nombre est le plus grand ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3 540",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "3 405"
+        },
+        {
+          "id": "c",
+          "texte": "3 450"
+        },
+        {
+          "id": "d",
+          "texte": "3 045"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "lire et écrire",
+      "niveau": 1,
+      "consigne": "Écris en chiffres : sept cent quarante-trois.",
+      "reponses_acceptees": [
+        "743"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0014",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "encadrer",
+      "niveau": 2,
+      "consigne": "Quel nombre est compris entre 5 200 et 5 300 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "5 250",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "5 150"
+        },
+        {
+          "id": "c",
+          "texte": "5 310"
+        },
+        {
+          "id": "d",
+          "texte": "5 090"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "milliers",
+      "niveau": 2,
+      "consigne": "Combien y a-t-il de milliers dans 47 000 ?",
+      "reponses_acceptees": [
+        "47"
+      ],
+      "chiffres_max": 3,
+      "indice": "Un millier, c’est 1 000.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0016",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "valeur des chiffres",
+      "niveau": 2,
+      "consigne": "Quelle est la valeur du chiffre 6 dans 36 482 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "6 000",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "6"
+        },
+        {
+          "id": "c",
+          "texte": "60"
+        },
+        {
+          "id": "d",
+          "texte": "600"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "dizaines",
+      "niveau": 3,
+      "consigne": "Combien y a-t-il de dizaines dans 3 450 ?",
+      "reponses_acceptees": [
+        "345"
+      ],
+      "chiffres_max": 3,
+      "indice": "Une dizaine, c’est 10.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0018",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "ranger",
+      "niveau": 3,
+      "consigne": "Quelle liste va du plus petit au plus grand ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "12 054 ; 12 450 ; 12 540",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "12 450 ; 12 054 ; 12 540"
+        },
+        {
+          "id": "c",
+          "texte": "12 540 ; 12 450 ; 12 054"
+        },
+        {
+          "id": "d",
+          "texte": "12 054 ; 12 540 ; 12 450"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "milliers",
+      "niveau": 3,
+      "consigne": "Combien y a-t-il de milliers dans 205 000 ?",
+      "reponses_acceptees": [
+        "205"
+      ],
+      "chiffres_max": 3,
+      "indice": "Un millier, c’est 1 000.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

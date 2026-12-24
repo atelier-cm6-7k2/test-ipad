@@ -1,0 +1,563 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-01",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 1 : calcul, problèmes, durées",
+    "domaine_principal": "maths"
+  },
+  "exercices": [
+    {
+      "id": "S-MCAL-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "addition",
+      "niveau": 1,
+      "consigne": "Calcule : 45 + 30.",
+      "reponses_acceptees": [
+        "75"
+      ],
+      "chiffres_max": 3,
+      "indice": "Ajoute d’abord les dizaines.",
+      "verif": {
+        "calcul": "45 + 30"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "complément à 100",
+      "niveau": 1,
+      "consigne": "Quel nombre faut-il ajouter à 70 pour obtenir 100 ?",
+      "reponses_acceptees": [
+        "30"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "100 − 70"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Calcule : 6 × 7.",
+      "reponses_acceptees": [
+        "42"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à 6 × 5, puis ajoute 6 × 2.",
+      "verif": {
+        "calcul": "6 × 7"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "addition",
+      "niveau": 2,
+      "consigne": "Calcule : 38 + 47.",
+      "reponses_acceptees": [
+        "85"
+      ],
+      "chiffres_max": 3,
+      "indice": "Ajoute 40, puis enlève 2.",
+      "verif": {
+        "calcul": "38 + 47"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "soustraction",
+      "niveau": 2,
+      "consigne": "Calcule : 91 − 36.",
+      "reponses_acceptees": [
+        "55"
+      ],
+      "chiffres_max": 3,
+      "indice": "Enlève 30, puis enlève 6.",
+      "verif": {
+        "calcul": "91 − 36"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Calcule : 12 × 8.",
+      "reponses_acceptees": [
+        "96"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à 10 × 8, puis ajoute 2 × 8.",
+      "verif": {
+        "calcul": "12 × 8"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplication",
+      "niveau": 3,
+      "consigne": "Calcule : 25 × 6.",
+      "reponses_acceptees": [
+        "150"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à 25 × 4, puis ajoute 25 × 2.",
+      "verif": {
+        "calcul": "25 × 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0018",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "moitié",
+      "niveau": 3,
+      "consigne": "Quelle est la moitié de 480 ?",
+      "reponses_acceptees": [
+        "240"
+      ],
+      "chiffres_max": 3,
+      "indice": "Partage d’abord 400, puis 80.",
+      "verif": {
+        "calcul": "480 ÷ 2"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "soustraction",
+      "niveau": 3,
+      "consigne": "Calcule : 300 − 128.",
+      "reponses_acceptees": [
+        "172"
+      ],
+      "chiffres_max": 3,
+      "indice": "Enlève 100, puis enlève 28.",
+      "verif": {
+        "calcul": "300 − 128"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "addition",
+      "niveau": 1,
+      "consigne": "Un boulanger a 24 brioches. Il en fait cuire 17 de plus. Combien de brioches a-t-il maintenant ?",
+      "reponses_acceptees": [
+        "41"
+      ],
+      "chiffres_max": 3,
+      "unite": "brioches",
+      "verif": {
+        "calcul": "24 + 17"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "soustraction",
+      "niveau": 1,
+      "consigne": "Dans un sac, il y a 45 billes. On en retire 18. Combien de billes reste-t-il dans le sac ?",
+      "reponses_acceptees": [
+        "27"
+      ],
+      "chiffres_max": 3,
+      "unite": "billes",
+      "verif": {
+        "calcul": "45 − 18"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Un paquet contient 6 gâteaux. Combien de gâteaux y a-t-il dans 7 paquets ?",
+      "reponses_acceptees": [
+        "42"
+      ],
+      "chiffres_max": 3,
+      "unite": "gâteaux",
+      "verif": {
+        "calcul": "6 × 7"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Un cinéma a 12 rangées de 15 fauteuils. Combien de fauteuils y a-t-il en tout ?",
+      "reponses_acceptees": [
+        "180"
+      ],
+      "chiffres_max": 3,
+      "unite": "fauteuils",
+      "indice": "Pense à 12 × 10, puis à 12 × 5.",
+      "verif": {
+        "calcul": "12 × 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "partage",
+      "niveau": 2,
+      "consigne": "On partage 84 stylos en parts égales entre 6 élèves. Combien de stylos reçoit chaque élève ?",
+      "reponses_acceptees": [
+        "14"
+      ],
+      "chiffres_max": 3,
+      "unite": "stylos",
+      "indice": "Cherche combien de fois 6 entre dans 84.",
+      "verif": {
+        "calcul": "84 ÷ 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 2,
+      "consigne": "Un livre coûte 8 euros et un cahier coûte 3 euros. On achète 4 livres et 2 cahiers. Combien paie-t-on ?",
+      "reponses_acceptees": [
+        "38"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Calcule le prix des livres, puis celui des cahiers.",
+      "verif": {
+        "calcul": "4 × 8 + 2 × 3"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 3,
+      "consigne": "Une école commande 15 boîtes de 24 crayons. Elle en distribue 150. Combien de crayons reste-t-il ?",
+      "reponses_acceptees": [
+        "210"
+      ],
+      "chiffres_max": 3,
+      "unite": "crayons",
+      "indice": "Calcule d’abord le nombre de crayons commandés.",
+      "verif": {
+        "calcul": "15 × 24 − 150"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0018",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 3,
+      "consigne": "Un jardinier plante 8 rangées de 17 salades. Puis il en plante 25 de plus. Combien de salades a-t-il plantées en tout ?",
+      "reponses_acceptees": [
+        "161"
+      ],
+      "chiffres_max": 3,
+      "unite": "salades",
+      "verif": {
+        "calcul": "8 × 17 + 25"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 3,
+      "consigne": "Un train part avec 245 voyageurs. À la gare, 78 voyageurs descendent et 36 montent. Combien y a-t-il de voyageurs ensuite ?",
+      "reponses_acceptees": [
+        "203"
+      ],
+      "chiffres_max": 3,
+      "unite": "voyageurs",
+      "indice": "Enlève d’abord ceux qui descendent.",
+      "verif": {
+        "calcul": "245 − 78 + 36"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heures et minutes",
+      "niveau": 1,
+      "consigne": "Une heure, c’est 60 minutes. Combien de minutes y a-t-il dans 3 heures ?",
+      "reponses_acceptees": [
+        "180"
+      ],
+      "chiffres_max": 3,
+      "unite": "min",
+      "verif": {
+        "calcul": "3 × 60"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "jours et semaines",
+      "niveau": 1,
+      "consigne": "Combien y a-t-il de jours dans 4 semaines ?",
+      "reponses_acceptees": [
+        "28"
+      ],
+      "chiffres_max": 3,
+      "unite": "jours",
+      "indice": "Une semaine a 7 jours.",
+      "verif": {
+        "calcul": "4 × 7"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0013",
+      "type": "qcm",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heure de fin",
+      "niveau": 1,
+      "variante": "heure_fin",
+      "consigne": "Un film commence à 14 h 00 et dure 1 h 30. À quelle heure finit-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "15 h 30",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "15 h 00"
+        },
+        {
+          "id": "c",
+          "texte": "16 h 30"
+        },
+        {
+          "id": "d",
+          "texte": "14 h 30"
+        }
+      ],
+      "melanger": true,
+      "indice": "Ajoute d’abord l’heure, puis les minutes.",
+      "verif": {
+        "depart": "14 h 00",
+        "duree_min": 90,
+        "arrivee": "15 h 30"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heures et minutes",
+      "niveau": 2,
+      "consigne": "Un match dure 2 h 15 min. Combien de minutes cela fait-il ?",
+      "reponses_acceptees": [
+        "135"
+      ],
+      "chiffres_max": 3,
+      "unite": "min",
+      "indice": "Compte 60 minutes pour chaque heure.",
+      "verif": {
+        "calcul": "2 × 60 + 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0015",
+      "type": "qcm",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heure de fin",
+      "niveau": 2,
+      "variante": "heure_fin",
+      "consigne": "Un cours commence à 8 h 45 et dure 50 minutes. À quelle heure finit-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "9 h 35",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "9 h 25"
+        },
+        {
+          "id": "c",
+          "texte": "9 h 45"
+        },
+        {
+          "id": "d",
+          "texte": "10 h 35"
+        }
+      ],
+      "melanger": true,
+      "indice": "Va jusqu’à 9 h 00, puis ajoute le reste.",
+      "verif": {
+        "depart": "8 h 45",
+        "duree_min": 50,
+        "arrivee": "9 h 35"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "durée entre deux heures",
+      "niveau": 2,
+      "consigne": "Un train part à 16 h 20 et arrive à 18 h 05. Combien de minutes dure le trajet ?",
+      "reponses_acceptees": [
+        "105"
+      ],
+      "chiffres_max": 3,
+      "unite": "min",
+      "indice": "Va jusqu’à 17 h 00, puis jusqu’à 18 h 00, puis jusqu’à 18 h 05.",
+      "verif": {
+        "calcul": "(18 × 60 + 5) − (16 × 60 + 20)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0017",
+      "type": "qcm",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heure de fin",
+      "niveau": 3,
+      "variante": "heure_fin",
+      "consigne": "Un voyage commence à 10 h 50 et dure 3 h 25. À quelle heure arrive-t-on ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "14 h 15",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "14 h 05"
+        },
+        {
+          "id": "c",
+          "texte": "13 h 15"
+        },
+        {
+          "id": "d",
+          "texte": "14 h 25"
+        }
+      ],
+      "melanger": true,
+      "indice": "Ajoute d’abord les 3 heures, puis les 25 minutes.",
+      "verif": {
+        "depart": "10 h 50",
+        "duree_min": 205,
+        "arrivee": "14 h 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0018",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "jours et heures",
+      "niveau": 3,
+      "consigne": "Un tournoi dure 4 jours. Combien d’heures cela fait-il ?",
+      "reponses_acceptees": [
+        "96"
+      ],
+      "chiffres_max": 3,
+      "unite": "heures",
+      "indice": "Une journée a 24 heures.",
+      "verif": {
+        "calcul": "4 × 24"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "durée entre deux heures",
+      "niveau": 3,
+      "consigne": "Un bus part à 7 h 40 et arrive à 9 h 10. Combien de minutes dure le trajet ?",
+      "reponses_acceptees": [
+        "90"
+      ],
+      "chiffres_max": 3,
+      "unite": "min",
+      "verif": {
+        "calcul": "(9 × 60 + 10) − (7 × 60 + 40)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

@@ -17,6 +17,7 @@ export const BOUTONS = Object.freeze({
 });
 
 // Typographie française à l'AFFICHAGE seulement (remarque 1 du PM) : espace insécable avant « ? » et « : ». Les lots ne sont jamais modifiés.
-export const typo = (t) => String(t == null ? '' : t).replace(/[ \t]+([?:])/g, '\u00a0$1');
+// Ajouts serie-1g (courrier 16) : espace insécable après « et avant » (le guillemet ne reste jamais seul en bout de ligne) ; apostrophe courbe entre deux lettres.
+export const typo = (t) => String(t == null ? '' : t).replace(/[ \t]+([?:»])/g, '\u00a0$1').replace(/(«)[ \t]+/g, '$1\u00a0').replace(/(\p{L})'(\p{L})/gu, '$1\u2019$2');
 // Texte provisoire (décision PM Q-H1) : phrase affichée après « Je passe », hors questions de défi. Hors MESSAGES : elle contient la réponse à dessein. Final à l'étape 5.
 export const reponseEtait = (r) => `La réponse était ${r}.`;

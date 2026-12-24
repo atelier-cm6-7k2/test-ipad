@@ -1,0 +1,25 @@
+{
+  "en_tete": { "format": "tuteur-cm1-configuration-series", "schema_version": 1 },
+  "defaut": { "duree_seance_min": 20, "plafond_jour_min": 40, "seances_par_jour": 2, "pause_min": 60 },
+  "bornes": {
+    "duree_seance_min": { "min": 10, "max": 60, "pas": 5 },
+    "plafond_jour_min": { "min": 20, "max": 120, "pas": 5 },
+    "seances_par_jour": { "min": 1, "max": 4, "pas": 1 },
+    "pause_min": { "min": 0, "max": 120, "pas": 5 }
+  },
+  "temps": { "inactivite_s": 30 },
+  "stock_bas_seuil": 4,
+  "composition": {
+    "domaines_max": 3,
+    "exercices_par_domaine": { "min": 3, "max": 5 },
+    "top_chrono_nombre": 12,
+    "emplacements_top_chrono": 1,
+    "emplacements_mission_papier": 1,
+    "longue": {
+      "duree_min_seuil": 40,
+      "exercices_par_moitie": 12,
+      "repartition": { "maths": 13, "francais": 8, "logique": 3 },
+      "max_par_etiquette": 3
+    }
+  }
+}

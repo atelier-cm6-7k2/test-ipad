@@ -1,0 +1,566 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-ESSAI-01",
+    "version_ensemble": 2,
+    "titre": "Lot d’essai : un voyage en train",
+    "domaine_principal": "multi",
+    "theme_id": "TH-TRAIN"
+  },
+  "parcours": [
+    {
+      "seance": 1,
+      "emplacement": 1,
+      "type": "top_chrono",
+      "ids": [
+        "S-MCAL-TC01"
+      ]
+    },
+    {
+      "seance": 1,
+      "emplacement": 2,
+      "type": "exercices",
+      "ids": [
+        "S-MPB-0001",
+        "S-MPB-0002",
+        "S-MPB-0003",
+        "S-MDUR-0001",
+        "S-MOPE-0001"
+      ]
+    },
+    {
+      "seance": 1,
+      "emplacement": 3,
+      "type": "exercices",
+      "ids": [
+        "S-FREL-0001",
+        "S-FREL-0002",
+        "S-FREL-0003",
+        "S-FREL-0004",
+        "S-FREL-0005"
+      ]
+    },
+    {
+      "seance": 2,
+      "emplacement": 4,
+      "type": "exercices",
+      "ids": [
+        "S-LLOG-0001",
+        "S-LLOG-0002",
+        "S-LLOG-0003",
+        "S-LLOG-0004",
+        "S-LLOG-0005"
+      ]
+    },
+    {
+      "seance": 2,
+      "emplacement": 5,
+      "type": "exercices",
+      "ids": [
+        "S-FCON-0001",
+        "S-FCON-0002",
+        "S-FCON-0003",
+        "S-FCON-0004",
+        "S-FCON-0005"
+      ]
+    },
+    {
+      "seance": 2,
+      "emplacement": 6,
+      "type": "mission_papier",
+      "ids": [
+        "S-FECR-0001"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "id": "S-MCAL-TC01",
+      "type": "top_chrono",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplier par 10",
+      "niveau": 1,
+      "consigne": "Réponds le plus vite que tu peux.",
+      "generateur_id": "GEN-X10-N1",
+      "nombre": 12,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0001",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Le train a 9 wagons. Chaque wagon a 48 places. Combien de places y a-t-il en tout ?",
+      "reponses_acceptees": [
+        "432"
+      ],
+      "chiffres_max": 3,
+      "unite": "places",
+      "indice": "Pense à 9 fois 50, puis enlève 9 fois 2.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0002",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "soustraction",
+      "niveau": 1,
+      "consigne": "Dans un wagon, 63 voyageurs sont assis. Puis 28 voyageurs descendent à la gare. Combien de voyageurs restent dans le wagon ?",
+      "reponses_acceptees": [
+        "35"
+      ],
+      "chiffres_max": 3,
+      "unite": "voyageurs",
+      "indice": "Enlève d’abord les dizaines, puis les unités.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0003",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Un billet de train coûte 14 euros. Tu achètes 5 billets. Combien payes-tu en tout ?",
+      "reponses_acceptees": [
+        "70"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Pense à 10 fois 5, puis à 4 fois 5.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0001",
+      "type": "qcm",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heure de fin",
+      "niveau": 2,
+      "variante": "heure_fin",
+      "consigne": "Le train part à 9 h 40. Le voyage dure 2 h 50. À quelle heure le train arrive-t-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "12 h 30",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "12 h 20"
+        },
+        {
+          "id": "c",
+          "texte": "11 h 30"
+        },
+        {
+          "id": "d",
+          "texte": "13 h 30"
+        }
+      ],
+      "melanger": true,
+      "indice": "Ajoute d’abord les heures, puis les minutes.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0001",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "division",
+      "niveau": 2,
+      "consigne": "Le contrôleur compte 156 voyageurs. Ils sont répartis dans 6 wagons, avec autant de voyageurs dans chaque wagon. Combien y en a-t-il par wagon ?",
+      "reponses_acceptees": [
+        "26"
+      ],
+      "chiffres_max": 3,
+      "unite": "voyageurs",
+      "indice": "Cherche combien de fois 6 entre dans 150, puis dans 6.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0001",
+      "type": "saisie_texte",
+      "etiquette": "F-REL",
+      "sous_domaine": "contraires",
+      "niveau": 1,
+      "consigne": "Écris le contraire du mot « monter ».",
+      "reponses_acceptees": [
+        "descendre"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "indice": "On le fait pour sortir du train, en bas des marches.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0002",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "synonymes",
+      "niveau": 1,
+      "consigne": "Quel mot veut dire presque la même chose que « content » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "fatigué"
+        },
+        {
+          "id": "b",
+          "texte": "pressé"
+        },
+        {
+          "id": "c",
+          "texte": "joyeux",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "texte": "perdu"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0003",
+      "type": "vrai_faux",
+      "etiquette": "F-REL",
+      "sous_domaine": "contraires",
+      "niveau": 1,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "« rapide » et « lent » sont des contraires.",
+      "reponse_attendue": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0004",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "ordre alphabétique",
+      "niveau": 1,
+      "consigne": "Quel mot vient en premier dans l’ordre alphabétique ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "gare"
+        },
+        {
+          "id": "b",
+          "texte": "quai"
+        },
+        {
+          "id": "c",
+          "texte": "train"
+        },
+        {
+          "id": "d",
+          "texte": "bagage",
+          "correct": true
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0005",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "familles de mots",
+      "niveau": 2,
+      "consigne": "Quel mot est de la même famille que « voyage » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "voyelle"
+        },
+        {
+          "id": "b",
+          "texte": "voiture"
+        },
+        {
+          "id": "c",
+          "texte": "voyageur",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "texte": "voisin"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0001",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 1,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          4,
+          9,
+          14,
+          19,
+          null
+        ],
+        "alt": "Suite de nombres : 4, 9, 14, 19, puis une case vide.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": 5
+        }
+      },
+      "reponses_acceptees": [
+        "24"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0002",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 2,
+      "consigne": "Quel nombre manque au milieu de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          5,
+          10,
+          null,
+          40,
+          80
+        ],
+        "alt": "Suite de nombres : 5, 10, une case vide, 40, 80.",
+        "regle_verif": {
+          "genre": "geometrique",
+          "raison": 2
+        }
+      },
+      "reponses_acceptees": [
+        "20"
+      ],
+      "chiffres_max": 3,
+      "indice": "Regarde comment on passe du premier nombre au deuxième.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0003",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 1,
+      "variante": "intrus",
+      "consigne": "Quel mot n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "bus"
+        },
+        {
+          "id": "b",
+          "texte": "métro"
+        },
+        {
+          "id": "c",
+          "texte": "table",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "texte": "vélo"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0004",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 2,
+      "variante": "intrus",
+      "consigne": "Quel nombre n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "36"
+        },
+        {
+          "id": "b",
+          "texte": "18",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "texte": "16"
+        },
+        {
+          "id": "d",
+          "texte": "32"
+        }
+      ],
+      "melanger": true,
+      "indice": "Pense aux tables de multiplication.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0005",
+      "type": "vrai_faux",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 1,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "Dans la suite 3, 6, 9, 12, on ajoute 4 à chaque fois.",
+      "reponse_attendue": false,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0001",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 1,
+      "consigne": "Écris le verbe « arriver » au présent avec « nous ».",
+      "reponses_acceptees": [
+        "nous arrivons",
+        "arrivons"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0002",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 1,
+      "consigne": "Écris le verbe « finir » au présent avec « je ».",
+      "reponses_acceptees": [
+        "je finis",
+        "finis"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0003",
+      "type": "qcm",
+      "etiquette": "F-CON",
+      "sous_domaine": "futur",
+      "niveau": 1,
+      "consigne": "Quelle forme est au futur ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "il chantait"
+        },
+        {
+          "id": "b",
+          "texte": "il chante"
+        },
+        {
+          "id": "c",
+          "texte": "il chantera",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "texte": "il a chanté"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0004",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "futur",
+      "niveau": 2,
+      "consigne": "Écris le verbe « partir » au futur avec « tu ».",
+      "reponses_acceptees": [
+        "tu partiras",
+        "partiras"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "indice": "Au futur, on garde le verbe en entier, puis on ajoute la fin.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0005",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "imparfait",
+      "niveau": 2,
+      "consigne": "Écris le verbe « être » à l’imparfait avec « nous ».",
+      "reponses_acceptees": [
+        "nous étions",
+        "étions"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FECR-0001",
+      "type": "mission_papier",
+      "etiquette": "F-ECR",
+      "sous_domaine": "écriture",
+      "niveau": 1,
+      "consigne": "Sur ton cahier, écris trois phrases sur ton voyage en train.",
+      "explication_adulte": false,
+      "duree_indicative_min": 10,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

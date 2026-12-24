@@ -1,0 +1,607 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-02",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 2 : mesures, vocabulaire, conjugaison",
+    "domaine_principal": "multi"
+  },
+  "exercices": [
+    {
+      "id": "S-MMES-0011",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 1,
+      "consigne": "Combien y a-t-il de centimètres dans 2 mètres ?",
+      "reponses_acceptees": [
+        "200"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "indice": "Un mètre, c’est 100 centimètres.",
+      "verif": {
+        "calcul": "2 × 100"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 1,
+      "consigne": "Une règle mesure 30 cm. Une autre règle mesure 15 cm. Quelle est la longueur totale, en cm ?",
+      "reponses_acceptees": [
+        "45"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "verif": {
+        "calcul": "30 + 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 1,
+      "consigne": "Combien y a-t-il de décimètres dans 4 mètres ?",
+      "reponses_acceptees": [
+        "40"
+      ],
+      "chiffres_max": 3,
+      "unite": "dm",
+      "indice": "Un mètre, c’est 10 décimètres.",
+      "verif": {
+        "calcul": "4 × 10"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "contenances",
+      "niveau": 2,
+      "consigne": "Combien y a-t-il de centilitres dans 3 litres ?",
+      "reponses_acceptees": [
+        "300"
+      ],
+      "chiffres_max": 3,
+      "unite": "cL",
+      "indice": "Un litre, c’est 100 centilitres.",
+      "verif": {
+        "calcul": "3 × 100"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "masses",
+      "niveau": 2,
+      "consigne": "Un gâteau pèse 300 g. Une tarte pèse 450 g. Quelle est la masse totale, en grammes ?",
+      "reponses_acceptees": [
+        "750"
+      ],
+      "chiffres_max": 3,
+      "unite": "g",
+      "verif": {
+        "calcul": "300 + 450"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0016",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 2,
+      "consigne": "Une corde de 7 m est coupée en morceaux de 50 cm. Combien de morceaux obtient-on ?",
+      "reponses_acceptees": [
+        "14"
+      ],
+      "chiffres_max": 3,
+      "unite": "morceaux",
+      "indice": "Transforme d’abord 7 m en centimètres.",
+      "verif": {
+        "calcul": "700 ÷ 50"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 3,
+      "consigne": "Combien y a-t-il de mètres dans 4 000 centimètres ?",
+      "reponses_acceptees": [
+        "40"
+      ],
+      "chiffres_max": 3,
+      "unite": "m",
+      "indice": "Un mètre, c’est 100 centimètres.",
+      "verif": {
+        "calcul": "4000 ÷ 100"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0018",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "contenances",
+      "niveau": 3,
+      "consigne": "Une bouteille contient 150 cL d’eau. On verse 4 verres de 25 cL. Combien de centilitres reste-t-il ?",
+      "reponses_acceptees": [
+        "50"
+      ],
+      "chiffres_max": 3,
+      "unite": "cL",
+      "indice": "Calcule d’abord ce que contiennent les 4 verres.",
+      "verif": {
+        "calcul": "150 − 4 × 25"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0019",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 3,
+      "consigne": "Un chemin mesure 4 km. Un randonneur a déjà marché 3 500 m. Combien de mètres lui reste-t-il ?",
+      "reponses_acceptees": [
+        "500"
+      ],
+      "chiffres_max": 3,
+      "unite": "m",
+      "indice": "Un kilomètre, c’est 1 000 mètres.",
+      "verif": {
+        "calcul": "4000 − 3500"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0011",
+      "type": "saisie_texte",
+      "etiquette": "F-REL",
+      "sous_domaine": "contraires",
+      "niveau": 1,
+      "consigne": "Écris le contraire du mot « grand ».",
+      "reponses_acceptees": [
+        "petit"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "indice": "C’est un mot de cinq lettres.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0012",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "synonymes",
+      "niveau": 1,
+      "consigne": "Quel mot veut dire presque la même chose que « petit » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "minuscule",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "énorme"
+        },
+        {
+          "id": "c",
+          "texte": "immense"
+        },
+        {
+          "id": "d",
+          "texte": "géant"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0013",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "ordre alphabétique",
+      "niveau": 1,
+      "consigne": "Quel mot vient en premier dans l’ordre alphabétique ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "arbre",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "lune"
+        },
+        {
+          "id": "c",
+          "texte": "fleur"
+        },
+        {
+          "id": "d",
+          "texte": "mer"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0014",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "familles de mots",
+      "niveau": 2,
+      "consigne": "Quel mot est de la même famille que « jardin » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "jardinier",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "jaguar"
+        },
+        {
+          "id": "c",
+          "texte": "jambon"
+        },
+        {
+          "id": "d",
+          "texte": "jeudi"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0015",
+      "type": "saisie_texte",
+      "etiquette": "F-REL",
+      "sous_domaine": "contraires",
+      "niveau": 2,
+      "consigne": "Écris le contraire du mot « joyeux ».",
+      "reponses_acceptees": [
+        "triste",
+        "malheureux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "indice": "Il commence par la lettre « t » ou par « m ».",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0016",
+      "type": "vrai_faux",
+      "etiquette": "F-REL",
+      "sous_domaine": "synonymes",
+      "niveau": 2,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "« lent » et « rapide » sont des synonymes.",
+      "reponse_attendue": false,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0017",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "préfixes",
+      "niveau": 3,
+      "consigne": "Quel mot veut dire le contraire de « possible » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "impossible",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "possibilité"
+        },
+        {
+          "id": "c",
+          "texte": "posséder"
+        },
+        {
+          "id": "d",
+          "texte": "posé"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0018",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "familles de mots",
+      "niveau": 3,
+      "consigne": "Quel mot n’est PAS de la même famille que « dent » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dessin",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "dentiste"
+        },
+        {
+          "id": "c",
+          "texte": "dentier"
+        },
+        {
+          "id": "d",
+          "texte": "dentifrice"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0019",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "synonymes",
+      "niveau": 3,
+      "consigne": "Quel mot veut dire presque la même chose que « fatigué » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "épuisé",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "affamé"
+        },
+        {
+          "id": "c",
+          "texte": "pressé"
+        },
+        {
+          "id": "d",
+          "texte": "étonné"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0011",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 1,
+      "consigne": "Écris le verbe « chanter » au présent avec « nous ».",
+      "reponses_acceptees": [
+        "nous chantons",
+        "chantons"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0012",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 1,
+      "consigne": "Écris le verbe « finir » au présent avec « tu ».",
+      "reponses_acceptees": [
+        "tu finis",
+        "finis"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0013",
+      "type": "qcm",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 1,
+      "consigne": "Quelle forme est au présent ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "il joue",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "il jouera"
+        },
+        {
+          "id": "c",
+          "texte": "il jouait"
+        },
+        {
+          "id": "d",
+          "texte": "il a joué"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0014",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "futur",
+      "niveau": 2,
+      "consigne": "Écris le verbe « manger » au futur avec « nous ».",
+      "reponses_acceptees": [
+        "nous mangerons",
+        "mangerons"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "indice": "Au futur, on garde le verbe en entier, puis on ajoute la fin.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0015",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "imparfait",
+      "niveau": 2,
+      "consigne": "Écris le verbe « parler » à l’imparfait avec « vous ».",
+      "reponses_acceptees": [
+        "vous parliez",
+        "parliez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0016",
+      "type": "qcm",
+      "etiquette": "F-CON",
+      "sous_domaine": "imparfait",
+      "niveau": 2,
+      "consigne": "Quelle forme est à l’imparfait ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nous chantions",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nous chantons"
+        },
+        {
+          "id": "c",
+          "texte": "nous chanterons"
+        },
+        {
+          "id": "d",
+          "texte": "nous avons chanté"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0017",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 3,
+      "consigne": "Écris le verbe « avoir » au présent avec « vous ».",
+      "reponses_acceptees": [
+        "vous avez",
+        "avez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0018",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "futur",
+      "niveau": 3,
+      "consigne": "Écris le verbe « aller » au futur avec « ils ».",
+      "reponses_acceptees": [
+        "ils iront",
+        "iront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0019",
+      "type": "vrai_faux",
+      "etiquette": "F-CON",
+      "sous_domaine": "imparfait",
+      "niveau": 3,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "« nous mangions » est un verbe à l’imparfait.",
+      "reponse_attendue": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+// serie.js : la série du week-end (adresses #serie : séance tirée au sort selon les choix du parent ; #serie-essai : parcours FIXE du lot d'essai).
+// Une séance = une liste d'étapes (top chrono, exercices à un seul essai, mission sur papier). Aucune donnée du tuteur n'est lue ni modifiée ; aucun statut ; rien n'alimente le moteur.
+// Les séances, les exercices déjà vus et les records sont dans `meta` (serie_seance:<id>, serie_index, serie_vus, serie_records) ; les choix du parent dans serie_selection et serie_reglages.
+// Le budget du jour est contrôlé à l'ouverture ET après chaque étape : au plafond du jour la séance s'arrête ; à la durée prévue, l'enfant peut finir ou continuer.
+import { chargerSerie } from './chargeur_serie.js';
+import { lireParFetch } from './chargeur_lots.js';
+import { lireReglages } from './reglages.js';
+import { normaliserReglages } from './serie_reglages.js';
+import { budgetDuJour, minutesRestantesPourSeance, normaliserSeance } from './budget_jour.js';
+import { texteRefus, TEXTES_ENFANT } from './serie_textes.js';
+import { nouvelleSeance, noterInteraction, ajouterResultat, terminerSeance, lireSeancesSerieDuJour, enregistrerSeanceSerie, CLE_INDEX } from './serie_depot.js';
+import { creerExerciceSerie } from './serie_exercice.js';
+import { creerTopChrono } from './serie_chrono.js';
+import { constituerReserve, composerSeance, normaliserSelection, etapesDuParcours } from './serie_tirage.js';
+import { CLE_RECORDS, majRecord, formaterTemps } from './serie_records.js';
+import { el, brancher, illustration } from './composants.js';
+import { dateLocale } from './session.js';
+import { typo } from './messages.js';
+
+export const CLE_VUS = 'serie_vus';
+export const CLE_SELECTION = 'serie_selection';
+const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
+const vraieSeanceTuteur = (s) => !!s && typeof s.debut_ms === 'number' && !!s.blocs;
+
+// Parcours FIXE : le premier ensemble qui a un parcours ; séance 1, 2... selon les séances déjà terminées de cet ensemble.
+export function choisirParcours(ensembles, termineesParEnsemble = {}) {
+  const ids = Object.keys(ensembles).filter((id) => Array.isArray(ensembles[id].parcours) && ensembles[id].parcours.length).sort();
+  if (!ids.length) return null;
+  const id = ids[0]; const parcours = ensembles[id].parcours; const numeros = [...new Set(parcours.map((p) => p.seance))].sort((a, b) => a - b);
+  const faites = termineesParEnsemble[id] || 0; const seance = numeros[faites % numeros.length];
+  return { id, seance, emplacements: parcours.filter((p) => p.seance === seance).sort((a, b) => a.emplacement - b.emplacement) };
+}
+
+// Décision après une étape (fonction pure, testée) : 'plafond' (arrêt : le plafond du jour est atteint), 'duree' (la durée prévue est écoulée : on propose de finir), ou null.
+export function decisionApresEtape({ seance, autresSeancesSerie = [], seancesTuteur = [], reglages, temps, maintenantMs, dureeAvertie = false, restantes }) {
+  if (restantes <= 0) return null;                                    // rien à décider : la séance est finie
+  const reste = minutesRestantesPourSeance({ seancesTuteur, seancesSerie: [...autresSeancesSerie, seance], reglages, temps, maintenantMs });
+  if (reste <= 0) return 'plafond';
+  const n = normaliserSeance(seance, temps, maintenantMs);
+  if (!dureeAvertie && n && n.actif_ms >= reglages.duree_seance_min * 60000) return 'duree';
+  return null;
+}
+
+export async function afficherSerie({ racine, depot, horloge, retour, lire = lireParFetch, mode = 'tirage', aleatoire = null }) {
+  vider(racine); racine.classList.add('large'); document.body.classList.add('enfant'); document.body.classList.remove('en-exercice');
+  const reglagesPres = await lireReglages(depot);
+  const ecran = (...noeuds) => { document.body.classList.add('enfant'); document.body.classList.remove('en-exercice'); vider(racine); racine.append(el('div', { classe: `ecran-enfant serie f-${reglagesPres.police}` }, ...noeuds)); };
+  const gros = (texte, fn, { id, sec = false } = {}) => { const b = el('button', { type: 'button', classe: `btn gros${sec ? ' sec' : ''}`, id, texte }); let pris = false; brancher(b, async () => { if (pris) return; pris = true; try { await fn(); } finally { pris = false; } }, reglagesPres.declenchement); return b; };
+  const sortie = (id, texte) => ecran(illustration(id === 'refus-serie' ? 'refus' : 'sortie'), el('h1', { texte: 'Série du week-end' }), el('p', { classe: 'grand', id, texte }), gros(TEXTES_ENFANT.retour_accueil, () => retour(), { id: 'retour-serie', sec: true }));
+  let contenu;
+  try { contenu = await chargerSerie({ lire }); }
+  catch (e) { console.error('serie', e); ecran(el('h1', { texte: 'Série du week-end' }), el('p', { classe: 'grand', id: 'erreur-serie', texte: TEXTES_ENFANT.contenu_illisible }), el('p', { classe: 'aide', id: 'detail-erreur-serie', texte: e && e.message ? e.message : String(e) }), gros(TEXTES_ENFANT.retour_accueil, () => retour(), { id: 'retour-serie', sec: true })); return; }
+  const config = contenu.configuration;
+  const { reglages } = normaliserReglages(await depot.lireMeta('serie_reglages'), config);
+  const maintenant = horloge.maintenant(); const date = dateLocale(maintenant);
+  const toutesSeances = await lireSeancesSerieDuJour(depot, date);
+  const seancesSerie = toutesSeances.filter((s) => s.mode !== 'essai');          // décision PM 80 : le parcours d'essai ne compte pas dans le budget du jour
+  const index = (await depot.lireMeta(CLE_INDEX)) || [];
+  let seance = toutesSeances.find((s) => !s.fin_ms && !s.fin && ((s.mode === 'essai') === (mode === 'essai'))) || null;           // séance ouverte aujourd'hui (du même genre) : on la reprend
+  const duJourTuteur = (await depot.lireSeancesDuJour(date)).filter(vraieSeanceTuteur);
+  const selection = normaliserSelection(await depot.lireMeta(CLE_SELECTION), contenu);
+  const exercices = new Map(); for (const ens of Object.values(contenu.ensembles)) for (const x of ens.exercices) exercices.set(x.id, x);
+
+  if (!seance) {
+    if (mode !== 'essai') {
+      const b = budgetDuJour({ seancesTuteur: duJourTuteur, seancesSerie, reglages, temps: config.temps, maintenantMs: maintenant });
+      if (!b.autorise) return sortie('refus-serie', typo(texteRefus(b, reglages)));
+    }
+    const graine = `${date}-${maintenant}`;
+    let plan;
+    if (mode === 'essai') {
+      const termineesParEnsemble = {};
+      for (const e of index) { const s = await depot.lireMeta(`serie_seance:${e.id}`); if (s && s.fin_ms && s.mode === 'essai') termineesParEnsemble[s.ensemble] = (termineesParEnsemble[s.ensemble] || 0) + 1; }
+      const choix = choisirParcours(contenu.ensembles, termineesParEnsemble);
+      if (!choix) return sortie('aucune-serie', TEXTES_ENFANT.aucune_serie);
+      plan = { mode: 'essai', ensemble: choix.id, numero: choix.seance, theme_id: contenu.ensembles[choix.id].en_tete.theme_id || null, etapes: etapesDuParcours(contenu.ensembles[choix.id], choix.seance, contenu.generateurs, graine), alertes: [] };
+    } else {
+      const vus = (await depot.lireMeta(CLE_VUS)) || {}; const records = (await depot.lireMeta(CLE_RECORDS)) || {};
+      const reserve = constituerReserve(contenu.ensembles, selection.theme_id);
+      const r = composerSeance({ reserve, etiquettes: contenu.etiquettes, selection, vus, composition: config.composition, dureeMin: reglages.duree_seance_min, graine, generateurs: contenu.generateurs, records, seuil: config.stock_bas_seuil });
+      plan = { mode: 'tirage', ensemble: 'TIRAGE', numero: null, theme_id: selection.theme_id, niveau: selection.niveau, etapes: r.etapes, alertes: r.alertes, etiquettes: r.etiquettes, domaines: r.domaines };
+      if (!r.etapes.length) return sortie('rien-a-jouer', TEXTES_ENFANT.rien_a_jouer);
+    }
+    seance = { ...nouvelleSeance({ id: `${date}-${maintenant}`, date, debut_ms: maintenant, ensemble: plan.ensemble, version_contenu_series: contenu.manifeste.version_contenu_series }), numero: plan.numero, mode: plan.mode, graine, plan };
+    await enregistrerSeanceSerie(depot, seance);
+  }
+  const plan = seance.plan; const etapes = plan.etapes;
+  const theme = plan.theme_id ? contenu.themes.get(plan.theme_id) : null;
+  const autres = seancesSerie.filter((s) => s.id !== seance.id);
+  const sauver = async (s) => { seance = s; await enregistrerSeanceSerie(depot, s); };
+  const note = (ms) => { seance = noterInteraction(seance, ms); };
+  let dureeAvertie = !!seance.duree_avertie;
+  const marquerVu = async (id) => { const vus = (await depot.lireMeta(CLE_VUS)) || {}; vus[id] = date; await depot.ecrireMeta(CLE_VUS, vus); };
+
+  async function terminer(raison = 'termine') {
+    await sauver(terminerSeance(seance, horloge.maintenant(), config.temps, raison));
+    ecran(illustration('fin'), el('h1', { id: 'fin-serie', texte: raison === 'plafond' ? TEXTES_ENFANT.fin_serie_plafond : TEXTES_ENFANT.fin_serie }), el('p', { classe: 'aide', texte: TEXTES_ENFANT.fin_pied }), gros(TEXTES_ENFANT.retour_accueil, () => retour(), { id: 'retour-serie' }));
+  }
+  // Passage à l'étape suivante, après contrôle du budget du jour (plafond) et de la durée prévue de la séance.
+  async function apres(i) {
+    if (i >= etapes.length) return terminer();
+    const d = seance.mode === 'essai' ? null : decisionApresEtape({ seance, autresSeancesSerie: autres, seancesTuteur: duJourTuteur, reglages, temps: config.temps, maintenantMs: horloge.maintenant(), dureeAvertie, restantes: etapes.length - i });
+    if (d === 'plafond') return terminer('plafond');
+    if (d === 'duree') {
+      dureeAvertie = true; await sauver({ ...seance, duree_avertie: true });
+      ecran(el('h1', { id: 'duree-ecoulee', texte: TEXTES_ENFANT.duree_ecoulee }), el('div', { classe: 'colonne' }, gros(TEXTES_ENFANT.duree_terminer, () => terminer(), { id: 'duree-terminer' }), gros(TEXTES_ENFANT.duree_continuer, () => etape(i), { id: 'duree-continuer', sec: true })));
+      return;
+    }
+    return etape(i);
+  }
+  async function etape(i) {
+    if (i >= etapes.length) return terminer();
+    const e = etapes[i]; const ex = e.id ? exercices.get(e.id) : null;
+    const base = { emplacement: e.emplacement, type: e.type, id: e.id || e.generateur_id, etiquette: ex ? ex.etiquette : (contenu.generateurs.get(e.generateur_id) || {}).etiquette, niveau: ex ? ex.niveau : e.niveau };
+    const suite = async (extra) => { await sauver(ajouterResultat(noterInteraction(seance, horloge.maintenant()), { ...base, ...extra })); if (e.id) await marquerVu(e.id); await apres(i + 1); };
+    if (e.type === 'top_chrono') {
+      document.body.classList.add('en-exercice'); vider(racine);
+      const c = creerTopChrono({ etape: e, generateurs: contenu.generateurs, reglages: reglagesPres, horloge, visible: selection.chrono_visible, surInteraction: note,
+        surFin: async (b) => {
+          try {
+            document.body.classList.remove('en-exercice');
+            const extra = { juste: null, passe: b.saute, saute: b.saute, categorie: e.categorie, graine: e.graine, temps_ms: b.temps_ms, repondues: b.repondues, erreurs: b.erreurs, operations: b.operations };
+            if (b.saute) { await suite(extra); return; }
+            const rec = majRecord((await depot.lireMeta(CLE_RECORDS)) || {}, { categorie: e.categorie, niveau: e.niveau, temps_ms: b.temps_ms, repondues: b.repondues, nombre: b.operations.length, date, graine: e.graine });
+            await depot.ecrireMeta(CLE_RECORDS, rec.records);
+            await sauver(ajouterResultat(noterInteraction(seance, horloge.maintenant()), { ...base, ...extra, record: rec.issue }));
+            const phrases = [illustration('chrono-resultat'), el('h1', { id: 'chrono-fini', texte: typo(TEXTES_ENFANT.chrono_fini(formaterTemps(b.temps_ms))) })];
+            const texteRecord = rec.issue === 'premier' ? TEXTES_ENFANT.chrono_record_premier : rec.issue === 'nouveau' ? TEXTES_ENFANT.chrono_record_nouveau : rec.issue === 'egal' ? TEXTES_ENFANT.chrono_record_egal : rec.issue === 'non_battu' ? TEXTES_ENFANT.chrono_record_autre(formaterTemps(rec.precedent_ms)) : TEXTES_ENFANT.chrono_non_compte;
+            phrases.push(el('p', { classe: 'grand', id: 'chrono-record', texte: typo(texteRecord) }));
+            ecran(...phrases, gros(TEXTES_ENFANT.continuer, () => apres(i + 1), { id: 'continuer-chrono' }));
+          } catch (err) { console.error('serie', err); }
+        } });
+      racine.append(c.noeud); return;
+    }
+    if (e.type === 'mission_papier') {
+      const noeuds = [illustration('mission'), el('h1', { id: 'titre-mission', texte: TEXTES_ENFANT.mission_titre }), el('p', { classe: 'grand', id: 'consigne-mission', texte: typo(ex.consigne) })];
+      if (ex.explication_adulte === true) noeuds.push(el('p', { classe: 'grand', id: 'explication-adulte', texte: typo(TEXTES_ENFANT.explication_adulte) }));
+      noeuds.push(el('p', { classe: 'aide', texte: TEXTES_ENFANT.mission_pied }), gros(TEXTES_ENFANT.c_est_fait, () => suite({ juste: null, passe: false, reponse: null, mission_faite: true }), { id: 'mission-faite' }));
+      ecran(...noeuds); return;
+    }
+    document.body.classList.add('en-exercice'); vider(racine);
+    const c = creerExerciceSerie({ ex, reglages: reglagesPres, horloge, aleatoire: aleatoire || undefined, surInteraction: note, surFin: async (bilan) => { try { await suite(bilan); } catch (err) { console.error('serie', err); } } });
+    racine.append(c.noeud); c.focus();
+  }
+  async function accueil() {
+    const noeuds = [illustration(theme ? `theme-${plan.theme_id}` : 'introduction'), el('h1', { id: 'titre-serie', texte: theme ? theme.titre : 'Série du week-end' })];
+    if (theme) for (const phrase of theme.introduction) noeuds.push(el('p', { classe: 'grand', texte: typo(phrase) }));
+    noeuds.push(el('div', { classe: 'colonne' }, gros(TEXTES_ENFANT.commencer, () => apres(Math.min(seance.emplacements.length, etapes.length)), { id: 'commencer-serie' }), gros(TEXTES_ENFANT.retour_accueil, () => retour(), { id: 'retour-serie', sec: true })));
+    ecran(...noeuds);
+  }
+  await accueil();
+}

@@ -1,0 +1,40 @@
+// chargeur_serie.js : charge le contenu « série » embarqué (contenu/series) et REFUSE tout contenu invalide.
+// Mêmes règles que l'outil de validation : le noyau (regles_serie.mjs) est la copie identique de celui de l'outil. Contrôles : manifeste, empreintes SHA-256, en-têtes, étiquettes, thèmes,
+// générateurs, configuration, ensembles et exercices. Aucun avertissement ne bloque ; ils sont rendus pour la page technique et le parent.
+// La fonction de lecture est injectée (lire(chemin) -> ArrayBuffer/Uint8Array) : le navigateur y met fetch, les tests Node y mettent readFile.
+import { empreinte } from './chargeur_lots.js';
+import { validerContenu } from './regles_serie.mjs';
+
+export const DOSSIER_SERIES = './contenu/series/';
+const F_MANIFESTE = 'manifeste_series.json';
+const TIRAGES_CHARGEMENT = 40;     // contrôle des générateurs au chargement (l'outil de l'expert en fait 500 ; ici la reproductibilité et les 12 opérations suffisent)
+
+export class ErreurSerie extends Error { constructor(code, message, details = []) { super(message); this.name = 'ErreurSerie'; this.code = code; this.details = details; } }
+const decoder = new TextDecoder('utf-8', { fatal: true });
+const versVue = (o) => (o instanceof Uint8Array ? o : new Uint8Array(o));
+
+// Retourne { manifeste, etiquettes, themes, generateurs, configuration, ensembles: { id_ensemble: {en_tete, exercices, parcours?} }, avertissements, stats }.
+export async function chargerSerie({ lire, base = DOSSIER_SERIES, subtle, tirages = TIRAGES_CHARGEMENT } = {}) {
+  const fichiers = new Map();
+  let man;
+  try { const o = versVue(await lire(base + F_MANIFESTE)); fichiers.set(F_MANIFESTE, { texte: decoder.decode(o), sha256: '' }); man = JSON.parse(fichiers.get(F_MANIFESTE).texte); }
+  catch (_) { throw new ErreurSerie('manifeste_illisible', 'Le manifeste des séries est illisible ou absent.'); }
+  if (!man || !Array.isArray(man.fichiers)) throw new ErreurSerie('manifeste_invalide', 'Le manifeste des séries n’a pas la forme attendue.');
+  for (const e of man.fichiers) {
+    if (!e || typeof e.fichier !== 'string' || !/^[A-Za-z0-9_\-]+(\/[A-Za-z0-9_\-]+)*\.json$/.test(e.fichier)) throw new ErreurSerie('manifeste_invalide', 'Le manifeste des séries cite un nom de fichier non permis.');
+    let o; try { o = versVue(await lire(base + e.fichier)); } catch (_) { throw new ErreurSerie('fichier_introuvable', `${e.fichier} : fichier introuvable ou illisible.`); }
+    let texte; try { texte = decoder.decode(o); } catch (_) { throw new ErreurSerie('fichier_illisible', `${e.fichier} : texte illisible.`); }
+    fichiers.set(e.fichier, { texte, sha256: await empreinte(o, subtle) });
+  }
+  const r = validerContenu({ fichiers }, { tirages });
+  if (!r.ok) throw new ErreurSerie('contenu_refuse', `Le contenu des séries est refusé (${r.erreurs.length} erreur(s)) : ${r.erreurs.slice(0, 3).map((e) => `${e.fichier}${e.id ? ' / ' + e.id : ''} : ${e.message}`).join(' ; ')}`, r.erreurs);
+  const lu = (nom) => JSON.parse(fichiers.get(nom).texte);
+  const unique = (role) => { const e = man.fichiers.find((x) => x.role === role); return e ? lu(e.fichier) : null; };
+  const ensembles = {};
+  for (const e of man.fichiers.filter((x) => x.role === 'ensemble')) ensembles[e.id_ensemble] = lu(e.fichier);
+  const etiq = unique('etiquettes'); const generateurs = unique('generateurs'); const themes = unique('themes');
+  return {
+    manifeste: man, configuration: unique('configuration'), ensembles, avertissements: r.avertissements, stats: r.stats,
+    etiquettes: new Map(etiq.etiquettes.map((x) => [x.code, x])), themes: new Map(themes.themes.map((x) => [x.id, x])), generateurs: new Map(generateurs.generateurs.map((x) => [x.id, x])),
+  };
+}

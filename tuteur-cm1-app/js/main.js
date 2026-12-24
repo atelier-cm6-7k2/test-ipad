@@ -7,6 +7,8 @@ import { resumerExport, validerExport } from './format.js';
 import { VERSION_APP } from './version.js';
 import { afficherSeanceTechnique } from './seance_technique.js';
 import { afficherSeanceEnfant } from './seance_enfant.js';
+import { afficherSerie } from './serie.js';
+import { INTITULE_CARTE } from './serie_textes.js';
 import { preparerEtatTest } from './etat_test.js';
 import { afficherZoneParent } from './zone_parent.js';
 import { CLE_PERSISTANCE } from './parent.mjs';
@@ -34,8 +36,10 @@ async function afficher() {
     const e = await estimerStockage(); if (e) lignes.push(`Espace utilisé : ${(e.utilise / 1048576).toFixed(1)} Mo sur ${(e.quota / 1048576).toFixed(0)} Mo`);
     infos.textContent = lignes.join('\n');
   };
+  racine.append(carte('Accueil de l’enfant', el('p', { class: 'aide', texte: 'L’icône ouvre l’accueil de l’enfant. Cette page technique s’ouvre depuis la zone parent (bouton « Page technique »).' }), btn('Retour à l’accueil de l’enfant', async () => { globalThis.location.hash = ''; }, true)));
   racine.append(carte('Zone parent (4d-1)', el('p', { class: 'aide', texte: 'Sauvegarde, tableau des niveaux, remise à zéro, versions. Depuis l’accueil de l’enfant : appui long dans le coin en bas à droite.' }), btn('Ouvrir la zone parent', async () => { globalThis.location.hash = '#parent'; }, false)));
   racine.append(carte('Séance de l’enfant (4c-2)', el('p', { class: 'aide', texte: 'Les vrais écrans : accueil, ordre des blocs, exercices, révisions, point fragile, fin. Une vraie séance, enregistrée sur cet iPad.' }), btn('Ouvrir la séance', async () => { globalThis.location.hash = '#seance'; }, false)));
+  racine.append(carte(INTITULE_CARTE, el('p', { class: 'aide', texte: 'Séance du week-end tirée au sort selon les choix du parent (top chrono, exercices à un seul essai, mission sur papier). Les choix se font dans la zone parent. Aucune donnée du tuteur n’est modifiée.' }), btn('Ouvrir la série', async () => { globalThis.location.hash = '#serie'; }), btn('Parcours d’essai fixe', async () => { globalThis.location.hash = '#serie-essai'; }, true)));
   racine.append(carte('Séance technique (4c-1)', el('p', { class: 'aide', texte: 'Joue une vraie séance, enregistrée sur cet iPad, avec des écrans minimaux. Les écrans de l’enfant arrivent en 4c-2.' }), btn('Ouvrir la séance technique', async () => { globalThis.location.hash = '#seance-technique'; }, false)));
   const titreEtat = el('h2', { texte: 'État' }); let appuis = 0; const outilsTest = el('section', { class: 'carte', id: 'outils-test', hidden: '' }, el('h2', { texte: 'Outils de test (cachés)' }),
     el('p', { class: 'aide', texte: 'Efface TOUTES les données de cet iPad (une copie de sécurité est gardée) et prépare un état de test où le point à renforcer existe.' }),
@@ -93,17 +97,24 @@ async function demarrer() {
     await maj.demarrer();
     // Protection du stockage demandée à chaque ouverture ; la réponse est notée (jamais supposée) et lue dans la zone parent.
     demanderPersistance().then((p) => depot.ecrireMeta(CLE_PERSISTANCE, { ...p, date: new Date(horloge.maintenant()).toISOString() })).catch(() => {});
-    await route();
+    fileRoutes = fileRoutes.then(() => route());
+    await fileRoutes;
   } catch (e) {
     racine.replaceChildren(el('div', { class: 'bandeau' }, el('strong', { texte: 'Le stockage n’est pas disponible. ' }), el('span', { texte: e && e.message ? e.message : String(e) })));
   }
 }
 async function route() {
-  document.body.classList.remove('parent');   // la zone parent masque l'en-tête technique ; les autres écrans le retrouvent
-  if (globalThis.location.hash === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; }, ouvrirParent: () => { globalThis.location.hash = '#parent'; } });
-  else if (globalThis.location.hash === '#parent') await afficherZoneParent({ racine, depot, horloge, maj, retour: () => { globalThis.location.hash = '#seance'; } });
-  else if (globalThis.location.hash === '#seance-technique') await afficherSeanceTechnique({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = ''; } });
-  else await afficher();
+  document.body.classList.remove('parent', 'enfant', 'en-exercice');   // la zone parent masque l'en-tête technique ; les autres écrans le retrouvent
+  const h = globalThis.location.hash;
+  if (h === '#technique') { await afficher(); return; }          // serie-1f (décision 91) : la page technique a sa propre adresse
+  if (h === '' || h === '#' || h === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; }, ouvrirParent: () => { globalThis.location.hash = '#parent'; }, ouvrirSerie: () => { globalThis.location.hash = '#serie'; }, ouvrirTechnique: () => { globalThis.location.hash = '#technique'; } });
+  else if (h === '#serie') await afficherSerie({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; } });
+  else if (h === '#serie-essai') await afficherSerie({ racine, depot, horloge, mode: 'essai', retour: () => { globalThis.location.hash = ''; } });
+  else if (h === '#parent') await afficherZoneParent({ racine, depot, horloge, maj, retour: () => { globalThis.location.hash = ''; }, ouvrirTechnique: () => { globalThis.location.hash = '#technique'; } });
+  else if (h === '#seance-technique') await afficherSeanceTechnique({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = '#technique'; } });
+  else await afficher();                                                  // adresse inconnue : page technique (jamais une page blanche)
 }
-globalThis.addEventListener('hashchange', () => { if (depot) route().catch((e) => dire(e && e.message ? e.message : String(e), 'etat-ko')); });
+// Les changements d'adresse sont traités l'un après l'autre : un écran encore en cours de chargement ne peut pas écraser celui qui le suit (serie-1f : l'accueil charge le contenu avant de s'afficher).
+let fileRoutes = Promise.resolve();
+globalThis.addEventListener('hashchange', () => { if (depot) fileRoutes = fileRoutes.then(() => route()).catch((e) => dire(e && e.message ? e.message : String(e), 'etat-ko')); });
 demarrer();

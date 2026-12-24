@@ -1,0 +1,142 @@
+/* style_enfant.css : aspect des écrans de l'ENFANT (tuteur et Série du week-end), serie-1f (décisions PM 93 et 94).
+   Valeurs du guide de style v1.2 (« Archipel du Cartographe ») rangées en variables. Chaque règle commence par `body.enfant` :
+   la zone parent (`body.parent`) et la page technique (sans classe) ne changent pas. Aucune image, aucune police à télécharger, aucune animation sur les écrans d'exercice. */
+body.enfant {
+  --encre: #1B2A38; --trait: #3C5568; --parchemin: #F4EBD5; --mer: #CFE6F0;
+  --action: #1F5F7A; --action-appuye: #174A60; --lampe: #FFD84D;
+  --juste-fond: #DDEFD3; --juste-bord: #3E7A3A; --pasencore-fond: #F6E3BD; --pasencore-bord: #8B5E34;
+  --inactif-fond: #D5DEE4;
+  --police-titre: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, sans-serif;
+  --police-corps: system-ui, -apple-system, sans-serif;
+  --corps: 24px;                      /* corps et boutons 24 ; consigne 28 ; titre 34 ; réponse saisie 32 */
+  --espace: 16px;
+  background: var(--mer); color: var(--encre); font: 400 var(--corps)/1.4 var(--police-corps);
+}
+body.enfant .f-grande { --corps: 30px; }          /* police agrandie ×1,25 */
+body.enfant .f-tres_grande { --corps: 36px; }     /* ×1,5 */
+
+/* ----- Écrans de passage : contenu centré dans l'écran, une colonne, 16 px au moins entre les éléments ----- */
+body.enfant #racine { max-width: 1040px; padding: 8px 16px; }
+body.enfant:not(.en-exercice) #racine { min-height: calc(100vh - 56px); min-height: calc(100dvh - 56px); display: flex; align-items: center; justify-content: center; }
+body.enfant .ecran-enfant { width: 100%; max-width: 760px; margin: 0 auto; padding: 16px 0; display: flex; flex-direction: column; align-items: center; gap: var(--espace); text-align: center; }
+body.enfant .ecran-enfant > * { margin-top: 0; margin-bottom: 0; }
+body.enfant .ecran-enfant h1, body.enfant .exercice.chrono h1 { font: 700 34px/1.25 var(--police-titre); color: var(--encre); margin: 0; }
+body.enfant .ecran-enfant .grand, body.enfant .exercice.chrono .grand { font: 400 28px/1.4 var(--police-corps); color: var(--encre); margin: 0; }
+body.enfant .ecran-enfant .aide, body.enfant .exercice .aide { font: 400 var(--corps)/1.4 var(--police-corps); color: var(--trait); margin: 0; }
+body.enfant .ecran-enfant .colonne, body.enfant .exercice.chrono .colonne { display: flex; flex-direction: column; align-items: center; gap: var(--espace); margin: 0; }
+body.enfant .ligne, body.enfant .actions { gap: var(--espace); }
+body.enfant .carte { background: var(--parchemin); border: 3px solid var(--trait); border-radius: 24px; box-shadow: none; padding: 20px 24px; margin: 0; }
+body.enfant .ecran-enfant .carte-matiere { margin: 0; max-width: 520px; width: 100%; padding: 24px 20px; }
+body.enfant .ecran-enfant .carte-matiere h2 { font: 700 34px/1.2 var(--police-titre); margin: 4px 0 0; }
+body.enfant .ecran-enfant .etiquette { font: 600 var(--corps)/1.3 var(--police-titre); color: var(--trait); }
+body.enfant .ecran-enfant .pied-terminer { margin-top: var(--espace); }
+body.enfant .bandeau { background: var(--pasencore-fond); border: 3px solid var(--pasencore-bord); color: var(--encre); }
+
+/* Bande d'illustration (serie-1g, décision PM 100) : cadre 1080 × 320 en haut de l'écran, 1080 px de large au plus, 40 % de la hauteur de l'écran au plus.
+   Vide : invisible. Rien de cliquable (pointer-events: none). Si la place manque, c'est la bande qui rétrécit (flex-shrink, min-height 0), jamais le texte ni les boutons. */
+body.enfant .illustration:empty { display: none; }
+body.enfant .illustration { flex: 0 1 auto; min-height: 0; width: 100%; max-width: 1080px; max-height: 40vh; max-height: 40dvh; aspect-ratio: 1080 / 320; margin: 0 auto; pointer-events: none; overflow: hidden; border-radius: 0 0 24px 24px; }
+body.enfant .illustration svg { display: block; width: 100%; height: 100%; pointer-events: none; }
+body.enfant.en-exercice .illustration { display: none; }                   /* jamais de décor pendant un exercice */
+@media (prefers-reduced-motion: reduce) { body.enfant .illustration svg { animation: none; } body.enfant * { transition: none !important; } }
+
+/* ----- Boutons : hauteur 64, largeur 140 au moins, coin 16, écart 16, texte 24 semi-gras ----- */
+body.enfant .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; min-width: 140px; padding: 12px 28px; font: 600 var(--corps)/1.2 var(--police-titre);
+  color: #fff; background: var(--action); border: 3px solid var(--action); border-radius: 16px; text-align: center; }
+body.enfant .btn.sec { color: var(--encre); background: var(--parchemin); border: 3px solid var(--trait); }
+body.enfant .btn:active { color: #fff; background: var(--action-appuye); border-color: var(--action-appuye); }
+body.enfant .btn[aria-disabled="true"], body.enfant .btn[disabled] { color: var(--trait); background: var(--inactif-fond); border-color: var(--inactif-fond); opacity: 1; }
+body.enfant .btn.gros { min-width: 260px; font-size: var(--corps); }
+body.enfant .btn:focus-visible, body.enfant .touche:focus-visible, body.enfant .choix-gros:focus-visible, body.enfant .case:focus-visible { outline: 6px solid var(--lampe); outline-offset: 2px; box-shadow: 0 0 0 2px var(--encre); }
+
+/* ----- Exercices et calculs du top chrono : panneau centré, question et réponses rapprochées, aucun décor ----- */
+body.enfant.en-exercice #racine { padding-top: clamp(8px, 3vh, 32px); }
+body.enfant .exercice { --touche: 64px; font-size: var(--corps); display: grid; grid-template-columns: minmax(0, 1fr); justify-content: center; align-items: start; gap: var(--espace);
+  width: fit-content; max-width: min(960px, 100%); margin: 0 auto; padding: 20px 32px; background: var(--parchemin); border: 3px solid var(--trait); border-radius: 24px; }
+body.enfant .exercice.t56 { --touche: 56px; } body.enfant .exercice.t64 { --touche: 64px; } body.enfant .exercice.t72 { --touche: 72px; }
+@media (orientation: landscape) {
+  body.enfant .exercice { grid-template-columns: minmax(260px, 460px) auto; column-gap: 40px; }
+  body.enfant .exercice.g-saisie_texte, body.enfant .exercice.g-qcm, body.enfant .exercice.g-vrai_faux { grid-template-columns: minmax(0, 640px); }
+  body.enfant .exercice.exemple { grid-template-columns: minmax(0, 720px); }
+}
+/* Top chrono : une seule colonne (introduction, calcul, clavier), centrée. */
+body.enfant .exercice.chrono, body.enfant .exercice.serie.chrono { grid-template-columns: minmax(0, 560px); text-align: center; justify-items: center; }
+body.enfant .exercice.chrono > * { margin: 0; width: 100%; }
+body.enfant .exercice.chrono .btn { width: auto; }
+body.enfant .exercice.chrono .reponse { align-items: center; }
+body.enfant .operation-chrono { font: 700 72px/1.1 var(--police-titre); color: var(--encre); margin: 0; }
+body.enfant .temps-chrono { font: 600 var(--corps)/1.2 var(--police-titre); color: var(--trait); }
+body.enfant .enonce { display: flex; flex-direction: column; gap: var(--espace); min-width: 0; }
+body.enfant .consigne { font: 600 28px/1.35 var(--police-corps); color: var(--encre); margin: 0; }
+body.enfant .affirmation { font: 700 28px/1.3 var(--police-corps); color: var(--encre); background: var(--mer); border-radius: 16px; padding: 12px 16px; margin: 0; }
+body.enfant .unite-serie { font: 400 var(--corps)/1.3 var(--police-corps); color: var(--trait); margin: 0; }
+body.enfant .reponse { display: flex; flex-direction: column; gap: var(--espace); align-items: stretch; }
+body.enfant .affichage { min-height: 120px; }
+body.enfant .case { font: 700 32px/1 var(--police-titre); color: var(--encre); background: #fff; border: 3px solid var(--trait); border-radius: 16px; min-height: 64px; }
+body.enfant .case.active { border-color: var(--action); box-shadow: 0 0 0 4px var(--lampe); }
+body.enfant .touche { font: 600 32px/1 var(--police-titre); color: var(--encre); background: #fff; border: 3px solid var(--trait); border-radius: 16px; }
+body.enfant .touche:active { background: var(--mer); }
+body.enfant .touche.action { background: var(--mer); font-size: 32px; }
+body.enfant .clavier { gap: 8px; }
+body.enfant .choix-gros { min-height: 64px; padding: 12px 20px; font: 600 var(--corps)/1.25 var(--police-titre); color: var(--encre); background: #fff; border: 3px solid var(--trait); border-radius: 16px; }
+body.enfant .choix-gros .coche { border-color: var(--trait); }
+body.enfant .choix-gros.choisi { border-color: var(--action); background: var(--mer); box-shadow: 0 0 0 4px var(--lampe); }
+body.enfant .choix-gros.choisi .coche { background: var(--action); border-color: var(--action); }
+body.enfant .champ { font: 400 32px/1.3 var(--police-corps); color: var(--encre); border: 3px solid var(--trait); border-radius: 16px; background: #fff; }
+body.enfant .aides { font: 400 var(--corps)/1.4 var(--police-corps); }
+
+/* Retours : jamais de rouge ; une icône (« ✓ » pour juste) et des mots, pas la couleur seule. */
+body.enfant .retour { min-height: calc(1.35em + 26px); margin: 0; padding: 10px 16px; border-radius: 12px; font: 600 var(--corps)/1.35 var(--police-corps); color: var(--encre); border-left: 0; }
+body.enfant .retour:empty { background: transparent; padding: 0 16px; }
+body.enfant .retour.juste { background: var(--juste-fond); border: 3px solid var(--juste-bord); }
+body.enfant .retour.juste::before { content: "✓ "; font-weight: 700; }
+body.enfant .retour.info { background: var(--mer); border: 3px solid var(--trait); }
+body.enfant .retour.neutre, body.enfant .exercice.serie .retour-serie.neutre { background: var(--pasencore-fond); border: 3px solid var(--pasencore-bord); color: var(--encre); }
+body.enfant .exercice.serie .retour-serie.juste { background: var(--juste-fond); border: 3px solid var(--juste-bord); padding: 10px 16px; }
+body.enfant .retour:empty, body.enfant .retour-serie:empty { border: 0; }
+
+/* « Suivant » prend la place de « Valider » : même case de la grille, donc la page ne bouge pas. */
+body.enfant .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+body.enfant .actions .valider, body.enfant .actions .suivant { grid-column: 1 / -1; grid-row: 1; font-size: var(--corps); }
+body.enfant .actions .btn.cache:not(.valider):not(.suivant) { display: inline-flex !important; visibility: hidden; }   /* « Indice » et « Je passe » gardent leur place */
+body.enfant .saisie-clavier.clavier-masque .clavier { display: grid; visibility: hidden; }                              /* le clavier garde sa place */
+
+/* Top chrono : « Valider » et « Je passe » côte à côte, retour d'une ligne, pour que le calcul et le clavier tiennent en 810 px de haut. */
+body.enfant .exercice.chrono .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+body.enfant .exercice.chrono .actions .valider { grid-column: 1; grid-row: 1; }
+body.enfant .exercice.chrono .actions .passe { grid-column: 2; grid-row: 1; }
+body.enfant .exercice.chrono .retour { min-height: 1.4em; padding-top: 4px; padding-bottom: 4px; }
+body.enfant .exercice.chrono .affichage { min-height: 88px; }
+body.enfant .exercice.chrono .operation-chrono { font-size: 64px; }
+
+/* Jamais de rouge sur les écrans de l'enfant : un message d'erreur technique reste sobre (encre sur « pas encore »). */
+body.enfant .etat-ko, body.enfant .etat-att, body.enfant .msg.etat-ko { color: var(--encre); background: var(--pasencore-fond); border: 3px solid var(--pasencore-bord); border-radius: 12px; padding: 10px 16px; }
+body.enfant .etat-ok { color: var(--encre); }
+
+
+/* ----- serie-1g : fond parchemin sur les écrans de passage (101) ; bande en haut ; boutons côte à côte en paysage (courrier 17) ----- */
+body.enfant:not(.en-exercice) { background: var(--parchemin); }
+body.enfant:not(.en-exercice) .carte { background: #FBF6E9; }
+body.enfant:not(.en-exercice) #racine { max-width: none; padding: 0; }
+body.enfant:not(.en-exercice) #racine.exercice { padding: 8px 16px; }
+body.enfant:not(.en-exercice) .ecran-enfant { max-width: none; height: calc(100vh - 56px); height: calc(100dvh - 56px); padding: 0 16px 16px; gap: var(--espace); justify-content: flex-start; overflow-y: auto; }
+body.enfant:not(.en-exercice) .ecran-enfant > * { flex-shrink: 0; max-width: 760px; }
+body.enfant:not(.en-exercice) .ecran-enfant > .illustration { flex-shrink: 1; max-width: 1080px; width: calc(100% + 32px); margin-left: -16px; margin-right: -16px; }
+body.enfant:not(.en-exercice) .ecran-enfant > :first-child:not(.illustration), body.enfant:not(.en-exercice) .ecran-enfant > .illustration + * { margin-top: auto; }
+body.enfant:not(.en-exercice) .ecran-enfant::after { content: ''; flex: 0 0 0; margin-top: auto; }   /* ressort du bas : le contenu est centré dans la place restante sous la bande */
+@media (orientation: landscape) {
+  body.enfant:not(.en-exercice) .ecran-enfant:not(.f-grande):not(.f-tres_grande) .colonne { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: var(--espace); }
+}
+body.enfant .ecran-enfant.f-grande .colonne, body.enfant .ecran-enfant.f-tres_grande .colonne { align-items: stretch; width: 100%; max-width: 480px; }
+@media (orientation: portrait) { body.enfant .ecran-enfant .colonne { align-items: stretch; width: 100%; max-width: 480px; } }
+
+/* ----- serie-1g : animations de l'habillage (note du concepteur, décision 94) : une seule fois, 1 s au plus, jamais en boucle, écrans de passage seulement ; aucun son ----- */
+@keyframes hab-arrivee { from { transform: translateX(-60px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes hab-allume { from { opacity: .25; } to { opacity: 1; } }
+body.enfant .hab-anime .bateau { animation: hab-arrivee 1s ease-out 1 both; }
+body.enfant .hab-anime .lampe, body.enfant .hab-anime .faisceau { animation: hab-allume 1s ease-out 1 both; }
+@media (prefers-reduced-motion: reduce) { body.enfant .hab-anime .bateau, body.enfant .hab-anime .lampe, body.enfant .hab-anime .faisceau { animation: none !important; } }
+
+/* ----- serie-1h (décision 110) : accueil en portrait ou police agrandie : « Commencer » et les deux autres boutons ont la même largeur ----- */
+@media (orientation: portrait) { body.enfant .ecran-enfant > .btn { width: 100%; max-width: 480px; align-self: center; } }
+body.enfant .ecran-enfant.f-grande > .btn, body.enfant .ecran-enfant.f-tres_grande > .btn { width: 100%; max-width: 480px; align-self: center; }

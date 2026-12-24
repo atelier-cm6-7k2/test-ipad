@@ -1,9 +1,11 @@
 // composants.js : composants de l'enfant, réutilisés tels quels en 4c : énoncé, figure, saisie fraction / nombre (clavier de l'écran),
 // saisie texte (clavier du système), QCM, vrai/faux, retour, aides. Le texte est toujours écrit par textContent (jamais de HTML).
 // La mise en forme est dans style.css ; les tailles dépendent de classes (t56, t64, t72, f-grande...), jamais d'attributs style (CSP stricte).
-import { etatVide, appliquer, complet, manque, valeur, annonce } from './etat_clavier.js';
+import { complet, manque, valeur, annonce } from './etat_clavier.js';
+import { etatVide, appliquer } from './etat_clavier_serie.js';
 import { appliquerFlux, etatInitial, dureeEssai, resultat as resultatFlux, NIVEAUX_AIDE } from './flux.js';
 import { dessinerFigure } from './figures.js';
+import { DESSINS } from './habillage_svg.js';
 import { MESSAGES, BOUTONS, typo, reponseEtait } from './messages.js';
 import { classerReponse } from './moteur/classification.mjs';
 import { adapterReponse } from './tolerances.mjs';
@@ -16,6 +18,22 @@ export function el(nom, props = {}, ...enfants) {
   for (const c of enfants) if (c) e.append(c);
   return e;
 }
+// Bande d'illustration (serie-1g, décisions 100 à 102) : le dessin du concepteur est inséré en ligne (une seule copie par écran, construit par createElementNS) ; emplacement sans dessin : div vide, invisible.
+// La classe hab-anime déclenche les animations de style_enfant.css (une fois, 1 s au plus, désactivées si l'iPad demande de réduire les animations).
+const NS_SVG = 'http://www.w3.org/2000/svg';
+function noeudSvg([balise, attrs, enfants, texte]) {
+  const e = document.createElementNS(NS_SVG, balise);
+  for (const [k, v] of Object.entries(attrs)) { if (k === 'xmlns' || k === 'role' || k === 'aria-labelledby') continue; e.setAttribute(k, v); }
+  if (texte) e.textContent = texte;
+  for (const c of enfants) e.append(noeudSvg(c));
+  return e;
+}
+export function illustration(nom) {
+  const d = document.createElement('div'); d.className = 'illustration'; d.setAttribute('data-illustration', nom); d.setAttribute('aria-hidden', 'true');
+  const arbre = DESSINS[nom];
+  if (arbre) { const svg = noeudSvg(arbre); svg.setAttribute('focusable', 'false'); d.append(svg); d.classList.add('hab-anime'); }
+  return d;
+}
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
 
 // Activation d'une touche : au relâchement (click : valable aussi pour VoiceOver et le clavier) ou au toucher (pointerdown, sans double prise).
@@ -26,8 +44,8 @@ export function brancher(b, fn, declenchement) {
 }
 
 // ---------- Clavier de fractions / de nombres (état : etat_clavier.js, validé en 4b-1b) ----------
-export function creerClavier({ mode, reglages, surChange, surTouche }) {
-  let e = etatVide(mode);
+export function creerClavier({ mode, reglages, surChange, surTouche, chiffresMax }) {
+  let e = etatVide(mode, chiffresMax);   // chiffresMax absent : 3 chiffres, comme avant
   const caseNum = el('button', { type: 'button', classe: 'case', id: 'case-num' }); const caseDen = el('button', { type: 'button', classe: 'case', id: 'case-den' });
   const affichage = el('div', { classe: 'affichage' });
   if (mode === 'fraction') affichage.append(el('div', { classe: 'fraction' }, caseNum, el('div', { classe: 'barre' }), caseDen)); else affichage.append(caseNum);

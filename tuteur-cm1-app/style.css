@@ -113,3 +113,39 @@ body.parent header { display: none; } #carte-sauvegarde .ligne { align-items: ce
 .liste-carte li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 4px; border-bottom: 1px solid #d8dee9; font-size: 22px; }
 .liste-carte li:last-child { border-bottom: 0; }
 .statut-carte { font-weight: 600; text-align: right; }
+
+/* Série du week-end (étape 3) : exercice court, un seul essai, jamais de rouge */
+.exercice.serie .retour-serie.neutre { color: #1e293b; background: #f1f5f9; border-left: 6px solid #64748b; padding: 10px 12px; }
+.exercice.serie .retour-serie.juste { background: #ecfdf5; padding: 10px 12px; }
+.unite-serie { font-size: .95em; color: #475569; margin: 4px 0; }
+.suite-nombres { font-size: 2.2em; font-weight: 700; letter-spacing: .02em; text-align: center; margin: 12px 0; color: #0f172a; }
+.suite-motifs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 12px 0; }
+.case-motif { width: 96px; height: 96px; display: flex; align-items: center; justify-content: center; border: 3px solid #94a3b8; border-radius: 12px; background: #fff; font-size: 2.2em; font-weight: 700; color: #475569; }
+.case-motif.manquante { border-style: dashed; border-color: var(--bleu); }
+.case-motif .motif, .choix-gros .motif { width: 80px; height: 80px; }
+.choix-gros .motif { flex: none; width: 56px; height: 56px; }
+.motif .motif-forme { stroke: #0f172a; stroke-width: 6; }
+.motif .motif-plein .motif-forme { fill: #0f172a; } .motif .motif-vide .motif-forme { fill: #fff; }
+.motif .motif-fond { fill: #fff; } .motif .motif-hachure { stroke: #0f172a; }
+.motif .mc-c1 .motif-forme { stroke: #1d4ed8; } .motif .mc-c2 .motif-forme { stroke: #b45309; } .motif .mc-c3 .motif-forme { stroke: #047857; } .motif .mc-c4 .motif-forme { stroke: #7e22ce; } .motif .mc-c5 .motif-forme { stroke: #475569; }
+.ecran-enfant.serie .aide { font-size: 1.05em; color: #475569; margin: 10px 0 18px; }
+/* case à 4 chiffres : plus large que les 3 chiffres du tuteur */
+.exercice.serie .case { min-width: 140px; width: auto; padding: 0 14px; }
+
+/* Série du week-end (étapes 4 à 6) : top chrono, écran « Thèmes de la semaine », carte parent. Aucun rouge. */
+.exercice.serie.chrono { text-align: center; }
+.operation-chrono { font-size: 3.2em; font-weight: 700; margin: 12px 0; letter-spacing: .04em; color: #0f172a; }
+.temps-chrono { font-size: 1.4em; color: #475569; margin: 4px 0; font-variant-numeric: tabular-nums; }
+.exercice.serie.chrono .retour-serie.info { min-height: 1.4em; background: transparent; }
+.btn.choisi { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+.btn[aria-disabled="true"] { opacity: .45; }
+.liste-etiquettes { list-style: none; padding: 0; margin: 4px 0 12px; }
+.liste-etiquettes li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 6px 0; }
+.liste-etiquettes .btn { min-height: 44px; min-width: 44px; }
+.liste-etiquettes .stock { font-size: .95em; color: #475569; }
+.etiquette-grisee { color: #64748b; font-size: .95em; }
+.reglage { align-items: center; gap: 10px; }
+.reglage .nom-reglage { min-width: 14em; }
+.reglage .btn { min-width: 52px; min-height: 44px; font-size: 1.3em; }
+#carte-serie ul { padding-left: 1.2em; }
+#carte-serie li { margin: 6px 0; }

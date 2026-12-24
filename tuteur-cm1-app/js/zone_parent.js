@@ -12,12 +12,14 @@ import { rngSysteme } from './moteur/rng.mjs';
 import { ouvrirNiveau } from './moteur/statuts.mjs';
 import { alertesParent, niveauxRestants } from './moteur/alertes.mjs';
 import { creerContexteMoteur } from './contexte.js';
+import { carteSerieParent } from './serie_parent.js';
+import { afficherThemesSemaine } from './serie_themes.js';
 import { compteur, seanceVideDuJour, rienATravailler, indicateursContenu, dateReculee, nomsNiveaux, calculParent, rappelSauvegarde, tableauNiveaux, reponsesToleres, messageStockage, premiereDate, CLE_DERNIER_EXPORT, CLE_PERSISTANCE, SEUIL_RAPPEL_JOURS } from './parent.mjs';
 
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
 const jjmm = (d) => (d ? `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}` : '—');
 
-export async function afficherZoneParent({ racine, depot, horloge, retour, rng = rngSysteme, maj = creerMiseAJour() }) {
+export async function afficherZoneParent({ racine, depot, horloge, retour, ouvrirTechnique = null, rng = rngSysteme, maj = creerMiseAJour() }) {
   document.body.classList.remove('enfant', 'en-exercice'); document.body.classList.add('parent'); racine.classList.remove('large'); vider(racine);
   const msg = el('p', { classe: 'msg', id: 'msg-parent', role: 'status', 'aria-live': 'polite' });
   const dire = (t, k = '') => { msg.textContent = t; msg.className = 'msg ' + k; };
@@ -99,6 +101,14 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, rng =
 
     if (rap.afficher) conteneur.append(carte('Pensez à sauvegarder', 'rappel-sauvegarde', el('p', { classe: 'grand', texte: rap.texte }), el('p', { classe: 'aide', texte: `Cela fait ${SEUIL_RAPPEL_JOURS} jours ou plus. Exportez la sauvegarde (bouton ci-dessous) et gardez le fichier hors de l’iPad.` })));
 
+    // Série du week-end (étapes 4 à 6) : résumé, thèmes de la semaine et réglages, lancement. Une erreur de lecture du contenu des séries n'empêche jamais le reste de la zone parent.
+    try {
+      const ouvrirThemes = async () => { vider(conteneur); await afficherThemesSemaine({ racine: conteneur, depot, horloge, retour: async () => { await rafraichirAffichage(); }, lancer: () => { globalThis.location.hash = '#serie'; } }); };
+      // Emplacement posé tout de suite ; la carte s'y ajoute quand le contenu des séries est lu (le reste de la zone parent n'attend pas).
+      const emplacementSerie = el('div', { id: 'emplacement-serie' }); conteneur.append(emplacementSerie);
+      carteSerieParent({ depot, horloge, ouvrirThemes, lancer: () => { globalThis.location.hash = '#serie'; } }).then((c) => { emplacementSerie.append(c); }).catch((e) => { console.error('serie parent', e); });
+    } catch (e) { console.error('serie parent', e); }
+
     // Sauvegarde
     const fichier = el('input', { type: 'file', accept: 'application/json,.json', id: 'fichier-import', 'aria-label': 'Fichier de sauvegarde à importer' });
     const zoneImport = el('div', { id: 'zone-import' });
@@ -157,6 +167,7 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, rng =
       el('li', { id: 'v-appli', texte: `Application : ${VERSION_APP}` }), el('li', { id: 'v-cache', texte: `Cache hors ligne : ${v && v.version ? v.version : 'inconnu'}` }), el('li', { id: 'v-moteur', texte: `Moteur : ${VERSION_MOTEUR}` }),
       el('li', { id: 'v-contenu', texte: `Contenu : ${lots.length} lots, ${lots.reduce((s, l) => s + (l.exercices || 0), 0)} exercices` }), el('li', { id: 'v-format', texte: `Format de sauvegarde : ${VERSION_FORMAT}` })),
       lots.length ? el('details', {}, el('summary', { texte: 'Détail des lots' }), el('p', { classe: 'aide', id: 'v-lots', texte: lots.map((l) => l.version_lot).join(' · ') })) : null));
+    conteneur.append(carte('Page technique', 'carte-technique', el('p', { classe: 'aide', texte: 'Importer une sauvegarde, chercher une mise à jour, séance technique et outils de test.' }), btn('Page technique', async () => { if (ouvrirTechnique) ouvrirTechnique(); else globalThis.location.hash = '#technique'; }, { id: 'ouvrir-technique', sec: true })));
     conteneur.append(el('div', { classe: 'ligne' }, btn('Quitter la zone parent', async () => retour(), { id: 'quitter-parent', sec: true })));
   }
 
