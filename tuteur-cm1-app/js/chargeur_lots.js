@@ -82,6 +82,10 @@ export const lireParFetch = async (chemin) => {
   const r = await fetch(chemin); if (!r.ok) throw new Error('HTTP ' + r.status); return new Uint8Array(await r.arrayBuffer());
 };
 
+// serie-2b : lecture d'un fichier de la couche « plaisir » (texte ou JSON), par le même lecteur unique (chemins relatifs de l'application seulement).
+export const lireTexteParFetch = async (chemin) => new TextDecoder('utf-8').decode(await lireParFetch(chemin));
+export const lireJsonParFetch = async (chemin) => JSON.parse(await lireTexteParFetch(chemin));
+
 // ---------- Données hors lots : référentiel, prérequis, messages (4c-1) ----------
 // Même contrôle d'intégrité que les lots : empreinte SHA-256 du manifeste de données, puis JSON lisible, puis forme minimale.
 export async function chargerDonnees({ lire, base = './contenu/', subtle } = {}) {

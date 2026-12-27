@@ -99,7 +99,6 @@ body { touch-action: manipulation; -webkit-touch-callout: none; }
 body.enfant header { display: none; }
 
 /* 4d-1 : zone parent et coin d'entrée (sans libellé visible, appui long) */
-.coin-parent { position: fixed; right: 0; bottom: 0; width: 72px; height: 72px; background: transparent; border: 0; padding: 0; opacity: 0; -webkit-touch-callout: none; user-select: none; touch-action: none; }
 .tableau { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 17px; } .tableau caption { text-align: left; font-weight: 700; padding: 4px 0; font-size: 18px; }
 .tableau th, .tableau td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #cbd5e1; } .tableau thead th { border-bottom: 2px solid #475569; }
 .grand { font-size: 20px; line-height: 1.4; } #contenu-parent h3 { font-size: 18px; margin: 14px 0 4px; }
@@ -149,3 +148,22 @@ body.parent header { display: none; } #carte-sauvegarde .ligne { align-items: ce
 .reglage .btn { min-width: 52px; min-height: 44px; font-size: 1.3em; }
 #carte-serie ul { padding-left: 1.2em; }
 #carte-serie li { margin: 6px 0; }
+
+/* serie-2c : compte rendu, notes et progrès (zone parent seulement). Pas de rouge : le statut est écrit en mots. */
+.liste-cr { list-style: none; padding: 0; margin: .6rem 0; display: grid; gap: .5rem; }
+.liste-cr .btn { width: 100%; text-align: left; white-space: normal; }
+.cr-ligne h3 { margin: 0 0 .4rem; font-size: 1.05rem; }
+.cr-choix { list-style: none; padding: 0; margin: .3rem 0; display: grid; gap: .3rem; }
+.cr-choix-li.bon { font-weight: 600; }
+.cr-operations li.faux { font-weight: 600; }
+.cr-note { margin-top: .6rem; padding-top: .5rem; border-top: 1px solid #c9d3dc; }
+.cr-note-texte { width: 100%; box-sizing: border-box; }
+.progres-defile { overflow-x: auto; }
+.progres-table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.progres-table th, .progres-table td { border: 1px solid #c9d3dc; padding: .35rem .4rem; text-align: center; }
+.progres-table th[scope=row], .progres-table thead th:first-child { text-align: left; }
+/* serie-2e : trois indices (bouton, texte d'attente, indices ouverts). Aucune animation, aucun clignotement. */
+.exercice.serie .indices-serie { margin: 6px 0; }
+.exercice.serie .indice-ouvert { margin: 6px 0; padding: 8px 12px; background: #f1f5f9; border-left: 6px solid #64748b; border-radius: 6px; }
+.exercice.serie .indice-attente { margin: 2px 0 6px; }
+.exercice.serie .indice-bouton { margin: 8px 0 4px; }

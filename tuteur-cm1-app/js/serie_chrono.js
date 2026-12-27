@@ -16,7 +16,7 @@ export function creerTopChrono({ etape, generateurs, reglages, horloge, visible 
   const racine = el('section', { classe: `exercice serie chrono f-${reglages.police}`, 'data-chrono': gen.id });
   const note = () => { if (surInteraction) surInteraction(horloge.maintenant()); };
   let termine = false; let debut_ms = null; let pause_ms = 0; let masque_depuis = null; let minuteur = null;
-  const donnees = [];
+  const donnees = []; let debut_calcul = null;   // serie-2c : temps passé sur chaque calcul (compte rendu du parent)
 
   const vider = () => { while (racine.firstChild) racine.removeChild(racine.firstChild); };
   const bouton = (texte, classe, fn, id) => { const b = el('button', { type: 'button', classe: `btn ${classe || ''}`.trim(), id }); b.textContent = texte; brancher(b, fn, reglages.declenchement); return b; };
@@ -46,7 +46,7 @@ export function creerTopChrono({ etape, generateurs, reglages, horloge, visible 
 
   function calcul(i) {
     if (i >= n) return conclure(false);
-    vider(); passage(false); const op = operations[i];
+    vider(); passage(false); const op = operations[i]; debut_calcul = horloge.maintenant();
     const compteur = el('p', { classe: 'aide', id: 'compteur-chrono', texte: TEXTES_ENFANT.chrono_compteur(i + 1, n) });
     const affichage = el('p', { classe: 'operation-chrono', id: 'operation-chrono', texte: typo(op.affichage) });
     const info = el('p', { classe: 'retour retour-serie info', role: 'status' });
@@ -63,7 +63,7 @@ export function creerTopChrono({ etape, generateurs, reglages, horloge, visible 
 
   function enregistrer(i, op, donnee) {
     if (termine) return;
-    donnees.push({ cle: op.cle, affichage: op.affichage, reponse: op.reponse, donnee, juste: donnee === null ? null : donnee === op.reponse });
+    donnees.push({ cle: op.cle, affichage: op.affichage, reponse: op.reponse, donnee, juste: donnee === null ? null : donnee === op.reponse, temps_ms: debut_calcul === null ? null : Math.max(0, horloge.maintenant() - debut_calcul) });
     note(); calcul(i + 1);
   }
 

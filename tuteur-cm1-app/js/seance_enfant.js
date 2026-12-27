@@ -13,6 +13,10 @@ import { lignesCarte } from './carte.mjs';
 import { texteMessage, definirVariante, varianteDepuisSeances, MA_CARTE } from './textes.js';
 import { typo, BOUTONS } from './messages.js';
 import { TEXTES_ENFANT } from './serie_textes.js';
+import { lireEtat, estActif, tresorEnAttente, enregistrerFinSeance } from './plaisir.mjs';
+import { TEXTES_PLAISIR } from './plaisir_ecrans.js';
+import { evaluerBadges, blocBadgesFin } from './plaisir_badges.js';
+import { dateLocale } from './session.js';
 
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
 const NOM_MATIERE = { FRA: 'Les fractions', ACC: 'L’accord sujet-verbe' };
@@ -59,20 +63,21 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour, ouv
 
   // ---- E1 : accueil ----
   // Entrée de la zone parent : un coin SANS libellé, appui long de 1,5 s (sur l'accueil seulement). Le calcul de contrôle se fait dans la zone parent.
-  const coinParent = () => {
+  // serie-1j (décision 142) : un petit bouton « Parents » (44 points au moins) remplace l'appui long ; la porte de la zone parent est le code (zone_parent.js).
+  const boutonParents = () => {
     if (!ouvrirParent) return null;
-    const c = el('button', { type: 'button', id: 'coin-parent', classe: 'coin-parent', 'aria-label': 'Zone parent (appui long)' }); let t = null;
-    const stop = () => { if (t) { clearTimeout(t); t = null; } };
-    c.addEventListener('pointerdown', () => { stop(); t = setTimeout(() => { t = null; ouvrirParent(); }, 1500); });
-    for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) c.addEventListener(ev, stop);
-    c.addEventListener('contextmenu', (e) => e.preventDefault());
-    return c;
+    const b = el('button', { type: 'button', id: 'parents', classe: 'btn-parents', texte: 'Parents' });
+    b.addEventListener('click', () => ouvrirParent());
+    return b;
   };
   // « Ma carte » (4e-1) : liste en lecture seule, ouverte par un bouton de l'accueil (jamais pendant un exercice). Un appui sur une ligne ne fait rien.
   const boutonCarte = () => gros(MA_CARTE.titre, () => ecranCarte(), { id: 'ma-carte', sec: true });
   // serie-1f (décision 92) : accès à la Série du week-end, visible tous les jours ; le refus du budget du jour s'affiche dans la série elle-même.
   const boutonSerie = () => (ouvrirSerie ? gros(TEXTES_ENFANT.serie_accueil, () => ouvrirSerie(), { id: 'serie-weekend', sec: true }) : null);
-  const colonneAccueil = (...b) => el('div', { classe: 'colonne boutons-accueil' }, ...b.filter(Boolean));
+  // serie-2b : boutons de la couche « Avatar, badges et trésors », seulement si le parent l'a allumée (sinon rien : l'accueil est identique à serie-2a).
+  let boutonsPlaisir = [];
+  const lireBoutonsPlaisir = async () => { const e = await lireEtat(depot); if (!estActif(e)) return []; const b = []; if (tresorEnAttente(e)) b.push(gros(TEXTES_PLAISIR.tresor_attend, () => { globalThis.location.hash = '#tresor'; }, { id: 'tresor-attend' })); b.push(gros(TEXTES_PLAISIR.ma_vitrine, () => { globalThis.location.hash = '#vitrine'; }, { id: 'ma-vitrine', sec: true })); return b; };
+  const colonneAccueil = (...b) => el('div', { classe: 'colonne boutons-accueil' }, ...b.filter(Boolean), ...boutonsPlaisir);
   async function ecranCarte() {
     const etat = await depot.lireMeta('etat_moteur').catch(() => null);
     const regions = lignesCarte({ etat, statutsAffiches: MA_CARTE.statuts, libelleNiveau: (n) => MA_CARTE.niveau.replace('{n}', n) });
@@ -86,10 +91,11 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour, ouv
     let sit = await session.charger();
     if (sit.type === 'ancienne') { await session.cloturerAncienne(); sit = await session.charger(); }       // décision PM Q-C7 : l'enfant n'a rien à décider
     await majVariante(sit.seance && sit.seance.id);
+    boutonsPlaisir = await lireBoutonsPlaisir();
     const carteMatiere = (m) => el('div', { classe: 'carte carte-matiere', id: 'carte-matiere' }, el('p', { classe: 'etiquette', texte: 'Aujourd’hui' }), el('h2', { texte: NOM_MATIERE[m] }));
-    if (sit.type === 'reprise') return ecran(illustration('accueil'), el('h1', { texte: 'On continue !' }), carteMatiere(sit.seance.matiere), gros('Reprendre', () => demarrerCapture().then(avancer), { id: 'reprendre' }), colonneAccueil(boutonCarte(), boutonSerie()), coinParent());
-    if (sit.type === 'terminee_aujourdhui') return ecran(illustration('accueil'), el('div', { classe: 'carte' }, el('p', { classe: 'grand', id: 'limite-jour', texte: sit.bonus_fait ? msg('limite_jour') : sit.seance && sit.seance.fin === 'terminee_par_enfant' ? msg('fin_arretee') : msg('limite_jour_une_seance') })), colonneAccueil(boutonCarte(), boutonSerie()), coinParent());   // serie-1f : plus de bouton « Fermer » (l'accueil EST l'écran d'ouverture, il n'y a plus d'écran où fermer)
-    return ecran(illustration('accueil'), el('h1', { id: 'texte-accueil', texte: msg('accueil') }), carteMatiere(sit.matiere), gros('Commencer', async () => { const o = await session.commencer(); demarrerCapture(); await ecranMessages('Le Gardien', textesDe((o.messages || []).filter((m) => !(o.reprises || []).some((r) => r.competence_id === m.competence_id && m.message === INVIT[r.type_defi]))), avancer); }, { id: 'commencer' }), colonneAccueil(boutonCarte(), boutonSerie()), coinParent());   // défi repris : pas de nouvelle invitation, l'écran de rappel s'en charge
+    if (sit.type === 'reprise') return ecran(illustration('accueil'), el('h1', { texte: 'On continue !' }), carteMatiere(sit.seance.matiere), gros('Reprendre', () => demarrerCapture().then(avancer), { id: 'reprendre' }), colonneAccueil(boutonCarte(), boutonSerie()), boutonParents());
+    if (sit.type === 'terminee_aujourdhui') return ecran(illustration('accueil'), el('div', { classe: 'carte' }, el('p', { classe: 'grand', id: 'limite-jour', texte: sit.bonus_fait ? msg('limite_jour') : sit.seance && sit.seance.fin === 'terminee_par_enfant' ? msg('fin_arretee') : msg('limite_jour_une_seance') })), colonneAccueil(boutonCarte(), boutonSerie()), boutonParents());   // serie-1f : plus de bouton « Fermer » (l'accueil EST l'écran d'ouverture, il n'y a plus d'écran où fermer)
+    return ecran(illustration('accueil'), el('h1', { id: 'texte-accueil', texte: msg('accueil') }), carteMatiere(sit.matiere), gros('Commencer', async () => { const o = await session.commencer(); demarrerCapture(); await ecranMessages('Le Gardien', textesDe((o.messages || []).filter((m) => !(o.reprises || []).some((r) => r.competence_id === m.competence_id && m.message === INVIT[r.type_defi]))), avancer); }, { id: 'commencer' }), colonneAccueil(boutonCarte(), boutonSerie()), boutonParents());   // défi repris : pas de nouvelle invitation, l'écran de rappel s'en charge
   }
   const demarrerCapture = async () => { if (arreterCapture) arreterCapture(); arreterCapture = capturerInteractions(session); };
 
@@ -179,7 +185,10 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour, ouv
     // E9 (4d-3) : une phrase sur ce qui a été fait (la matière, jamais de chiffre ni de score), puis la phrase de suite. Rien après une séance arrêtée par l'enfant ni un écran vide.
     const sc = session.seance(); const matiere = sc && sc.matiere;
     const fait = !f.vide && f.raison !== 'terminee_par_enfant' && f.raison !== 'entretien_libre' && (f.temps_actif_ms || 0) > 0 && matiere ? texteMessage(donnees.messages, 'fin_travaille_' + matiere) : '';
-    ecran(el('div', { classe: 'carte' }, f.raison === 'cloture' ? el('p', { classe: 'grand', id: 'texte-fin-proche', texte: msg('fin_proche') }) : null, fait ? el('p', { classe: 'grand', id: 'texte-fin-fait', texte: fait }) : null, el('p', { classe: 'grand', id: 'texte-fin', texte }), interrompu ? el('p', { classe: 'grand', id: 'texte-defi-interrompu', texte: interrompu }) : null), gros('Fermer', async () => retour(), { id: 'fermer' }));
+    // serie-2b (décision 180) : séance terminée = écran de fin atteint ; pas une séance arrêtée par l'enfant, ni un écran vide. Réglage éteint : rien n'est lu ni écrit.
+    let boutonTresor = null; let blocBadges = null; const sc2 = session.seance();
+    if (!f.vide && f.raison !== 'terminee_par_enfant' && sc2 && sc2.id) { const dj = dateLocale(horloge.maintenant()); const r = await enregistrerFinSeance(depot, { source: 'tuteur', id: sc2.id, date: dj }).catch(() => null); if (r && r.nouvelle) { const bs = await evaluerBadges(depot, { date: dj }).catch(() => []); if (bs.length) blocBadges = blocBadgesFin(bs); } if (r && r.tresor) boutonTresor = gros(TEXTES_PLAISIR.tresor_attend, () => { globalThis.location.hash = '#tresor'; }, { id: 'tresor-attend' }); }
+    ecran(el('div', { classe: 'carte' }, f.raison === 'cloture' ? el('p', { classe: 'grand', id: 'texte-fin-proche', texte: msg('fin_proche') }) : null, fait ? el('p', { classe: 'grand', id: 'texte-fin-fait', texte: fait }) : null, el('p', { classe: 'grand', id: 'texte-fin', texte }), interrompu ? el('p', { classe: 'grand', id: 'texte-defi-interrompu', texte: interrompu }) : null), blocBadges, boutonTresor, gros('Fermer', async () => retour(), { id: 'fermer' }));
   }
   await accueil();
 }

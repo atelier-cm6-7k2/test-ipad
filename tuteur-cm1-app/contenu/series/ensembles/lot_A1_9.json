@@ -1,0 +1,48 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-09",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 9 : missions papier à manipuler",
+    "domaine_principal": "multi"
+  },
+  "exercices": [
+    {
+      "id": "S-MMES-0020",
+      "type": "mission_papier",
+      "etiquette": "M-MES",
+      "sous_domaine": "mesurer des objets",
+      "niveau": 1,
+      "consigne": "Cherche trois objets dans la maison. Mesure chacun avec une règle ou un mètre. Écris sur ta feuille les trois longueurs, de la plus courte à la plus longue.",
+      "explication_adulte": false,
+      "duree_indicative_min": 10,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FECR-0012",
+      "type": "mission_papier",
+      "etiquette": "F-ECR",
+      "sous_domaine": "chercher des mots",
+      "niveau": 1,
+      "consigne": "Choisis une lettre. Fais le tour d’une pièce et trouve cinq objets dont le nom commence par cette lettre. Écris leurs noms sur ta feuille.",
+      "explication_adulte": false,
+      "duree_indicative_min": 10,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0030",
+      "type": "mission_papier",
+      "etiquette": "L-LOG",
+      "sous_domaine": "ranger selon une règle",
+      "niveau": 2,
+      "consigne": "Prends six objets différents. Pose-les en ligne selon une règle de ton choix (taille, couleur, poids…). Un adulte cherche ta règle. Puis explique-la-lui.",
+      "explication_adulte": true,
+      "duree_indicative_min": 10,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

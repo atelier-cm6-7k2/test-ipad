@@ -1,0 +1,308 @@
+{
+ "en_tete": {
+  "format": "tuteur-cm1-indices",
+  "schema_version": 1
+ },
+ "indices": {
+  "S-MPB-0001": [
+   "Tous les wagons ont le même nombre de places. On cherche toutes les places ensemble.",
+   "Chaque wagon apporte le même nombre de places.",
+   "Multiplie le nombre de places d’un wagon par le nombre de wagons."
+  ],
+  "S-MDUR-0001": [
+   "On cherche l’heure d’arrivée du train.",
+   "Commence par ajouter les heures.",
+   "Ajoute ensuite les minutes. Si tu dépasses 60 minutes, cela fait une heure de plus."
+  ],
+  "S-MPB-0014": [
+   "Toutes les rangées sont pareilles. On cherche le nombre total de fauteuils.",
+   "Chaque rangée apporte le même nombre de fauteuils.",
+   "Multiplie le nombre de rangées par le nombre de fauteuils d’une rangée."
+  ],
+  "S-MPB-0015": [
+   "Chaque élève reçoit le même nombre de stylos. On cherche combien chacun en reçoit.",
+   "C’est un partage : chacun doit avoir pareil.",
+   "Divise le nombre de stylos par le nombre d’élèves."
+  ],
+  "S-MPB-0016": [
+   "On cherche le prix des livres et des cahiers, tous ensemble.",
+   "Occupe-toi d’abord des livres, puis des cahiers.",
+   "Pour chaque objet, multiplie le prix par le nombre acheté. Puis additionne les deux prix."
+  ],
+  "S-MPB-0017": [
+   "On cherche combien de crayons il reste après la distribution.",
+   "Calcule d’abord le nombre de crayons commandés.",
+   "Multiplie le nombre de boîtes par les crayons d’une boîte. Puis enlève les crayons distribués."
+  ],
+  "S-MPB-0018": [
+   "On cherche combien de salades le jardinier a plantées, au total.",
+   "Calcule d’abord les salades plantées en rangées.",
+   "Multiplie le nombre de rangées par les salades d’une rangée. Puis ajoute les salades de plus."
+  ],
+  "S-MPB-0019": [
+   "On cherche combien de voyageurs sont dans le train après la gare.",
+   "Suis l’histoire dans l’ordre : certains descendent, puis d’autres montent.",
+   "Enlève les voyageurs qui descendent. Puis ajoute ceux qui montent."
+  ],
+  "S-MDUR-0014": [
+   "On veut écrire cette durée en minutes seulement, sans les heures.",
+   "Une heure, c’est 60 minutes.",
+   "Change d’abord les heures en minutes. Puis ajoute les minutes qui restent."
+  ],
+  "S-MDUR-0015": [
+   "On cherche l’heure à laquelle le cours se termine.",
+   "Cherche d’abord combien de minutes il faut pour arriver à l’heure pleine.",
+   "Enlève ces minutes de la durée du cours. Ajoute ce qui reste après l’heure pleine."
+  ],
+  "S-MDUR-0016": [
+   "On cherche combien de minutes passent entre le départ et l’arrivée du train.",
+   "Avance par étapes : d’abord jusqu’à l’heure pleine suivante.",
+   "Compte les minutes de chaque étape, puis additionne-les. Une heure entière, c’est 60 minutes."
+  ],
+  "S-MDUR-0017": [
+   "On cherche l’heure d’arrivée du voyage.",
+   "Commence par ajouter les heures.",
+   "Ajoute ensuite les minutes. Si tu dépasses 60 minutes, cela fait une heure de plus."
+  ],
+  "S-MDUR-0018": [
+   "On veut savoir combien d’heures il y a dans tous ces jours.",
+   "Une journée entière a 24 heures.",
+   "Multiplie le nombre de jours par les heures d’une journée."
+  ],
+  "S-MDUR-0019": [
+   "On cherche combien de minutes le bus roule entre le départ et l’arrivée.",
+   "Avance par étapes : d’abord jusqu’à l’heure pleine suivante.",
+   "Compte les minutes de chaque étape, puis additionne-les. Une heure entière, c’est 60 minutes."
+  ],
+  "S-MMES-0014": [
+   "On veut passer des litres aux centilitres.",
+   "Un litre, c’est 100 centilitres.",
+   "Multiplie le nombre de litres par les centilitres d’un litre."
+  ],
+  "S-MMES-0015": [
+   "On cherche combien pèsent le gâteau et la tarte, mis ensemble.",
+   "Les deux masses sont déjà en grammes.",
+   "Additionne la masse du gâteau et la masse de la tarte."
+  ],
+  "S-MMES-0016": [
+   "On coupe la corde en morceaux pareils. On cherche combien de morceaux.",
+   "Mets d’abord la corde et les morceaux dans la même unité. Un mètre, c’est 100 centimètres.",
+   "Écris la corde en centimètres. Puis cherche combien de fois un morceau entre dedans."
+  ],
+  "S-MMES-0017": [
+   "On veut passer des centimètres aux mètres.",
+   "Un mètre, c’est 100 centimètres.",
+   "Cherche combien de mètres entiers tu peux faire avec tous ces centimètres."
+  ],
+  "S-MMES-0018": [
+   "On cherche l’eau qui reste dans la bouteille après avoir rempli les verres.",
+   "Calcule d’abord l’eau versée dans tous les verres.",
+   "Multiplie le nombre de verres par l’eau d’un verre. Puis enlève cette eau de la bouteille."
+  ],
+  "S-MMES-0019": [
+   "On cherche la longueur qu’il reste à marcher, en mètres.",
+   "Mets d’abord les deux longueurs en mètres. Un kilomètre, c’est 1 000 mètres.",
+   "Écris le chemin en mètres. Puis enlève ce qui est déjà marché."
+  ],
+  "S-MPER-0014": [
+   "Le tour du carré mesure 36 m. On cherche la longueur d’un seul côté.",
+   "Un carré a 4 côtés égaux.",
+   "Partage le tour du carré en autant de parts égales qu’il y a de côtés."
+  ],
+  "S-MPER-0015": [
+   "On cherche combien de carreaux de 1 cm² couvrent le rectangle.",
+   "Regarde combien il y a de rangées, et combien de carreaux dans une rangée.",
+   "Multiplie le nombre de rangées par le nombre de carreaux d’une rangée."
+  ],
+  "S-MPER-0016": [
+   "On cherche la longueur du tour du rectangle.",
+   "Un rectangle a 2 longueurs et 2 largeurs.",
+   "Additionne une longueur et une largeur : c’est la moitié du tour. Puis prends le double."
+  ],
+  "S-MPER-0017": [
+   "On cherche combien de carreaux de 1 cm² couvrent la grille.",
+   "Regarde combien il y a de rangées, et combien de carreaux dans une rangée.",
+   "Multiplie le nombre de rangées par le nombre de carreaux d’une rangée."
+  ],
+  "S-MPER-0018": [
+   "On cherche la longueur de clôture pour faire le tour du jardin.",
+   "Un rectangle a 2 longueurs et 2 largeurs.",
+   "Additionne une longueur et une largeur : c’est la moitié du tour. Puis prends le double."
+  ],
+  "S-MPER-0019": [
+   "On cherche la longueur du tour du carré.",
+   "Un carré a 4 côtés égaux.",
+   "Multiplie la longueur d’un côté par le nombre de côtés."
+  ],
+  "S-MPRO-0014": [
+   "Les croissants coûtent tous le même prix. On cherche le prix de 5 croissants.",
+   "Cherche d’abord le prix d’un seul croissant.",
+   "Divise le prix connu par le nombre de croissants. Puis multiplie par le nombre voulu."
+  ],
+  "S-MPRO-0015": [
+   "On cherche la quantité de riz pour 6 personnes.",
+   "Cherche d’abord la quantité pour une seule personne.",
+   "Divise la quantité connue par le nombre de personnes. Puis multiplie par le nombre voulu."
+  ],
+  "S-MPRO-0016": [
+   "Le cycliste garde la même vitesse. On cherche la distance faite en 4 heures.",
+   "Il fait la même distance à chaque heure.",
+   "Multiplie la distance faite en une heure par le nombre d’heures."
+  ],
+  "S-MPRO-0017": [
+   "On cherche le prix de 12 crayons, tous pareils.",
+   "Le prix d’un seul crayon ne tombe pas juste. Cherche un petit paquet plus pratique.",
+   "Trouve le prix de la moitié des crayons connus. Cherche combien de ces paquets il te faut."
+  ],
+  "S-MPRO-0018": [
+   "La machine fabrique le même nombre de jouets chaque jour. On cherche les jouets faits en 5 jours.",
+   "Cherche d’abord combien de jouets elle fabrique en un seul jour.",
+   "Divise les jouets par le nombre de jours. Puis multiplie par le nombre de jours voulu."
+  ],
+  "S-MPRO-0019": [
+   "On cherche le prix de 8 kg de pommes.",
+   "Cherche d’abord le prix d’un seul kilo.",
+   "Divise le prix connu par le nombre de kilos. Puis multiplie par le nombre de kilos voulu."
+  ],
+  "S-MDON-0014": [
+   "On cherche combien de livres on a lus pendant les quatre jours.",
+   "Il faut utiliser les livres de tous les jours.",
+   "Additionne les livres des quatre jours, un jour après l’autre."
+  ],
+  "S-MDON-0015": [
+   "On cherche le jour où l’on a lu le moins de livres.",
+   "Regarde le nombre de livres de chaque jour, l’un après l’autre.",
+   "Compare les nombres deux par deux : garde toujours le plus petit. Puis lis son jour."
+  ],
+  "S-MDON-0016": [
+   "On compare jeudi et lundi : combien de livres en plus le jeudi.",
+   "Garde seulement les nombres de livres de ces deux jours.",
+   "Cherche la différence : enlève le plus petit nombre du plus grand."
+  ],
+  "S-MDON-0017": [
+   "On cherche de combien la température a monté entre 7 h et midi.",
+   "Garde seulement les températures de 7 h et de midi.",
+   "Cherche la différence : enlève la température du matin de celle de midi."
+  ],
+  "S-MDON-0018": [
+   "On cherche la classe qui a le plus d’élèves.",
+   "Lis le nombre d’élèves de chaque classe.",
+   "Compare les nombres deux par deux : garde toujours le plus grand. Puis lis sa classe."
+  ],
+  "S-MDON-0019": [
+   "On cherche combien d’élèves ont répondu au sondage, tous choix ensemble.",
+   "Chaque élève a fait un seul choix. Il faut compter tous les choix.",
+   "Additionne les élèves des trois choix."
+  ],
+  "S-LLOG-0029": [
+   "On cherche l’animal le moins lourd des trois.",
+   "Compare deux animaux à la fois, en suivant les deux phrases.",
+   "Le chat est plus lourd que le lapin : ce n’est donc pas lui. Compare les deux autres animaux."
+  ],
+  "S-MPB-0024": [
+   "Chaque sachet reçoit le même nombre de bonbons. On cherche combien il y en a dans un sachet.",
+   "C’est un partage : chaque sachet doit avoir pareil.",
+   "Divise le nombre de bonbons par le nombre de sachets."
+  ],
+  "S-MPB-0025": [
+   "On cherche combien de pommes il reste après la vente.",
+   "Calcule d’abord les pommes récoltées en tout.",
+   "Additionne les pommes des deux jours. Puis enlève les pommes vendues."
+  ],
+  "S-MPB-0026": [
+   "Toutes les rangées sont pareilles. On cherche le nombre total de places.",
+   "Chaque rangée apporte le même nombre de places.",
+   "Multiplie le nombre de rangées par le nombre de places d’une rangée."
+  ],
+  "S-MPB-0027": [
+   "On cherche combien d’euros on rend au club après son paiement.",
+   "Calcule d’abord le prix de tous les ballons.",
+   "Multiplie le nombre de ballons par le prix d’un ballon. Puis enlève ce prix du billet donné."
+  ],
+  "S-MPB-0028": [
+   "On cherche les visiteurs du matin et de l’après-midi, tous ensemble.",
+   "Calcule d’abord les visiteurs de l’après-midi.",
+   "L’après-midi, c’est le nombre du matin plus les visiteurs en plus. Ajoute ensuite le matin."
+  ],
+  "S-MPB-0029": [
+   "Chaque bus a 8 places. On cherche combien de bus il faut pour tous les élèves.",
+   "Cherche d’abord combien de bus sont pleins.",
+   "Divise les élèves par les places d’un bus. S’il reste des élèves, il leur faut aussi un bus."
+  ],
+  "S-MPRO-0024": [
+   "L’eau coule toujours à la même vitesse. On cherche la quantité qui coule en 8 minutes.",
+   "Il coule la même quantité à chaque minute.",
+   "Multiplie la quantité d’une minute par le nombre de minutes."
+  ],
+  "S-MPRO-0025": [
+   "L’ouvrier pose le même nombre de carreaux chaque minute. On cherche pour 5 minutes.",
+   "Cherche d’abord combien de carreaux il pose en une seule minute.",
+   "Divise les carreaux par le nombre de minutes. Puis multiplie par le nombre de minutes voulu."
+  ],
+  "S-MPRO-0026": [
+   "On cherche le prix de 3 mètres de ruban.",
+   "Cherche d’abord le prix d’un seul mètre.",
+   "Divise le prix connu par le nombre de mètres. Puis multiplie par le nombre de mètres voulu."
+  ],
+  "S-MPRO-0027": [
+   "On cherche combien d’œufs il faut pour 15 crêpes.",
+   "Cherche d’abord combien de crêpes on fait avec un seul œuf.",
+   "Cherche combien de fois ce nombre de crêpes entre dans les crêpes voulues."
+  ],
+  "S-MPRO-0028": [
+   "La voiture garde la même vitesse. On cherche les km faits en 5 heures.",
+   "Cherche d’abord combien de km elle fait en une seule heure.",
+   "Divise la distance par le nombre d’heures. Puis multiplie par le nombre d’heures voulu."
+  ],
+  "S-MPRO-0029": [
+   "On cherche la masse de 10 sacs de sable, tous pareils.",
+   "Cherche d’abord la masse d’un seul sac.",
+   "Divise la masse connue par le nombre de sacs. Puis multiplie par le nombre de sacs voulu."
+  ],
+  "S-MDUR-0024": [
+   "On veut écrire cette durée en minutes seulement, sans les heures.",
+   "Une heure, c’est 60 minutes.",
+   "Change d’abord les heures en minutes. Puis ajoute les minutes qui restent."
+  ],
+  "S-MDUR-0025": [
+   "On cherche combien de minutes le bus roule entre le départ et l’arrivée.",
+   "Avance par étapes : d’abord jusqu’à l’heure pleine suivante.",
+   "Compte les minutes de chaque étape, puis additionne-les. Une heure entière, c’est 60 minutes."
+  ],
+  "S-MDUR-0026": [
+   "On cherche l’heure de la fin du cours de piscine.",
+   "Commence par ajouter les heures.",
+   "Ajoute ensuite les minutes. Si tu dépasses 60 minutes, cela fait une heure de plus."
+  ],
+  "S-MDUR-0027": [
+   "On veut écrire cette durée en jours seulement, sans les semaines.",
+   "Une semaine a 7 jours.",
+   "Change d’abord les semaines en jours. Puis ajoute les jours qui restent."
+  ],
+  "S-MDUR-0028": [
+   "On cherche combien de minutes dure la traversée du bateau.",
+   "Avance par étapes : d’abord jusqu’à l’heure pleine suivante.",
+   "Compte les minutes de chaque étape, puis additionne-les. Une heure entière, c’est 60 minutes."
+  ],
+  "S-MDUR-0029": [
+   "On cherche l’heure de la fin de la randonnée.",
+   "Commence par ajouter les heures.",
+   "Ajoute ensuite les minutes. Si tu dépasses 60 minutes, cela fait une heure de plus."
+  ],
+  "S-LLOG-0036": [
+   "On cherche la gare qui vient juste après Lyon.",
+   "Écris les trois gares dans l’ordre du voyage.",
+   "Le train a déjà quitté Paris et Lyon. Cherche la gare qu’il reste dans la liste."
+  ],
+  "S-LLOG-0042": [
+   "On cherche la boîte qui est tout en haut de la pile.",
+   "Lis les phrases une par une et empile les boîtes au fur et à mesure.",
+   "La rouge est sous la bleue : la bleue est au-dessus de la rouge. Où va la troisième boîte ?"
+  ],
+  "S-LLOG-0048": [
+   "On cherche la maison placée entre les deux autres.",
+   "Dessine trois cases côte à côte, pour les trois maisons.",
+   "Cherche quelles maisons ne se touchent pas : elles sont aux deux bouts."
+  ]
+ }
+}

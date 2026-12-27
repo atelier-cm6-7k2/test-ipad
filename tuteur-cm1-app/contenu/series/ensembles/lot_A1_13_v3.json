@@ -1,0 +1,608 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-13",
+    "version_ensemble": 3,
+    "titre": "Lot A1, paquet 13 : lecture",
+    "domaine_principal": "francais"
+  },
+  "textes": [
+    {
+      "id": "TX-0001",
+      "titre": "Le parapluie rouge",
+      "niveau": 1,
+      "paragraphes": [
+        "Ce matin, il pleut très fort. Une petite fille attend le bus devant chez elle. Elle tient un parapluie rouge. Soudain, un chat tout mouillé arrive en courant et se cache dessous.",
+        "« Pauvre petit ! » dit-elle. Mais le bus arrive déjà. Le chat ne peut pas monter avec elle. Alors elle le dépose sous l’auvent de la maison voisine, un petit toit au-dessus de la porte, où il ne pleut pas."
+      ]
+    },
+    {
+      "id": "TX-0002",
+      "titre": "Un mot sur la table",
+      "niveau": 1,
+      "paragraphes": [
+        "Coucou ! Je suis partie faire les courses avec papa. Nous serons de retour à cinq heures. Ton goûter t’attend au frigo : un yaourt et une pomme.",
+        "N’oublie pas le poisson rouge : une pincée de nourriture, pas plus ! Ne touche pas au four, il est encore chaud. Pendant ce temps, tu peux dessiner un bateau. À tout à l’heure ! Je t’embrasse. Maman"
+      ]
+    },
+    {
+      "id": "TX-0003",
+      "titre": "Faire germer un haricot",
+      "niveau": 2,
+      "paragraphes": [
+        "Pour faire germer un haricot, il te faut : un haricot sec, un pot en verre, du coton et de l’eau.",
+        "Mets du coton au fond du pot. Pose le haricot sur le coton. Verse un peu d’eau pour que le coton soit humide, mais pas noyé. Place le pot près d’une fenêtre, à la lumière. Chaque jour, vérifie que le coton reste humide. Après quelques jours, une petite racine sort du haricot, puis une tige pousse."
+      ]
+    },
+    {
+      "id": "TX-0004",
+      "titre": "Le hérisson",
+      "niveau": 2,
+      "paragraphes": [
+        "Le hérisson est un petit mammifère couvert de piquants. Il sort surtout la nuit pour chercher sa nourriture : des vers de terre, des limaces, des escargots et des insectes. Quand il est en danger, il dresse ses piquants.",
+        "En automne, il construit un nid avec des feuilles sèches. Il y passe l’hiver endormi, de novembre à février environ : c’est l’hibernation. Il se réveille parfois un petit moment, puis se rendort. Au printemps, il sort de son nid et recommence à chasser."
+      ]
+    },
+    {
+      "id": "TX-0005",
+      "titre": "La clé du coffre",
+      "niveau": 3,
+      "paragraphes": [
+        "Au fond du grenier de sa grand-mère, un garçon découvre un vieux coffre en bois. Il est fermé par un cadenas, mais aucune clé n’est posée à côté. Intrigué, il descend en courant poser la question à sa grand-mère.",
+        "Elle sourit : « Cherche là où je range les bonnes choses de notre jardin. » Le garçon réfléchit longtemps. Le jardin donne des fraises, et les fraises deviennent de la confiture ! Il se précipite vers la cuisine, soulève le couvercle d’un pot et y trouve une petite clé dorée."
+      ]
+    },
+    {
+      "id": "TX-0006",
+      "titre": "La vie dans la ruche",
+      "niveau": 3,
+      "paragraphes": [
+        "Une ruche abrite des dizaines de milliers d’abeilles, mais elles ne font pas toutes le même travail. La reine pond les œufs d’où naissent toutes les abeilles de la ruche. Les ouvrières sont très nombreuses : elles nettoient la ruche, nourrissent les larves, puis, en vieillissant, deviennent butineuses.",
+        "Une butineuse visite les fleurs pour récolter le nectar et le pollen. Les mâles, appelés faux-bourdons, ne travaillent pas : leur rôle est de permettre à une jeune reine d’avoir des petits."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "id": "S-FCOM-0001",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 1,
+      "texte_id": "TX-0001",
+      "ordre": 1,
+      "consigne": "De quelle couleur est le parapluie de la petite fille ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "rouge",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "bleu"
+        },
+        {
+          "id": "c",
+          "texte": "vert"
+        },
+        {
+          "id": "d",
+          "texte": "jaune"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0002",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 1,
+      "texte_id": "TX-0001",
+      "ordre": 2,
+      "consigne": "Pourquoi la petite fille laisse-t-elle le chat devant la maison voisine ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le chat ne peut pas monter dans le bus.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "Le chat veut jouer dans le jardin."
+        },
+        {
+          "id": "c",
+          "texte": "Le chat n’aime pas son parapluie."
+        },
+        {
+          "id": "d",
+          "texte": "Elle a peur des chats."
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0003",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 1,
+      "texte_id": "TX-0001",
+      "ordre": 3,
+      "consigne": "Dans le texte, que veut dire « auvent » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un petit toit au-dessus d’une porte",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "une grande fenêtre"
+        },
+        {
+          "id": "c",
+          "texte": "un tapis de sol"
+        },
+        {
+          "id": "d",
+          "texte": "un jardin fleuri"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0004",
+      "type": "vrai_faux",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 1,
+      "texte_id": "TX-0002",
+      "ordre": 1,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "Le goûter de l’enfant est un yaourt et une pomme.",
+      "reponse_attendue": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0005",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 1,
+      "texte_id": "TX-0002",
+      "ordre": 2,
+      "consigne": "Qui a écrit ce message ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la maman",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "le papa"
+        },
+        {
+          "id": "c",
+          "texte": "la maîtresse"
+        },
+        {
+          "id": "d",
+          "texte": "un voisin"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0006",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 1,
+      "texte_id": "TX-0002",
+      "ordre": 3,
+      "consigne": "Dans le texte, que veut dire « une pincée » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "une toute petite quantité",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "un grand sac"
+        },
+        {
+          "id": "c",
+          "texte": "un seau d’eau"
+        },
+        {
+          "id": "d",
+          "texte": "une cuillère de sirop"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0007",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 2,
+      "texte_id": "TX-0003",
+      "ordre": 1,
+      "consigne": "Dans ce mode d’emploi, que faut-il poser sur le coton ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "le haricot",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "une graine de tournesol"
+        },
+        {
+          "id": "c",
+          "texte": "de la terre"
+        },
+        {
+          "id": "d",
+          "texte": "du sable"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0008",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 2,
+      "texte_id": "TX-0003",
+      "ordre": 2,
+      "consigne": "Qu’est-ce qui sort du haricot en premier ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "une petite racine",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "une tige"
+        },
+        {
+          "id": "c",
+          "texte": "une feuille"
+        },
+        {
+          "id": "d",
+          "texte": "une fleur"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0009",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 2,
+      "texte_id": "TX-0003",
+      "ordre": 3,
+      "consigne": "Dans ce texte, que veut dire « germer » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "commencer à pousser",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "devenir sec"
+        },
+        {
+          "id": "c",
+          "texte": "pourrir dans l’eau"
+        },
+        {
+          "id": "d",
+          "texte": "s’envoler"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0010",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 2,
+      "texte_id": "TX-0004",
+      "ordre": 1,
+      "consigne": "Que mange le hérisson, d’après le texte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "des vers, des limaces et des insectes",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "des graines et des noix"
+        },
+        {
+          "id": "c",
+          "texte": "de l’herbe et des feuilles"
+        },
+        {
+          "id": "d",
+          "texte": "du lait et du pain"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0011",
+      "type": "vrai_faux",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 2,
+      "texte_id": "TX-0004",
+      "ordre": 2,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "D’après le texte, le hérisson reste éveillé tout l’hiver.",
+      "reponse_attendue": false,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0012",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 2,
+      "texte_id": "TX-0004",
+      "ordre": 3,
+      "consigne": "Dans ce texte, que veut dire « hibernation » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dormir longtemps pendant l’hiver",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "chasser la nuit"
+        },
+        {
+          "id": "c",
+          "texte": "dresser ses piquants"
+        },
+        {
+          "id": "d",
+          "texte": "construire un nid"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0013",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 3,
+      "texte_id": "TX-0005",
+      "ordre": 1,
+      "consigne": "Où le garçon trouve-t-il la clé ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dans un pot de la cuisine",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "dans le coffre"
+        },
+        {
+          "id": "c",
+          "texte": "sous le lit de sa grand-mère"
+        },
+        {
+          "id": "d",
+          "texte": "dans le jardin"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0014",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 3,
+      "texte_id": "TX-0005",
+      "ordre": 2,
+      "consigne": "Pourquoi le garçon cherche-t-il la clé dans un pot de confiture ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La confiture est faite avec des fruits du jardin.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "Il a très faim."
+        },
+        {
+          "id": "c",
+          "texte": "Le pot est déjà ouvert."
+        },
+        {
+          "id": "d",
+          "texte": "Sa grand-mère l’y a vu."
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0015",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 3,
+      "texte_id": "TX-0005",
+      "ordre": 3,
+      "consigne": "Dans ce texte, que veut dire « intrigué » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "très curieux",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "très fatigué"
+        },
+        {
+          "id": "c",
+          "texte": "très content"
+        },
+        {
+          "id": "d",
+          "texte": "très fâché"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0016",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 3,
+      "texte_id": "TX-0006",
+      "ordre": 1,
+      "consigne": "Quel est le rôle des faux-bourdons ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "permettre à une jeune reine d’avoir des petits",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "récolter le nectar"
+        },
+        {
+          "id": "c",
+          "texte": "nettoyer la ruche"
+        },
+        {
+          "id": "d",
+          "texte": "pondre des œufs"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0017",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 3,
+      "texte_id": "TX-0006",
+      "ordre": 2,
+      "consigne": "Une abeille butineuse est…",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus âgée qu’une ouvrière qui nettoie la ruche",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "plus jeune qu’une ouvrière qui nettoie la ruche"
+        },
+        {
+          "id": "c",
+          "texte": "la reine de la ruche"
+        },
+        {
+          "id": "d",
+          "texte": "un faux-bourdon"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0018",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 3,
+      "texte_id": "TX-0006",
+      "ordre": 3,
+      "consigne": "Dans ce texte, que veut dire « butineuse » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "une abeille qui récolte le nectar et le pollen",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "une abeille qui pond des œufs"
+        },
+        {
+          "id": "c",
+          "texte": "une abeille qui garde la porte"
+        },
+        {
+          "id": "d",
+          "texte": "une abeille qui fabrique de la cire"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

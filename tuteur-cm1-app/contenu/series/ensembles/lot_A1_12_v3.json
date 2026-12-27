@@ -1,0 +1,488 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-12",
+    "version_ensemble": 3,
+    "titre": "Lot A1, paquet 12 : orthographe",
+    "domaine_principal": "francais"
+  },
+  "exercices": [
+    {
+      "id": "S-FORT-0001",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "accents",
+      "niveau": 1,
+      "consigne": "Complète le mot : ch…teau (très grande maison ancienne où vivaient des rois et des reines).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "â",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "a"
+        },
+        {
+          "id": "c",
+          "texte": "à"
+        },
+        {
+          "id": "d",
+          "texte": "e"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0002",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "accents",
+      "niveau": 1,
+      "consigne": "Complète le mot : for…t (grand espace couvert d’arbres).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ê",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "e"
+        },
+        {
+          "id": "c",
+          "texte": "é"
+        },
+        {
+          "id": "d",
+          "texte": "è"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0003",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "m devant b et p",
+      "niveau": 1,
+      "consigne": "Complète le mot : tro…pette (instrument de musique à vent).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "m",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "n"
+        },
+        {
+          "id": "c",
+          "texte": "mm"
+        },
+        {
+          "id": "d",
+          "texte": "nn"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0004",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "lettres doubles",
+      "niveau": 1,
+      "consigne": "Complète le mot : po…e (fruit qui pousse sur le pommier).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "mm",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "m"
+        },
+        {
+          "id": "c",
+          "texte": "nn"
+        },
+        {
+          "id": "d",
+          "texte": "n"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0005",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "accents",
+      "niveau": 1,
+      "consigne": "Écris le mot : bâtiment avec des classes et une cour de récréation, où les enfants de 6 à 11 ans apprennent à lire et à compter.",
+      "reponses_acceptees": [
+        "école",
+        "une école",
+        "l’école",
+        "l'école"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0006",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "lettres muettes",
+      "niveau": 1,
+      "consigne": "Écris le mot d’après la définition : liquide blanc que donne la vache et que l’on boit au petit déjeuner.",
+      "reponses_acceptees": [
+        "lait",
+        "du lait",
+        "le lait"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0007",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "sons à plusieurs écritures",
+      "niveau": 2,
+      "consigne": "Complète le mot : gar…on (le contraire de « fille »).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ç",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "c"
+        },
+        {
+          "id": "c",
+          "texte": "s"
+        },
+        {
+          "id": "d",
+          "texte": "ss"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0008",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "sons à plusieurs écritures",
+      "niveau": 2,
+      "consigne": "Complète le mot : …oto (on la prend avec un appareil et on la garde en souvenir).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ph",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "f"
+        },
+        {
+          "id": "c",
+          "texte": "pf"
+        },
+        {
+          "id": "d",
+          "texte": "v"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0009",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "sons à plusieurs écritures",
+      "niveau": 2,
+      "consigne": "Complète le mot : gren…ille (petit animal vert qui saute et vit près de l’eau).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ou",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "o"
+        },
+        {
+          "id": "c",
+          "texte": "u"
+        },
+        {
+          "id": "d",
+          "texte": "oi"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0010",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "sons à plusieurs écritures",
+      "niveau": 2,
+      "consigne": "Le moineau, la mésange et le canard sont des … Écris le mot qui manque.",
+      "reponses_acceptees": [
+        "oiseau",
+        "un oiseau",
+        "l’oiseau",
+        "l'oiseau",
+        "oiseaux",
+        "les oiseaux",
+        "des oiseaux"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0011",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "lettres muettes",
+      "niveau": 2,
+      "consigne": "Écris le mot d’après la définition : saison la plus froide de l’année, après l’automne.",
+      "reponses_acceptees": [
+        "hiver",
+        "l’hiver",
+        "l'hiver",
+        "un hiver"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0012",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "sons à plusieurs écritures",
+      "niveau": 2,
+      "consigne": "Écris le mot d’après la définition : petit bâton blanc que l’on utilise pour écrire sur le grand panneau noir de la classe.",
+      "reponses_acceptees": [
+        "craie",
+        "une craie",
+        "la craie"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0013",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "m devant b et p",
+      "niveau": 3,
+      "consigne": "Complète le mot : a…bulance (véhicule qui transporte les malades à l’hôpital).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "m",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "n"
+        },
+        {
+          "id": "c",
+          "texte": "mm"
+        },
+        {
+          "id": "d",
+          "texte": "nn"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0014",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "lettres muettes et accents",
+      "niveau": 3,
+      "consigne": "Complète le mot : bibliot…que (lieu où l’on emprunte des livres).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "hè",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "hé"
+        },
+        {
+          "id": "c",
+          "texte": "è"
+        },
+        {
+          "id": "d",
+          "texte": "he"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0015",
+      "type": "qcm",
+      "etiquette": "F-ORT",
+      "sous_domaine": "lettres doubles",
+      "niveau": 3,
+      "consigne": "Complète le mot : dictio…aire (livre qui explique le sens des mots).",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nn",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "n"
+        },
+        {
+          "id": "c",
+          "texte": "mm"
+        },
+        {
+          "id": "d",
+          "texte": "m"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0016",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "accents",
+      "niveau": 3,
+      "consigne": "Écris le mot d’après la définition : petit animal à huit pattes qui tisse une toile.",
+      "reponses_acceptees": [
+        "araignée",
+        "une araignée",
+        "l’araignée",
+        "l'araignée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0017",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "sons à plusieurs écritures",
+      "niveau": 3,
+      "consigne": "Écris le mot d’après la définition : objet que l’on ouvre au-dessus de sa tête pour se protéger de la pluie.",
+      "reponses_acceptees": [
+        "parapluie",
+        "un parapluie",
+        "le parapluie"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FORT-0018",
+      "type": "saisie_texte",
+      "etiquette": "F-ORT",
+      "sous_domaine": "accents",
+      "niveau": 3,
+      "consigne": "Écris le mot d’après la définition : petit animal roux qui grimpe aux arbres, a une queue en panache et mange des noisettes.",
+      "reponses_acceptees": [
+        "écureuil",
+        "un écureuil",
+        "l’écureuil",
+        "l'écureuil"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

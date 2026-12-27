@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="av-fond-couchant-t av-fond-couchant-d">
+  <title id="av-fond-couchant-t">Soleil couchant</title><desc id="av-fond-couchant-d">Fond de ciel rose, soleil bas sur la mer.</desc>
+  <g id="av-fond-couchant"><rect width="400" height="400" fill="#F6DAD0"/><circle cx="200" cy="330" r="86" fill="#FFD84D" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><rect y="330" width="400" height="70" fill="#8CC1DA"/><path d="M 0 330 H 400" stroke="#3C5568" stroke-width="3"/><path d="M 60 360 H 140 M 250 372 H 340" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/></g>
+</svg>

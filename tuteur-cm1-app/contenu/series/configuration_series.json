@@ -19,6 +19,7 @@
       "duree_min_seuil": 40,
       "exercices_par_moitie": 12,
       "repartition": { "maths": 13, "francais": 8, "logique": 3 },
+      "repartition_anglais": { "maths": 11, "francais": 7, "logique": 3, "anglais": 3 },
       "max_par_etiquette": 3
     }
   }

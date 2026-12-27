@@ -1,5 +1,6 @@
 // serie_textes.js : textes vus par le parent quand le budget du jour refuse une séance de la série (décision PM 56, mise à jour décision 61 :
 // les textes citent la valeur réglée). Pure : aucune lecture de l'horloge.
+import { texteUsageIndices } from './serie_indices.mjs';
 export const INTITULE_CARTE = 'Série du week-end';
 const NOMBRES_MAJ = ['Zéro', 'Une', 'Deux', 'Trois', 'Quatre'];
 const deux = (n) => String(n).padStart(2, '0');
@@ -26,7 +27,8 @@ export function texteRefus(budget, reglages) {
 // Textes affichés à l'ENFANT dans la série. PROVISOIRES : à valider par le PM (tableau « écran / texte » du rapport de livraison).
 // Règle : jamais de rouge, jamais « faux » ni « raté », aucune note ; le temps n'apparaît qu'au top chrono, et seulement si le parent l'a permis ou à la fin du top chrono. Jamais de prénom.
 export const TEXTES_ENFANT = Object.freeze({
-  serie_accueil: 'Série du week-end',
+  serie_accueil: 'Série du week-end', ecouter: 'Écouter',
+  un_indice: 'Un indice', indice_attente: 'Cherche d’abord.',
   valider: 'Valider', je_passe: 'Je passe', suivant: 'Suivant', vrai: 'Vrai', faux: 'Faux', commencer: 'C’est parti', c_est_fait: 'C’est fait', continuer: 'Continuer',
   juste: 'Bien joué !', la_reponse_est: (r) => `La bonne réponse est : ${r}.`,
   mission_titre: 'Mission sur papier', mission_pied: 'Fais-la sur ta feuille, puis appuie sur « C’est fait ».',
@@ -43,6 +45,8 @@ export const TEXTES_ENFANT = Object.freeze({
 
 // Textes du PARENT (écran « Thèmes de la semaine », carte de la zone parent, alertes). PROVISOIRES, listés dans le rapport.
 export const TEXTES_PARENT = Object.freeze({
+  niveau_aide: 'Niveau 1 : pour commencer, calculs de tête. Niveau 2 : avec des retenues. Niveau 3 : difficile.', chrono_niveau_titre: 'Niveau du top chrono', chrono_niveau_comme: 'Comme les exercices',
+  erreurs_titre: 'Erreurs refaites', erreurs_actif: 'Faire revenir les erreurs', erreurs_aide: 'Un exercice raté ou passé peut revenir 5 jours plus tard au plus tôt, à la place d’un exercice de la même matière (4 par séance longue, 2 par séance courte, jamais le premier ni le dernier). L’enfant n’en est pas informé. Réussi, il ne revient plus ; raté 3 fois, il s’arrête et apparaît dans « À travailler ensemble ».',
   carte_titre: 'Série du week-end', themes_titre: 'Thèmes de la semaine',
   themes_intro: 'Choisissez ce que la série travaillera cette semaine. Rien n’est obligatoire : sans case cochée, la série fait tourner toutes les étiquettes ouvertes.',
   etiquettes_titre: 'Étiquettes', niveau_titre: 'Niveau', theme_titre: 'Thème de l’histoire', sans_theme: 'Sans thème',
@@ -57,6 +61,13 @@ export const TEXTES_PARENT = Object.freeze({
   alerte_stock_bas: (liste) => `Stock bas pour ${liste}. Des exercices déjà faits peuvent revenir.`,
   alerte_seance: (liste) => `À noter : stock limité pour ${liste} (exercices déjà vus ou d’un autre niveau repris).`,
   mission_aucune: 'Aucune mission disponible pour ce thème.',
+  anglais_titre: 'Anglais (initiation)', anglais_actif: 'Inclure l’anglais (initiation)',
+  anglais_aide: 'Éteint : aucun exercice d’anglais. Allumé : 3 exercices d’anglais dans une séance longue, 2 dans une séance courte. Le son est un réglage à part (« Voix anglaise » ci-dessous).',
+  anglais_aucun: 'Aucun exercice d’anglais disponible pour le moment.',
+  voix_titre: 'Voix anglaise', voix_actif: 'Écouter les mots anglais', voix_tester: 'Tester la voix', voix_nom: (n) => `Voix utilisée : ${n}.`,
+  voix_aide: 'Éteint : aucun son. Allumé : un bouton « Écouter » apparaît sur les exercices d’anglais qui ont un mot à dire. Le son ne démarre jamais tout seul. L’exercice reste jouable sans le son.',
+  voix_aucune: 'Aucune voix anglaise trouvée sur cet iPad. Sur l’iPad : Réglages, Accessibilité, Contenu énoncé, Voix, Anglais ; choisir une voix et la télécharger. Puis revenir ici.',
+  voix_essai: 'Hello. This is a test.', voix_charge: 'Recherche des voix…',
   carte_aucune: 'Aucune série jouée pour l’instant.', carte_temps_actif: 'Le temps affiché est un temps actif : les pauses de plus de 30 secondes ne sont pas comptées. Il n’est jamais montré à l’enfant.',
   carte_ouvrir: 'Thèmes de la semaine et réglages', carte_lancer: 'Lancer la série',
   carte_erreur: 'Le contenu des séries n’est pas lisible : voir la page technique.',
@@ -72,3 +83,32 @@ export function nomsCourts(noms, max = 3) {
   if (u.length <= max) return u.length > 1 ? `${u.slice(0, -1).join(', ')} et ${u[u.length - 1]}` : (u[0] || '');
   return `${u.slice(0, max).join(', ')} et d’autres`;
 }
+
+// serie-2e (décisions PM 227 à 234) : « Vu en classe » (zone parent seulement ; l'enfant ne voit jamais ces textes).
+export const TEXTES_NOTIONS = Object.freeze({
+  bouton: 'Vu en classe',
+  titre: 'Vu en classe',
+  intro: 'Votre enfant ne verra que les notions déjà vues en classe.',
+  restants: (n) => `Exercices encore proposés : ${n}.`,
+  restants_peu: 'Plus on ferme de notions, plus vite les exercices se répètent.',
+  vu: 'Vu', pas_vu: 'Pas encore vu', date: 'À partir du…',
+  date_label: (libelle) => `Date d’ouverture : ${libelle}`,
+  date_ok: 'Valider la date',
+  date_invalide: 'Choisissez une date.',
+  nombre: (n) => `${n} exercice${n > 1 ? 's' : ''}`,
+  fermerait: (n) => `Fermer cette notion en ferme ${n}.`,
+  ferme_jusqua: (d) => `Fermée jusqu’au ${d} (ouverte ce jour-là).`,
+  ouvert_depuis: (d, libelle) => `Ouvert depuis le ${d} : ${libelle}. Pas encore vu ? Changez la date.`,
+  retour: 'Retour à la zone parent',
+  theme_ferme: 'Pas encore vu en classe',
+  coches_sans_effet: 'Les thèmes cochés ne sont pas encore vus en classe : aucun exercice ne peut être proposé. Décochez-les ou changez « Vu en classe ».',
+  enregistre: 'Enregistré.',
+});
+
+// serie-2e (décisions PM 235 à 253) : trois indices. Textes de la zone parent ; l'enfant ne voit que « Un indice » et « Cherche d’abord. ».
+export const TEXTES_INDICES = Object.freeze({
+  titre: 'Indices disponibles après', tout: 'Tout de suite', t60: '1 minute', t120: '2 minutes', jamais: 'Jamais',
+  aide: 'Pour 60 exercices (problèmes de niveaux 2 et 3, quelques déductions), l’enfant peut ouvrir jusqu’à trois indices avant de répondre, un par un. Le premier arrive après ce délai, le suivant 30 secondes après le précédent (« Tout de suite » supprime aussi ces 30 secondes). Les indices expliquent la méthode, jamais le calcul. « Jamais » : aucun indice.',
+  usage: texteUsageIndices,
+  beaucoup: 'Beaucoup d’indices : exercices trop difficiles ? Essayez le niveau en dessous, ou un délai plus long.',
+});

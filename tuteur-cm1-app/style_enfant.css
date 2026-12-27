@@ -122,8 +122,9 @@ body.enfant:not(.en-exercice) #racine.exercice { padding: 8px 16px; }
 body.enfant:not(.en-exercice) .ecran-enfant { max-width: none; height: calc(100vh - 56px); height: calc(100dvh - 56px); padding: 0 16px 16px; gap: var(--espace); justify-content: flex-start; overflow-y: auto; }
 body.enfant:not(.en-exercice) .ecran-enfant > * { flex-shrink: 0; max-width: 760px; }
 body.enfant:not(.en-exercice) .ecran-enfant > .illustration { flex-shrink: 1; max-width: 1080px; width: calc(100% + 32px); margin-left: -16px; margin-right: -16px; }
-body.enfant:not(.en-exercice) .ecran-enfant > :first-child:not(.illustration), body.enfant:not(.en-exercice) .ecran-enfant > .illustration + * { margin-top: auto; }
-body.enfant:not(.en-exercice) .ecran-enfant::after { content: ''; flex: 0 0 0; margin-top: auto; }   /* ressort du bas : le contenu est centré dans la place restante sous la bande */
+/* serie-1j (146) : le contenu se place juste sous la bande (écart modéré), le vide est laissé en bas */
+body.enfant:not(.en-exercice) .ecran-enfant > :first-child:not(.illustration), body.enfant:not(.en-exercice) .ecran-enfant > .illustration + * { margin-top: clamp(12px, 5dvh, 56px); }
+body.enfant:not(.en-exercice) .ecran-enfant::after { content: ''; flex: 0 0 0; margin-top: auto; order: 1; }   /* ressort du bas : le contenu est centré dans la place restante sous la bande */
 @media (orientation: landscape) {
   body.enfant:not(.en-exercice) .ecran-enfant:not(.f-grande):not(.f-tres_grande) .colonne { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: var(--espace); }
 }
@@ -140,3 +141,97 @@ body.enfant .hab-anime .lampe, body.enfant .hab-anime .faisceau { animation: hab
 /* ----- serie-1h (décision 110) : accueil en portrait ou police agrandie : « Commencer » et les deux autres boutons ont la même largeur ----- */
 @media (orientation: portrait) { body.enfant .ecran-enfant > .btn { width: 100%; max-width: 480px; align-self: center; } }
 body.enfant .ecran-enfant.f-grande > .btn, body.enfant .ecran-enfant.f-tres_grande > .btn { width: 100%; max-width: 480px; align-self: center; }
+
+/* serie-1j (142) : bouton « Parents » : petit, discret, en bas à droite de l'accueil, 44 points au moins */
+body.enfant .btn-parents { order: 2; align-self: flex-end; min-height: 44px; min-width: 96px; padding: 8px 18px; font: 500 16px/1.2 var(--police-corps); color: var(--trait); background: transparent; border: 1px solid var(--trait); border-radius: 12px; opacity: .8; -webkit-tap-highlight-color: transparent; }
+/* serie-1j (145) : pas de sélection de texte sur les écrans de l'enfant, sauf dans les champs de réponse */
+body.enfant, body.enfant * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+body.enfant input, body.enfant textarea { -webkit-user-select: text; user-select: text; }
+
+/* ----- serie-2a : lecture. Le texte reste visible pendant les questions. Paysage : texte à gauche, question à droite. Portrait : texte au-dessus, avec défilement. ----- */
+body.enfant .texte-lecture { background: #fff; border: 3px solid var(--trait); border-radius: 18px; padding: 14px 20px; min-width: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+body.enfant .texte-lecture h2 { font: 700 26px/1.3 var(--police-corps); margin: 0 0 8px; color: var(--encre); }
+body.enfant .texte-lecture p { font: 500 24px/1.5 var(--police-corps); margin: 0 0 10px; color: var(--encre); }
+body.enfant .exercice.avec-texte { max-width: min(1180px, 100%); width: 100%; }
+@media (orientation: landscape) {
+  body.enfant .exercice.avec-texte, body.enfant .exercice.avec-texte.g-qcm, body.enfant .exercice.avec-texte.g-vrai_faux, body.enfant .exercice.avec-texte.g-saisie_texte { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  body.enfant .exercice.avec-texte .texte-lecture { grid-row: 1 / span 2; max-height: 78vh; }
+}
+@media (orientation: portrait) {
+  body.enfant .exercice.avec-texte .texte-lecture { max-height: 34vh; }
+}
+body.enfant .exercice .btn.ecouter { align-self: flex-start; }
+
+/* ----- serie-2b : trésors, vitrine (maquettes du concepteur). Animation : une fois, 1 s au plus ; coupée par la classe « calme » et par prefers-reduced-motion. ----- */
+body.enfant .ecran-plaisir { text-align: center; }
+body.enfant .coffre { display: flex; justify-content: center; margin: 24px 0 28px; }
+body.enfant .coffre svg { width: min(340px, 70vw); height: auto; }
+body.enfant .tt-anime .coffre-couvercle { transform-origin: left bottom; animation: tt-ouvre 1s ease-out 1 both; }
+@keyframes tt-ouvre { from { transform: rotate(0); } to { transform: rotate(-14deg); } }
+body.enfant.calme .tt-anime .coffre-couvercle { animation: none; }
+body.enfant .tresor-lu { text-align: left; }
+body.enfant .image-tresor { display: block; width: 100%; max-width: 300px; height: auto; border: 2px solid var(--trait, #3B566B); border-radius: 12px; background: #fff; }
+body.enfant .image-tresor.grande { max-width: 420px; margin: 0 auto 12px; }
+body.enfant .entete-vitrine { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+body.enfant .grille-tresors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 16px 0; }
+@media (orientation: portrait) { body.enfant .grille-tresors { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+body.enfant .carte-tresor { display: flex; flex-direction: column; gap: 6px; text-align: left; padding: 10px; min-height: 44px; background: transparent; border: 3px solid var(--trait, #3B566B); border-radius: 18px; font: inherit; color: inherit; cursor: pointer; }
+body.enfant .titre-carte-tresor { font-weight: 700; font-size: 20px; line-height: 1.25; }
+@media (prefers-reduced-motion: reduce) { body.enfant .tt-anime .coffre-couvercle { animation: none !important; } }
+body.enfant .ecran-plaisir .entete-vitrine, body.enfant .ecran-plaisir .grille-tresors { width: 100%; box-sizing: border-box; }
+body.enfant .entete-vitrine h1 { margin: 0; text-align: left; }
+body.enfant .entete-vitrine .btn { flex: none; width: auto; min-width: 180px; }
+
+/* serie-2b : badges (apparition douce une fois ; coupée par « calme » et prefers-reduced-motion) */
+body.enfant .badges-fin { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin: 12px 0; }
+body.enfant .badge-fin { display: flex; flex-direction: column; align-items: center; max-width: 320px; text-align: center; }
+body.enfant .badge-fin .texte-badge, body.enfant .nom-carte-badge { font-size: 18pt; margin: 4px 0; }
+body.enfant .grille-badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; box-sizing: border-box; }
+@media (orientation: portrait) { body.enfant .grille-badges { grid-template-columns: repeat(2, 1fr); } }
+body.enfant #titre-badges { width: 100%; box-sizing: border-box; text-align: left; font: 700 34px/1.25 var(--police-titre); color: var(--encre); margin: 20px 0 8px; }
+body.enfant .carte-badge { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 12px; }
+body.enfant .badge-nouveau { animation: tt-apparait 0.6s ease-out 1 both; }
+@keyframes tt-apparait { from { opacity: 0; } to { opacity: 1; } }
+body.enfant.calme .badge-nouveau { animation: none; }
+@media (prefers-reduced-motion: reduce) { body.enfant .badge-nouveau { animation: none; } }
+
+/* serie-2b : avatar (maquettes du concepteur : aperçu 400 x 400, personnage, 8 couleurs, objets obtenus) */
+body.enfant .ligne-avatar { display: flex; margin: 8px 0 16px; }
+body.enfant .avatar-mise-en-page { display: flex; gap: 32px; align-items: flex-start; width: 100%; box-sizing: border-box; }
+@media (orientation: portrait) { body.enfant .avatar-mise-en-page { flex-direction: column; align-items: center; } }
+body.enfant .apercu-avatar { position: relative; width: 400px; height: 400px; flex: none; border: 3px solid #3C5568; border-radius: 24px; overflow: hidden; background: #F4EBD5; }
+body.enfant .couche-avatar { position: absolute; left: 0; top: 0; width: 400px; height: 400px; }
+body.enfant .avatar-choix { flex: 1; min-width: 0; }
+body.enfant .avatar-choix h2 { font-size: 22pt; margin: 12px 0 8px; }
+body.enfant .rangee-avatar { display: flex; flex-wrap: wrap; gap: 12px; }
+body.enfant .choix-avatar, body.enfant .palette-avatar, body.enfant .objet-avatar { min-width: 60px; min-height: 60px; border: 3px solid #3C5568; border-radius: 16px; background: #F4EBD5; color: #1B2A38; font: inherit; font-size: 20pt; font-weight: 700; padding: 6px 16px; }
+body.enfant .choix-avatar { min-width: 200px; }
+body.enfant .palette-avatar { padding: 6px; }
+body.enfant .objet-avatar { padding: 4px; }
+body.enfant [aria-pressed="true"].choix-avatar, body.enfant [aria-pressed="true"].palette-avatar, body.enfant [aria-pressed="true"].objet-avatar { border-color: #1F5F7A; border-width: 6px; background: #DCEEF6; }
+body.enfant .pastille { display: block; width: 44px; height: 44px; border-radius: 50%; border: 3px solid #1B2A38; }
+body.enfant .pastille-0 { background: #B98A55; }
+body.enfant .pastille-1 { background: #E8C98A; }
+body.enfant .pastille-2 { background: #A9B8C4; }
+body.enfant .pastille-3 { background: #9CC48A; }
+body.enfant .pastille-4 { background: #D9866F; }
+body.enfant .pastille-5 { background: #8CC1DA; }
+body.enfant .pastille-6 { background: #E0B04A; }
+body.enfant .pastille-7 { background: #B6A3D4; }
+/* serie-2b : avatar, ajustement paysage (tout doit tenir sans défilement : 1080 x 810) */
+body.enfant .couche-avatar { width: 100%; height: 100%; }
+body.enfant .avatar-choix h2 { text-align: left; font-size: 18pt; margin: 8px 0 6px; }
+body.enfant .choix-avatar { min-width: 150px; font-size: 18pt; }
+@media (orientation: landscape) {
+  body.enfant .apercu-avatar { width: 320px; height: 320px; }
+  body.enfant .objet-avatar { width: 80px; height: 80px; padding: 2px; }
+  body.enfant .objet-avatar img { width: 100%; height: 100%; }
+  body.enfant .pastille { width: 36px; height: 36px; }
+  body.enfant .rangee-avatar { gap: 8px; }
+}
+/* serie-2e : trois indices. Le bouton est un bouton secondaire ; l'indice ouvert reste affiché, fond neutre (jamais de rouge) ; aucune animation. */
+body.enfant .exercice.serie .indices-serie { margin: 8px 0; display: flex; flex-direction: column; gap: 8px; }
+body.enfant .exercice.serie .indice-ouvert { margin: 0; padding: 10px 16px; background: var(--pasencore-fond); border: 3px solid var(--pasencore-bord); border-radius: 14px; color: var(--encre); font: 400 28px/1.35 var(--police-corps); }
+body.enfant .exercice.serie .indice-attente { margin: 2px 0 6px; }
+body.enfant .exercice.serie .indice-bouton { margin: 10px 0 4px; }
+body.enfant .exercice.serie .indice-bouton[aria-disabled="true"] { opacity: .55; }

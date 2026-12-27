@@ -1,0 +1,532 @@
+{
+  "version": "3.0",
+  "regles": {
+    "tutoiement": true,
+    "mots_max": 12,
+    "variantes_par_message": 3,
+    "choix_de_la_variante": "Ordre fixe, jamais aléatoire : variante = compteur_affichages[message_id] % 3, compteur persistant par message_id, incrémenté à chaque affichage.",
+    "genre": "Aucun accord de genre sur l'enfant : pas de participe passé avec être, pas d'adjectif qualifiant l'enfant, aucun titre (apprenti, explorateur...). Les accords sur des choses (la carte, l'île, un indice, le Gardien) sont permis.",
+    "interdits": "faux, raté, dommage, nul, intelligent, fort, perdu, échec ; pas de comparaison avec d'autres ; pas de chrono ni d'urgence ; pas de score en points.",
+    "variables": [
+      "{pseudo}",
+      "{k}",
+      "{N}"
+    ]
+  },
+  "boutons": {
+    "oui": "Oui",
+    "pas_aujourdhui": "Pas aujourd'hui",
+    "je_continue": "Je continue",
+    "je_passe": "Je passe",
+    "indice": "Un indice",
+    "autre_ile": "Une autre île",
+    "suivant": "Suivant",
+    "terminer": "Terminer pour aujourd'hui",
+    "vitrine": "Ma vitrine",
+    "carte": "La carte",
+    "son_actif": "Sons activés",
+    "son_coupe": "Sons coupés",
+    "mode_calme": "Mode calme",
+    "etape": "Étape {k} sur {N}",
+    "bloc_revisions": "Révisions",
+    "bloc_theme": "Thème de la semaine",
+    "bloc_fragile": "Point à renforcer"
+  },
+  "statuts_affiches": {
+    "a_decouvrir": "À découvrir",
+    "en_construction": "En chantier",
+    "reussi_avec_aide": "Avec un coup de pouce",
+    "autonome": "En autonomie",
+    "consolide": "Solide"
+  },
+  "messages": {
+    "accueil": {
+      "contexte": "Écran d'arrivée, séance normale.",
+      "variantes": [
+        "Bonjour {pseudo} ! On part explorer l'archipel ?",
+        "Salut {pseudo} ! L'archipel t'attend.",
+        "Bienvenue {pseudo} ! Quelle île t'attend aujourd'hui ?"
+      ]
+    },
+    "accueil_retour": {
+      "contexte": "Arrivée quand la séance terminée précédente date d'au moins 14 jours. Ne mentionne jamais la durée.",
+      "variantes": [
+        "Bon retour {pseudo} ! On reprend l'exploration ?",
+        "Ça fait plaisir de te retrouver, {pseudo} !",
+        "Bienvenue à bord, {pseudo} ! La carte est là."
+      ]
+    },
+    "accueil_deuxieme": {
+      "contexte": "Arrivée pour la 2e séance du même jour.",
+      "variantes": [
+        "Une deuxième mission ? C'est toi qui choisis.",
+        "Cap sur une nouvelle mission ?",
+        "Nouvelle mission ? Tu décides, la carte attend."
+      ]
+    },
+    "limite_jour": {
+      "contexte": "Après 2 séances le même jour. La carte reste consultable.",
+      "variantes": [
+        "Deux missions aujourd'hui, c'est un beau parcours. À bientôt !",
+        "La carte se repose. Rendez-vous à la prochaine séance !",
+        "Missions du jour terminées. La carte reste là pour la suite."
+      ]
+    },
+    "choix_ordre": {
+      "contexte": "Écran Choix : les blocs du jour sont montrés, l'enfant choisit seulement l'ORDRE, pas le contenu.",
+      "variantes": [
+        "Dans quel ordre on fait les blocs aujourd'hui ?",
+        "Choisis l'ordre de ta mission du jour.",
+        "Par quel bloc tu veux commencer ?"
+      ]
+    },
+    "bloc_revisions": {
+      "contexte": "Début du bloc Révisions dues (jusqu'à 2 compétences, 3 questions chacune) ; ce bloc sert d'échauffement.",
+      "variantes": [
+        "On commence par quelques révisions en douceur.",
+        "Petite révision pour se mettre en route.",
+        "Révisions du jour : on se remet dans le bain."
+      ]
+    },
+    "bloc_theme": {
+      "contexte": "Début du bloc Thème de la semaine (environ la moitié du temps actif).",
+      "variantes": [
+        "Place au thème de la semaine.",
+        "Cap sur le thème de la semaine !",
+        "Voici le cœur de la mission : le thème."
+      ]
+    },
+    "bloc_fragile": {
+      "contexte": "Début du bloc Point fragile (1 seul point).",
+      "variantes": [
+        "Un point unique à renforcer, tranquillement.",
+        "On s'occupe d'un point plus délicat.",
+        "Un point à retravailler ensemble."
+      ]
+    },
+    "transition": {
+      "contexte": "Entre deux exercices, après le retour de réponse. Aucune animation de fête.",
+      "variantes": [
+        "Suivant.",
+        "On continue.",
+        "À la suite !"
+      ]
+    },
+    "juste": {
+      "contexte": "Réponse juste du premier coup.",
+      "variantes": [
+        "Exact.",
+        "C'est ça.",
+        "Bien vu."
+      ]
+    },
+    "juste_apres_correction": {
+      "contexte": "Réponse juste à la 2e tentative, sans indice.",
+      "variantes": [
+        "Tu as corrigé ton erreur par toi-même.",
+        "Voilà, tu as trouvé la correction.",
+        "Bien joué : tu as rectifié ta réponse."
+      ]
+    },
+    "juste_apres_indice": {
+      "contexte": "Réponse juste après un indice.",
+      "variantes": [
+        "Cet indice a aidé. On continue.",
+        "L'indice a servi. La suite t'attend.",
+        "Avec l'indice, tu y es."
+      ]
+    },
+    "erreur_1": {
+      "contexte": "Première erreur sur un exercice en saisie libre ou en manipulation (une 2e tentative est autorisée).",
+      "variantes": [
+        "Pas tout à fait. Regarde encore, tu peux réessayer.",
+        "Un nouvel essai est possible. Relis bien.",
+        "Pas encore. Tu peux retenter ta réponse."
+      ]
+    },
+    "erreur_qcm": {
+      "contexte": "Erreur sur un QCM ou un vrai/faux : pas de 2e tentative, l'indice est proposé directement. Jamais de « réessayer ».",
+      "variantes": [
+        "Pas celle-là. Un indice est disponible si tu veux.",
+        "Ce n'est pas ça. On regarde avec un indice ?",
+        "Pas cette fois. Un indice t'attend, si tu le souhaites."
+      ]
+    },
+    "erreur_2": {
+      "contexte": "Deuxième erreur en saisie libre ou manipulation : l'indice devient disponible.",
+      "variantes": [
+        "On regarde ensemble ? Un indice est disponible si tu veux.",
+        "Un indice est disponible si tu le souhaites.",
+        "Un coup de pouce ? Un indice t'attend."
+      ]
+    },
+    "erreur_revient": {
+      "contexte": "Une erreur_type vient d'être retenue par le moteur (2e occurrence).",
+      "variantes": [
+        "Cette erreur revient : c'est normal. On a une astuce.",
+        "Ce piège revient souvent. Voici une astuce.",
+        "Même erreur ? Ça arrive. Une astuce peut aider."
+      ]
+    },
+    "passe_ok": {
+      "contexte": "Après « Je passe » (le moteur le traite comme non réussi, sans type d'erreur, et ne promet pas de représenter la même question).",
+      "variantes": [
+        "D'accord, on y reviendra.",
+        "Pas de souci, ce point reviendra plus tard.",
+        "Entendu. On garde ce point pour une prochaine fois."
+      ]
+    },
+    "pause": {
+      "contexte": "Pause facultative proposée vers la moitié de la mission. Bouton « Je continue » toujours visible.",
+      "variantes": [
+        "Pause ? Étire-toi quelques secondes.",
+        "Une petite pause, si tu en as envie ?",
+        "Respire, bois un peu d'eau. On reprend après ?"
+      ]
+    },
+    "fin_proche": {
+      "contexte": "Quand le moteur clôt la mission (aucun chrono affiché).",
+      "variantes": [
+        "On range la carte ?",
+        "Dernier exercice, puis on range la carte.",
+        "Cap sur la fin de la mission."
+      ]
+    },
+    "bilan_indice": {
+      "contexte": "Bilan de fin : un indice a été utilisé puis l'exercice réussi.",
+      "variantes": [
+        "Aujourd'hui, tu as pris un indice, puis tu as réussi.",
+        "Un indice bien utilisé, puis une réussite : joli travail.",
+        "Tu as demandé de l'aide au bon moment."
+      ]
+    },
+    "bilan_correction": {
+      "contexte": "Bilan de fin : au moins une correction sans aide à la 2e tentative.",
+      "variantes": [
+        "Aujourd'hui, tu as corrigé une erreur par toi-même.",
+        "Tu as repéré une erreur et tu l'as corrigée.",
+        "Tu as su rectifier ta réponse. Beau réflexe."
+      ]
+    },
+    "bilan_retour_erreur": {
+      "contexte": "Bilan de fin : une famille d'exercices restée fausse un autre jour a été réussie sans aide.",
+      "variantes": [
+        "Tu as retrouvé une ancienne question et trouvé la clé.",
+        "Une ancienne difficulté est maintenant derrière toi.",
+        "Retour sur une ancienne question : mission accomplie."
+      ]
+    },
+    "bilan_costaud": {
+      "contexte": "Bilan de fin : séance où moins de la moitié des 1res tentatives étaient justes (seuil à ajuster).",
+      "variantes": [
+        "Mission costaude aujourd'hui. Tu as tenu jusqu'au bout.",
+        "C'était un parcours difficile. Tu as persévéré.",
+        "Séance exigeante : bravo pour ton endurance."
+      ]
+    },
+    "bilan_generique": {
+      "contexte": "Bilan de fin par défaut.",
+      "variantes": [
+        "Aujourd'hui, tu as travaillé avec attention.",
+        "Une belle séance d'exploration se termine.",
+        "Tu as exploré l'archipel avec sérieux. Merci !"
+      ]
+    },
+    "carte_en_construction": {
+      "contexte": "Une île passe à En construction.",
+      "variantes": [
+        "Les premières planches du ponton sont posées.",
+        "Un chantier démarre sur cette île.",
+        "Cette île prend forme."
+      ]
+    },
+    "carte_reussi_avec_aide": {
+      "contexte": "Une île passe à Réussi avec aide.",
+      "variantes": [
+        "Un chemin s'ouvre, avec un coup de pouce.",
+        "Avec un peu d'aide, cette île s'éclaire.",
+        "La lumière arrive sur cette île."
+      ]
+    },
+    "carte_autonome": {
+      "contexte": "Une île passe à Autonome.",
+      "variantes": [
+        "Cette île est éclairée : tu t'y débrouilles par toi-même.",
+        "Le phare s'allume ! Cette île est à toi.",
+        "Phare allumé : tu navigues ici en autonomie."
+      ]
+    },
+    "carte_consolide": {
+      "contexte": "Une île passe à Consolidé.",
+      "variantes": [
+        "Le sceau du cartographe brille : ce savoir est solide.",
+        "Boussole dorée trouvée : ce savoir tient bon.",
+        "Ce savoir est ancré. Beau travail de mémoire."
+      ]
+    },
+    "carte_a_visiter": {
+      "contexte": "Une île redescend à En construction (échec à J+21 ou J+45). Aucune animation de perte.",
+      "variantes": [
+        "Cette île a besoin d'une petite visite.",
+        "Un petit tour sur cette île fera du bien.",
+        "Cette île t'attend pour une visite."
+      ]
+    },
+    "gardien_invitation": {
+      "contexte": "Le moteur déclare la série de validation A prête.",
+      "variantes": [
+        "Le Gardien propose son défi. Tu le tentes aujourd'hui ?",
+        "Le Gardien de l'île t'attend pour un défi. On y va ?",
+        "Défi du Gardien disponible. Tu veux l'essayer ?"
+      ]
+    },
+    "gardien_serie_b": {
+      "contexte": "Série B, au moins 7 jours après la série A.",
+      "variantes": [
+        "Le Gardien revient pour une deuxième série.",
+        "Deuxième série du Gardien : on vérifie que ça tient.",
+        "Le Gardien repasse pour une série de vérification."
+      ]
+    },
+    "gardien_pas_aujourdhui": {
+      "contexte": "Après le bouton « Pas aujourd'hui ». Aucune pénalité.",
+      "variantes": [
+        "Pas de souci, le défi reste disponible.",
+        "D'accord, le Gardien patiente.",
+        "Aucun problème. Le défi t'attendra."
+      ]
+    },
+    "gardien_indice": {
+      "contexte": "Annoncé AVANT le défi (correction PM n°2) : la question reste dans les 10 mais ne compte pas comme réussie sans aide.",
+      "variantes": [
+        "Avec un indice, cette question ne compte pas comme réussie sans aide.",
+        "Indice possible. La question ne compte alors pas comme réussie sans aide.",
+        "Indice permis. La question ne sera pas comptée comme sans aide."
+      ]
+    },
+    "gardien_serie_a_ok": {
+      "contexte": "Série A réussie : le moteur n'a PAS encore validé Autonome (série B au moins 7 jours plus tard). Annonce que le Gardien reviendra.",
+      "variantes": [
+        "Première série réussie ! Le Gardien reviendra pour la suite.",
+        "Bien joué : une série réussie. Le Gardien repassera.",
+        "Série réussie. Le Gardien reviendra pour une deuxième série."
+      ]
+    },
+    "gardien_valide": {
+      "contexte": "UNIQUEMENT quand le moteur valide Autonome (série B réussie). Jamais après la série A.",
+      "variantes": [
+        "Défi validé ! Cette île est à toi.",
+        "Série validée. Le Gardien te salue.",
+        "Bravo : le Gardien est impressionné."
+      ]
+    },
+    "gardien_pas_encore": {
+      "contexte": "Série non validée. Suivie de 1 ou 2 points précis (compétence, type d'erreur). Pas de score affiché.",
+      "variantes": [
+        "Pas encore. Voici ce qu'on peaufine.",
+        "Pas encore validé. Un point reste à travailler.",
+        "Ce n'est pas encore ça. On s'entraîne sur un point précis."
+      ]
+    },
+    "visite_invitation": {
+      "contexte": "Visite du Gardien : révision J+21, J+45 ou J+90 (3 questions).",
+      "variantes": [
+        "Visite du Gardien : 3 questions, au calme.",
+        "Le Gardien passe voir ton île : 3 questions.",
+        "Petite visite de contrôle : trois questions seulement."
+      ]
+    },
+    "visite_ok": {
+      "contexte": "Visite réussie.",
+      "variantes": [
+        "Tout tient bien sur cette île.",
+        "Visite terminée : cette île est solide.",
+        "Visite terminée : rien à signaler sur cette île."
+      ]
+    },
+    "tresor_debloque": {
+      "contexte": "Fin de séance : un trésor par séance terminée, dans un ordre fixe (aucun lien avec les statuts).",
+      "variantes": [
+        "Un trésor t'attend dans la vitrine.",
+        "Trésor trouvé ! Viens le découvrir.",
+        "Une nouvelle trouvaille rejoint ta vitrine."
+      ]
+    },
+    "tresor_savais_tu": {
+      "contexte": "Introduction de la question non notée « Le savais-tu ? » après un trésor.",
+      "variantes": [
+        "Le savais-tu ? Une question, sans note.",
+        "Une question pour la curiosité. Aucune note.",
+        "Pour le plaisir : une question sans enjeu."
+      ]
+    },
+    "tresor_reponse": {
+      "contexte": "Après la réponse à la question non notée, quelle que soit la réponse.",
+      "variantes": [
+        "Voici la réponse, avec un fait en plus.",
+        "Voilà ce que cache cette question.",
+        "Découvre la réponse et ce qu'il y a derrière."
+      ]
+    },
+    "curiosite_invitation": {
+      "contexte": "Défi curiosité (3 questions depuis la vitrine, aucun effet sur les statuts).",
+      "variantes": [
+        "Défi curiosité : trois questions, sans aucun effet sur la carte.",
+        "Envie de curiosité ? Trois questions, aucun effet sur ta progression.",
+        "Trois questions pour le plaisir. Ta carte ne change pas."
+      ]
+    },
+    "curiosite_fin": {
+      "contexte": "Fin du défi curiosité. Aucun score affiché.",
+      "variantes": [
+        "Merci pour cette escapade ! Rien ne change sur ta carte.",
+        "Fin du défi curiosité. Ta carte reste telle quelle.",
+        "C'est fini ! Tu peux regarder ta vitrine."
+      ]
+    },
+    "curiosite_vide": {
+      "contexte": "Moins de 3 trésors lus : le défi curiosité n'est pas proposé.",
+      "variantes": [
+        "Pas encore assez de trésors pour ce défi.",
+        "La vitrine se remplit en explorant les îles.",
+        "Explore encore l'archipel : ta vitrine va se remplir."
+      ]
+    },
+    "au_revoir": {
+      "contexte": "Dernier écran. Aucune date de retour imposée.",
+      "variantes": [
+        "À bientôt ! La carte t'attend quand tu veux.",
+        "Belle exploration ! À la prochaine.",
+        "Merci pour cette séance. À bientôt !"
+      ]
+    },
+    "personnalisation": {
+      "contexte": "Écran avatar et couleurs.",
+      "variantes": [
+        "Choisis ton compagnon et tes couleurs.",
+        "Habille ton navire comme tu veux.",
+        "Ton avatar, tes couleurs : à toi de jouer."
+      ]
+    },
+    "badge_B01": {
+      "contexte": "Badge B01 Premier coup de pouce.",
+      "variantes": [
+        "Tu as demandé un indice, puis tu as réussi. Bien utilisé !",
+        "Indice demandé, réussite obtenue : bon réflexe !",
+        "Un indice au bon moment, et tu as réussi."
+      ]
+    },
+    "badge_B02": {
+      "contexte": "Badge B02 Plus besoin d'indice.",
+      "variantes": [
+        "Là où il fallait un indice, tu y arrives sans.",
+        "Cette difficulté ne demande plus d'indice. Bravo !",
+        "Sans indice cette fois : tu as progressé."
+      ]
+    },
+    "badge_B03": {
+      "contexte": "Badge B03 Je me corrige.",
+      "variantes": [
+        "Tu as trouvé ton erreur par toi-même, trois fois.",
+        "Trois corrections réussies sans aucun indice !",
+        "Tu sais rectifier tes réponses. Beau réflexe."
+      ]
+    },
+    "badge_B04": {
+      "contexte": "Badge B04 Retour sur une erreur.",
+      "variantes": [
+        "Tu as revu une ancienne erreur et tu l'as réglée.",
+        "Retour sur une question d'avant : bien joué !",
+        "Cette ancienne erreur n'est plus un obstacle."
+      ]
+    },
+    "badge_B05": {
+      "contexte": "Badge B05 Erreur apprivoisée.",
+      "variantes": [
+        "Cette erreur qui revenait ? Elle ne t'arrête plus.",
+        "Tu as apprivoisé une erreur tenace. Bravo !",
+        "Cinq questions piégeuses, aucune chute : bien joué !"
+      ]
+    },
+    "badge_B06": {
+      "contexte": "Badge B06 Première mission.",
+      "variantes": [
+        "Première mission terminée. Bravo pour ton attention !",
+        "Tu as bouclé ta première séance d'exploration.",
+        "Voilà ton premier pas sur l'archipel !"
+      ]
+    },
+    "badge_B07": {
+      "contexte": "Badge B07 Face au Gardien.",
+      "variantes": [
+        "Tu as relevé le défi du Gardien.",
+        "Défi du Gardien mené jusqu'au bout : bravo !",
+        "Tu as affronté le Gardien jusqu'à la dernière question."
+      ]
+    },
+    "badge_B08": {
+      "contexte": "Badge B08 Je retente.",
+      "variantes": [
+        "Tu as retenté le défi. C'est ça, apprendre !",
+        "Nouvel essai, nouvelle chance : beau courage !",
+        "Retour face au Gardien : bravo pour ta persévérance !"
+      ]
+    },
+    "badge_B09": {
+      "contexte": "Badge B09 Rendez-vous tenu.",
+      "variantes": [
+        "Deux semaines de suite. Chouette habitude !",
+        "Deux week-ends d'affilée sur l'archipel. Joli rythme !",
+        "La carte t'a vu deux semaines de suite."
+      ]
+    },
+    "badge_B10": {
+      "contexte": "Badge B10 Bon retour. Ne mentionne jamais la durée de l'absence.",
+      "variantes": [
+        "Ça fait plaisir de te retrouver !",
+        "Bon retour sur l'archipel !",
+        "Bon retour à bord ! La carte est là."
+      ]
+    },
+    "badge_B11": {
+      "contexte": "Badge B11 Cinq week-ends.",
+      "variantes": [
+        "Cinq week-ends d'exploration. Quel parcours !",
+        "Tu as exploré l'archipel pendant cinq week-ends.",
+        "Cinq rendez-vous sur l'archipel. Beau chemin !"
+      ]
+    },
+    "badge_B12": {
+      "contexte": "Badge B12 Première île éclairée.",
+      "variantes": [
+        "Tu te débrouilles par toi-même sur cette île !",
+        "Premier phare allumé sur l'archipel. Bravo !",
+        "Une île éclairée : tu y navigues en autonomie."
+      ]
+    },
+    "badge_B13": {
+      "contexte": "Badge B13 Savoir solide.",
+      "variantes": [
+        "Tu t'en souviens, même longtemps après.",
+        "Ce savoir est solide, il tient dans le temps.",
+        "Premier savoir bien ancré. Belle mémoire !"
+      ]
+    },
+    "badge_B14": {
+      "contexte": "Badge B14 Trois trésors.",
+      "variantes": [
+        "Tu as lu trois trésors. Quelle curiosité !",
+        "Trois trésors dans ta vitrine : belle collection !",
+        "Trois trouvailles lues jusqu'au bout. Bravo !"
+      ]
+    },
+    "badge_B15": {
+      "contexte": "Badge B15 Autour du monde.",
+      "variantes": [
+        "Des trésors de trois mondes différents !",
+        "Ta vitrine s'ouvre sur trois horizons différents.",
+        "Trois catégories de trésors : belle curiosité !"
+      ]
+    }
+  }
+}

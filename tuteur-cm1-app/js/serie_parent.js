@@ -7,7 +7,12 @@ import { normaliserSeance } from './budget_jour.js';
 import { CLE_INDEX, cleSeance } from './serie_depot.js';
 import { CLE_RECORDS, formaterTemps } from './serie_records.js';
 import { CLE_SELECTION, CLE_VUS } from './serie.js';
-import { normaliserSelection } from './serie_tirage.js';
+import { normaliserSelection, constituerReserve, cochesSansEffet } from './serie_tirage.js';
+import { filtreDuJour } from './serie_notions_acces.js';
+import { ouvertesDepuis } from './serie_notions.mjs';
+import { dateLocale } from './session.js';
+import { TEXTES_NOTIONS, TEXTES_INDICES } from './serie_textes.js';
+import { beaucoupDIndices } from './serie_indices.mjs';
 import { alertesStock } from './serie_themes.js';
 import { TEXTES_PARENT, NOMS_CATEGORIES, nomsCourts } from './serie_textes.js';
 import { typo } from './messages.js';
@@ -41,18 +46,26 @@ export function resumerSeries(seances, { temps, maintenantMs }) {
   return { seances: lignes, jours: [...jours.values()], etiquettes };
 }
 
-export async function carteSerieParent({ depot, horloge, ouvrirThemes, lancer, lire = lireParFetch }) {
+export async function carteSerieParent({ depot, horloge, ouvrirThemes, ouvrirNotions = null, ouvrirCompteRendu = null, ouvrirProgres = null, lancer, lire = lireParFetch }) {
   const carte = el('section', { classe: 'carte', id: 'carte-serie' }, el('h2', { texte: TEXTES_PARENT.carte_titre }));
   let contenu = null;
   try { contenu = await chargerSerie({ lire }); } catch (_) { carte.append(el('p', { classe: 'grand etat-ko', id: 'serie-illisible', texte: TEXTES_PARENT.carte_erreur })); return carte; }
   const bouton = (texte, fn, id, sec) => { const b = el('button', { type: 'button', classe: 'btn' + (sec ? ' sec' : ''), id }); b.textContent = texte; b.addEventListener('click', () => fn()); return b; };
-  carte.append(el('div', { classe: 'ligne' }, bouton(TEXTES_PARENT.carte_ouvrir, ouvrirThemes, 'serie-themes', false), bouton(TEXTES_PARENT.carte_lancer, lancer, 'serie-lancer', true)));
+  const aujourdhui = dateLocale(horloge.maintenant());
+  const selection0 = normaliserSelection(await depot.lireMeta(CLE_SELECTION), contenu);
+  const { etats: etatsNotions, filtre } = await filtreDuJour(depot, contenu, aujourdhui);
+  const sansEffet = cochesSansEffet(constituerReserve(contenu.ensembles, selection0.theme_id, filtre.permis), contenu.etiquettes, selection0);
+  const boutonLancer = bouton(TEXTES_PARENT.carte_lancer, lancer, 'serie-lancer', true); if (sansEffet) { boutonLancer.setAttribute('aria-disabled', 'true'); boutonLancer.disabled = true; }
+  carte.append(el('div', { classe: 'ligne' }, bouton(TEXTES_PARENT.carte_ouvrir, ouvrirThemes, 'serie-themes', false), ...(ouvrirNotions ? [bouton(TEXTES_NOTIONS.bouton, ouvrirNotions, 'serie-notions', true)] : []), boutonLancer, ...(ouvrirCompteRendu ? [bouton('Compte rendu des séances', ouvrirCompteRendu, 'serie-compte-rendu', true)] : []), ...(ouvrirProgres ? [bouton('Progrès par thème', ouvrirProgres, 'serie-progres', true)] : [])));
   const vus = (await depot.lireMeta(CLE_VUS)) || {};
   const selection = normaliserSelection(await depot.lireMeta(CLE_SELECTION), contenu);
-  const bas = alertesStock({ contenu, selection, vus });
+  const bas = alertesStock({ contenu, selection, vus, permis: filtre.permis });
+  for (const o of ouvertesDepuis(etatsNotions, contenu.notions, aujourdhui)) carte.append(el('p', { classe: 'grand etat-att', id: `serie-ouvert-${o.code}`, texte: typo(TEXTES_NOTIONS.ouvert_depuis(`${o.depuis.slice(8, 10)}/${o.depuis.slice(5, 7)}`, o.libelle)) }));
+  if (sansEffet) carte.append(el('p', { classe: 'grand etat-att', id: 'serie-coches-sans-effet', texte: typo(TEXTES_NOTIONS.coches_sans_effet) }));
   if (bas.length) carte.append(el('p', { classe: 'grand etat-att', id: 'serie-stock-bas', texte: typo(TEXTES_PARENT.alerte_stock_bas(nomsCourts(bas.map((s) => s.libelle)))) }));
   const index = ((await depot.lireMeta(CLE_INDEX)) || []).slice(-30);
   const seances = []; for (const e of index) { const s = await depot.lireMeta(cleSeance(e.id)); if (s) seances.push(s); }
+  if (beaucoupDIndices(seances)) carte.append(el('p', { classe: 'grand etat-att', id: 'serie-indices-beaucoup', texte: typo(TEXTES_INDICES.beaucoup) }));
   const r = resumerSeries(seances, { temps: contenu.configuration.temps, maintenantMs: horloge.maintenant() });
   if (!r.seances.length) { carte.append(el('p', { classe: 'aide', id: 'serie-aucune', texte: TEXTES_PARENT.carte_aucune })); return carte; }
   carte.append(el('h3', { texte: 'Séances récentes' }));

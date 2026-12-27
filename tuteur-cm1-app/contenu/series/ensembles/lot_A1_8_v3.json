@@ -1,0 +1,567 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-08",
+    "version_ensemble": 3,
+    "titre": "Lot A1, paquet 8 : problèmes, proportionnalité, durées",
+    "domaine_principal": "maths"
+  },
+  "exercices": [
+    {
+      "id": "S-MPB-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "addition",
+      "niveau": 1,
+      "consigne": "Une bibliothécaire range 36 livres le matin et 29 livres l’après-midi. Combien de livres range-t-elle en tout ?",
+      "reponses_acceptees": [
+        "65"
+      ],
+      "chiffres_max": 3,
+      "unite": "livres",
+      "verif": {
+        "calcul": "36 + 29"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "soustraction",
+      "niveau": 1,
+      "consigne": "Un camion transporte 120 sacs de farine. On en décharge 45. Combien de sacs restent dans le camion ?",
+      "reponses_acceptees": [
+        "75"
+      ],
+      "chiffres_max": 3,
+      "unite": "sacs",
+      "verif": {
+        "calcul": "120 − 45"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Un fleuriste fait 8 bouquets de 5 roses. Combien de roses utilise-t-il ?",
+      "reponses_acceptees": [
+        "40"
+      ],
+      "chiffres_max": 3,
+      "unite": "roses",
+      "verif": {
+        "calcul": "8 × 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0024",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "partage",
+      "niveau": 2,
+      "consigne": "On range 96 bonbons dans 8 sachets. Chaque sachet contient le même nombre de bonbons. Combien de bonbons y a-t-il dans un sachet ?",
+      "reponses_acceptees": [
+        "12"
+      ],
+      "chiffres_max": 3,
+      "unite": "bonbons",
+      "indice": "Cherche combien de fois 8 entre dans 96.",
+      "verif": {
+        "calcul": "96 ÷ 8"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 2,
+      "consigne": "Un fermier récolte 45 pommes le lundi et 38 pommes le mardi. Puis il vend 60 pommes. Combien de pommes lui reste-t-il ?",
+      "reponses_acceptees": [
+        "23"
+      ],
+      "chiffres_max": 3,
+      "unite": "pommes",
+      "verif": {
+        "calcul": "45 + 38 − 60"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0026",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Dans un parking, il y a 14 rangées de 18 places. Combien de places y a-t-il en tout ?",
+      "reponses_acceptees": [
+        "252"
+      ],
+      "chiffres_max": 3,
+      "unite": "places",
+      "indice": "Pense à 14 × 20, puis enlève 14 × 2.",
+      "verif": {
+        "calcul": "14 × 18"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 3,
+      "consigne": "Un club de sport achète 12 ballons à 9 euros chacun. Il paie avec un billet de 200 euros. Combien d’euros lui rend-on ?",
+      "reponses_acceptees": [
+        "92"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Calcule d’abord le prix des 12 ballons.",
+      "verif": {
+        "calcul": "200 − 12 × 9"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0028",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 3,
+      "consigne": "Un musée reçoit 135 visiteurs le matin. L’après-midi, il reçoit 28 visiteurs de plus que le matin. Combien de visiteurs reçoit-il en tout dans la journée ?",
+      "reponses_acceptees": [
+        "298"
+      ],
+      "chiffres_max": 3,
+      "unite": "visiteurs",
+      "indice": "Calcule d’abord le nombre de visiteurs de l’après-midi.",
+      "verif": {
+        "calcul": "135 + 135 + 28"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0029",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "division avec reste",
+      "niveau": 3,
+      "consigne": "27 élèves partent en sortie. Chaque bus a 8 places. Combien de bus faut-il, au moins, pour tous les élèves ?",
+      "reponses_acceptees": [
+        "4"
+      ],
+      "chiffres_max": 3,
+      "unite": "bus",
+      "indice": "Cherche combien de bus pleins, puis ajoute un bus pour les élèves qui restent.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "prix",
+      "niveau": 1,
+      "consigne": "Un sachet contient 4 biscuits. Combien de biscuits y a-t-il dans 6 sachets identiques ?",
+      "reponses_acceptees": [
+        "24"
+      ],
+      "chiffres_max": 3,
+      "unite": "biscuits",
+      "verif": {
+        "calcul": "4 × 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "valeur d’une unité",
+      "niveau": 1,
+      "consigne": "6 yaourts identiques coûtent 12 euros. Combien coûte 1 yaourt ?",
+      "reponses_acceptees": [
+        "2"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Partage 12 euros en 6 parts égales.",
+      "verif": {
+        "calcul": "12 ÷ 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Un train de jouets a 5 wagons. Il faut 4 roues pour chaque wagon. Combien de roues faut-il en tout ?",
+      "reponses_acceptees": [
+        "20"
+      ],
+      "chiffres_max": 3,
+      "unite": "roues",
+      "verif": {
+        "calcul": "5 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0024",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "rythme constant",
+      "niveau": 2,
+      "consigne": "Un robinet laisse couler 5 litres d’eau par minute. Combien de litres coulent en 8 minutes ?",
+      "reponses_acceptees": [
+        "40"
+      ],
+      "chiffres_max": 3,
+      "unite": "litres",
+      "verif": {
+        "calcul": "5 × 8"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "production",
+      "niveau": 2,
+      "consigne": "Un ouvrier pose 12 carreaux en 3 minutes. Il pose toujours à la même vitesse. Combien de carreaux pose-t-il en 5 minutes ?",
+      "reponses_acceptees": [
+        "20"
+      ],
+      "chiffres_max": 3,
+      "unite": "carreaux",
+      "indice": "Cherche d’abord combien de carreaux en 1 minute.",
+      "verif": {
+        "calcul": "12 ÷ 3 × 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0026",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "prix",
+      "niveau": 2,
+      "consigne": "5 mètres de ruban coûtent 20 euros. Combien coûtent 3 mètres du même ruban ?",
+      "reponses_acceptees": [
+        "12"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "indice": "Cherche d’abord le prix de 1 mètre.",
+      "verif": {
+        "calcul": "20 ÷ 5 × 3"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "recette",
+      "niveau": 3,
+      "consigne": "Pour 6 crêpes, on utilise 2 œufs. Combien d’œufs faut-il pour 15 crêpes ?",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "chiffres_max": 3,
+      "unite": "œufs",
+      "indice": "Pense à 3 crêpes : il faut 1 œuf.",
+      "verif": {
+        "calcul": "2 × 15 ÷ 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0028",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "vitesse constante",
+      "niveau": 3,
+      "consigne": "Une voiture roule 90 km en 2 heures, toujours à la même vitesse. Combien de km fait-elle en 5 heures ?",
+      "reponses_acceptees": [
+        "225"
+      ],
+      "chiffres_max": 3,
+      "unite": "km",
+      "indice": "Cherche d’abord combien de km en 1 heure.",
+      "verif": {
+        "calcul": "90 ÷ 2 × 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPRO-0029",
+      "type": "saisie_nombre",
+      "etiquette": "M-PRO",
+      "sous_domaine": "prix",
+      "niveau": 3,
+      "consigne": "6 sacs de sable identiques pèsent 42 kg. Combien pèsent 10 de ces sacs ?",
+      "reponses_acceptees": [
+        "70"
+      ],
+      "chiffres_max": 3,
+      "unite": "kg",
+      "indice": "Cherche d’abord la masse d’un sac.",
+      "verif": {
+        "calcul": "42 ÷ 6 × 10"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "jours et heures",
+      "niveau": 1,
+      "consigne": "Une journée a 24 heures. Combien d’heures y a-t-il dans 2 journées ?",
+      "reponses_acceptees": [
+        "48"
+      ],
+      "chiffres_max": 3,
+      "unite": "heures",
+      "verif": {
+        "calcul": "2 × 24"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0022",
+      "type": "qcm",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heure de fin",
+      "niveau": 1,
+      "variante": "heure_fin",
+      "consigne": "Un atelier commence à 10 h 30 et dure 45 minutes. À quelle heure finit-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "11 h 15",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "11 h 05"
+        },
+        {
+          "id": "c",
+          "texte": "10 h 45"
+        },
+        {
+          "id": "d",
+          "texte": "12 h 15"
+        }
+      ],
+      "melanger": true,
+      "indice": "Va jusqu’à 11 h 00, puis ajoute le reste.",
+      "verif": {
+        "depart": "10 h 30",
+        "duree_min": 45,
+        "arrivee": "11 h 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "jours et semaines",
+      "niveau": 1,
+      "consigne": "Combien de semaines entières y a-t-il dans 21 jours ?",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "chiffres_max": 3,
+      "unite": "semaines",
+      "indice": "Une semaine a 7 jours.",
+      "verif": {
+        "calcul": "21 ÷ 7"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0024",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heures et minutes",
+      "niveau": 2,
+      "consigne": "Une randonnée dure 3 h 20 min. Combien de minutes cela fait-il ?",
+      "reponses_acceptees": [
+        "200"
+      ],
+      "chiffres_max": 3,
+      "unite": "min",
+      "indice": "Compte 60 minutes pour chaque heure.",
+      "verif": {
+        "calcul": "3 × 60 + 20"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "durée entre deux heures",
+      "niveau": 2,
+      "consigne": "Un bus part à 13 h 40 et arrive à 15 h 15. Combien de minutes dure le trajet ?",
+      "reponses_acceptees": [
+        "95"
+      ],
+      "chiffres_max": 3,
+      "unite": "min",
+      "indice": "Va jusqu’à 14 h 00, puis jusqu’à 15 h 00, puis jusqu’à 15 h 15.",
+      "verif": {
+        "calcul": "(15 × 60 + 15) − (13 × 60 + 40)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0026",
+      "type": "qcm",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heure de fin",
+      "niveau": 2,
+      "variante": "heure_fin",
+      "consigne": "Un cours de piscine commence à 16 h 40 et dure 1 h 35. À quelle heure finit-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "18 h 15",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "18 h 05"
+        },
+        {
+          "id": "c",
+          "texte": "17 h 15"
+        },
+        {
+          "id": "d",
+          "texte": "18 h 25"
+        }
+      ],
+      "melanger": true,
+      "indice": "Ajoute d’abord l’heure, puis les minutes.",
+      "verif": {
+        "depart": "16 h 40",
+        "duree_min": 95,
+        "arrivee": "18 h 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "jours et semaines",
+      "niveau": 3,
+      "consigne": "Un chantier dure 3 semaines et 4 jours. Combien de jours cela fait-il ?",
+      "reponses_acceptees": [
+        "25"
+      ],
+      "chiffres_max": 3,
+      "unite": "jours",
+      "indice": "Une semaine a 7 jours.",
+      "verif": {
+        "calcul": "3 × 7 + 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0028",
+      "type": "saisie_nombre",
+      "etiquette": "M-DUR",
+      "sous_domaine": "durée entre deux heures",
+      "niveau": 3,
+      "consigne": "Un bateau part à 9 h 50 et arrive à 14 h 20. Combien de minutes dure la traversée ?",
+      "reponses_acceptees": [
+        "270"
+      ],
+      "chiffres_max": 3,
+      "unite": "min",
+      "verif": {
+        "calcul": "(14 × 60 + 20) − (9 × 60 + 50)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDUR-0029",
+      "type": "qcm",
+      "etiquette": "M-DUR",
+      "sous_domaine": "heure de fin",
+      "niveau": 3,
+      "variante": "heure_fin",
+      "consigne": "Une randonnée commence à 8 h 45 et dure 4 h 40. À quelle heure finit-elle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "13 h 25",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "13 h 15"
+        },
+        {
+          "id": "c",
+          "texte": "12 h 25"
+        },
+        {
+          "id": "d",
+          "texte": "13 h 35"
+        }
+      ],
+      "melanger": true,
+      "indice": "Ajoute d’abord les 4 heures, puis les 40 minutes.",
+      "verif": {
+        "depart": "8 h 45",
+        "duree_min": 280,
+        "arrivee": "13 h 25"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

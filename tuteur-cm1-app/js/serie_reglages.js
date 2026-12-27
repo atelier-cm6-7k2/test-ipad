@@ -29,6 +29,7 @@ export function validerConfiguration(c) {
   if (estObjet(co) && co.longue !== undefined) {       // décision PM 125 : séance longue (facultative ; absente = jamais de séance longue)
     const L = co.longue; const rep = estObjet(L) ? L.repartition : null;
     if (!estObjet(L) || !entier(L.duree_min_seuil) || L.duree_min_seuil < 1 || !entier(L.exercices_par_moitie) || L.exercices_par_moitie < 1 || !estObjet(rep) || !Object.values(rep).every((v) => entier(v) && v >= 0) || Object.values(rep).reduce((t, v) => t + v, 0) !== 2 * L.exercices_par_moitie || !entier(L.max_par_etiquette) || L.max_par_etiquette < 1) e.push('composition.longue : duree_min_seuil ≥ 1, exercices_par_moitie ≥ 1, repartition (entiers dont la somme vaut 2 × exercices_par_moitie), max_par_etiquette ≥ 1 attendus.');
+    if (estObjet(L) && L.repartition_anglais !== undefined) { const ra = L.repartition_anglais; if (!estObjet(ra) || !Object.values(ra).every((v) => entier(v) && v >= 0) || Object.values(ra).reduce((t, v) => t + v, 0) !== 2 * L.exercices_par_moitie) e.push('composition.longue.repartition_anglais : entiers dont la somme vaut 2 × exercices_par_moitie attendus.'); }
   }
   return e;
 }

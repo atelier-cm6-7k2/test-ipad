@@ -1,0 +1,286 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-10",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 10 : nature des mots (suite)",
+    "domaine_principal": "francais"
+  },
+  "exercices": [
+    {
+      "id": "S-FNAT-0021",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 1,
+      "consigne": "Dans la phrase « La lune brille. », quelle est la nature du mot « lune » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nom",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "verbe"
+        },
+        {
+          "id": "c",
+          "texte": "adjectif"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0022",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 1,
+      "consigne": "Quelle est la nature du mot « dessiner » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "verbe",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "adjectif"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0023",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 1,
+      "consigne": "Quel mot est un verbe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nager",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "fenêtre"
+        },
+        {
+          "id": "c",
+          "texte": "rouge"
+        },
+        {
+          "id": "d",
+          "texte": "les"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0024",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 2,
+      "consigne": "Dans la phrase « Le gros camion roule vite. », quelle est la nature du mot « gros » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "adjectif",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "verbe"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "indice": "Il dit comment est le camion.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0025",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 2,
+      "consigne": "Dans la phrase « Nos voisins arrivent demain. », quelle est la nature du mot « nos » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "déterminant",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "verbe"
+        },
+        {
+          "id": "d",
+          "texte": "adjectif"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0026",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 2,
+      "consigne": "Dans « Le boulanger prépare des gâteaux. », quel mot est un verbe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "prépare",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "boulanger"
+        },
+        {
+          "id": "c",
+          "texte": "gâteaux"
+        },
+        {
+          "id": "d",
+          "texte": "des"
+        }
+      ],
+      "melanger": true,
+      "indice": "Il dit ce que fait le boulanger.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0027",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 3,
+      "consigne": "Dans « Le tigre affamé cherche une proie. », quel mot est un adjectif ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "affamé",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "tigre"
+        },
+        {
+          "id": "c",
+          "texte": "cherche"
+        },
+        {
+          "id": "d",
+          "texte": "proie"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0028",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 3,
+      "consigne": "Dans la phrase « La marche est longue. », quelle est la nature du mot « marche » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nom",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "verbe"
+        },
+        {
+          "id": "c",
+          "texte": "adjectif"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "indice": "Quel petit mot est juste devant « marche » ?",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FNAT-0029",
+      "type": "qcm",
+      "etiquette": "F-NAT",
+      "sous_domaine": "nature des mots",
+      "niveau": 3,
+      "consigne": "Dans la phrase « Le pêcheur lance sa ligne. », quelle est la nature du mot « lance » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "verbe",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nom"
+        },
+        {
+          "id": "c",
+          "texte": "adjectif"
+        },
+        {
+          "id": "d",
+          "texte": "déterminant"
+        }
+      ],
+      "melanger": true,
+      "indice": "Peut-on dire « il lance » ?",
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

@@ -32,9 +32,10 @@ export async function chargerSerie({ lire, base = DOSSIER_SERIES, subtle, tirage
   const unique = (role) => { const e = man.fichiers.find((x) => x.role === role); return e ? lu(e.fichier) : null; };
   const ensembles = {};
   for (const e of man.fichiers.filter((x) => x.role === 'ensemble')) ensembles[e.id_ensemble] = lu(e.fichier);
+  const notions = unique('notions'); const indices = unique('indices');      // serie-2e : « Vu en classe » et trois indices (absents = comportement de serie-2d)
   const etiq = unique('etiquettes'); const generateurs = unique('generateurs'); const themes = unique('themes');
   return {
-    manifeste: man, configuration: unique('configuration'), ensembles, avertissements: r.avertissements, stats: r.stats,
+    manifeste: man, configuration: unique('configuration'), notions: notions ? notions.notions : [], indices: indices ? indices.indices : {}, ensembles, avertissements: r.avertissements, stats: r.stats,
     etiquettes: new Map(etiq.etiquettes.map((x) => [x.code, x])), themes: new Map(themes.themes.map((x) => [x.id, x])), generateurs: new Map(generateurs.generateurs.map((x) => [x.id, x])),
   };
 }

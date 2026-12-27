@@ -7,6 +7,7 @@ import { resumerExport, validerExport } from './format.js';
 import { VERSION_APP } from './version.js';
 import { afficherSeanceTechnique } from './seance_technique.js';
 import { afficherSeanceEnfant } from './seance_enfant.js';
+import { afficherTresor, afficherVitrine, afficherAvatar } from './plaisir_ecrans.js';
 import { afficherSerie } from './serie.js';
 import { INTITULE_CARTE } from './serie_textes.js';
 import { preparerEtatTest } from './etat_test.js';
@@ -37,7 +38,7 @@ async function afficher() {
     infos.textContent = lignes.join('\n');
   };
   racine.append(carte('Accueil de l’enfant', el('p', { class: 'aide', texte: 'L’icône ouvre l’accueil de l’enfant. Cette page technique s’ouvre depuis la zone parent (bouton « Page technique »).' }), btn('Retour à l’accueil de l’enfant', async () => { globalThis.location.hash = ''; }, true)));
-  racine.append(carte('Zone parent (4d-1)', el('p', { class: 'aide', texte: 'Sauvegarde, tableau des niveaux, remise à zéro, versions. Depuis l’accueil de l’enfant : appui long dans le coin en bas à droite.' }), btn('Ouvrir la zone parent', async () => { globalThis.location.hash = '#parent'; }, false)));
+  racine.append(carte('Zone parent (4d-1)', el('p', { class: 'aide', texte: 'Sauvegarde, tableau des niveaux, remise à zéro, versions. Depuis l’accueil de l’enfant : bouton « Parents » (puis code à 4 chiffres).' }), btn('Ouvrir la zone parent', async () => { globalThis.location.hash = '#parent'; }, false)));
   racine.append(carte('Séance de l’enfant (4c-2)', el('p', { class: 'aide', texte: 'Les vrais écrans : accueil, ordre des blocs, exercices, révisions, point fragile, fin. Une vraie séance, enregistrée sur cet iPad.' }), btn('Ouvrir la séance', async () => { globalThis.location.hash = '#seance'; }, false)));
   racine.append(carte(INTITULE_CARTE, el('p', { class: 'aide', texte: 'Séance du week-end tirée au sort selon les choix du parent (top chrono, exercices à un seul essai, mission sur papier). Les choix se font dans la zone parent. Aucune donnée du tuteur n’est modifiée.' }), btn('Ouvrir la série', async () => { globalThis.location.hash = '#serie'; }), btn('Parcours d’essai fixe', async () => { globalThis.location.hash = '#serie-essai'; }, true)));
   racine.append(carte('Séance technique (4c-1)', el('p', { class: 'aide', texte: 'Joue une vraie séance, enregistrée sur cet iPad, avec des écrans minimaux. Les écrans de l’enfant arrivent en 4c-2.' }), btn('Ouvrir la séance technique', async () => { globalThis.location.hash = '#seance-technique'; }, false)));
@@ -108,9 +109,11 @@ async function route() {
   const h = globalThis.location.hash;
   if (h === '#technique') { await afficher(); return; }          // serie-1f (décision 91) : la page technique a sa propre adresse
   if (h === '' || h === '#' || h === '#seance') await afficherSeanceEnfant({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; }, ouvrirParent: () => { globalThis.location.hash = '#parent'; }, ouvrirSerie: () => { globalThis.location.hash = '#serie'; }, ouvrirTechnique: () => { globalThis.location.hash = '#technique'; } });
+  else if (h === '#tresor' || h === '#vitrine' || h === '#avatar') { const ctx = { racine, depot, horloge, retour: () => { globalThis.location.hash = ''; }, lireJson: undefined }; await (h === '#tresor' ? afficherTresor(ctx) : h === '#avatar' ? afficherAvatar(ctx) : afficherVitrine(ctx)); }
   else if (h === '#serie') await afficherSerie({ racine, depot, horloge, retour: () => { globalThis.location.hash = ''; } });
   else if (h === '#serie-essai') await afficherSerie({ racine, depot, horloge, mode: 'essai', retour: () => { globalThis.location.hash = ''; } });
-  else if (h === '#parent') await afficherZoneParent({ racine, depot, horloge, maj, retour: () => { globalThis.location.hash = ''; }, ouvrirTechnique: () => { globalThis.location.hash = '#technique'; } });
+  else if (h === '#parent') await afficherZoneParent({ racine, depot, horloge, maj, retour: () => { globalThis.location.hash = ''; globalThis.location.reload(); },   // serie-1j (144) : rechargement à la sortie, pour repartir sans pile « annuler » d'iOS (champs tapés dans la zone parent)
+     ouvrirTechnique: () => { globalThis.location.hash = '#technique'; } });
   else if (h === '#seance-technique') await afficherSeanceTechnique({ racine, depot, horloge, version: VERSION_APP, retour: () => { globalThis.location.hash = '#technique'; } });
   else await afficher();                                                  // adresse inconnue : page technique (jamais une page blanche)
 }

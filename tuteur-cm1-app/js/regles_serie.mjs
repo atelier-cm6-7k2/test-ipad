@@ -7,8 +7,8 @@ import {
   enumererGenerateur, tirerSerie, ErreurGenerateur, aTroisReponsesIdentiquesDeSuite,
 } from './serie_generateur.mjs';
 
-export const FORMATS = { manifeste: 'tuteur-cm1-manifeste-series', etiquettes: 'tuteur-cm1-etiquettes', themes: 'tuteur-cm1-themes', generateurs: 'tuteur-cm1-generateurs', ensemble: 'tuteur-cm1-serie', configuration: 'tuteur-cm1-configuration-series' };
-export const ROLES = ['etiquettes', 'themes', 'generateurs', 'ensemble', 'configuration'];
+export const FORMATS = { manifeste: 'tuteur-cm1-manifeste-series', etiquettes: 'tuteur-cm1-etiquettes', themes: 'tuteur-cm1-themes', generateurs: 'tuteur-cm1-generateurs', ensemble: 'tuteur-cm1-serie', configuration: 'tuteur-cm1-configuration-series', notions: 'tuteur-cm1-notions', indices: 'tuteur-cm1-indices' };
+export const ROLES = ['etiquettes', 'themes', 'generateurs', 'ensemble', 'configuration', 'notions', 'indices'];
 export const DOMAINES = ['maths', 'francais', 'anglais', 'logique', 'culture'];
 export const STATUTS_ETIQUETTE = ['ouvert', 'plus_tard', 'exclu', 'papier'];
 export const TYPES_EXERCICE = ['saisie_nombre', 'saisie_texte', 'qcm', 'vrai_faux', 'top_chrono', 'mission_papier'];
@@ -21,7 +21,8 @@ export const COULEURS = ['c1', 'c2', 'c3', 'c4', 'c5'];   // identifiants provis
 export const ROTATIONS = [0, 90, 180, 270];
 export const CHAMPS_INTERDITS = ['aides', 'exemple_travaille', 'jumeau_id', 'audio', 'competence_id', 'codes_erreur'];
 const LIMITES = { consigne_mots_alerte: 40, consigne_mots_erreur: 60, consigne_car_erreur: 400, indice_car: 120, texte_reponse_car: 30, reponses_texte_max: 8, choix_car: 60, unite_car: 10, affirmation_car: 200, sous_domaine_car: 40, theme_phrase_mots: 20, vf_part_max: 0.15 };
-const COMMUNS = ['id', 'type', 'etiquette', 'sous_domaine', 'niveau', 'consigne', 'indice', 'lang', 'theme_id', 'origine', 'statut_contenu', 'figure', 'verif'];
+const TYPES_LECTURE = ['qcm', 'vrai_faux', 'saisie_texte'];   // serie-2a : types permis pour une question de lecture
+const COMMUNS = ['id', 'type', 'etiquette', 'sous_domaine', 'niveau', 'consigne', 'indice', 'lang', 'dire_en', 'texte_id', 'ordre', 'theme_id', 'origine', 'statut_contenu', 'figure', 'verif'];
 const PROPRES = {
   saisie_nombre: ['reponses_acceptees', 'chiffres_max', 'unite'],
   saisie_texte: ['reponses_acceptees', 'tolerances'],
@@ -125,7 +126,7 @@ export function validerContenu(source, { tirages = 500 } = {}) {
   const presents = [...F.keys()].filter((f) => f !== fManifeste).sort();
   const listes = new Set();
   const lus = {};            // fichier → objet JSON
-  const parRole = { etiquettes: [], themes: [], generateurs: [], ensemble: [], configuration: [] };
+  const parRole = { etiquettes: [], themes: [], generateurs: [], ensemble: [], configuration: [], notions: [], indices: [] };
   for (const e of man.fichiers) {
     if (!estObjet(e) || !estTexte(e.fichier) || !ROLES.includes(e.role) || !/^[0-9a-f]{64}$/.test(e.sha256 || '')) { err('manifeste_invalide', fManifeste, `entrée de fichier invalide : ${JSON.stringify(e)}.`); continue; }
     if (listes.has(e.fichier)) { err('manifeste_invalide', fManifeste, `fichier listé deux fois : ${e.fichier}.`); continue; }
@@ -137,6 +138,7 @@ export function validerContenu(source, { tirages = 500 } = {}) {
   }
   for (const f of presents) if (!listes.has(f)) err('fichier_non_liste', f, 'fichier présent dans le dossier mais absent du manifeste.');
   for (const r of ['etiquettes', 'themes', 'generateurs']) if (parRole[r].length !== 1) err('manifeste_invalide', fManifeste, `un seul fichier de rôle « ${r} » est attendu (trouvé : ${parRole[r].length}).`);
+  for (const r of ['notions', 'indices']) if (parRole[r].length > 1) err('manifeste_invalide', fManifeste, `au plus un fichier de rôle « ${r} » est attendu (trouvé : ${parRole[r].length}).`);
   if (parRole.configuration.length > 1) err('manifeste_invalide', fManifeste, `au plus un fichier de rôle « configuration » est attendu (trouvé : ${parRole.configuration.length}).`);
   const idsEnsembles = new Set();
   for (const e of parRole.ensemble) { if (!estTexte(e.id_ensemble) || !entier(e.version_ensemble) || !entier(e.exercices)) err('manifeste_invalide', e.fichier, 'entrée d\'ensemble : id_ensemble, version_ensemble et exercices attendus.'); else if (idsEnsembles.has(e.id_ensemble)) err('manifeste_invalide', e.fichier, `id_ensemble en double : ${e.id_ensemble}.`); else idsEnsembles.add(e.id_ensemble); }
@@ -263,6 +265,7 @@ export function validerContenu(source, { tirages = 500 } = {}) {
 
   // ---- Ensembles et exercices ----
   const idsExercices = new Map();            // id → fichier
+  const textesVus = new Set();
   const exercicesParEnsemble = new Map();
   const comptesEtNiveau = new Map();
   let nbVF = 0, vfVrai = 0, nbCorriges = 0;
@@ -286,8 +289,45 @@ export function validerContenu(source, { tirages = 500 } = {}) {
       validerExercice(ex, f, d);
     }
     exercicesParEnsemble.set(f, { entree, d, locaux });
+    validerTextes(d, f, locaux);
   }
 
+
+  // serie-2a (décisions PM 165, 166, 169) : textes de lecture d'un ensemble, `texte_id` et `ordre` des questions, `dire_en`.
+  function validerTextes(d, f, locaux) {
+    const textes = d.textes;
+    if (textes !== undefined && (!Array.isArray(textes) || textes.length === 0)) { err('textes_invalides', f, 'textes : liste non vide attendue.'); return; }
+    const ids = new Set(); const questions = new Map();
+    for (const t of textes || []) {
+      const E = (code, msg) => err(code, f, msg, estObjet(t) ? t.id : null);
+      if (!estObjet(t)) { err('texte_invalide', f, 'texte : objet attendu.'); continue; }
+      parcourirTextes(t, f, t.id, 'texte');
+      for (const k of Object.keys(t)) if (!['id', 'titre', 'paragraphes', 'niveau'].includes(k)) E('champ_inconnu', `texte : champ « ${k} » inconnu.`);
+      if (!/^TX-\d{4}$/.test(t.id || '')) E('texte_invalide', 'identifiant de texte : forme « TX-nnnn » attendue.');
+      else if (ids.has(t.id) || textesVus.has(t.id)) E('identifiant_double', 'identifiant de texte déjà utilisé.'); else { ids.add(t.id); textesVus.add(t.id); }
+      if (!estTexte(t.titre) || t.titre.length > 80) E('texte_invalide', 'titre : texte de 1 à 80 caractères attendu.');
+      if (![1, 2, 3].includes(t.niveau)) E('niveau_invalide', 'niveau 1, 2 ou 3 attendu.');
+      if (!Array.isArray(t.paragraphes) || t.paragraphes.length < 1 || t.paragraphes.length > 6 || !t.paragraphes.every((p) => estTexte(p) && !/[<>]/.test(p))) E('texte_invalide', 'paragraphes : 1 à 6 textes bruts (sans « < » ni « > ») attendus.');
+      else { const nb = t.paragraphes.reduce((n, p) => n + mots(p), 0); if (nb < 50 || nb > 140) avert('texte_longueur', f, `texte de ${nb} mots (60 à 120 attendus).`, t.id); }
+      questions.set(t.id, []);
+    }
+    for (const ex of locaux.values()) {
+      if (ex.texte_id === undefined && ex.ordre === undefined) continue;
+      const E = (code, msg) => err(code, f, msg, ex.id);
+      if (ex.texte_id === undefined || ex.ordre === undefined) { E('texte_lien_invalide', 'texte_id et ordre vont ensemble.'); continue; }
+      if (!questions.has(ex.texte_id)) { E('texte_inconnu', `texte_id « ${ex.texte_id} » absent de cet ensemble.`); continue; }
+      if (!TYPES_LECTURE.includes(ex.type)) E('texte_lien_invalide', `une question de lecture est un qcm, un vrai_faux ou une saisie_texte (pas « ${ex.type} »).`);
+      if (ex.etiquette !== 'F-COM') E('texte_lien_invalide', 'une question de lecture porte l\'étiquette F-COM.');
+      if (![1, 2, 3].includes(ex.ordre)) E('texte_lien_invalide', 'ordre : 1, 2 ou 3 attendu.');
+      questions.get(ex.texte_id).push(ex);
+    }
+    for (const t of textes || []) {
+      if (!estObjet(t) || !questions.has(t.id)) continue; const qs = questions.get(t.id);
+      if (qs.length !== 3 || new Set(qs.map((q) => q.ordre)).size !== 3 || !qs.every((q) => [1, 2, 3].includes(q.ordre))) err('texte_questions', f, `le texte doit avoir exactement 3 questions d'ordre 1, 2 et 3 (${qs.length} trouvée(s)).`, t.id);
+      if (qs.some((q) => q.niveau !== t.niveau)) err('texte_questions', f, 'les questions ont le niveau du texte.', t.id);
+    }
+    for (const ex of locaux.values()) if (ex.etiquette === 'F-COM' && ex.texte_id === undefined && TYPES_CORRIGES.includes(ex.type)) err('texte_lien_invalide', f, 'un exercice F-COM doit porter un texte_id et un ordre.', ex.id);
+  }
 
   // Champs facultatifs « verif » (recalcul) et « regle_intrus » (texte réservé au parent).
   function verifierChamps(ex, E) {
@@ -330,6 +370,7 @@ export function validerContenu(source, { tirages = 500 } = {}) {
     for (const k of Object.keys(ex)) if (!permis.has(k) && !CHAMPS_INTERDITS.includes(k)) E('champ_inconnu', `champ « ${k} » inconnu pour le type ${ex.type}.`);
 
     verifierChamps(ex, E);
+    if (ex.dire_en !== undefined && (!estTexte(ex.dire_en) || ex.dire_en.length > 120 || /[<>]/.test(ex.dire_en))) E('dire_en_invalide', 'dire_en : texte de 1 à 120 caractères, sans « < » ni « > ».');
     // champs communs
     const et = etiquettes.get(ex.etiquette);
     if (ex.etiquette === undefined) E('etiquette_absente', 'étiquette absente.');
@@ -534,6 +575,58 @@ export function validerContenu(source, { tirages = 500 } = {}) {
       }
     }
     for (const [s, set] of Object.entries(domainesParSeance)) if (set.size > ((configSerie && configSerie.composition.domaines_max) || (man.composition && man.composition.domaines_max) || 3)) err('domaine_trop_charge', f, `séance ${s} : ${set.size} domaines (3 au plus).`);
+  }
+
+  // ---- serie-2e : notions « Vu en classe » (décisions PM 227 à 234) et trois indices (235 à 249) ----
+  const exInfo = new Map();      // id → exercice (pour les contrôles croisés)
+  for (const { d } of exercicesParEnsemble.values()) for (const ex of d.exercices) if (estObjet(ex) && estTexte(ex.id)) exInfo.set(ex.id, ex);
+  const fNo = parRole.notions[0] && parRole.notions[0].fichier;
+  if (fNo && lus[fNo] !== undefined) {
+    const d = enTete(fNo, null, FORMATS.notions);
+    if (d) {
+      const codes = new Set(); const liste = Array.isArray(d.notions) ? d.notions : null;
+      if (!liste || !liste.length) err('notions_invalides', fNo, 'notions : liste non vide attendue.');
+      else for (const n of liste) {
+        const id = estObjet(n) && estTexte(n.code) ? n.code : null;
+        if (!id || !/^N-[A-Z0-9-]{1,40}$/.test(id)) { err('notions_invalides', fNo, 'notion sans code valide (N-… en majuscules).'); continue; }
+        if (codes.has(id)) err('identifiant_double', fNo, 'code de notion déjà utilisé.', id); codes.add(id);
+        if (!estTexte(n.libelle) || n.libelle.length > 60) err('notions_invalides', fNo, 'libelle : texte de 1 à 60 caractères attendu.', id);
+        if (!estTexte(n.aide) || n.aide.length > 60) err('notions_invalides', fNo, 'aide : texte de 1 à 60 caractères attendu.', id);
+        if (n.domaine !== 'maths' && n.domaine !== 'francais') err('notions_invalides', fNo, 'domaine : « maths » ou « francais » attendu.', id);
+        if (n.defaut !== 'vu' && n.defaut !== 'pas_vu') err('notions_invalides', fNo, 'defaut : « vu » ou « pas_vu » attendu.', id);
+        parcourirTextes([n.libelle, n.aide], fNo, id, 'notion');
+        if (!Array.isArray(n.couvre) || !Array.isArray(n.exercices) || (n.couvre.length === 0 && n.exercices.length === 0)) err('notions_invalides', fNo, 'couvre et exercices : listes attendues, au moins un élément en tout.', id);
+        else {
+          for (const c of n.couvre) {
+            if (!estObjet(c) || !etiquettes.has(c.etiquette) || !estTexte(c.sous_domaine)) { err('notions_invalides', fNo, `couvre : étiquette connue et sous_domaine attendus (${JSON.stringify(c)}).`, id); continue; }
+            if (![...exInfo.values()].some((x) => x.etiquette === c.etiquette && x.sous_domaine === c.sous_domaine)) avert('notion_sans_exercice', fNo, `couvre ${c.etiquette} / ${c.sous_domaine} : aucun exercice.`, id);
+          }
+          for (const x of n.exercices) { const e = exInfo.get(x); if (!e) err('notions_invalides', fNo, `exercices : identifiant inconnu « ${x} ».`, id); else if (e.type === 'top_chrono') err('notions_invalides', fNo, `exercices : le top chrono n'est jamais filtré (${x}).`, id); }
+        }
+      }
+    }
+  }
+  const fIn = parRole.indices[0] && parRole.indices[0].fichier;
+  if (fIn && lus[fIn] !== undefined) {
+    const d = enTete(fIn, null, FORMATS.indices);
+    if (d) {
+      if (!estObjet(d.indices) || !Object.keys(d.indices).length) err('indices_invalides', fIn, 'indices : objet non vide attendu (identifiant → 3 textes).');
+      else for (const [id, l] of Object.entries(d.indices)) {
+        const e = exInfo.get(id); if (!e) { err('indices_invalides', fIn, 'identifiant d\'exercice inconnu.', id); continue; }
+        if (!['saisie_nombre', 'saisie_texte', 'qcm', 'vrai_faux'].includes(e.type)) { err('indices_invalides', fIn, `pas d'indice pour le type ${e.type}.`, id); continue; }
+        if (!Array.isArray(l) || l.length !== 3 || l.some((t) => !estTexte(t))) { err('indices_invalides', fIn, 'exactement trois textes non vides attendus.', id); continue; }
+        l.forEach((t, i) => {
+          if (t.length > LIMITES.indice_car) err('indices_invalides', fIn, `indice ${i + 1} : ${t.length} caractères (${LIMITES.indice_car} au plus).`, id);
+          if (/[×÷−+=]/.test(t)) err('indices_invalides', fIn, `indice ${i + 1} : aucun signe de calcul (× ÷ − + =) permis.`, id);
+          verifierTexte(t, fIn, id, `indice ${i + 1}`);
+        });
+        const ra = new Set();
+        for (const r of Array.isArray(e.reponses_acceptees) ? e.reponses_acceptees : []) for (const j of jetonsFuite(r)) ra.add(j);
+        for (const c of Array.isArray(e.choix) ? e.choix : []) if (c && c.correct === true) for (const j of jetonsFuite(c.texte)) ra.add(j);
+        const ti = jetonsFuite(l.join(' ')); const comm = [...ra].filter((j) => ti.has(j)).sort();
+        if (comm.length) avert('indice_fuite', fIn, `jetons « ${comm.join(', ')} » de la réponse aussi dans les indices : à relire.`, id);
+      }
+    }
   }
 
   // ---- Règles d'ensemble de contenu ----

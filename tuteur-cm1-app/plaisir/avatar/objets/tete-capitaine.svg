@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="av-tete-capitaine-t av-tete-capitaine-d">
+  <title id="av-tete-capitaine-t">Chapeau de capitaine</title><desc id="av-tete-capitaine-d">Chapeau blanc à visière sombre et médaillon jaune.</desc>
+  <g id="av-tete-capitaine"><rect x="146" y="64" width="108" height="50" rx="14" fill="#FFFFFF" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="146" y="98" width="108" height="14" fill="#1F5F7A" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="200" cy="116" rx="86" ry="15" fill="#1B2A38" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="200" cy="80" r="9" fill="#FFD84D" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+</svg>

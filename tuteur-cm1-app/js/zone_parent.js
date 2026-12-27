@@ -1,4 +1,4 @@
-// zone_parent.js : zone parent, 4d-1 (adresse #parent). Entrée : appui long dans l'accueil de l'enfant, puis calcul de contrôle (PAS une sécurité forte).
+// zone_parent.js : zone parent, 4d-1 (adresse #parent). Entrée : bouton « Parents » de l'accueil, puis code à 4 chiffres (PAS une sécurité forte) ; premier accès ou code oublié : calcul de contrôle, puis choix du code.
 // Contenu : rappel de sauvegarde (≥ 7 jours), export / import, protection du stockage, tableau simple des niveaux (avec les réponses acceptées en forme tolérée),
 // remise à zéro (activée seulement après un export réussi dans cette visite), versions affichées.
 import { el } from './composants.js';
@@ -13,8 +13,12 @@ import { ouvrirNiveau } from './moteur/statuts.mjs';
 import { alertesParent, niveauxRestants } from './moteur/alertes.mjs';
 import { creerContexteMoteur } from './contexte.js';
 import { carteSerieParent } from './serie_parent.js';
+import { afficherNotions } from './serie_notions_ecran.js';
 import { afficherThemesSemaine } from './serie_themes.js';
-import { compteur, seanceVideDuJour, rienATravailler, indicateursContenu, dateReculee, nomsNiveaux, calculParent, rappelSauvegarde, tableauNiveaux, reponsesToleres, messageStockage, premiereDate, CLE_DERNIER_EXPORT, CLE_PERSISTANCE, SEUIL_RAPPEL_JOURS } from './parent.mjs';
+import { afficherCompteRendu } from './compte_rendu_ecran.js';
+import { afficherProgres } from './progres_ecran.js';
+import { lireEtat, estActif, regler as reglerPlaisir } from './plaisir.mjs';
+import { compteur, seanceVideDuJour, rienATravailler, indicateursContenu, dateReculee, nomsNiveaux, calculParent, calculParentLong, CLE_CODE_PARENT, codeValide, codeEnregistre, rappelSauvegarde, tableauNiveaux, reponsesToleres, messageStockage, premiereDate, CLE_DERNIER_EXPORT, CLE_PERSISTANCE, SEUIL_RAPPEL_JOURS } from './parent.mjs';
 
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
 const jjmm = (d) => (d ? `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}` : '—');
@@ -26,18 +30,47 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, ouvri
   const btn = (texte, fn, { id, sec = false, petit = false } = {}) => { const b = el('button', { type: 'button', classe: 'btn' + (sec ? ' sec' : '') + (petit ? ' petit' : ''), id, texte }); let pris = false; b.addEventListener('click', async () => { if (pris) return; pris = true; try { await fn(b); } catch (e) { dire(e && e.message ? e.message : String(e), 'etat-ko'); } finally { pris = false; } }); return b; };
   const carte = (titre, id, ...c) => el('section', { classe: 'carte', id }, el('h2', { texte: titre }), ...c);
 
-  // ---- Entrée : calcul de contrôle ----
-  async function porte() {
-    const { question, reponse } = calculParent(rng);
+  // ---- Entrée : code à 4 chiffres (serie-1j, décision 143) ; premier accès ou code oublié : calcul de contrôle, puis choix du code ----
+  const champCode = (id, libelle) => el('input', { type: 'password', inputmode: 'numeric', pattern: '[0-9]*', maxlength: '4', autocomplete: 'off', id, 'aria-label': libelle, classe: 'champ champ-code' });
+  const MENTION = 'Ce code n’est pas une sécurité forte : il évite seulement que l’enfant ouvre cette zone par hasard.';
+  async function choisirCode(apres) {
+    const c1 = champCode('code-choix-1', 'Nouveau code à 4 chiffres'); const c2 = champCode('code-choix-2', 'Le même code, une deuxième fois');
+    const valider = async () => {
+      if (!codeValide(c1.value) || !codeValide(c2.value)) { dire('Le code doit avoir exactement 4 chiffres.', 'etat-ko'); return; }
+      if (c1.value !== c2.value) { dire('Les deux codes ne sont pas identiques. Recommencez.', 'etat-ko'); c1.value = ''; c2.value = ''; c1.focus(); return; }
+      await depot.ecrireMeta(CLE_CODE_PARENT, { code: c1.value }); await apres();
+    };
+    c2.addEventListener('keydown', (e) => { if (e.key === 'Enter') valider(); });
+    vider(racine);
+    racine.append(carte('Choisissez un code', 'choix-code', el('p', { classe: 'aide', texte: 'Choisissez un code à 4 chiffres, puis saisissez-le une deuxième fois. Il remplace le calcul pour entrer dans cette zone.' }), el('p', { classe: 'aide', id: 'mention-code', texte: MENTION }), champ_(c1, 'Code'), champ_(c2, 'Code, encore une fois'),
+      el('div', { classe: 'ligne' }, btn('Enregistrer le code', valider, { id: 'code-choix-valider' }), btn('Retour', async () => retour(), { id: 'code-choix-retour', sec: true })), msg));
+  }
+  const champ_ = (c, libelle) => el('label', { classe: 'etiquette-champ' }, el('span', { texte: libelle }), c);
+  async function calculDeControle(longCalcul) {
+    const { question, reponse } = longCalcul ? calculParentLong(rng) : calculParent(rng);
     const champ = el('input', { type: 'text', inputmode: 'numeric', autocomplete: 'off', id: 'calcul-reponse', 'aria-label': 'Résultat du calcul', classe: 'champ' });
     const verifier = () => {
-      if (champ.value.trim() === reponse) return ouvrir();
+      if (champ.value.trim() === reponse) return choisirCode(ouvrir);
       dire('Ce n’est pas le bon résultat. Cette zone est réservée aux parents.', 'etat-ko'); champ.value = ''; champ.focus();
     };
     champ.addEventListener('keydown', (e) => { if (e.key === 'Enter') verifier(); });
     vider(racine);
-    racine.append(carte('Zone réservée aux parents', 'porte', el('p', { classe: 'aide', texte: 'Pour entrer, résolvez ce calcul.' }), el('p', { classe: 'grand', id: 'calcul-question', texte: `${question} = ?` }), champ,
+    racine.append(carte('Zone réservée aux parents', 'porte', el('p', { classe: 'aide', texte: longCalcul ? 'Code oublié : pour entrer et choisir un nouveau code, résolvez ce calcul.' : 'Pour entrer, résolvez ce calcul.' }), el('p', { classe: 'grand', id: 'calcul-question', texte: `${question} = ?` }), champ,
       el('div', { classe: 'ligne' }, btn('Entrer', verifier, { id: 'calcul-valider' }), btn('Retour', async () => retour(), { id: 'calcul-retour', sec: true })), msg));
+  }
+  async function porte() {
+    const code = codeEnregistre(await depot.lireMeta(CLE_CODE_PARENT).catch(() => null));
+    if (!code) return calculDeControle(false);
+    const champ = champCode('code-saisie', 'Code à 4 chiffres');
+    const verifier = () => {
+      if (champ.value === code) return ouvrir();
+      dire('Ce n’est pas le bon code.', 'etat-ko'); champ.value = ''; champ.focus();
+    };
+    champ.addEventListener('keydown', (e) => { if (e.key === 'Enter') verifier(); });
+    vider(racine);
+    racine.append(carte('Zone réservée aux parents', 'porte', el('p', { classe: 'aide', texte: 'Saisissez votre code à 4 chiffres.' }), champ,
+      el('div', { classe: 'ligne' }, btn('Entrer', verifier, { id: 'code-valider' }), btn('Retour', async () => retour(), { id: 'code-retour', sec: true })),
+      el('div', { classe: 'ligne' }, btn('Code oublié', async () => calculDeControle(true), { id: 'code-oublie', sec: true, petit: true })), msg));
   }
 
   // ---- Zone parent ----
@@ -103,10 +136,13 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, ouvri
 
     // Série du week-end (étapes 4 à 6) : résumé, thèmes de la semaine et réglages, lancement. Une erreur de lecture du contenu des séries n'empêche jamais le reste de la zone parent.
     try {
-      const ouvrirThemes = async () => { vider(conteneur); await afficherThemesSemaine({ racine: conteneur, depot, horloge, retour: async () => { await rafraichirAffichage(); }, lancer: () => { globalThis.location.hash = '#serie'; } }); };
+      const ouvrirThemes = async () => { vider(conteneur); await afficherThemesSemaine({ racine: conteneur, depot, horloge, retour: async () => { await rafraichirAffichage(); }, lancer: () => { globalThis.location.hash = '#serie'; globalThis.location.reload(); } }); };
+      const ouvrirNotions = async () => { vider(conteneur); await afficherNotions({ racine: conteneur, depot, horloge, retour: async () => { await rafraichirAffichage(); } }); };
+      const ouvrirCompteRendu = async () => { vider(conteneur); await afficherCompteRendu({ racine: conteneur, depot, horloge, retour: async () => { await rafraichirAffichage(); } }); };
+      const ouvrirProgres = async () => { vider(conteneur); await afficherProgres({ racine: conteneur, depot, horloge, retour: async () => { await rafraichirAffichage(); } }); };
       // Emplacement posé tout de suite ; la carte s'y ajoute quand le contenu des séries est lu (le reste de la zone parent n'attend pas).
       const emplacementSerie = el('div', { id: 'emplacement-serie' }); conteneur.append(emplacementSerie);
-      carteSerieParent({ depot, horloge, ouvrirThemes, lancer: () => { globalThis.location.hash = '#serie'; } }).then((c) => { emplacementSerie.append(c); }).catch((e) => { console.error('serie parent', e); });
+      carteSerieParent({ depot, horloge, ouvrirThemes, ouvrirNotions, ouvrirCompteRendu, ouvrirProgres, lancer: () => { globalThis.location.hash = '#serie'; globalThis.location.reload(); } }).then((c) => { emplacementSerie.append(c); }).catch((e) => { console.error('serie parent', e); });
     } catch (e) { console.error('serie parent', e); }
 
     // Sauvegarde
@@ -122,7 +158,7 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, ouvri
         const r = resumerExport(obj);
         const ok = await confirmer(zoneImport, { id: 'confirmer-import', oui: 'Oui, remplacer', texte: `Remplacer TOUTES les données de cet iPad par cette sauvegarde du ${jjmm(r.date.slice(0, 10))} (${compteur(r.tentatives, 'tentative', 'tentatives')}, ${compteur(r.seances, 'séance', 'séances')}) ? Une copie de sécurité de l’état actuel est gardée avant.` });
         if (!ok) { dire('Importation annulée.', 'etat-att'); return; }
-        await depot.importer(obj); await depot.ecrireMeta(CLE_DERNIER_EXPORT, obj.date); await rafraichirAffichage(); dire('Sauvegarde importée. Une copie de sécurité de l’état précédent a été gardée.', 'etat-ok');
+        const codeAvant = await depot.lireMeta(CLE_CODE_PARENT).catch(() => undefined); await depot.importer(obj); if (codeEnregistre(codeAvant)) await depot.ecrireMeta(CLE_CODE_PARENT, codeAvant); else await depot.ecrireMeta(CLE_CODE_PARENT, null); await depot.ecrireMeta(CLE_DERNIER_EXPORT, obj.date); await rafraichirAffichage(); dire('Sauvegarde importée. Une copie de sécurité de l’état précédent a été gardée.', 'etat-ok');
       }, { id: 'importer', sec: true })), zoneImport));
 
     // Stockage
@@ -163,6 +199,13 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, ouvri
     const v = await maj.lireVersion().catch(() => null);
     const man = await lireParFetch('./contenu/manifeste.json').then((o) => JSON.parse(new TextDecoder('utf-8').decode(o))).catch(() => null);
     const lots = man && man.lots ? man.lots : [];
+    // serie-2b (décisions 171 à 173, 183, 185) : UN seul réglage « Avatar, badges et trésors », éteint par défaut. Éteint : rien ne change à l'écran, aucune donnée écrite. Allumé puis éteint : ce qui est gagné est gardé, mais caché.
+    { const pl = await lireEtat(depot); const actifPl = estActif(pl);
+      conteneur.append(carte('Avatar, badges et trésors', 'carte-plaisir',
+        el('p', { classe: 'aide', id: 'aide-plaisir', texte: 'Éteint par défaut. Allumé : « Ma vitrine » apparaît sur l’accueil de l’enfant ; il y gagne un trésor par séance terminée (un par jour au plus), des badges et des objets pour son avatar. Seules les séances terminées après l’allumage comptent. Éteint : rien n’est montré ; ce qui a été gagné est gardé et réapparaît si vous rallumez.' }),
+        btn(actifPl ? 'Allumé (appuyer pour éteindre)' : 'Éteint (appuyer pour allumer)', async () => { await reglerPlaisir(depot, !actifPl, dateLocale(horloge.maintenant())); await ouvrir(); }, { id: 'plaisir-actif' }),
+        el('p', { classe: 'aide', id: 'etat-plaisir', texte: actifPl ? `Allumé depuis le ${pl.depuis}.` : 'Éteint.' }))); }
+    conteneur.append(carte('Code d’accès', 'carte-code', el('p', { classe: 'aide', texte: MENTION }), btn('Changer le code', async () => choisirCode(ouvrir), { id: 'changer-code', sec: true })));
     conteneur.append(carte('Versions', 'carte-versions', el('ul', { id: 'versions' },
       el('li', { id: 'v-appli', texte: `Application : ${VERSION_APP}` }), el('li', { id: 'v-cache', texte: `Cache hors ligne : ${v && v.version ? v.version : 'inconnu'}` }), el('li', { id: 'v-moteur', texte: `Moteur : ${VERSION_MOTEUR}` }),
       el('li', { id: 'v-contenu', texte: `Contenu : ${lots.length} lots, ${lots.reduce((s, l) => s + (l.exercices || 0), 0)} exercices` }), el('li', { id: 'v-format', texte: `Format de sauvegarde : ${VERSION_FORMAT}` })),

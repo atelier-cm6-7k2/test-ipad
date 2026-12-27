@@ -31,6 +31,17 @@ export function calculParent(rng) {
   return { question: `${a} × ${b} + ${c}`, reponse: String(a * b + c) };
 }
 
+// serie-1j (décision 143) : code à 4 chiffres, rangé dans meta (cle « code_parent », { code }). Pas une sécurité forte : il évite que l'enfant entre au hasard.
+export const CLE_CODE_PARENT = 'code_parent';
+export const codeValide = (c) => typeof c === 'string' && /^\d{4}$/.test(c);
+export const codeEnregistre = (v) => (v && codeValide(v.code) ? v.code : null);
+// Calcul long, pour un code oublié : deux multiplications à deux chiffres.
+export function calculParentLong(rng) {
+  const tire = (lo, hi) => lo + Math.floor(rng() * (hi - lo + 1));
+  const a = tire(21, 49), b = tire(21, 49), c = tire(21, 49), d = tire(21, 49);
+  return { question: `${a} × ${b} + ${c} × ${d}`, reponse: String(a * b + c * d) };
+}
+
 export const NOM_MATIERE = { FRA: 'Les fractions', ACC: 'L’accord sujet-verbe' };
 export const REGLES_TOLEREES = {
   pronom: 'pronom devant le verbe', auxiliaire: 'auxiliaire accepté avec le verbe', encadrement: 'encadrement (« entre … et … »)', fraction_equivalente: 'fraction équivalente',

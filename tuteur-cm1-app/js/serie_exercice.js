@@ -5,18 +5,46 @@ import { el, creerClavier, creerChampTexte, creerChoix, brancher } from './compo
 import { corriger, ordreChoix } from './serie_correction.js';
 import { dessinerFigureSerie, dessinerMotif } from './figures_serie.js';
 import { typo } from './messages.js';
+import { copieDe } from './compte_rendu.mjs';
 import { TEXTES_ENFANT } from './serie_textes.js';
+import { etatIndices, avancerActif, NB_INDICES } from './serie_indices.mjs';
 
 // options : { ex, reglages, horloge, aleatoire, surInteraction(ms), surFin({ juste, passe, reponse, debut_ms, fin_ms }) }
-export function creerExerciceSerie({ ex, reglages, horloge, aleatoire = Math.random, surInteraction, surFin }) {
+// serie-2e (décisions PM 235 à 253) : `indices` = les 3 textes de cet exercice (ou null), `delaiIndices` = réglage du parent, `progres` = { actif_ms, ouverts_a } repris si la séance reprend,
+// `surProgres({ actif_ms, ouverts_a })` = enregistrement (à l'ouverture d'un indice, toutes les 10 s de temps actif, quand la page se masque).
+export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages, horloge, aleatoire = Math.random, surInteraction, surFin, indices = null, delaiIndices = 60, progres = null, surProgres = null, documentRef = globalThis.document }) {
   const debut_ms = horloge.maintenant(); let termine = false;
   const note = () => { if (surInteraction) surInteraction(horloge.maintenant()); };
   const racine = el('section', { classe: `exercice serie t${reglages.taille_touche} f-${reglages.police} g-${ex.type}`, 'data-exercice': ex.id, 'data-type': ex.type });
   const enonce = el('div', { classe: 'enonce' }, el('p', { classe: 'consigne', texte: typo(ex.consigne) }));
   if (ex.type === 'vrai_faux') enonce.append(el('p', { classe: 'affirmation', texte: typo(ex.affirmation) }));
   if (ex.figure && ex.figure.type !== undefined) enonce.append(dessinerFigureSerie(ex.figure));
-  const indice = ex.indice ? el('p', { classe: 'indice-serie cache', texte: typo(ex.indice) }) : null;   // l'indice écrit par l'expert n'est PAS montré : un seul essai, sans aide (il reste dans le contenu pour la relecture)
-  void indice;
+  // Trois indices : un bouton sous l'énoncé, avant la réponse ; chaque appui en ouvre un de plus, les précédents restent affichés ; après le 3e, le bouton disparaît ; aucun compteur, aucun rouge, rien qui clignote.
+  const avecIndices = Array.isArray(indices) && indices.length === NB_INDICES && etatIndices({ delai: delaiIndices, actif_ms: 0, ouverts_a: [] }).jamais !== true;
+  let actif_ms = progres && Number.isFinite(progres.actif_ms) ? Math.max(0, progres.actif_ms) : 0; const ouverts_a = progres && Array.isArray(progres.ouverts_a) ? progres.ouverts_a.slice(0, NB_INDICES).filter(Number.isFinite) : [];
+  let dernierTick = horloge.maintenant(); let minuteur = null; let dernierEnreg = actif_ms;
+  const zoneIndices = avecIndices ? el('div', { classe: 'indices-serie', id: 'indices-serie', role: 'status', 'aria-live': 'polite' }) : null;
+  const boutonIndice = avecIndices ? el('button', { type: 'button', classe: 'btn sec indice-bouton', id: 'bouton-indice', texte: TEXTES_ENFANT.un_indice, 'aria-describedby': 'indice-attente' }) : null;
+  const texteAttente = avecIndices ? el('p', { classe: 'aide indice-attente', id: 'indice-attente', texte: TEXTES_ENFANT.indice_attente }) : null;
+  const montrerIndice = (k) => zoneIndices.append(el('p', { classe: 'indice-ouvert', id: `indice-${k + 1}`, 'data-indice': String(k + 1), texte: typo(indices[k]) }));
+  const enregistrerProgres = () => { dernierEnreg = actif_ms; if (surProgres) surProgres({ actif_ms, ouverts_a: ouverts_a.slice() }); };
+  const majIndices = () => {
+    if (!avecIndices) return; const e = etatIndices({ delai: delaiIndices, actif_ms, ouverts_a });
+    if (termine || e.termine) { boutonIndice.classList.add('cache'); texteAttente.classList.add('cache'); return; }
+    boutonIndice.setAttribute('aria-disabled', e.disponible ? 'false' : 'true'); texteAttente.classList.toggle('cache', e.disponible);
+  };
+  const tick = () => { const m = horloge.maintenant(); actif_ms = avancerActif(actif_ms, dernierTick, m, documentRef && documentRef.hidden); dernierTick = m; majIndices(); if (actif_ms - dernierEnreg >= 10000) enregistrerProgres(); };
+  const visibilite = () => { if (documentRef.hidden) { tick(); enregistrerProgres(); } else dernierTick = horloge.maintenant(); };
+  if (avecIndices) {
+    ouverts_a.forEach((_, k) => montrerIndice(k));
+    boutonIndice.addEventListener('click', () => {
+      tick(); const e = etatIndices({ delai: delaiIndices, actif_ms, ouverts_a }); if (termine || e.termine || !e.disponible) return;
+      ouverts_a.push(actif_ms); montrerIndice(ouverts_a.length - 1); note(); enregistrerProgres(); majIndices();
+    });
+    enonce.append(boutonIndice, texteAttente, zoneIndices);
+    minuteur = setInterval(tick, 1000); documentRef.addEventListener('visibilitychange', visibilite); majIndices();
+  }
+  const nettoyerIndices = () => { if (minuteur) { clearInterval(minuteur); minuteur = null; } if (documentRef && avecIndices) documentRef.removeEventListener('visibilitychange', visibilite); };
   const retour = el('p', { classe: 'retour retour-serie', role: 'status', 'aria-live': 'polite' });
   enonce.append(retour);
 
@@ -38,20 +66,32 @@ export function creerExerciceSerie({ ex, reglages, horloge, aleatoire = Math.ran
   majValider();
   const bPasse = el('button', { type: 'button', classe: 'btn sec passe', texte: TEXTES_ENFANT.je_passe });
   const bSuivant = el('button', { type: 'button', classe: 'btn suivant cache', texte: TEXTES_ENFANT.suivant });
-  racine.append(enonce, el('div', { classe: 'reponse' }, saisie.noeud, el('div', { classe: 'actions' }, valider, bPasse, bSuivant)));
+  // serie-2a (décisions PM 165, 166) : question de lecture : le texte reste affiché pendant la question (paysage : à côté ; portrait : au-dessus, avec défilement). Texte brut seulement (textContent).
+  if (texte) {
+    racine.classList.add('avec-texte');
+    const panneau = el('article', { classe: 'texte-lecture', 'aria-labelledby': 'texte-lecture-titre', tabindex: '0' }, el('h2', { id: 'texte-lecture-titre', texte: typo(texte.titre) }));
+    for (const p of texte.paragraphes) panneau.append(el('p', { texte: typo(p) }));
+    racine.append(panneau);
+  }
+  // serie-2a (décision PM 168) : bouton « Écouter », seulement si le parent a allumé le son, qu'une voix anglaise existe et que l'exercice a un mot à dire. Jamais de lecture automatique.
+  if (ecouter && typeof ex.dire_en === 'string' && ex.dire_en) {
+    const b = el('button', { type: 'button', classe: 'btn sec ecouter', id: 'ecouter-mot', texte: TEXTES_ENFANT.ecouter, lang: 'fr' });
+    b.addEventListener('click', () => { note(); ecouter(ex.dire_en); }); enonce.insertBefore(b, retour);
+  }
+  racine.append(enonce, el('div', { classe: 'reponse', ...(ex.lang === 'en' ? { lang: 'en' } : {}) }, saisie.noeud, el('div', { classe: 'actions' }, valider, bPasse, bSuivant)));
 
   let bilan = null;
   function conclure(juste, passe, reponse) {
-    if (termine) return; termine = true; note();
+    if (termine) return; termine = true; note(); if (avecIndices) { tick(); nettoyerIndices(); }
     const c = corriger(ex, ex.type === 'vrai_faux' && reponse !== null ? reponse === true : reponse);
     const fin_ms = horloge.maintenant();
-    bilan = { juste: passe ? null : juste, passe, reponse: reponse === undefined ? null : reponse, debut_ms, fin_ms };
+    bilan = { juste: passe ? null : juste, passe, reponse: reponse === undefined ? null : reponse, debut_ms, fin_ms, copie: copieDe(ex, choixAffiches, texte), ...(avecIndices ? { indices: ouverts_a.length } : {}) };   // serie-2c (190) : copie de ce qui a été affiché, pour le compte rendu du parent
     saisie.desactiver(); if (ex.type === 'saisie_nombre') saisie.noeud.classList.add('clavier-masque');
     valider.classList.add('cache'); bPasse.classList.add('cache'); bSuivant.classList.remove('cache');
     // Jamais de rouge, jamais « faux » ou « raté » : une réponse juste est saluée ; sinon, la bonne réponse est montrée sur fond neutre.
     if (juste && !passe) { retour.textContent = typo(TEXTES_ENFANT.juste); retour.className = 'retour retour-serie juste'; }
     else { retour.textContent = typo(TEXTES_ENFANT.la_reponse_est(c.attendue)); retour.className = 'retour retour-serie neutre'; }
-    racine.classList.add('termine'); if (bSuivant.focus) bSuivant.focus({ preventScroll: true });
+    majIndices(); racine.classList.add('termine'); if (bSuivant.focus) bSuivant.focus({ preventScroll: true });
   }
   function reponseBrute() { return ex.type === 'vrai_faux' ? saisie.valeur() === 'vrai' : saisie.valeur(); }
   function tenter() {
