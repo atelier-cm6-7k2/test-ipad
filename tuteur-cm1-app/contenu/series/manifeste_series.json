@@ -1,7 +1,7 @@
 {
   "format": "tuteur-cm1-manifeste-series",
   "version": 1,
-  "version_contenu_series": 3,
+  "version_contenu_series": 4,
   "fichiers": [
     {
       "fichier": "configuration_series.json",
@@ -136,22 +136,46 @@
       "exercices": 18
     },
     {
-      "fichier": "ensembles/lot_A1_14_v3.json",
-      "role": "ensemble",
-      "sha256": "e09050686986549ff395a6c4950302ad903d2d1eb2087eb2d66fbafb6fd0a02a",
-      "id_ensemble": "SER-A1-LOT-14",
-      "version_ensemble": 3,
-      "exercices": 18
-    },
-    {
       "fichier": "indices.json",
       "role": "indices",
-      "sha256": "d8fa3d8b6db07067469cda57dc48d523c7b86576ec7d50fda2892cda654bed31"
+      "sha256": "1f2243d5007a7f08ac253134c0f0c0a5189e3850cc9318c0c29893bf963726aa"
     },
     {
       "fichier": "notions.json",
       "role": "notions",
-      "sha256": "36a14c559797b4e5efad5a7a49c0866520496b30169472cdf55b86a34595be9c"
+      "sha256": "2100303f3c25973e65b331392241db02a975dd53ca66c7a6c1c9c0a27e1a681b"
+    },
+    {
+      "fichier": "ensembles/lot_A1_14_v4.json",
+      "role": "ensemble",
+      "sha256": "0e9b0959b8ae1ecc12034af55003045e7f66d43a653b886a75732d2f1ec39e72",
+      "id_ensemble": "SER-A1-LOT-14",
+      "version_ensemble": 4,
+      "exercices": 18
+    },
+    {
+      "fichier": "ensembles/lot_A1_15.json",
+      "role": "ensemble",
+      "sha256": "d5eb3e569fec040de7f07cca0ffb42649c985cad6e762ef2c3165d96dbfd8d74",
+      "id_ensemble": "SER-A1-LOT-15",
+      "version_ensemble": 1,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_16.json",
+      "role": "ensemble",
+      "sha256": "ea351fbfd3d16ea308a61db6cd927a9afc3cea6e0c11c2b0c5b6f75a98b86cdd",
+      "id_ensemble": "SER-A1-LOT-16",
+      "version_ensemble": 1,
+      "exercices": 12
+    },
+    {
+      "fichier": "ensembles/lot_A1_17.json",
+      "role": "ensemble",
+      "sha256": "779573cc6f1a23f4e2168d57bf6772c8ca0c54479620183f3b3c670fcf8419e4",
+      "id_ensemble": "SER-A1-LOT-17",
+      "version_ensemble": 1,
+      "exercices": 27
     }
   ]
 }

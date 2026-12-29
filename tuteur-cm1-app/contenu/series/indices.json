@@ -6,7 +6,7 @@
  "indices": {
   "S-MPB-0001": [
    "Tous les wagons ont le même nombre de places. On cherche toutes les places ensemble.",
-   "Chaque wagon apporte le même nombre de places.",
+   "Imagine un wagon, puis deux, puis trois : les places s’ajoutent à chaque fois.",
    "Multiplie le nombre de places d’un wagon par le nombre de wagons."
   ],
   "S-MDUR-0001": [
@@ -16,12 +16,12 @@
   ],
   "S-MPB-0014": [
    "Toutes les rangées sont pareilles. On cherche le nombre total de fauteuils.",
-   "Chaque rangée apporte le même nombre de fauteuils.",
+   "Imagine une rangée, puis deux, puis trois : les fauteuils s’ajoutent à chaque fois.",
    "Multiplie le nombre de rangées par le nombre de fauteuils d’une rangée."
   ],
   "S-MPB-0015": [
    "Chaque élève reçoit le même nombre de stylos. On cherche combien chacun en reçoit.",
-   "C’est un partage : chacun doit avoir pareil.",
+   "Imagine que tu donnes les stylos un par un, à tour de rôle, jusqu’au dernier.",
    "Divise le nombre de stylos par le nombre d’élèves."
   ],
   "S-MPB-0016": [
@@ -146,7 +146,7 @@
   ],
   "S-MPRO-0016": [
    "Le cycliste garde la même vitesse. On cherche la distance faite en 4 heures.",
-   "Il fait la même distance à chaque heure.",
+   "Imagine une heure, puis deux, puis trois : la distance grandit à chaque fois.",
    "Multiplie la distance faite en une heure par le nombre d’heures."
   ],
   "S-MPRO-0017": [
@@ -201,7 +201,7 @@
   ],
   "S-MPB-0024": [
    "Chaque sachet reçoit le même nombre de bonbons. On cherche combien il y en a dans un sachet.",
-   "C’est un partage : chaque sachet doit avoir pareil.",
+   "Imagine que tu ranges les bonbons un par un, un sachet après l’autre, jusqu’au dernier.",
    "Divise le nombre de bonbons par le nombre de sachets."
   ],
   "S-MPB-0025": [
@@ -211,7 +211,7 @@
   ],
   "S-MPB-0026": [
    "Toutes les rangées sont pareilles. On cherche le nombre total de places.",
-   "Chaque rangée apporte le même nombre de places.",
+   "Imagine une rangée, puis deux, puis trois : les places s’ajoutent à chaque fois.",
    "Multiplie le nombre de rangées par le nombre de places d’une rangée."
   ],
   "S-MPB-0027": [
@@ -231,7 +231,7 @@
   ],
   "S-MPRO-0024": [
    "L’eau coule toujours à la même vitesse. On cherche la quantité qui coule en 8 minutes.",
-   "Il coule la même quantité à chaque minute.",
+   "Imagine une minute, puis deux, puis trois : l’eau s’ajoute à chaque fois.",
    "Multiplie la quantité d’une minute par le nombre de minutes."
   ],
   "S-MPRO-0025": [
@@ -303,6 +303,111 @@
    "On cherche la maison placée entre les deux autres.",
    "Dessine trois cases côte à côte, pour les trois maisons.",
    "Cherche quelles maisons ne se touchent pas : elles sont aux deux bouts."
+  ],
+  "S-MMES-0022": [
+   "On cherche la longueur qu’il reste de la planche, en centimètres.",
+   "Mets d’abord les deux longueurs dans la même unité. Un mètre, c’est 100 centimètres.",
+   "Écris la planche en centimètres. Puis enlève la partie coupée."
+  ],
+  "S-MMES-0023": [
+   "Tous les paquets pèsent pareil. On cherche la masse de tous les paquets ensemble.",
+   "Imagine un paquet, puis deux, puis trois : les masses s’ajoutent à chaque fois.",
+   "Multiplie la masse d’un paquet par le nombre de paquets."
+  ],
+  "S-MMES-0024": [
+   "On veut écrire cette longueur en centimètres seulement, sans les mètres.",
+   "Un mètre, c’est 100 centimètres.",
+   "Change d’abord les mètres en centimètres. Puis ajoute les centimètres qui restent."
+  ],
+  "S-MMES-0026": [
+   "Toutes les tasses contiennent la même quantité de lait. On cherche la quantité totale.",
+   "Imagine une tasse, puis deux, puis trois : le lait s’ajoute à chaque fois.",
+   "Multiplie le lait d’une tasse par le nombre de tasses."
+  ],
+  "S-MMES-0027": [
+   "On cherche la longueur de tuyau qui reste après avoir coupé les morceaux.",
+   "Mets d’abord toutes les longueurs dans la même unité. Un mètre, c’est 100 centimètres.",
+   "Multiplie un morceau par le nombre de morceaux. Puis enlève ce total du tuyau, écrit en centimètres."
+  ],
+  "S-MDON-0021": [
+   "On cherche combien de photos on a prises pendant les trois jours.",
+   "Chaque jour compte : aucune photo ne doit être oubliée.",
+   "Additionne les photos des trois jours, un jour après l’autre."
+  ],
+  "S-MDON-0022": [
+   "On cherche combien d’euros la fête a rapportés, tout ensemble.",
+   "Chaque ligne du tableau est de l’argent gagné : aucune ne doit être oubliée.",
+   "Additionne l’argent des trois lignes, une ligne après l’autre."
+  ],
+  "S-MDON-0024": [
+   "On cherche le jour où il est tombé le plus d’eau.",
+   "Regarde les millimètres de chaque jour, l’un après l’autre.",
+   "Compare les nombres deux par deux : garde toujours le plus grand. Puis lis son jour."
+  ],
+  "S-MDON-0025": [
+   "On compare les élèves à pied et les élèves à vélo : combien en plus à pied.",
+   "Garde seulement les nombres de ces deux façons de venir.",
+   "Cherche la différence : enlève le plus petit nombre du plus grand."
+  ],
+  "S-MDON-0026": [
+   "On compare mercredi et mardi : combien de pages en plus le mercredi.",
+   "Garde seulement les nombres de pages de ces deux jours.",
+   "Cherche la différence : enlève le plus petit nombre du plus grand."
+  ],
+  "S-MPB-0031": [
+   "Chaque joueur reçoit le même nombre de cartes. On cherche le nombre de cartes de chacun.",
+   "Imagine que tu distribues les cartes une par une, à tour de rôle, jusqu’à la dernière.",
+   "Divise le nombre de cartes par le nombre de joueurs."
+  ],
+  "S-MPB-0032": [
+   "On cherche combien de bouteilles il reste après la vente.",
+   "Calcule d’abord toutes les bouteilles reçues.",
+   "Multiplie le nombre de caisses par les bouteilles d’une caisse. Puis enlève les bouteilles vendues."
+  ],
+  "S-MPB-0033": [
+   "On cherche combien d’œufs il reste, sans ceux qui sont cassés.",
+   "Calcule d’abord tous les œufs achetés.",
+   "Multiplie le nombre de cartons par les œufs d’un carton. Puis enlève les œufs cassés."
+  ],
+  "S-MPB-0034": [
+   "Tous les poulaillers ont le même nombre de poules. On cherche le nombre dans un poulailler.",
+   "Imagine que tu ranges les poules une par une, un poulailler après l’autre.",
+   "Divise le nombre de poules par le nombre de poulaillers."
+  ],
+  "S-MPB-0036": [
+   "Tous les étals sont pareils. On cherche le nombre total de cageots.",
+   "Imagine un étal, puis deux, puis trois : les cageots s’ajoutent à chaque fois.",
+   "Multiplie le nombre d’étals par le nombre de cageots d’un étal."
+  ],
+  "S-MPB-0037": [
+   "On cherche combien de pages il reste à lire après les deux jours.",
+   "Suis l’histoire dans l’ordre : le lundi, puis le mardi.",
+   "Enlève les pages lues le lundi. Puis enlève les pages lues le mardi."
+  ],
+  "S-MPB-0038": [
+   "On cherche combien de chaises il reste dans la salle.",
+   "Calcule d’abord toutes les chaises de la salle.",
+   "Multiplie le nombre de rangées par les chaises d’une rangée. Puis enlève les chaises retirées."
+  ],
+  "S-MPER-0020": [
+   "On cherche la longueur du tour du rectangle.",
+   "Un rectangle a 2 longueurs et 2 largeurs.",
+   "Additionne une longueur et une largeur : c’est la moitié du tour. Puis prends le double."
+  ],
+  "S-MPER-0021": [
+   "On cherche la longueur du tour du terrain carré.",
+   "Un carré a 4 côtés égaux.",
+   "Multiplie la longueur d’un côté par le nombre de côtés."
+  ],
+  "S-MPER-0022": [
+   "On cherche la longueur du tour du carré.",
+   "Un carré a 4 côtés égaux.",
+   "Multiplie la longueur d’un côté par le nombre de côtés."
+  ],
+  "S-MPER-0023": [
+   "On connaît le tour du rectangle et sa longueur. On cherche sa largeur.",
+   "Un rectangle a 2 longueurs et 2 largeurs : le tour est fait de ces quatre côtés.",
+   "Cherche la moitié du tour. Puis enlève la longueur : il reste la largeur."
   ]
  }
 }

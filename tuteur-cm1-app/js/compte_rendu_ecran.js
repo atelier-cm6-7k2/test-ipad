@@ -1,5 +1,5 @@
 // compte_rendu_ecran.js : l'écran « Compte rendu des séances » de la zone parent (serie-2c). JAMAIS atteint depuis l'écran de l'enfant : seule la zone parent l'ouvre.
-// Tout texte venant de l'enfant ou du contenu est écrit par textContent (jamais comme du HTML). Pas de rouge : le statut est écrit en mots (« Juste », « Faux », « Passé »).
+// Tout texte venant de l'enfant ou du contenu est écrit par textContent (jamais comme du HTML). serie-2f (décision PM 263) : couleurs pour le PARENT seulement (vert juste, rouge faux, gris-bleu passé), toujours avec le mot et un signe ✓ ✗ – ; la règle « pas de rouge » ne vaut que dans les écrans de l’enfant, qui n’importent jamais ce fichier.
 import { el } from './composants.js';
 import { chargerSerie } from './chargeur_serie.js';
 import { lireParFetch } from './chargeur_lots.js';
@@ -12,6 +12,7 @@ import { historiqueErreurs, aTravaillerEnsemble } from './serie_erreurs.mjs';
 import { normaliserNotes, changerNote, CLE_NOTES, ETATS_NOTE, NOTE_MAX, cleNote } from './compte_rendu.mjs';
 import { TEXTE_SANS_COPIE, LIBELLE_REPRISE } from './compte_rendu.mjs';
 import { texteIndices } from './serie_indices.mjs';
+import { SIGNES_CR } from './compte_rendu.mjs';
 import { construireCompteRendu, filtrerARevoir, dureeTexte, htmlCompteRendu } from './compte_rendu.mjs';
 
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
@@ -22,6 +23,7 @@ export const TEXTES_CR = Object.freeze({
   filtre: 'À revoir seulement', rappel: 'Cet écran est réservé au parent : l’enfant ne le voit jamais. Le fichier partagé contient des données de l’enfant : gardez-le dans la famille (jamais dans le projet, un zip ou GitHub).',
   partager: 'Partager ou imprimer', partage_ok: 'Le fichier est prêt.', partage_repli: 'Le partage n’est pas disponible ici : le fichier a été enregistré à la place.', modifie: 'Exercice modifié depuis cette séance : ce qui est affiché peut ne plus être ce que l’enfant a vu.',
   interrompue: (j, p) => `Séance interrompue : ${j} étape${j > 1 ? 's' : ''} sur ${p}.`, terminee: 'Séance terminée.', rien_a_revoir: 'Rien à revoir dans cette séance.' });
+const sg = (statut) => el('span', { classe: 'sg', 'aria-hidden': 'true', texte: `${SIGNES_CR[statut] || ''} ` });
 const MOTS = { juste: 'Juste', faux: 'Faux', passe: 'Passé', mission: 'Mission sur papier' };
 
 export async function afficherCompteRendu({ racine, depot, horloge, retour, lire = lireParFetch, partager = partagerFichier }) {
@@ -44,11 +46,14 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     const ul = el('ul', { id: 'cr-seances', classe: 'liste-cr' });
     for (const s of seances) {
       const cr = construireCompteRendu(s, ctx); const j = cr.lignes.filter((l) => l.genre === 'exercice'); const justes = j.filter((l) => l.statut === 'juste').length;
-      const b = btn(`${jjmm(s.date)} à ${heure(s.debut_ms)} · ${s.mode === 'essai' ? 'parcours d’essai' : 'tirée au sort'} · ${cr.interrompue ? 'interrompue' : 'terminée'} · ${justes} juste${justes > 1 ? 's' : ''} sur ${j.length}${cr.a_revoir ? ` · ${cr.a_revoir} à revoir` : ''}`, () => detail(s), { id: `cr-ouvrir-${s.id}` });
+      const b = btn(`${jjmm(s.date)} à ${heure(s.debut_ms)} · ${s.mode === 'essai' ? 'parcours d’essai' : 'tirée au sort'} · ${cr.interrompue ? 'interrompue' : 'terminée'} · `, () => detail(s), { id: `cr-ouvrir-${s.id}` });
+      // serie-2f (263) : « 18 justes » en vert, « 4 à revoir » en rouge, avec un signe ; le reste du bouton garde sa couleur.
+      b.append(el('span', { classe: 'n-juste' }, sg('juste'), `${justes} juste${justes > 1 ? 's' : ''}`), ` sur ${j.length}`);
+      if (cr.a_revoir) b.append(' · ', el('span', { classe: 'n-revoir' }, sg('faux'), `${cr.a_revoir} à revoir`));
       b.setAttribute('data-seance', s.id); ul.append(el('li', {}, b));
     }
     const ensemble = aTravaillerEnsemble(historiqueErreurs(seances.filter((x) => x.mode !== 'essai'), ctx, notes));
-    if (ensemble.length) { const u = el('ul', { id: 'cr-ensemble' }); for (const id of ensemble) { const x = exercices.get(id); u.append(el('li', { texte: x ? `${(contenu.etiquettes.get(x.etiquette) || {}).libelle || x.etiquette} : ${typo(x.consigne)}` : id })); } sec.append(el('h3', { texte: 'À travailler ensemble' }), el('p', { classe: 'aide', texte: 'Ratés 3 fois de suite : ils ne reviennent plus tout seuls.' }), u); }
+    if (ensemble.length) { const u = el('ul', { id: 'cr-ensemble' }); for (const id of ensemble) { const x = exercices.get(id); u.append(el('li', { texte: x ? `${(contenu.etiquettes.get(x.etiquette) || {}).libelle || x.etiquette} : ${typo(x.consigne)}` : id })); } sec.append(el('h3', { texte: 'À travailler ensemble' }), el('p', { classe: 'aide', texte: 'Ratés 3 fois de suite, ou passés deux fois : ils ne reviennent plus tout seuls.' }), u); }
     sec.append(ul, btn(TEXTES_CR.fermer, retour, { id: 'cr-fermer' })); racine.append(sec);
   }
 
@@ -70,17 +75,17 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     carte.append(el('h3', { texte: `${l.numero}. ${l.libelle}${l.niveau ? ` · niveau ${l.niveau}` : ''}` }));
     if (l.modifie) carte.append(el('p', { classe: 'aide etat-att', id: `cr-modifie-${l.numero}`, texte: TEXTES_CR.modifie }));
     if (l.sans_copie) carte.append(el('p', { classe: 'aide', id: `cr-sans-copie-${l.numero}`, texte: TEXTE_SANS_COPIE }));
-    if (!c) { carte.append(el('p', { classe: 'aide', texte: 'Cet exercice n’existe plus dans le contenu : seule la réponse enregistrée est connue.' }), el('p', { texte: `Réponse de l’enfant : ${l.reponse === null ? '(aucune)' : l.reponse}` }), el('p', { classe: 'cr-statut', texte: MOTS[l.statut] })); return carte; }
+    if (!c) { carte.append(el('p', { classe: 'aide', texte: 'Cet exercice n’existe plus dans le contenu : seule la réponse enregistrée est connue.' }), el('p', { texte: `Réponse de l’enfant : ${l.reponse === null ? '(aucune)' : l.reponse}` }), el('p', { classe: `cr-statut st ${l.statut}` }, sg(l.statut), MOTS[l.statut])); return carte; }
     if (c.texte) { const d = el('details', { classe: 'cr-texte' }, el('summary', { texte: `Texte : ${typo(c.texte.titre)}` })); for (const p of c.texte.paragraphes) d.append(el('p', { texte: typo(p) })); carte.append(d); }
     carte.append(el('p', { classe: 'grand cr-consigne', texte: typo(c.consigne) }));
     if (c.affirmation) carte.append(el('p', { classe: 'grand', texte: typo(c.affirmation) }));
     if (c.figure) { try { carte.append(dessinerFigureSerie(c.figure)); } catch (_) { carte.append(el('p', { classe: 'aide', texte: '(figure non affichée)' })); } }
     if (c.choix) {
       const ul = el('ul', { classe: 'cr-choix' });
-      for (const x of c.choix) { const choisi = x.texte === l.reponse && !l.passe; const bon = x.texte === c.attendue; const li = el('li', { classe: 'cr-choix-li' + (bon ? ' bon' : '') }); if (x.figure) { try { li.append(dessinerMotif(x.figure, { description: false })); } catch (_) { /* figure absente */ } } li.append(el('span', { texte: typo(x.texte) })); if (choisi) li.append(el('strong', { texte: ' ← réponse de l’enfant' })); if (bon) li.append(el('strong', { texte: ' ✓ bonne réponse' })); ul.append(li); }
+      for (const x of c.choix) { const choisi = x.texte === l.reponse && !l.passe; const bon = x.texte === c.attendue; const marque = choisi ? l.statut : (bon && l.statut === 'faux' ? 'juste' : null); const li = el('li', { classe: 'cr-choix-li' + (bon ? ' bon' : '') + (choisi ? ` choisi ${l.statut}` : (marque ? ' bon-seul' : '')) }); if (marque) li.append(sg(marque)); if (x.figure) { try { li.append(dessinerMotif(x.figure, { description: false })); } catch (_) { /* figure absente */ } } li.append(el('span', { texte: typo(x.texte) })); if (choisi) li.append(el('strong', { texte: ' ← réponse de l’enfant' })); if (bon) li.append(el('strong', { texte: ' ✓ bonne réponse' })); ul.append(li); }
       carte.append(ul);
-    } else { carte.append(el('p', { classe: 'cr-reponse', texte: `Réponse de l’enfant : ${l.reponse === null ? '(aucune)' : l.reponse}` }), el('p', { classe: 'cr-attendue', texte: `Bonne réponse : ${l.attendue === null ? 'non disponible' : l.attendue}` })); }
-    carte.append(el('p', { classe: 'cr-statut', texte: `${MOTS[l.statut]}${l.refait && l.statut === 'juste' ? ` (${LIBELLE_REPRISE})` : ''}${l.indices > 0 ? `, ${texteIndices(l.indices)}` : ''}${l.duree_ms !== null ? ` · ${dureeTexte(l.duree_ms)}` : ''}` }));
+    } else { carte.append(el('p', { classe: `cr-reponse rep ${l.statut}` }, sg(l.statut), `Réponse de l’enfant : ${l.reponse === null ? '(aucune)' : l.reponse}`), el('p', { classe: 'cr-attendue' + (l.statut === 'faux' ? ' ok-seul' : ''), texte: `Bonne réponse : ${l.attendue === null ? 'non disponible' : l.attendue}` })); }
+    carte.append(el('p', { classe: `cr-statut st ${l.statut}` }, sg(l.statut), `${MOTS[l.statut]}${l.refait && l.statut === 'juste' ? ` (${LIBELLE_REPRISE})` : ''}${l.indices > 0 ? `, ${texteIndices(l.indices)}` : ''}${l.duree_ms !== null ? ` · ${dureeTexte(l.duree_ms)}` : ''}`));
     const bn = blocNote(s, l); if (bn) carte.append(bn);
     return carte;
   }
@@ -90,7 +95,7 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     if (l.saute) { carte.append(el('p', { texte: 'Passé (« Pas aujourd’hui »).' })); return carte; }
     carte.append(el('p', { texte: `Temps : ${formaterTemps(l.temps_ms)} · ${l.repondues} réponse${l.repondues > 1 ? 's' : ''}, ${l.erreurs} erreur${l.erreurs > 1 ? 's' : ''}.` }));
     const ol = el('ol', { classe: 'cr-operations' });
-    for (const o of l.operations) ol.append(el('li', { classe: o.juste === false ? 'faux' : '', texte: `${o.affichage} = ${o.donnee === null ? '(passé)' : o.donnee}${o.juste === false ? ` (attendu : ${o.attendue})` : ''}${o.temps_ms !== null ? ` · ${dureeTexte(o.temps_ms)}` : ''}${o.lent ? ' · lent' : ''}` }));
+    for (const o of l.operations) { const st = o.donnee === null ? 'passe' : o.juste === false ? 'faux' : 'juste'; ol.append(el('li', { classe: st }, sg(st), `${o.affichage} = ${o.donnee === null ? '(passé)' : o.donnee}${o.juste === false ? ` (attendu : ${o.attendue})` : ''}${o.temps_ms !== null ? ` · ${dureeTexte(o.temps_ms)}` : ''}${o.lent ? ' · lent' : ''}`)); }
     carte.append(ol); return carte;
   }
 

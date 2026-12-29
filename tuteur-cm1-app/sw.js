@@ -1,7 +1,7 @@
 'use strict';
 // Service worker de l'application. Tout est préfixé « tuteur-cm1- » (dépôt GitHub Pages partagé).
 // VERSION : à changer à CHAQUE publication (le test tests_noeud.mjs vérifie que la liste ci-dessous est complète).
-var VERSION = 'serie-2e';
+var VERSION = 'serie-2f';
 var CACHE = 'tuteur-cm1-cache-v' + VERSION;
 var FICHIERS = [
   './',
@@ -37,7 +37,10 @@ var FICHIERS = [
   './contenu/series/ensembles/lot_A1_11_v3.json',
   './contenu/series/ensembles/lot_A1_12_v3.json',
   './contenu/series/ensembles/lot_A1_13_v3.json',
-  './contenu/series/ensembles/lot_A1_14_v3.json',
+  './contenu/series/ensembles/lot_A1_14_v4.json',
+  './contenu/series/ensembles/lot_A1_15.json',
+  './contenu/series/ensembles/lot_A1_16.json',
+  './contenu/series/ensembles/lot_A1_17.json',
   './contenu/series/ensembles/lot_essai_serie_v4.json',
   './contenu/series/etiquettes.json',
   './contenu/series/generateurs.json',

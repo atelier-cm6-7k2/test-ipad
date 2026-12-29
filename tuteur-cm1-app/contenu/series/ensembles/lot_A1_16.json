@@ -1,0 +1,434 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-16",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 16 : lecture",
+    "domaine_principal": "francais"
+  },
+  "textes": [
+    {
+      "id": "TX-0007",
+      "titre": "Le goûter du mercredi",
+      "niveau": 1,
+      "paragraphes": [
+        "Mercredi après-midi, c’est le goûter chez grand-mère. Dans la cuisine, elle sort un gros gâteau au chocolat du four. Il sent très bon. Sur la table, elle a posé des assiettes, des verres et une bouteille de jus d’orange.",
+        "Les enfants arrivent en courant. « Attention, le plat est brûlant ! » dit-elle. Brûlant, cela veut dire très chaud. Alors, les enfants attendent un peu. Puis chacun reçoit une belle part de gâteau."
+      ]
+    },
+    {
+      "id": "TX-0008",
+      "titre": "De la chenille au papillon",
+      "niveau": 2,
+      "paragraphes": [
+        "Un papillon ne naît pas papillon. Au départ, la femelle pond de minuscules œufs sur des feuilles. De chaque œuf sort une chenille. La chenille mange beaucoup de feuilles et grandit.",
+        "Ensuite, elle se transforme en chrysalide. À l’intérieur, son corps change peu à peu. Enfin, la chrysalide s’ouvre et un papillon en sort. Ce changement de forme au cours de la vie s’appelle une métamorphose."
+      ]
+    },
+    {
+      "id": "TX-0009",
+      "titre": "Une panne de courant",
+      "niveau": 2,
+      "paragraphes": [
+        "Ce soir, le courant s’arrête d’un coup. Toute la maison est dans le noir. Dans le couloir, une petite fille avance à tâtons : elle touche le mur avec sa main pour ne pas se cogner.",
+        "Son père allume deux bougies et les pose sur la table du salon. « Ce soir, nous dînons à la lueur des bougies », dit-il. La petite flamme danse sur les murs. La fillette sourit : elle trouve ce repas très amusant."
+      ]
+    },
+    {
+      "id": "TX-0010",
+      "titre": "Les phases de la Lune",
+      "niveau": 3,
+      "paragraphes": [
+        "Chaque soir, la Lune n’a pas tout à fait la même forme dans le ciel. Parfois on voit un disque entier, parfois un fin croissant, c’est-à-dire une forme mince et courbée, parfois presque rien. Pourtant, la Lune ne change pas de forme.",
+        "Elle ne produit pas de lumière : elle renvoie celle du Soleil. Comme elle tourne autour de la Terre, nous ne voyons pas toujours la même partie éclairée. Ces formes s’appellent les phases de la Lune. Elles reviennent toujours dans le même ordre : environ 29 jours après une nouvelle lune, on retrouve une nouvelle lune."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "id": "S-FCOM-0019",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 1,
+      "texte_id": "TX-0007",
+      "ordre": 1,
+      "consigne": "Que sort la grand-mère du four ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un gâteau au chocolat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "une tarte aux pommes"
+        },
+        {
+          "id": "c",
+          "texte": "du pain"
+        },
+        {
+          "id": "d",
+          "texte": "une pizza"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0020",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 1,
+      "texte_id": "TX-0007",
+      "ordre": 2,
+      "consigne": "Pourquoi les enfants attendent-ils un peu avant de manger ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le gâteau est encore très chaud.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "Ils n’ont pas faim."
+        },
+        {
+          "id": "c",
+          "texte": "Ils doivent finir leurs devoirs."
+        },
+        {
+          "id": "d",
+          "texte": "La grand-mère est partie."
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0021",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 1,
+      "texte_id": "TX-0007",
+      "ordre": 3,
+      "consigne": "Dans le texte, que veut dire « brûlant » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "très chaud",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "très bon"
+        },
+        {
+          "id": "c",
+          "texte": "très lourd"
+        },
+        {
+          "id": "d",
+          "texte": "très grand"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0022",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 2,
+      "texte_id": "TX-0008",
+      "ordre": 1,
+      "consigne": "Où la femelle pond-elle ses œufs ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "sur des feuilles",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "dans l’eau"
+        },
+        {
+          "id": "c",
+          "texte": "sous la terre"
+        },
+        {
+          "id": "d",
+          "texte": "dans un nid"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0023",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 2,
+      "texte_id": "TX-0008",
+      "ordre": 2,
+      "consigne": "Dans quel ordre le papillon se développe-t-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "œuf, chenille, chrysalide, papillon",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "œuf, chrysalide, chenille, papillon"
+        },
+        {
+          "id": "c",
+          "texte": "chenille, œuf, papillon, chrysalide"
+        },
+        {
+          "id": "d",
+          "texte": "papillon, œuf, chenille, chrysalide"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0024",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 2,
+      "texte_id": "TX-0008",
+      "ordre": 3,
+      "consigne": "Dans ce texte, que veut dire « métamorphose » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un changement de forme au cours de la vie",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "un voyage très long"
+        },
+        {
+          "id": "c",
+          "texte": "une façon de manger"
+        },
+        {
+          "id": "d",
+          "texte": "un abri contre la pluie"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0025",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 2,
+      "texte_id": "TX-0009",
+      "ordre": 1,
+      "consigne": "Que fait le père avec les deux bougies ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Il les pose sur la table du salon.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "Il les range dans un tiroir."
+        },
+        {
+          "id": "c",
+          "texte": "Il les donne à sa fille."
+        },
+        {
+          "id": "d",
+          "texte": "Il les éteint tout de suite."
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0026",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 2,
+      "texte_id": "TX-0009",
+      "ordre": 2,
+      "consigne": "Pourquoi la petite fille touche-t-elle le mur dans le couloir ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Elle ne voit rien et ne veut pas se cogner.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle veut le peindre."
+        },
+        {
+          "id": "c",
+          "texte": "Elle cherche son chat."
+        },
+        {
+          "id": "d",
+          "texte": "Elle joue à un jeu."
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0027",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 2,
+      "texte_id": "TX-0009",
+      "ordre": 3,
+      "consigne": "Dans ce texte, que veut dire « à tâtons » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "en touchant les choses pour trouver son chemin",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "en courant très vite"
+        },
+        {
+          "id": "c",
+          "texte": "en chantant à voix haute"
+        },
+        {
+          "id": "d",
+          "texte": "en fermant les yeux pour dormir"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0028",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "information",
+      "niveau": 3,
+      "texte_id": "TX-0010",
+      "ordre": 1,
+      "consigne": "Pourquoi voit-on la Lune dans le ciel ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Elle renvoie la lumière du Soleil.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle produit sa propre lumière."
+        },
+        {
+          "id": "c",
+          "texte": "Elle brille grâce aux nuages."
+        },
+        {
+          "id": "d",
+          "texte": "Elle est éclairée par les étoiles."
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0029",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "déduction",
+      "niveau": 3,
+      "texte_id": "TX-0010",
+      "ordre": 2,
+      "consigne": "Aujourd’hui, c’est la nouvelle lune. Dans combien de jours environ aura-t-on la prochaine ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "29 jours",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "7 jours"
+        },
+        {
+          "id": "c",
+          "texte": "12 jours"
+        },
+        {
+          "id": "d",
+          "texte": "365 jours"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCOM-0030",
+      "type": "qcm",
+      "etiquette": "F-COM",
+      "sous_domaine": "vocabulaire",
+      "niveau": 3,
+      "texte_id": "TX-0010",
+      "ordre": 3,
+      "consigne": "Dans ce texte, que veut dire « croissant » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "une forme mince et courbée",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "un disque entier"
+        },
+        {
+          "id": "c",
+          "texte": "une forme carrée"
+        },
+        {
+          "id": "d",
+          "texte": "une tache sombre"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

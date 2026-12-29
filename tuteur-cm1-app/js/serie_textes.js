@@ -28,7 +28,7 @@ export function texteRefus(budget, reglages) {
 // Règle : jamais de rouge, jamais « faux » ni « raté », aucune note ; le temps n'apparaît qu'au top chrono, et seulement si le parent l'a permis ou à la fin du top chrono. Jamais de prénom.
 export const TEXTES_ENFANT = Object.freeze({
   serie_accueil: 'Série du week-end', ecouter: 'Écouter',
-  un_indice: 'Un indice', indice_attente: 'Cherche d’abord.',
+  un_indice: 'Un indice', indice_attente: 'Cherche d’abord.', indice_essaie: 'Essaie avec cet indice.',
   valider: 'Valider', je_passe: 'Je passe', suivant: 'Suivant', vrai: 'Vrai', faux: 'Faux', commencer: 'C’est parti', c_est_fait: 'C’est fait', continuer: 'Continuer',
   juste: 'Bien joué !', la_reponse_est: (r) => `La bonne réponse est : ${r}.`,
   mission_titre: 'Mission sur papier', mission_pied: 'Fais-la sur ta feuille, puis appuie sur « C’est fait ».',
@@ -46,7 +46,7 @@ export const TEXTES_ENFANT = Object.freeze({
 // Textes du PARENT (écran « Thèmes de la semaine », carte de la zone parent, alertes). PROVISOIRES, listés dans le rapport.
 export const TEXTES_PARENT = Object.freeze({
   niveau_aide: 'Niveau 1 : pour commencer, calculs de tête. Niveau 2 : avec des retenues. Niveau 3 : difficile.', chrono_niveau_titre: 'Niveau du top chrono', chrono_niveau_comme: 'Comme les exercices',
-  erreurs_titre: 'Erreurs refaites', erreurs_actif: 'Faire revenir les erreurs', erreurs_aide: 'Un exercice raté ou passé peut revenir 5 jours plus tard au plus tôt, à la place d’un exercice de la même matière (4 par séance longue, 2 par séance courte, jamais le premier ni le dernier). L’enfant n’en est pas informé. Réussi, il ne revient plus ; raté 3 fois, il s’arrête et apparaît dans « À travailler ensemble ».',
+  erreurs_titre: 'Erreurs refaites', erreurs_actif: 'Faire revenir les erreurs', erreurs_aide: 'Un exercice raté ou passé peut revenir 5 jours plus tard au plus tôt, à la place d’un exercice de la même matière (4 par séance longue, 2 par séance courte, jamais le premier ni le dernier). L’enfant n’en est pas informé. Réussi, il ne revient plus ; raté 3 fois, il s’arrête et apparaît dans « À travailler ensemble ». Passé une deuxième fois, il s’arrête aussi.',
   carte_titre: 'Série du week-end', themes_titre: 'Thèmes de la semaine',
   themes_intro: 'Choisissez ce que la série travaillera cette semaine. Rien n’est obligatoire : sans case cochée, la série fait tourner toutes les étiquettes ouvertes.',
   etiquettes_titre: 'Étiquettes', niveau_titre: 'Niveau', theme_titre: 'Thème de l’histoire', sans_theme: 'Sans thème',
@@ -108,7 +108,7 @@ export const TEXTES_NOTIONS = Object.freeze({
 // serie-2e (décisions PM 235 à 253) : trois indices. Textes de la zone parent ; l'enfant ne voit que « Un indice » et « Cherche d’abord. ».
 export const TEXTES_INDICES = Object.freeze({
   titre: 'Indices disponibles après', tout: 'Tout de suite', t60: '1 minute', t120: '2 minutes', jamais: 'Jamais',
-  aide: 'Pour 60 exercices (problèmes de niveaux 2 et 3, quelques déductions), l’enfant peut ouvrir jusqu’à trois indices avant de répondre, un par un. Le premier arrive après ce délai, le suivant 30 secondes après le précédent (« Tout de suite » supprime aussi ces 30 secondes). Les indices expliquent la méthode, jamais le calcul. « Jamais » : aucun indice.',
+  aide: (n) => `Pour ${n} exercices (problèmes de niveaux 2 et 3, quelques déductions), l’enfant peut ouvrir jusqu’à trois indices avant de répondre, un par un. Le premier arrive après ce délai, le suivant 30 secondes après le précédent (« Tout de suite » supprime aussi ces 30 secondes). Les indices expliquent la méthode, jamais le calcul. « Jamais » : aucun indice.`,
   usage: texteUsageIndices,
   beaucoup: 'Beaucoup d’indices : exercices trop difficiles ? Essayez le niveau en dessous, ou un délai plus long.',
 });

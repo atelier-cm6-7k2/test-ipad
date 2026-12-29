@@ -167,3 +167,25 @@ body.parent header { display: none; } #carte-sauvegarde .ligne { align-items: ce
 .exercice.serie .indice-ouvert { margin: 6px 0; padding: 8px 12px; background: #f1f5f9; border-left: 6px solid #64748b; border-radius: 6px; }
 .exercice.serie .indice-attente { margin: 2px 0 6px; }
 .exercice.serie .indice-bouton { margin: 8px 0 4px; }
+
+/* serie-2f (décision PM 263) : couleurs du compte rendu, PARENT seulement (jamais dans style_enfant.css). Toujours avec le mot et un signe ✓ ✗ – ; contraste 4,5 au moins. Mêmes valeurs que COULEURS_CR (compte_rendu.mjs, vérifié par test). */
+.cr-ligne { border-left: 6px solid #cbd5e1; }
+.cr-ligne[data-statut="juste"] { border-left-color: #2e8b57; }
+.cr-ligne[data-statut="faux"] { border-left-color: #c53030; }
+.cr-ligne[data-statut="passe"] { border-left-color: #6b8299; }
+.sg { font-weight: 700; }
+.cr-ligne .rep { display: block; padding: .3rem .6rem; border-radius: 8px; font-weight: 600; margin: .3rem 0; }
+.cr-ligne .rep.juste, .cr-ligne .st.juste, .cr-operations li.juste { color: #14532d; }
+.cr-ligne .rep.faux, .cr-ligne .st.faux, .cr-operations li.faux { color: #8f1d1d; }
+.cr-ligne .rep.passe, .cr-ligne .st.passe, .cr-operations li.passe { color: #34495e; }
+.cr-ligne .rep.juste { background: #dcf2e3; }
+.cr-ligne .rep.faux { background: #fbe3e3; }
+.cr-ligne .rep.passe { background: #e3eaf1; }
+.cr-choix-li.choisi { padding: .3rem .6rem; border-radius: 8px; font-weight: 600; }
+.cr-choix-li.choisi.juste { background: #dcf2e3; color: #14532d; }
+.cr-choix-li.choisi.faux { background: #fbe3e3; color: #8f1d1d; }
+.cr-choix-li.bon-seul, .cr-attendue.ok-seul { color: #14532d; font-weight: 600; }
+.cr-ligne .st { font-weight: 600; }
+.cr-operations li.faux { background: #fbe3e3; font-weight: 600; padding: .1rem .4rem; border-radius: 6px; }
+.n-juste { color: #14532d; font-weight: 600; }
+.n-revoir { color: #8f1d1d; font-weight: 600; }

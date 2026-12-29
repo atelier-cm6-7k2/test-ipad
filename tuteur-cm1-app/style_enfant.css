@@ -231,7 +231,7 @@ body.enfant .choix-avatar { min-width: 150px; font-size: 18pt; }
 }
 /* serie-2e : trois indices. Le bouton est un bouton secondaire ; l'indice ouvert reste affiché, fond neutre (jamais de rouge) ; aucune animation. */
 body.enfant .exercice.serie .indices-serie { margin: 8px 0; display: flex; flex-direction: column; gap: 8px; }
-body.enfant .exercice.serie .indice-ouvert { margin: 0; padding: 10px 16px; background: var(--pasencore-fond); border: 3px solid var(--pasencore-bord); border-radius: 14px; color: var(--encre); font: 400 28px/1.35 var(--police-corps); }
+body.enfant .exercice.serie .indice-ouvert { margin: 0; padding: 10px 16px; background: var(--pasencore-fond); border: 3px solid var(--pasencore-bord); border-radius: 14px; color: var(--encre); font: 400 calc(var(--corps) + 4px)/1.35 var(--police-corps); }
 body.enfant .exercice.serie .indice-attente { margin: 2px 0 6px; }
 body.enfant .exercice.serie .indice-bouton { margin: 10px 0 4px; }
 body.enfant .exercice.serie .indice-bouton[aria-disabled="true"] { opacity: .55; }

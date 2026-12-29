@@ -83,7 +83,10 @@
     "S-MPB-0016",
     "S-MPB-0018",
     "S-MPB-0025",
-    "S-MPB-0027"
+    "S-MPB-0027",
+    "S-MPB-0032",
+    "S-MPB-0033",
+    "S-MPB-0038"
    ],
    "defaut": "vu"
   },
@@ -147,7 +150,8 @@
    "exercices": [
     "S-MPB-0017",
     "S-MPB-0019",
-    "S-MPB-0027"
+    "S-MPB-0027",
+    "S-MPB-0037"
    ],
    "defaut": "vu"
   },
@@ -167,7 +171,11 @@
     "S-MPB-0014",
     "S-MPB-0026",
     "S-MPB-0017",
-    "S-MPB-0018"
+    "S-MPB-0018",
+    "S-MPB-0032",
+    "S-MPB-0033",
+    "S-MPB-0036",
+    "S-MPB-0038"
    ],
    "defaut": "vu"
   },
@@ -203,7 +211,9 @@
     "S-MPRO-0026",
     "S-MPRO-0027",
     "S-MPRO-0028",
-    "S-MPRO-0029"
+    "S-MPRO-0029",
+    "S-MOPE-0028",
+    "S-MPER-0023"
    ],
    "defaut": "vu"
   },

@@ -32,6 +32,8 @@ export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages,
     if (!avecIndices) return; const e = etatIndices({ delai: delaiIndices, actif_ms, ouverts_a });
     if (termine || e.termine) { boutonIndice.classList.add('cache'); texteAttente.classList.add('cache'); return; }
     boutonIndice.setAttribute('aria-disabled', e.disponible ? 'false' : 'true'); texteAttente.classList.toggle('cache', e.disponible);
+    // serie-2f (décision PM 264) : avant le premier indice « Cherche d’abord. » ; entre deux indices « Essaie avec cet indice. »
+    const mot = ouverts_a.length > 0 ? TEXTES_ENFANT.indice_essaie : TEXTES_ENFANT.indice_attente; if (texteAttente.textContent !== mot) texteAttente.textContent = mot;
   };
   const tick = () => { const m = horloge.maintenant(); actif_ms = avancerActif(actif_ms, dernierTick, m, documentRef && documentRef.hidden); dernierTick = m; majIndices(); if (actif_ms - dernierEnreg >= 10000) enregistrerProgres(); };
   const visibilite = () => { if (documentRef.hidden) { tick(); enregistrerProgres(); } else dernierTick = horloge.maintenant(); };

@@ -100,7 +100,7 @@ export async function afficherThemesSemaine({ racine, depot, horloge, retour, la
     racine.append(el('section', { classe: 'carte', id: 'themes-indices' }, el('h3', { texte: TEXTES_INDICES.titre }), el('div', { classe: 'ligne' },
       btn(TEXTES_INDICES.tout, () => enregistrerSelection({ indices_delai: 'tout' }), { id: 'indices-tout', pressed: dl === 'tout' }), btn(TEXTES_INDICES.t60, () => enregistrerSelection({ indices_delai: 60 }), { id: 'indices-60', pressed: dl === 60 }),
       btn(TEXTES_INDICES.t120, () => enregistrerSelection({ indices_delai: 120 }), { id: 'indices-120', pressed: dl === 120 }), btn(TEXTES_INDICES.jamais, () => enregistrerSelection({ indices_delai: 'jamais' }), { id: 'indices-jamais', pressed: dl === 'jamais' })),
-      el('p', { classe: 'aide', texte: typo(TEXTES_INDICES.aide) })));
+      el('p', { classe: 'aide', texte: typo(TEXTES_INDICES.aide(Object.keys(contenu.indices || {}).length)) })));
     // serie-1k (décision PM 156) : anglais écrit, éteint par défaut.
     const anglaisDispo = reserve.corriges.some(({ ex }) => contenu.etiquettes.get(ex.etiquette) && contenu.etiquettes.get(ex.etiquette).domaine === 'anglais' && contenu.etiquettes.get(ex.etiquette).statut === 'ouvert');
     racine.append(el('section', { classe: 'carte', id: 'themes-anglais' }, el('h3', { texte: TEXTES_PARENT.anglais_titre }), el('div', { classe: 'ligne' }, btn(TEXTES_PARENT.anglais_actif, () => enregistrerSelection({ anglais: !selection.anglais }), { id: 'anglais-actif', pressed: selection.anglais })),
