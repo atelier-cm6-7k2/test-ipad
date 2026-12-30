@@ -1,0 +1,174 @@
+{
+  "version": "3.0",
+  "regles_communes": [
+    "VISIBILITÉ (correction PM n°1) : côté enfant, la vitrine ne montre que les badges obtenus, sans case verrouillée, sans silhouette, sans compteur, et sans jamais annoncer une condition à l'avance. Les conditions ci-dessous sont publiées pour le parent seulement (écran parent, ce fichier).",
+    "Attribution unique, jamais retirée, même si un statut redescend.",
+    "Aucune condition de temps de réponse ni de volume brut de réponses.",
+    "Évaluation en fin de séance par badgesAAnnoncer(historique, obtenus, 2) : 2 badges annoncés au maximum, les autres à la séance suivante.",
+    "Définitions : « séance terminée » = écran de fin atteint ET au moins 5 exercices répondus ; « sans aide » = juste du premier coup, sans indice ; « week-end » = samedi ou dimanche (Europe/Paris), les séances en semaine pendant les vacances ne comptent pas pour B09 et B11 ; semaine = semaine ISO ; « erreur rapide » = tentative fausse marquée rapide = true par le moteur (moins de 2 secondes)."
+  ],
+  "badges": [
+    {
+      "id": "B01",
+      "nom": "Premier coup de pouce",
+      "categorie": "strategie",
+      "surveillance": [
+        "chasse aux indices"
+      ],
+      "condition": "Au moins une tentative avec indice (indice_niveau >= 1) sur un exercice, puis, dans la même séance, une tentative juste du même exercice (la tentative avec indice peut elle-même être la tentative juste). Seules les tentatives des contextes comptés (revision, theme, fragile, gardien, visite, bonus) sont lues ; prerequis, melange et tout autre contexte sont ignorés.",
+      "fonction": "BADGES.B01",
+      "message_id": "badge_B01",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B02",
+      "nom": "Plus besoin d'indice",
+      "categorie": "strategie",
+      "surveillance": [
+        "chasse aux indices"
+      ],
+      "condition": "Une tentative juste avec indice (indice_niveau >= 1) sur un exercice de la famille F dans la séance S1 ; puis, dans une séance S2 postérieure, une tentative juste avec indice_niveau = 0 (1re ou 2e tentative) sur un exercice de la même famille F. Seules les tentatives des contextes comptés (revision, theme, fragile, gardien, visite, bonus) sont lues ; prerequis, melange et tout autre contexte sont ignorés.",
+      "fonction": "BADGES.B02",
+      "message_id": "badge_B02",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B03",
+      "nom": "Je me corrige",
+      "categorie": "strategie",
+      "surveillance": [
+        "erreur volontaire"
+      ],
+      "condition": "Au moins 3 exercices (cumul, séances confondues) avec 1re tentative fausse (hors « Je passe » et hors erreur rapide), puis 2e tentative juste, indice_niveau = 0 aux deux. Seules les tentatives des contextes comptés (revision, theme, fragile, gardien, visite, bonus) sont lues ; prerequis, melange et tout autre contexte sont ignorés.",
+      "fonction": "BADGES.B03",
+      "message_id": "badge_B03",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B04",
+      "nom": "Retour sur une erreur",
+      "categorie": "strategie",
+      "surveillance": [
+        "erreur volontaire"
+      ],
+      "condition": "Un exercice de la famille F faux (hors « Je passe » et hors erreur rapide) et jamais corrigé dans sa séance S1 ; puis, dans une séance dont la date_locale est strictement postérieure à celle de S1, un exercice de la même famille F réussi sans aide (1re tentative, indice_niveau = 0). Seules les tentatives des contextes comptés (revision, theme, fragile, gardien, visite, bonus) sont lues ; prerequis, melange et tout autre contexte sont ignorés.",
+      "fonction": "BADGES.B04",
+      "message_id": "badge_B04",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B05",
+      "nom": "Erreur apprivoisée",
+      "categorie": "strategie",
+      "surveillance": [],
+      "condition": "Une erreur E retenue par le moteur ; parmi les tentatives postérieures à la retenue, on ne garde que les 1res tentatives (numero_tentative = 1, hors « Je passe ») sur des exercices dont expose contient E ; les 5 premières n'ont aucune erreur_type = E, et couvrent au moins 2 séances. Seules les tentatives des contextes comptés (revision, theme, fragile, gardien, visite, bonus) sont lues ; prerequis, melange et tout autre contexte sont ignorés.",
+      "fonction": "BADGES.B05",
+      "message_id": "badge_B05",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B06",
+      "nom": "Première mission papier",
+      "categorie": "effort",
+      "surveillance": [],
+      "condition": "Au moins une séance terminée (écran de fin atteint ET nb_items_repondus >= 5).",
+      "fonction": "BADGES.B06",
+      "message_id": "badge_B06",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B07",
+      "nom": "Face au Gardien",
+      "categorie": "effort",
+      "surveillance": [],
+      "condition": "Au moins un défi du Gardien (type_defi A ou B ; à défaut, ancien champ serie) avec questions_traitees >= questions_total (dernière question atteinte), quel que soit le résultat. Les visites (R1, C1, C2, ENTRETIEN) ne comptent pas.",
+      "fonction": "BADGES.B07",
+      "message_id": "badge_B07",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B08",
+      "nom": "Je retente",
+      "categorie": "effort",
+      "surveillance": [
+        "erreur volontaire"
+      ],
+      "condition": "Un défi du Gardien d1 non validé (valide = false) pour la compétence C ; puis un défi du Gardien d2 de la même compétence C, d'ordre postérieur, dans une autre séance, mené jusqu'à la dernière question. Le rejeu d'une série ratée (essai 2) compte. Les visites ne comptent pas.",
+      "fonction": "BADGES.B08",
+      "message_id": "badge_B08",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B09",
+      "nom": "Rendez-vous tenu",
+      "categorie": "retour",
+      "surveillance": [],
+      "condition": "Séances terminées un week-end de deux semaines ISO consécutives (une séance suffit par semaine). Attribution unique, aucun compteur affiché.",
+      "fonction": "BADGES.B09",
+      "message_id": "badge_B09",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B10",
+      "nom": "Bon retour",
+      "categorie": "retour",
+      "surveillance": [
+        "risque d'inciter à s'absenter (demande PM)"
+      ],
+      "condition": "Une séance terminée dont la date_locale est au moins 14 jours après celle de la séance terminée précédente. Attribution unique. Le texte ne mentionne jamais la durée de l'absence.",
+      "fonction": "BADGES.B10",
+      "message_id": "badge_B10",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B11",
+      "nom": "Cinq week-ends",
+      "categorie": "retour",
+      "surveillance": [],
+      "condition": "Au moins 5 semaines ISO distinctes (consécutives ou non) contenant une séance terminée un samedi ou dimanche.",
+      "fonction": "BADGES.B11",
+      "message_id": "badge_B11",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B12",
+      "nom": "Première île éclairée",
+      "categorie": "progression",
+      "surveillance": [],
+      "condition": "Un changement de statut avec vers = autonome (première occurrence), autre qu'une chute depuis consolide (de = consolide).",
+      "fonction": "BADGES.B12",
+      "message_id": "badge_B12",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B13",
+      "nom": "Savoir solide",
+      "categorie": "progression",
+      "surveillance": [],
+      "condition": "Un changement de statut avec vers = consolide (première occurrence).",
+      "fonction": "BADGES.B13",
+      "message_id": "badge_B13",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B14",
+      "nom": "Trois trésors",
+      "categorie": "curiosite",
+      "surveillance": [],
+      "condition": "Au moins 3 tresor_id distincts avec lu = true (bouton « Suivant » atteint).",
+      "fonction": "BADGES.B14",
+      "message_id": "badge_B14",
+      "visibilite_enfant": "apres_obtention"
+    },
+    {
+      "id": "B15",
+      "nom": "Autour du monde",
+      "categorie": "curiosite",
+      "surveillance": [],
+      "condition": "Au moins un trésor lu (lu = true) dans chacune de 3 catégories distinctes.",
+      "fonction": "BADGES.B15",
+      "message_id": "badge_B15",
+      "visibilite_enfant": "apres_obtention"
+    }
+  ]
+}

@@ -1,0 +1,4118 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "FRA-N3-expert-3",
+    "niveau": "FRA-N3",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-10"
+  },
+  "exercices": [
+    {
+      "id": "FRA-N3-0001",
+      "famille_id": "FRA-N3-F01",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/4 ou 1/8 ?",
+      "reponses_acceptees": [
+        "1/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/8",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 4,
+        "c": 1,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 est plus grand que 1/5 : un tiers est plus gros qu'un cinquième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/5 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 5 et 7.",
+          "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 5 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/5."
+        ],
+        "resultat": "1/5"
+      },
+      "jumeau_id": "FRA-N3-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0002",
+      "famille_id": "FRA-N3-F01",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 1/5 et 1/2. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "1/2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/5",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 5,
+        "c": 1,
+        "d": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 est plus grand que 1/7 : un quart est plus gros qu'un septième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 2/5 ou 2/7 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 2.",
+          "Je regarde les nombres du bas (dénominateurs) : 5 et 7.",
+          "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 5 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 2/5."
+        ],
+        "resultat": "2/5"
+      },
+      "jumeau_id": "FRA-N3-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0003",
+      "famille_id": "FRA-N3-F02",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 2/5 et 2/3. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "2/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/5",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 5,
+        "c": 2,
+        "d": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 est plus grand que 1/7 : un sixième est plus gros qu'un septième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/4 ou 1/2 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 2 et 4.",
+          "Quand on coupe en 4 parts, chaque part est plus petite que quand on coupe en 2 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/2."
+        ],
+        "resultat": "1/2"
+      },
+      "jumeau_id": "FRA-N3-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0004",
+      "famille_id": "FRA-N3-F02",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 3/8 et 3/4, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/8",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 8,
+        "c": 3,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 est plus grand que 1/7 : un demi est plus gros qu'un septième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/3 ou 1/6 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 6.",
+          "Quand on coupe en 6 parts, chaque part est plus petite que quand on coupe en 3 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
+        ],
+        "resultat": "1/3"
+      },
+      "jumeau_id": "FRA-N3-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0005",
+      "famille_id": "FRA-N3-F03",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 2/7 ou 5/7 ?",
+      "reponses_acceptees": [
+        "5/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/7",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 7,
+        "c": 5,
+        "d": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/5 est plus grand que 2/5 : 3 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/8 ou 3/8 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 3.",
+          "3 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 3/8."
+        ],
+        "resultat": "3/8"
+      },
+      "jumeau_id": "FRA-N3-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0006",
+      "famille_id": "FRA-N3-F03",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 7/8 ou 3/8 ?",
+      "reponses_acceptees": [
+        "7/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/8",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 7,
+        "b": 8,
+        "c": 3,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "5/7 est plus grand que 1/7 : 5 parts, c'est plus que 1 part."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 2/3 ou 1/3 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 3. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 2.",
+          "2 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 2/3."
+        ],
+        "resultat": "2/3"
+      },
+      "jumeau_id": "FRA-N3-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0007",
+      "famille_id": "FRA-N3-F04",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 7/10 et 3/10. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "7/10"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/10",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 7,
+        "b": 10,
+        "c": 3,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/7 est plus grand que 3/7 : 6 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/8 ou 5/8 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 5.",
+          "5 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 5/8."
+        ],
+        "resultat": "5/8"
+      },
+      "jumeau_id": "FRA-N3-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0008",
+      "famille_id": "FRA-N3-F04",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 2/9 et 5/9, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "5/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/9",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 9,
+        "c": 5,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/8 est plus grand que 1/8 : 7 parts, c'est plus que 1 part."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/5 ou 1/5 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 3.",
+          "3 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 3/5."
+        ],
+        "resultat": "3/5"
+      },
+      "jumeau_id": "FRA-N3-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0009",
+      "famille_id": "FRA-N3-F05",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/3 ou 1/4 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "1/3",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "1/4",
+          "correct": false,
+          "erreur_type": "FRA-05"
+        },
+        {
+          "id": "c",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 3,
+        "c": 1,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/5 est plus grand que 2/7 : un cinquième est plus gros qu'un septième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/6 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 6 et 7.",
+          "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 6 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/6."
+        ],
+        "resultat": "1/6"
+      },
+      "jumeau_id": "FRA-N3-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0010",
+      "famille_id": "FRA-N3-F05",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/6 ou 1/5 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "1/6",
+          "correct": false,
+          "erreur_type": "FRA-05"
+        },
+        {
+          "id": "b",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "1/5",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 6,
+        "c": 1,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 est plus grand que 1/4 : un demi est plus gros qu'un quart."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/2 ou 1/7 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 2 et 7.",
+          "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 2 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/2."
+        ],
+        "resultat": "1/2"
+      },
+      "jumeau_id": "FRA-N3-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0011",
+      "famille_id": "FRA-N3-F06",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 2/5 ou 4/5 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "4/5",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "2/5",
+          "correct": false,
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 5,
+        "c": 4,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/7 est plus grand que 2/7 : 6 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/8 ou 7/8 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 7.",
+          "7 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 7/8."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N3-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0012",
+      "famille_id": "FRA-N3-F06",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 5/6 ou 1/6 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "5/6",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "1/6",
+          "correct": false,
+          "erreur_type": "FRA-06"
+        },
+        {
+          "id": "c",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 6,
+        "c": 1,
+        "d": 6
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/8 est plus grand que 1/8 : 3 parts, c'est plus que 1 part."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 4/5 ou 1/5 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 4.",
+          "4 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 4/5."
+        ],
+        "resultat": "4/5"
+      },
+      "jumeau_id": "FRA-N3-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0013",
+      "famille_id": "FRA-N3-F07",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 2/3 et 2/7, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "2/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/7",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 3,
+        "c": 2,
+        "d": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 est plus grand que 1/8 : un sixième est plus gros qu'un huitième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/9 ou 1/3 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 9.",
+          "Quand on coupe en 9 parts, chaque part est plus petite que quand on coupe en 3 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
+        ],
+        "resultat": "1/3"
+      },
+      "jumeau_id": "FRA-N3-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0014",
+      "famille_id": "FRA-N3-F07",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 3/10 et 3/4. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/10",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 10,
+        "c": 3,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 est plus grand que 1/10 : un septième est plus gros qu'un dixième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/4 ou 1/9 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 4 et 9.",
+          "Quand on coupe en 9 parts, chaque part est plus petite que quand on coupe en 4 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/4."
+        ],
+        "resultat": "1/4"
+      },
+      "jumeau_id": "FRA-N3-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0015",
+      "famille_id": "FRA-N3-F08",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 7/12 ou 5/12 ?",
+      "reponses_acceptees": [
+        "7/12"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/12",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 7,
+        "b": 12,
+        "c": 5,
+        "d": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/5 est plus grand que 1/5 : 4 parts, c'est plus que 1 part."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 2/9 ou 8/9 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 9. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 8.",
+          "8 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 8/9."
+        ],
+        "resultat": "8/9"
+      },
+      "jumeau_id": "FRA-N3-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0016",
+      "famille_id": "FRA-N3-F08",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 9/10 et 7/10. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "9/10"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/10",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 9,
+        "b": 10,
+        "c": 7,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/7 est plus grand que 1/7 : 3 parts, c'est plus que 1 part."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/5 ou 2/5 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 3.",
+          "3 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 3/5."
+        ],
+        "resultat": "3/5"
+      },
+      "jumeau_id": "FRA-N3-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0017",
+      "famille_id": "FRA-N3-F09",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 3/4 ou 5/8 ?",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/8",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/5 = 8/10. Donc 9/10 est plus grand que 4/5, car 9 parts, c'est plus que 8 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 9/10 ou 1/5 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
+          "Je recoupe les grandes parts : 1/5 = 2/10.",
+          "Je compare 2/10 et 9/10 : 9 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 9/10."
+        ],
+        "resultat": "9/10"
+      },
+      "jumeau_id": "FRA-N3-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0018",
+      "famille_id": "FRA-N3-F09",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 4/5 ou 7/10 ?",
+      "reponses_acceptees": [
+        "4/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/10",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 4,
+        "b": 5,
+        "c": 7,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 = 3/9. Donc 4/9 est plus grand que 1/3, car 4 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/6 ou 5/12 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 6 et 12.",
+          "Je recoupe les grandes parts : 1/6 = 2/12.",
+          "Je compare 2/12 et 5/12 : 5 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 5/12."
+        ],
+        "resultat": "5/12"
+      },
+      "jumeau_id": "FRA-N3-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0019",
+      "famille_id": "FRA-N3-F10",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 2/3 et 4/9, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "2/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/9",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 = 2/8. Donc 7/8 est plus grand que 1/4, car 7 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 5/6 ou 1/2 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 2 et 6.",
+          "Je recoupe les grandes parts : 1/2 = 3/6.",
+          "Je compare 3/6 et 5/6 : 5 parts, c'est plus que 3 parts.",
+          "La plus grande fraction est 5/6."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N3-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0020",
+      "famille_id": "FRA-N3-F10",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 3/4 et 7/12. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/12",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 4,
+        "c": 7,
+        "d": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/5 = 4/10. Donc 9/10 est plus grand que 2/5, car 9 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/3 ou 5/6 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 6.",
+          "Je recoupe les grandes parts : 1/3 = 2/6.",
+          "Je compare 2/6 et 5/6 : 5 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 5/6."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N3-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0021",
+      "famille_id": "FRA-N3-F11",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 5/12 et 2/3. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "2/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/12",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 12,
+        "c": 2,
+        "d": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 = 4/8. Donc 7/8 est plus grand que 1/2, car 7 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/8 ou 1/4 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 8.",
+          "Je recoupe les grandes parts : 1/4 = 2/8.",
+          "Je compare 2/8 et 3/8 : 3 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 3/8."
+        ],
+        "resultat": "3/8"
+      },
+      "jumeau_id": "FRA-N3-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0022",
+      "famille_id": "FRA-N3-F11",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 5/9 et 2/3, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "2/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/9",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 9,
+        "c": 2,
+        "d": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 = 2/8. Donc 3/8 est plus grand que 1/4, car 3 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/4 ou 7/8 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 8.",
+          "Je recoupe les grandes parts : 3/4 = 6/8.",
+          "Je compare 6/8 et 7/8 : 7 parts, c'est plus que 6 parts.",
+          "La plus grande fraction est 7/8."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N3-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0023",
+      "famille_id": "FRA-N3-F12",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 3/4 ou 5/12 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "5/12",
+          "correct": false,
+          "erreur_type": "FRA-07"
+        },
+        {
+          "id": "b",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "3/4",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "d": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 = 2/10. Donc 7/10 est plus grand que 1/5, car 7 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 7/10 ou 2/5 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
+          "Je recoupe les grandes parts : 2/5 = 4/10.",
+          "Je compare 4/10 et 7/10 : 7 parts, c'est plus que 4 parts.",
+          "La plus grande fraction est 7/10."
+        ],
+        "resultat": "7/10"
+      },
+      "jumeau_id": "FRA-N3-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0024",
+      "famille_id": "FRA-N3-F12",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 2/3 ou 7/12 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "2/3",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "7/12",
+          "correct": false,
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 3,
+        "c": 7,
+        "d": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 = 3/6. Donc 5/6 est plus grand que 1/2, car 5 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/5 ou 3/10 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
+          "Je recoupe les grandes parts : 1/5 = 2/10.",
+          "Je compare 2/10 et 3/10 : 3 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 3/10."
+        ],
+        "resultat": "3/10"
+      },
+      "jumeau_id": "FRA-N3-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0025",
+      "famille_id": "FRA-N3-F13",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 7/11 ou 3/11 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3/11",
+          "correct": false,
+          "erreur_type": "FRA-06"
+        },
+        {
+          "id": "b",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "7/11",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 7,
+        "b": 11,
+        "c": 3,
+        "d": 11
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/7 est plus grand que 4/7 : 6 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/5 ou 4/5 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 5. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 3 et 4.",
+          "4 parts, c'est plus que 3 parts.",
+          "La plus grande fraction est 4/5."
+        ],
+        "resultat": "4/5"
+      },
+      "jumeau_id": "FRA-N3-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0026",
+      "famille_id": "FRA-N3-F13",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 8/9 ou 5/9 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "8/9",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "5/9",
+          "correct": false,
+          "erreur_type": "FRA-06"
+        },
+        {
+          "id": "c",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 8,
+        "b": 9,
+        "c": 5,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/8 est plus grand que 5/8 : 7 parts, c'est plus que 5 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/7 ou 2/7 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 7. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 3.",
+          "3 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 3/7."
+        ],
+        "resultat": "3/7"
+      },
+      "jumeau_id": "FRA-N3-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0027",
+      "famille_id": "FRA-N3-F14",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Inès mange 3/7 d'une tarte. Noé mange 5/7 d'une tarte identique. Quelle fraction est la plus grande ?",
+      "reponses_acceptees": [
+        "5/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/7",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 7,
+        "c": 5,
+        "d": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/9 est plus grand que 2/9 : 7 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/8 ou 5/8 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 3 et 5.",
+          "5 parts, c'est plus que 3 parts.",
+          "La plus grande fraction est 5/8."
+        ],
+        "resultat": "5/8"
+      },
+      "jumeau_id": "FRA-N3-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0028",
+      "famille_id": "FRA-N3-F14",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Zoé et Lucas ont chacun une barre de chocolat identique. Zoé en mange 4/11, Lucas en mange 9/11. Quelle fraction est la plus grande ?",
+      "reponses_acceptees": [
+        "9/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/11",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 4,
+        "b": 11,
+        "c": 9,
+        "d": 11
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "8/9 est plus grand que 7/9 : 8 parts, c'est plus que 7 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 7/8 ou 5/8 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 5 et 7.",
+          "7 parts, c'est plus que 5 parts.",
+          "La plus grande fraction est 7/8."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N3-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0029",
+      "famille_id": "FRA-N3-F15",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 5/9 ou 5/12 ?",
+      "reponses_acceptees": [
+        "5/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/12",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 9,
+        "c": 5,
+        "d": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 est plus grand que 1/9 : un septième est plus gros qu'un neuvième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/3 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 7.",
+          "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 3 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
+        ],
+        "resultat": "1/3"
+      },
+      "jumeau_id": "FRA-N3-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0030",
+      "famille_id": "FRA-N3-F15",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 7/15 et 7/10. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "7/10"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/15",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 7,
+        "b": 15,
+        "c": 7,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/7 est plus grand que 1/12 : un septième est plus gros qu'un douzième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 2/3 ou 2/9 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 2.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 9.",
+          "Quand on coupe en 9 parts, chaque part est plus petite que quand on coupe en 3 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 2/3."
+        ],
+        "resultat": "2/3"
+      },
+      "jumeau_id": "FRA-N3-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0031",
+      "famille_id": "FRA-N3-F16",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 13/20 et 17/20, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "17/20"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "13/20",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 13,
+        "b": 20,
+        "c": 17,
+        "d": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "9/10 est plus grand que 1/10 : 9 parts, c'est plus que 1 part."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/9 ou 2/9 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 9. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 2.",
+          "2 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 2/9."
+        ],
+        "resultat": "2/9"
+      },
+      "jumeau_id": "FRA-N3-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0032",
+      "famille_id": "FRA-N3-F16",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 11/16 ou 9/16 ?",
+      "reponses_acceptees": [
+        "11/16"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "9/16",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 11,
+        "b": 16,
+        "c": 9,
+        "d": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "11/12 est plus grand que 1/12 : 11 parts, c'est plus que 1 part."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 5/9 ou 1/9 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 9. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 5.",
+          "5 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 5/9."
+        ],
+        "resultat": "5/9"
+      },
+      "jumeau_id": "FRA-N3-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0033",
+      "famille_id": "FRA-N3-F17",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 3/5 ou 7/15 ?",
+      "reponses_acceptees": [
+        "3/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/15",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 5,
+        "c": 7,
+        "d": 15
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/3 = 8/12. Donc 11/12 est plus grand que 2/3, car 11 parts, c'est plus que 8 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/14 ou 2/7 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
+          "Je recoupe les grandes parts : 2/7 = 4/14.",
+          "Je compare 4/14 et 3/14 : 4 parts, c'est plus que 3 parts.",
+          "La plus grande fraction est 2/7."
+        ],
+        "resultat": "2/7"
+      },
+      "jumeau_id": "FRA-N3-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0034",
+      "famille_id": "FRA-N3-F17",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 5/6 et 11/18. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "5/6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "11/18",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 6,
+        "c": 11,
+        "d": 18
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 = 3/12. Donc 11/12 est plus grand que 1/4, car 11 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 4/7 ou 5/14 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
+          "Je recoupe les grandes parts : 4/7 = 8/14.",
+          "Je compare 8/14 et 5/14 : 8 parts, c'est plus que 5 parts.",
+          "La plus grande fraction est 4/7."
+        ],
+        "resultat": "4/7"
+      },
+      "jumeau_id": "FRA-N3-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0035",
+      "famille_id": "FRA-N3-F18",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 3/4 et 11/16, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "11/16",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 4,
+        "c": 11,
+        "d": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/5 = 6/10. Donc 9/10 est plus grand que 3/5, car 9 parts, c'est plus que 6 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 9/14 ou 6/7 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
+          "Je recoupe les grandes parts : 6/7 = 12/14.",
+          "Je compare 12/14 et 9/14 : 12 parts, c'est plus que 9 parts.",
+          "La plus grande fraction est 6/7."
+        ],
+        "resultat": "6/7"
+      },
+      "jumeau_id": "FRA-N3-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0036",
+      "famille_id": "FRA-N3-F18",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 4/5 ou 13/20 ?",
+      "reponses_acceptees": [
+        "4/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "13/20",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 4,
+        "b": 5,
+        "c": 13,
+        "d": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 = 4/8. Donc 5/8 est plus grand que 1/2, car 5 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/8 ou 5/16 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 8 et 16.",
+          "Je recoupe les grandes parts : 3/8 = 6/16.",
+          "Je compare 6/16 et 5/16 : 6 parts, c'est plus que 5 parts.",
+          "La plus grande fraction est 3/8."
+        ],
+        "resultat": "3/8"
+      },
+      "jumeau_id": "FRA-N3-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0037",
+      "famille_id": "FRA-N3-F19",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Hugo mange 5/6 d'une tarte. Aya mange 7/12 d'une tarte identique. Quelle fraction est la plus grande ?",
+      "reponses_acceptees": [
+        "5/6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/12",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 6,
+        "c": 7,
+        "d": 12
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 = 3/9. Donc 5/9 est plus grand que 1/3, car 5 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 9/16 ou 5/8 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 8 et 16.",
+          "Je recoupe les grandes parts : 5/8 = 10/16.",
+          "Je compare 10/16 et 9/16 : 10 parts, c'est plus que 9 parts.",
+          "La plus grande fraction est 5/8."
+        ],
+        "resultat": "5/8"
+      },
+      "jumeau_id": "FRA-N3-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0038",
+      "famille_id": "FRA-N3-F19",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Léo et Nina ont chacun une barre de chocolat identique. Léo en mange 5/8, Nina en mange 7/16. Quelle fraction est la plus grande ?",
+      "reponses_acceptees": [
+        "5/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7/16",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 8,
+        "c": 7,
+        "d": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 = 4/12. Donc 11/12 est plus grand que 1/3, car 11 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 2/3 ou 4/15 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 15.",
+          "Je recoupe les grandes parts : 2/3 = 10/15.",
+          "Je compare 10/15 et 4/15 : 10 parts, c'est plus que 4 parts.",
+          "La plus grande fraction est 2/3."
+        ],
+        "resultat": "2/3"
+      },
+      "jumeau_id": "FRA-N3-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0039",
+      "famille_id": "FRA-N3-F20",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 4/5 ou 11/15 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "4/5",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "11/15",
+          "correct": false,
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 4,
+        "b": 5,
+        "c": 11,
+        "d": 15
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 = 3/12. Donc 7/12 est plus grand que 1/4, car 7 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 2/15 ou 1/3 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 15.",
+          "Je recoupe les grandes parts : 1/3 = 5/15.",
+          "Je compare 5/15 et 2/15 : 5 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 1/3."
+        ],
+        "resultat": "1/3"
+      },
+      "jumeau_id": "FRA-N3-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0040",
+      "famille_id": "FRA-N3-F20",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 5/7 ou 9/14 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "9/14",
+          "correct": false,
+          "erreur_type": "FRA-07"
+        },
+        {
+          "id": "b",
+          "texte": "elles sont égales",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "5/7",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 5,
+        "b": 7,
+        "c": 9,
+        "d": 14
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/6 = 2/12. Donc 5/12 est plus grand que 1/6, car 5 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/3 ou 4/15 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 15.",
+          "Je recoupe les grandes parts : 1/3 = 5/15.",
+          "Je compare 5/15 et 4/15 : 5 parts, c'est plus que 4 parts.",
+          "La plus grande fraction est 1/3."
+        ],
+        "resultat": "1/3"
+      },
+      "jumeau_id": "FRA-N3-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0041",
+      "famille_id": "FRA-N3-F21",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/2 ou 1/3 ?",
+      "reponses_acceptees": [
+        "1/2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/3",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 est plus grand que 1/8 : un cinquième est plus gros qu'un huitième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/7 ou 1/4 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 4 et 7.",
+          "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 4 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/4."
+        ],
+        "resultat": "1/4"
+      },
+      "jumeau_id": "FRA-N3-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0042",
+      "famille_id": "FRA-N3-F21",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-05",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/6 ou 1/4 ?",
+      "reponses_acceptees": [
+        "1/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/6",
+          "erreur_type": "FRA-05"
+        }
+      ],
+      "expose": [
+        "FRA-05"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 6,
+        "c": 1,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quelle part est la plus grosse ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Même gâteau : plus on coupe, plus les parts sont petites."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 est plus grand que 1/8 : un demi est plus gros qu'un huitième."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine deux bandes de même longueur."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/3 ou 1/7 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en haut (numérateur) : 1.",
+          "Je regarde les nombres du bas (dénominateurs) : 3 et 7.",
+          "Quand on coupe en 7 parts, chaque part est plus petite que quand on coupe en 3 parts.",
+          "La plus grande fraction est celle qui a les plus grosses parts : 1/3."
+        ],
+        "resultat": "1/3"
+      },
+      "jumeau_id": "FRA-N3-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0043",
+      "famille_id": "FRA-N3-F22",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/4 ou 3/4 ?",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/4",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 4,
+        "c": 3,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "4/5 est plus grand que 3/5 : 4 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 2/7 ou 4/7 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 7. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 2 et 4.",
+          "4 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 4/7."
+        ],
+        "resultat": "4/7"
+      },
+      "jumeau_id": "FRA-N3-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0044",
+      "famille_id": "FRA-N3-F22",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-06",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 2/5 ou 1/5 ?",
+      "reponses_acceptees": [
+        "2/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/5",
+          "erreur_type": "FRA-06"
+        }
+      ],
+      "expose": [
+        "FRA-06"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 5,
+        "c": 1,
+        "d": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Les parts ont-elles la même taille ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Si les parts sont pareilles, regarde combien tu en prends."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/7 est plus grand que 2/7 : 3 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Lis les deux fractions avec le nom des parts."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/8 ou 1/8 ?",
+        "etapes": [
+          "Les deux fractions ont le même nombre en bas (dénominateur) : 8. Les parts ont la même taille.",
+          "Je compare les nombres du haut (numérateurs) : 1 et 3.",
+          "3 parts, c'est plus que 1 part.",
+          "La plus grande fraction est 3/8."
+        ],
+        "resultat": "3/8"
+      },
+      "jumeau_id": "FRA-N3-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0045",
+      "famille_id": "FRA-N3-F23",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/2 ou 3/8 ?",
+      "reponses_acceptees": [
+        "1/2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/8",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 = 2/6. Donc 5/6 est plus grand que 1/3, car 5 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 5/12 ou 1/4 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 12.",
+          "Je recoupe les grandes parts : 1/4 = 3/12.",
+          "Je compare 3/12 et 5/12 : 5 parts, c'est plus que 3 parts.",
+          "La plus grande fraction est 5/12."
+        ],
+        "resultat": "5/12"
+      },
+      "jumeau_id": "FRA-N3-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0046",
+      "famille_id": "FRA-N3-F23",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/2 ou 3/10 ?",
+      "reponses_acceptees": [
+        "1/2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/10",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/3 = 6/9. Donc 8/9 est plus grand que 2/3, car 8 parts, c'est plus que 6 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/5 ou 7/10 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
+          "Je recoupe les grandes parts : 1/5 = 2/10.",
+          "Je compare 2/10 et 7/10 : 7 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 7/10."
+        ],
+        "resultat": "7/10"
+      },
+      "jumeau_id": "FRA-N3-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0047",
+      "famille_id": "FRA-N3-F24",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/3 ou 2/9 ?",
+      "reponses_acceptees": [
+        "1/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/9",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 3,
+        "c": 2,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/5 = 2/10. Donc 9/10 est plus grand que 1/5, car 9 parts, c'est plus que 2 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 9/10 ou 4/5 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 5 et 10.",
+          "Je recoupe les grandes parts : 4/5 = 8/10.",
+          "Je compare 8/10 et 9/10 : 9 parts, c'est plus que 8 parts.",
+          "La plus grande fraction est 9/10."
+        ],
+        "resultat": "9/10"
+      },
+      "jumeau_id": "FRA-N3-0048",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0048",
+      "famille_id": "FRA-N3-F24",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 2/5 ou 3/10 ?",
+      "reponses_acceptees": [
+        "2/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/10",
+          "erreur_type": "FRA-07"
+        }
+      ],
+      "expose": [
+        "FRA-07"
+      ],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 5,
+        "c": 3,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "2/3 = 4/6. Donc 5/6 est plus grand que 2/3, car 5 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/2 ou 5/6 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 2 et 6.",
+          "Je recoupe les grandes parts : 1/2 = 3/6.",
+          "Je compare 3/6 et 5/6 : 5 parts, c'est plus que 3 parts.",
+          "La plus grande fraction est 5/6."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N3-0047",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0049",
+      "famille_id": "FRA-N3-F25",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 1/2 ou 3/4 ?",
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [],
+      "expose": [],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 = 4/8. Donc 7/8 est plus grand que 1/2, car 7 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 5/6 ou 1/3 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 6.",
+          "Je recoupe les grandes parts : 1/3 = 2/6.",
+          "Je compare 2/6 et 5/6 : 5 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 5/6."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N3-0050",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0050",
+      "famille_id": "FRA-N3-F25",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 1/4 et 5/8. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "5/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [],
+      "expose": [],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 1,
+        "b": 4,
+        "c": 5,
+        "d": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/2 = 3/6. Donc 5/6 est plus grand que 1/2, car 5 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 1/3 ou 5/6 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 6.",
+          "Je recoupe les grandes parts : 1/3 = 2/6.",
+          "Je compare 2/6 et 5/6 : 5 parts, c'est plus que 2 parts.",
+          "La plus grande fraction est 5/6."
+        ],
+        "resultat": "5/6"
+      },
+      "jumeau_id": "FRA-N3-0049",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0051",
+      "famille_id": "FRA-N3-F26",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Entre 2/3 et 7/9, quelle fraction est la plus grande ? Écris-la.",
+      "reponses_acceptees": [
+        "7/9"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [],
+      "expose": [],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 2,
+        "b": 3,
+        "c": 7,
+        "d": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/4 = 6/8. Donc 7/8 est plus grand que 3/4, car 7 parts, c'est plus que 6 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 11/12 ou 1/3 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 3 et 12.",
+          "Je recoupe les grandes parts : 1/3 = 4/12.",
+          "Je compare 4/12 et 11/12 : 11 parts, c'est plus que 4 parts.",
+          "La plus grande fraction est 11/12."
+        ],
+        "resultat": "11/12"
+      },
+      "jumeau_id": "FRA-N3-0052",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0052",
+      "famille_id": "FRA-N3-F26",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 3/5 ou 7/10 ?",
+      "reponses_acceptees": [
+        "7/10"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [],
+      "expose": [],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 5,
+        "c": 7,
+        "d": 10
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 = 3/9. Donc 7/9 est plus grand que 1/3, car 7 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 3/4 ou 7/8 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 4 et 8.",
+          "Je recoupe les grandes parts : 3/4 = 6/8.",
+          "Je compare 6/8 et 7/8 : 7 parts, c'est plus que 6 parts.",
+          "La plus grande fraction est 7/8."
+        ],
+        "resultat": "7/8"
+      },
+      "jumeau_id": "FRA-N3-0051",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0053",
+      "famille_id": "FRA-N3-F27",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Compare 3/8 et 7/16. Écris la fraction la plus grande.",
+      "reponses_acceptees": [
+        "7/16"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [],
+      "expose": [],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 3,
+        "b": 8,
+        "c": 7,
+        "d": 16
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/3 = 4/12. Donc 5/12 est plus grand que 1/3, car 5 parts, c'est plus que 4 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 5/14 ou 3/7 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
+          "Je recoupe les grandes parts : 3/7 = 6/14.",
+          "Je compare 6/14 et 5/14 : 6 parts, c'est plus que 5 parts.",
+          "La plus grande fraction est 3/7."
+        ],
+        "resultat": "3/7"
+      },
+      "jumeau_id": "FRA-N3-0054",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N3-0054",
+      "famille_id": "FRA-N3-F27",
+      "competence_id": "FRA-N3",
+      "code_ref": "FRA-07",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement"
+      ],
+      "themes": [
+        "T3"
+      ],
+      "consigne": "Quelle fraction est la plus grande : 4/5 ou 17/20 ?",
+      "reponses_acceptees": [
+        "17/20"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [],
+      "expose": [],
+      "donnees": {
+        "modele": "plus_grande_fraction",
+        "a": 4,
+        "b": 5,
+        "c": 17,
+        "d": 20
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Peux-tu comparer des parts de tailles différentes ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Recoupe les grandes parts pour avoir la même taille partout."
+        },
+        {
+          "niveau": 3,
+          "texte": "1/4 = 3/12. Donc 5/12 est plus grand que 1/4, car 5 parts, c'est plus que 3 parts."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de petites parts tiennent dans une grande."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Quelle fraction est la plus grande : 6/7 ou 11/14 ?",
+        "etapes": [
+          "Les nombres du bas (dénominateurs) sont différents : 7 et 14.",
+          "Je recoupe les grandes parts : 6/7 = 12/14.",
+          "Je compare 12/14 et 11/14 : 12 parts, c'est plus que 11 parts.",
+          "La plus grande fraction est 6/7."
+        ],
+        "resultat": "6/7"
+      },
+      "jumeau_id": "FRA-N3-0053",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    }
+  ]
+}

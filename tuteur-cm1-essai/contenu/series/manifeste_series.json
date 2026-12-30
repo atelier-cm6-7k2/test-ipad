@@ -1,0 +1,197 @@
+{
+  "format": "tuteur-cm1-manifeste-series",
+  "version": 1,
+  "version_contenu_series": 5,
+  "fichiers": [
+    {
+      "fichier": "configuration_series.json",
+      "role": "configuration",
+      "sha256": "21db1979e8f785d9a6e4f7a06166cf044d0e29a50327e099b124765129f60192"
+    },
+    {
+      "fichier": "etiquettes.json",
+      "role": "etiquettes",
+      "sha256": "8f3fb4717b799fe16fabb56b44c7af61fbbdf2b09d39bdecbae4c1d1c2174f25"
+    },
+    {
+      "fichier": "generateurs.json",
+      "role": "generateurs",
+      "sha256": "a6c08cb2e574441713f149a3acaf8ca8accf1c84d7a8afabb2fedf9558ec8823"
+    },
+    {
+      "fichier": "themes.json",
+      "role": "themes",
+      "sha256": "d2280563f08fa6a2bac284129c2521a7d0f4394d2259355310d66d97e8b4e324"
+    },
+    {
+      "fichier": "ensembles/lot_A1_1_v2.json",
+      "role": "ensemble",
+      "sha256": "02f7a429ec1a8035bd035d404c972d9d8a43e2b72fc981ad2e2609215407c050",
+      "id_ensemble": "SER-A1-LOT-01",
+      "version_ensemble": 2,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_2_v3.json",
+      "role": "ensemble",
+      "sha256": "4cf1146efa28d8ee57bc164995c44e874d67cd72e46b513ccc3d737ef3dd99fe",
+      "id_ensemble": "SER-A1-LOT-02",
+      "version_ensemble": 3,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_3_v6.json",
+      "role": "ensemble",
+      "sha256": "13869a7ffc648e6c38dda70593b7f93a70c7396d2ed57197dd9cf6c432e35074",
+      "id_ensemble": "SER-A1-LOT-03",
+      "version_ensemble": 6,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_4_v3.json",
+      "role": "ensemble",
+      "sha256": "5fd1c365e6bff18492b182e096ce79f50b47e37398c40cca9c8f0369fbe27e78",
+      "id_ensemble": "SER-A1-LOT-04",
+      "version_ensemble": 3,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_5.json",
+      "role": "ensemble",
+      "sha256": "98d70021528d3b53703473e2001cc0ae532df47b9293a32038f815c718b9be7b",
+      "id_ensemble": "SER-A1-LOT-05",
+      "version_ensemble": 1,
+      "exercices": 9
+    },
+    {
+      "fichier": "ensembles/lot_essai_serie_v4.json",
+      "role": "ensemble",
+      "sha256": "d6f9c687b0db07aab090bc626396bacc9b0e45dceacf1525dc0a41e3744d62d9",
+      "id_ensemble": "SER-A1-ESSAI-01",
+      "version_ensemble": 4,
+      "exercices": 22
+    },
+    {
+      "fichier": "ensembles/lot_A1_6.json",
+      "role": "ensemble",
+      "sha256": "77ff78c5a65bb5ff6bf3fcc8847b67d2db10fc58ec9368f8523b00e5a7892373",
+      "id_ensemble": "SER-A1-LOT-06",
+      "version_ensemble": 2,
+      "exercices": 3
+    },
+    {
+      "fichier": "ensembles/lot_A1_7_v4.json",
+      "role": "ensemble",
+      "sha256": "aa47b8034b353dac9b095222fdf53308fa2711f2ced87ab138f9f13d40ac4cf1",
+      "id_ensemble": "SER-A1-LOT-07",
+      "version_ensemble": 4,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_8_v3.json",
+      "role": "ensemble",
+      "sha256": "6657cb9daa25dc8fc64b8760be861ed365dddbca8117c5d27700d183d4c3b09e",
+      "id_ensemble": "SER-A1-LOT-08",
+      "version_ensemble": 3,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_9.json",
+      "role": "ensemble",
+      "sha256": "d13af4db3fb1d6b189ab5cab1f9ece434202bf740e0c95b7e7e8806a7ac25cad",
+      "id_ensemble": "SER-A1-LOT-09",
+      "version_ensemble": 1,
+      "exercices": 3
+    },
+    {
+      "fichier": "ensembles/lot_A1_10.json",
+      "role": "ensemble",
+      "sha256": "1dbec0b6f3c4c61f39783d3c8fba2966d08b5462fd486adba0780a74823aa453",
+      "id_ensemble": "SER-A1-LOT-10",
+      "version_ensemble": 1,
+      "exercices": 9
+    },
+    {
+      "fichier": "ensembles/lot_A1_11_v3.json",
+      "role": "ensemble",
+      "sha256": "a90cc89e389385d96cc640b81870fa81489a0ea43a1416c2349473492ebc7e0c",
+      "id_ensemble": "SER-A1-LOT-11",
+      "version_ensemble": 3,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_12_v3.json",
+      "role": "ensemble",
+      "sha256": "c5de0a960735f37d04436afa62641b7f8207aec986457dffc23ea1afdf54ee20",
+      "id_ensemble": "SER-A1-LOT-12",
+      "version_ensemble": 3,
+      "exercices": 18
+    },
+    {
+      "fichier": "ensembles/lot_A1_13_v3.json",
+      "role": "ensemble",
+      "sha256": "b9a529e9c35a2590629d13af232eb45da48a02cb10efd8222462c5793e5b0046",
+      "id_ensemble": "SER-A1-LOT-13",
+      "version_ensemble": 3,
+      "exercices": 18
+    },
+    {
+      "fichier": "indices.json",
+      "role": "indices",
+      "sha256": "be0c98eb35fdf256d2c5cc974daccf0658ed50393cc0f1b359edded5560f0c16"
+    },
+    {
+      "fichier": "notions.json",
+      "role": "notions",
+      "sha256": "fc352240d867413932533c50a8a0c3b16f52355071821c427bfa0f43fd00d6e7"
+    },
+    {
+      "fichier": "ensembles/lot_A1_14_v4.json",
+      "role": "ensemble",
+      "sha256": "0e9b0959b8ae1ecc12034af55003045e7f66d43a653b886a75732d2f1ec39e72",
+      "id_ensemble": "SER-A1-LOT-14",
+      "version_ensemble": 4,
+      "exercices": 18
+    },
+    {
+      "fichier": "ensembles/lot_A1_15.json",
+      "role": "ensemble",
+      "sha256": "d5eb3e569fec040de7f07cca0ffb42649c985cad6e762ef2c3165d96dbfd8d74",
+      "id_ensemble": "SER-A1-LOT-15",
+      "version_ensemble": 1,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_16.json",
+      "role": "ensemble",
+      "sha256": "ea351fbfd3d16ea308a61db6cd927a9afc3cea6e0c11c2b0c5b6f75a98b86cdd",
+      "id_ensemble": "SER-A1-LOT-16",
+      "version_ensemble": 1,
+      "exercices": 12
+    },
+    {
+      "fichier": "ensembles/lot_A1_17.json",
+      "role": "ensemble",
+      "sha256": "779573cc6f1a23f4e2168d57bf6772c8ca0c54479620183f3b3c670fcf8419e4",
+      "id_ensemble": "SER-A1-LOT-17",
+      "version_ensemble": 1,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_18.json",
+      "role": "ensemble",
+      "sha256": "dd62cfdfc84fa23586e761d7c423459871db657db1cc390f626fd055729c0b34",
+      "id_ensemble": "SER-A1-LOT-18",
+      "version_ensemble": 1,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_C1_1.json",
+      "role": "ensemble",
+      "sha256": "b495ba2744ec9b7a04c40c6dc2585990cd0e5289390ddd9058e8f0961891b6ff",
+      "id_ensemble": "SER-C1-LOT-01",
+      "version_ensemble": 1,
+      "exercices": 60
+    }
+  ]
+}

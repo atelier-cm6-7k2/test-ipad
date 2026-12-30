@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="av-acc-montre-t av-acc-montre-d">
+  <title id="av-acc-montre-t">Montre à gousset</title><desc id="av-acc-montre-d">Montre à gousset dorée sur une chaîne.</desc>
+  <g id="av-acc-montre"><path d="M 202 214 Q 172 246 168 272" fill="none" stroke="#E0A800" stroke-width="4" stroke-linecap="round"/><rect x="160" y="262" width="16" height="12" rx="4" fill="#E0A800" stroke="#5A4300" stroke-width="3"/><circle cx="168" cy="304" r="34" fill="#E0A800" stroke="#5A4300" stroke-width="3.5"/><circle cx="168" cy="304" r="26" fill="#F4EBD5" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M 168 282 V 288 M 168 320 V 326 M 146 304 H 152 M 184 304 H 190" stroke="#1B2A38" stroke-width="3" stroke-linecap="round"/><path d="M 168 304 V 290 M 168 304 L 180 311" stroke="#1B2A38" stroke-width="4" stroke-linecap="round"/></g>
+</svg>

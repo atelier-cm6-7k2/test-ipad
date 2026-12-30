@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="av-loutre-base-t av-loutre-base-d">
+  <title id="av-loutre-base-t">Loutre cartographe</title><desc id="av-loutre-base-d">Loutre assise de face, yeux ronds, museau clair, queue enroulée. Aucun genre.</desc>
+  <g id="av-loutre-base">
+  <path d="M 262 330 C 330 330 352 290 340 252 C 336 240 322 240 322 252 C 326 280 308 304 262 304 Z" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="272" rx="70" ry="84" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="288" rx="44" ry="58" class="ventre" fill="#F0DDB5" stroke="#1B2A38" stroke-width="2"/>
+  <ellipse cx="132" cy="268" rx="17" ry="38" transform="rotate(12 132 268)" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="268" cy="268" rx="17" ry="38" transform="rotate(-12 268 268)" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="164" cy="350" rx="30" ry="14" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="236" cy="350" rx="30" ry="14" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="140" cy="102" r="12" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="140" cy="102" r="5" class="ventre" fill="#F0DDB5"/>
+  <circle cx="260" cy="102" r="12" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="102" r="5" class="ventre" fill="#F0DDB5"/>
+  <ellipse cx="200" cy="145" rx="74" ry="64" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="170" rx="42" ry="30" class="ventre" fill="#F0DDB5" stroke="#1B2A38" stroke-width="2"/>
+  <circle cx="172" cy="140" r="10" fill="#FFFFFF" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="228" cy="140" r="10" fill="#FFFFFF" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="174" cy="142" r="5" fill="#1B2A38"/><circle cx="230" cy="142" r="5" fill="#1B2A38"/>
+  <ellipse cx="200" cy="158" rx="12" ry="8" fill="#1B2A38"/>
+  <path d="M 200 166 V 174 M 186 178 Q 200 188 214 178" fill="none" stroke="#1B2A38" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 172 168 L 136 160 M 172 174 L 134 178 M 228 168 L 264 160 M 228 174 L 266 178" stroke="#1B2A38" stroke-width="2.5" stroke-linecap="round" fill="none"/></g>
+</svg>

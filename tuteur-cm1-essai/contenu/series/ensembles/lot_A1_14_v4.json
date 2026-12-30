@@ -1,0 +1,800 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-14",
+    "version_ensemble": 4,
+    "titre": "Lot A1, paquet 14 : logique",
+    "domaine_principal": "logique"
+  },
+  "exercices": [
+    {
+      "id": "S-LLOG-0031",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 1,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          5,
+          10,
+          15,
+          20,
+          null
+        ],
+        "alt": "Suite de nombres : 5, 10, 15, 20, puis une case vide.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": 5
+        }
+      },
+      "reponses_acceptees": [
+        "25"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0032",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de formes",
+      "niveau": 1,
+      "variante": "suite",
+      "consigne": "Quel motif complète la suite ?",
+      "figure": {
+        "type": "suite_motifs",
+        "cases": [
+          {
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          null
+        ],
+        "alt": "Suite de formes : un triangle plein, un cercle plein, un triangle plein, un cercle plein, un triangle plein, puis une case vide."
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un cercle plein",
+          "correct": true,
+          "figure": {
+            "type": "motif",
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "b",
+          "texte": "un triangle plein",
+          "figure": {
+            "type": "motif",
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "c",
+          "texte": "un cercle vide",
+          "figure": {
+            "type": "motif",
+            "forme": "cercle",
+            "remplissage": "vide",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "d",
+          "texte": "un carré plein",
+          "figure": {
+            "type": "motif",
+            "forme": "carre",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0033",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 1,
+      "variante": "intrus",
+      "consigne": "Quel mot n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "chapeau",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "cuillère"
+        },
+        {
+          "id": "c",
+          "texte": "fourchette"
+        },
+        {
+          "id": "d",
+          "texte": "couteau"
+        }
+      ],
+      "melanger": true,
+      "regle_intrus": "Les autres mots sont des couverts : on les utilise pour manger.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0034",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "analogie",
+      "niveau": 1,
+      "variante": "analogie",
+      "consigne": "Le soleil va avec le jour. De la même façon, la lune va avec… ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la nuit",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "l’été"
+        },
+        {
+          "id": "c",
+          "texte": "le matin"
+        },
+        {
+          "id": "d",
+          "texte": "la pluie"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0035",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 1,
+      "consigne": "Quel nombre manque au milieu de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          12,
+          10,
+          null,
+          6,
+          4
+        ],
+        "alt": "Suite de nombres : 12, 10, une case vide, 6, 4.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": -2
+        }
+      },
+      "reponses_acceptees": [
+        "8"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0036",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "déduction",
+      "niveau": 1,
+      "consigne": "Un train s’arrête dans trois gares, dans cet ordre : Paris, Lyon, puis Nice. Il vient de quitter Lyon. Quelle sera sa prochaine gare ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Nice",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "Paris"
+        },
+        {
+          "id": "c",
+          "texte": "Lyon"
+        },
+        {
+          "id": "d",
+          "texte": "Lille"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0037",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 2,
+      "consigne": "Quel nombre manque au milieu de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          7,
+          14,
+          null,
+          28,
+          35
+        ],
+        "alt": "Suite de nombres : 7, 14, une case vide, 28, 35.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": 7
+        }
+      },
+      "reponses_acceptees": [
+        "21"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0038",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de formes",
+      "niveau": 2,
+      "variante": "suite",
+      "consigne": "Quel motif complète la suite ?",
+      "figure": {
+        "type": "suite_motifs",
+        "cases": [
+          {
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "carre",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "carre",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          null
+        ],
+        "alt": "Suite de formes : un cercle plein, un carré plein, un triangle plein, un cercle plein, un carré plein, un triangle plein, un cercle plein, puis une case vide."
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un carré plein",
+          "correct": true,
+          "figure": {
+            "type": "motif",
+            "forme": "carre",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "b",
+          "texte": "un triangle plein",
+          "figure": {
+            "type": "motif",
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "c",
+          "texte": "un cercle plein",
+          "figure": {
+            "type": "motif",
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "d",
+          "texte": "un carré vide",
+          "figure": {
+            "type": "motif",
+            "forme": "carre",
+            "remplissage": "vide",
+            "taille": "m"
+          }
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0039",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de motifs",
+      "niveau": 2,
+      "variante": "suite",
+      "consigne": "Quel motif complète la suite ?",
+      "figure": {
+        "type": "suite_motifs",
+        "cases": [
+          {
+            "forme": "losange",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "losange",
+            "remplissage": "vide",
+            "taille": "m"
+          },
+          {
+            "forme": "losange",
+            "remplissage": "raye",
+            "taille": "m"
+          },
+          {
+            "forme": "losange",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "losange",
+            "remplissage": "vide",
+            "taille": "m"
+          },
+          null
+        ],
+        "alt": "Suite de formes : un losange plein, un losange vide, un losange rayé, un losange plein, un losange vide, puis une case vide."
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un losange rayé",
+          "correct": true,
+          "figure": {
+            "type": "motif",
+            "forme": "losange",
+            "remplissage": "raye",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "b",
+          "texte": "un losange plein",
+          "figure": {
+            "type": "motif",
+            "forme": "losange",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "c",
+          "texte": "un losange vide",
+          "figure": {
+            "type": "motif",
+            "forme": "losange",
+            "remplissage": "vide",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "d",
+          "texte": "un cercle rayé",
+          "figure": {
+            "type": "motif",
+            "forme": "cercle",
+            "remplissage": "raye",
+            "taille": "m"
+          }
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0040",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "analogie",
+      "niveau": 2,
+      "variante": "analogie",
+      "consigne": "Le marteau va avec le clou. De la même façon, le tournevis va avec… ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la vis",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "le clou"
+        },
+        {
+          "id": "c",
+          "texte": "la clé"
+        },
+        {
+          "id": "d",
+          "texte": "la scie"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0041",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 2,
+      "variante": "intrus",
+      "consigne": "Quel nombre n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "20",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "48"
+        },
+        {
+          "id": "c",
+          "texte": "12"
+        },
+        {
+          "id": "d",
+          "texte": "24"
+        }
+      ],
+      "melanger": true,
+      "regle_intrus": "Les autres nombres sont des multiples de 6.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0042",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "déduction",
+      "niveau": 2,
+      "consigne": "J’ai trois boîtes : une rouge, une bleue et une verte. La verte est sur la bleue. La rouge est sous la bleue. Quelle boîte est tout en haut ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la verte",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "la bleue"
+        },
+        {
+          "id": "c",
+          "texte": "la rouge"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0043",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 3,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          2,
+          4,
+          8,
+          14,
+          22,
+          null
+        ],
+        "alt": "Suite de nombres : 2, 4, 8, 14, 22, puis une case vide.",
+        "regle_verif": {
+          "genre": "ecarts_progression",
+          "premier_ecart": 2,
+          "increment": 2
+        }
+      },
+      "reponses_acceptees": [
+        "32"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0044",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 3,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          2,
+          6,
+          5,
+          9,
+          8,
+          null
+        ],
+        "alt": "Suite de nombres : 2, 6, 5, 9, 8, puis une case vide.",
+        "regle_verif": {
+          "genre": "alternance",
+          "pas_1": 4,
+          "pas_2": -1
+        }
+      },
+      "reponses_acceptees": [
+        "12"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0045",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de motifs",
+      "niveau": 3,
+      "variante": "suite",
+      "consigne": "Quel motif complète la suite ?",
+      "figure": {
+        "type": "suite_motifs",
+        "cases": [
+          {
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "carre",
+            "remplissage": "vide",
+            "taille": "m"
+          },
+          {
+            "forme": "triangle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "cercle",
+            "remplissage": "vide",
+            "taille": "m"
+          },
+          {
+            "forme": "carre",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          {
+            "forme": "triangle",
+            "remplissage": "vide",
+            "taille": "m"
+          },
+          {
+            "forme": "cercle",
+            "remplissage": "plein",
+            "taille": "m"
+          },
+          null
+        ],
+        "alt": "Suite de formes : un cercle plein, un carré vide, un triangle plein, un cercle vide, un carré plein, un triangle vide, un cercle plein, puis une case vide."
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un carré vide",
+          "correct": true,
+          "figure": {
+            "type": "motif",
+            "forme": "carre",
+            "remplissage": "vide",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "b",
+          "texte": "un carré plein",
+          "figure": {
+            "type": "motif",
+            "forme": "carre",
+            "remplissage": "plein",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "c",
+          "texte": "un triangle vide",
+          "figure": {
+            "type": "motif",
+            "forme": "triangle",
+            "remplissage": "vide",
+            "taille": "m"
+          }
+        },
+        {
+          "id": "d",
+          "texte": "un cercle vide",
+          "figure": {
+            "type": "motif",
+            "forme": "cercle",
+            "remplissage": "vide",
+            "taille": "m"
+          }
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0046",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 3,
+      "variante": "intrus",
+      "consigne": "Quel mot n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "cube",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "triangle"
+        },
+        {
+          "id": "c",
+          "texte": "carré"
+        },
+        {
+          "id": "d",
+          "texte": "cercle"
+        }
+      ],
+      "melanger": true,
+      "regle_intrus": "Les autres mots sont des figures plates ; le cube est un solide.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0047",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "analogie",
+      "niveau": 3,
+      "variante": "analogie",
+      "consigne": "La feuille va avec l’arbre. De la même façon, le pétale va avec… ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la fleur",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "l’herbe"
+        },
+        {
+          "id": "c",
+          "texte": "la racine"
+        },
+        {
+          "id": "d",
+          "texte": "le fruit"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0048",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "déduction",
+      "niveau": 3,
+      "consigne": "Trois maisons sont alignées : une rouge, une jaune, une bleue. La jaune est à côté de la rouge. La bleue n’est pas à côté de la rouge. Laquelle est au milieu ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la jaune",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "la rouge"
+        },
+        {
+          "id": "c",
+          "texte": "la bleue"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

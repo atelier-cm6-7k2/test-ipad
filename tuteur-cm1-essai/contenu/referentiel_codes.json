@@ -1,0 +1,49 @@
+{
+  "version_referentiel": "V5 final",
+  "themes": ["T1","T2","T3","T4","T5","T6","T7","T8","T9","T10"],
+  "competences": {
+    "FRA-N1": { "matiere": "FRA", "codes": ["FRA-01","FRA-13","FRA-14"] },
+    "FRA-N2": { "matiere": "FRA", "codes": ["FRA-02","FRA-03","FRA-04","FRA-15"] },
+    "FRA-N3": { "matiere": "FRA", "codes": ["FRA-05","FRA-06","FRA-07"] },
+    "FRA-N4": { "matiere": "FRA", "codes": ["FRA-08","FRA-09","FRA-10","FRA-11"] },
+    "FRA-N5": { "matiere": "FRA", "codes": ["FRA-12"] },
+    "ACC-N1": { "matiere": "ACC", "codes": ["ACC-PRE-01","ACC-PRE-02","ACC-PRE-03","ACC-PRE-04"] },
+    "ACC-N2": { "matiere": "ACC", "codes": ["ACC-PRE-03","ACC-PRE-04","ACC-PRE-05"] },
+    "ACC-N3": { "matiere": "ACC", "codes": ["ACC-IMP-01","ACC-IMP-02"] },
+    "ACC-N4": { "matiere": "ACC", "codes": ["ACC-FUT-01","ACC-FUT-02"] },
+    "ACC-N5": { "matiere": "ACC", "codes": ["ACC-PCA-01","ACC-PCA-02"] },
+    "ACC-N6": { "matiere": "ACC", "codes": ["ACC-PCE-01","ACC-PCE-02","ACC-PCE-03"] }
+  },
+  "themes_par_code": {
+    "FRA-01":"T1","FRA-13":"T1","FRA-14":"T1",
+    "FRA-02":"T2","FRA-03":"T2","FRA-04":"T2","FRA-15":"T2",
+    "FRA-05":"T3","FRA-06":"T3","FRA-07":"T3",
+    "FRA-08":"T4","FRA-09":"T4","FRA-10":"T4","FRA-11":"T4",
+    "FRA-12":"T5",
+    "ACC-PRE-01":"T6","ACC-PRE-02":"T6","ACC-PRE-03":"T6","ACC-PRE-04":"T6",
+    "ACC-PRE-05":"T7",
+    "ACC-IMP-01":"T8","ACC-IMP-02":"T8",
+    "ACC-FUT-01":"T9","ACC-FUT-02":"T9",
+    "ACC-PCA-01":"T10","ACC-PCA-02":"T10","ACC-PCE-01":"T10","ACC-PCE-02":"T10","ACC-PCE-03":"T10"
+  },
+  "prerequis": {
+    "FRA-P1": { "des": "FRA-N1" }, "FRA-P2": { "des": "FRA-N1" }, "FRA-P3": { "des": "FRA-N1" },
+    "FRA-P4": { "des": "FRA-N2" }, "FRA-P5": { "des": "FRA-N2" }, "FRA-P6": { "des": "FRA-N2" },
+    "FRA-P7": { "des": "FRA-N3" }, "FRA-P8": { "des": "FRA-N5" },
+    "ACC-P1": { "des": "ACC-N1" }, "ACC-P2": { "des": "ACC-N1" }, "ACC-P3": { "des": "ACC-N1" },
+    "ACC-P4": { "des": "ACC-N1" }, "ACC-P5": { "des": "ACC-N1" },
+    "ACC-P6": { "des": "ACC-N3" }, "ACC-P7": { "des": "ACC-N5" }, "ACC-P8": { "des": "ACC-N6" }
+  },
+  "gabarits": {
+    "saisie_texte": { "type": "saisie_libre" },
+    "saisie_nombre": { "type": "saisie_libre" },
+    "saisie_fraction": { "type": "saisie_libre" },
+    "qcm_texte": { "type": "qcm" },
+    "vrai_faux": { "type": "vrai_faux" },
+    "ranger_fractions": { "type": "manipulation" },
+    "colorier_parts": { "type": "manipulation" },
+    "placer_demi_droite": { "type": "manipulation" }
+  },
+  "figures": ["bande_parts","demi_droite"],
+  "seuils": { "validables_min": 30, "validables_cible": 40, "decouverte_min": 5, "serie": { "d2": 3, "d3": 4, "d4": 3 }, "qcm_max_par_serie": 3, "aides": 4 }
+}

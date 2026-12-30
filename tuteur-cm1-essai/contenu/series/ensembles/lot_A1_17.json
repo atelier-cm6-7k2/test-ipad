@@ -1,0 +1,525 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-17",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 17 : maths",
+    "domaine_principal": "maths"
+  },
+  "exercices": [
+    {
+      "id": "S-MENT-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "lire et écrire",
+      "niveau": 1,
+      "consigne": "Écris en chiffres : huit cent six.",
+      "reponses_acceptees": [
+        "806"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0026",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "encadrer",
+      "niveau": 2,
+      "consigne": "Quel nombre est compris entre 8 600 et 8 700 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "8 640",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "8 590"
+        },
+        {
+          "id": "c",
+          "texte": "8 710"
+        },
+        {
+          "id": "d",
+          "texte": "8 060"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "dizaines",
+      "niveau": 2,
+      "consigne": "Dans 860, combien y a-t-il de dizaines en tout ?",
+      "reponses_acceptees": [
+        "86"
+      ],
+      "chiffres_max": 3,
+      "indice": "Une dizaine, c’est 10.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0028",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "lire et écrire",
+      "niveau": 3,
+      "consigne": "Quel nombre s’écrit : trente mille sept cent quatre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "30 704",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "30 740"
+        },
+        {
+          "id": "c",
+          "texte": "37 004"
+        },
+        {
+          "id": "d",
+          "texte": "3 704"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0024",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Calcule : 9 × 4.",
+      "reponses_acceptees": [
+        "36"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à 10 × 4, puis enlève 4.",
+      "verif": {
+        "calcul": "9 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "addition",
+      "niveau": 2,
+      "consigne": "Calcule : 59 + 26.",
+      "reponses_acceptees": [
+        "85"
+      ],
+      "chiffres_max": 3,
+      "indice": "Ajoute 60, puis enlève 1.",
+      "verif": {
+        "calcul": "59 + 26"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0026",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Calcule : 15 × 6.",
+      "reponses_acceptees": [
+        "90"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à 10 × 6, puis ajoute 5 × 6.",
+      "verif": {
+        "calcul": "15 × 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "soustraction",
+      "niveau": 3,
+      "consigne": "Calcule : 500 − 267.",
+      "reponses_acceptees": [
+        "233"
+      ],
+      "chiffres_max": 3,
+      "indice": "Enlève 200, puis 60, puis 7.",
+      "verif": {
+        "calcul": "500 − 267"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0028",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplication",
+      "niveau": 3,
+      "consigne": "Calcule : 45 × 4.",
+      "reponses_acceptees": [
+        "180"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense à 40 × 4, puis ajoute 5 × 4.",
+      "verif": {
+        "calcul": "45 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0024",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "soustraction posée",
+      "niveau": 1,
+      "consigne": "Calcule : 869 − 543.",
+      "reponses_acceptees": [
+        "326"
+      ],
+      "chiffres_max": 3,
+      "indice": "Soustrais les unités, puis les dizaines, puis les centaines.",
+      "verif": {
+        "calcul": "869 − 543"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "soustraction posée",
+      "niveau": 2,
+      "consigne": "Calcule : 705 − 438.",
+      "reponses_acceptees": [
+        "267"
+      ],
+      "chiffres_max": 3,
+      "indice": "Il faut une retenue pour les unités et pour les dizaines.",
+      "verif": {
+        "calcul": "705 − 438"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0026",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "division",
+      "niveau": 2,
+      "consigne": "Calcule : 135 ÷ 5.",
+      "reponses_acceptees": [
+        "27"
+      ],
+      "chiffres_max": 3,
+      "indice": "Cherche combien de fois 5 entre dans 13, puis dans 15.",
+      "verif": {
+        "calcul": "135 ÷ 5"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "division",
+      "niveau": 3,
+      "consigne": "Calcule : 738 ÷ 9.",
+      "reponses_acceptees": [
+        "82"
+      ],
+      "chiffres_max": 3,
+      "indice": "Cherche combien de fois 9 entre dans 73, puis dans 18.",
+      "verif": {
+        "calcul": "738 ÷ 9"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0028",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "division avec reste",
+      "niveau": 3,
+      "consigne": "On range 90 photos dans des albums de 8 photos. Combien d’albums pleins peut-on remplir ?",
+      "reponses_acceptees": [
+        "11"
+      ],
+      "chiffres_max": 3,
+      "unite": "albums",
+      "indice": "Cherche le plus grand nombre de fois que 8 entre dans 90.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "contenances",
+      "niveau": 1,
+      "consigne": "Un seau contient 11 litres d’eau. On vide 4 litres. Combien de litres reste-t-il dans le seau ?",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "chiffres_max": 3,
+      "unite": "L",
+      "verif": {
+        "calcul": "11 − 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0026",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "contenances",
+      "niveau": 2,
+      "consigne": "Une tasse contient 14 cL de lait. Combien de centilitres y a-t-il dans 5 tasses ?",
+      "reponses_acceptees": [
+        "70"
+      ],
+      "chiffres_max": 3,
+      "unite": "cL",
+      "verif": {
+        "calcul": "5 × 14"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 3,
+      "consigne": "Un tuyau mesure 5 m. On coupe 3 morceaux de 120 cm chacun. Combien de centimètres reste-t-il ?",
+      "reponses_acceptees": [
+        "140"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "verif": {
+        "calcul": "500 − 3 × 120"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "comparer des données",
+      "niveau": 1,
+      "consigne": "Le bus A transporte 23 enfants. Le bus B transporte 15 enfants. Combien d’enfants de plus transporte le bus A ?",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "chiffres_max": 3,
+      "unite": "enfants",
+      "verif": {
+        "calcul": "23 − 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0024",
+      "type": "qcm",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un graphique",
+      "niveau": 2,
+      "consigne": "Pluie en millimètres. Lundi : 6. Mardi : 0. Mercredi : 14. Jeudi : 9. Quel jour a-t-il le plus plu ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "mercredi",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "lundi"
+        },
+        {
+          "id": "c",
+          "texte": "mardi"
+        },
+        {
+          "id": "d",
+          "texte": "jeudi"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "comparer des données",
+      "niveau": 2,
+      "consigne": "Élèves à l’école. À pied : 36. En bus : 28. À vélo : 15. Combien d’élèves de plus viennent à pied qu’à vélo ?",
+      "reponses_acceptees": [
+        "21"
+      ],
+      "chiffres_max": 3,
+      "unite": "élèves",
+      "verif": {
+        "calcul": "36 − 15"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0026",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "comparer des données",
+      "niveau": 3,
+      "consigne": "Pages lues. Lundi : 45. Mardi : 38. Mercredi : 52. Combien de pages de plus a-t-on lues mercredi que mardi ?",
+      "reponses_acceptees": [
+        "14"
+      ],
+      "chiffres_max": 3,
+      "unite": "pages",
+      "verif": {
+        "calcul": "52 − 38"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0035",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 1,
+      "consigne": "Un immeuble a 7 étages. Chaque étage a 4 fenêtres. Combien de fenêtres y a-t-il en tout ?",
+      "reponses_acceptees": [
+        "28"
+      ],
+      "chiffres_max": 3,
+      "unite": "fenêtres",
+      "verif": {
+        "calcul": "7 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0036",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Un marché a 16 étals. Chaque étal a 12 cageots de fruits. Combien de cageots y a-t-il en tout ?",
+      "reponses_acceptees": [
+        "192"
+      ],
+      "chiffres_max": 3,
+      "unite": "cageots",
+      "verif": {
+        "calcul": "16 × 12"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0037",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 2,
+      "consigne": "Un livre a 200 pages. Un élève lit 65 pages le lundi. Il lit 48 pages le mardi. Combien de pages reste-t-il à lire ?",
+      "reponses_acceptees": [
+        "87"
+      ],
+      "chiffres_max": 3,
+      "unite": "pages",
+      "verif": {
+        "calcul": "200 − 65 − 48"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0038",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 3,
+      "consigne": "Une salle a 14 rangées de 25 chaises. On retire 60 chaises. Combien de chaises reste-t-il ?",
+      "reponses_acceptees": [
+        "290"
+      ],
+      "chiffres_max": 3,
+      "unite": "chaises",
+      "verif": {
+        "calcul": "14 × 25 − 60"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 2,
+      "consigne": "Un carré a un côté de 8 cm. Quel est son périmètre, en cm ?",
+      "reponses_acceptees": [
+        "32"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "verif": {
+        "calcul": "8 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 3,
+      "consigne": "Un rectangle a un périmètre de 60 m. Sa longueur mesure 18 m. Quelle est sa largeur, en m ?",
+      "reponses_acceptees": [
+        "12"
+      ],
+      "chiffres_max": 3,
+      "unite": "m",
+      "verif": {
+        "calcul": "60 ÷ 2 − 18"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

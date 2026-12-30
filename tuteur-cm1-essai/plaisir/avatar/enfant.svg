@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="av-enfant-base-t av-enfant-base-d">
+  <title id="av-enfant-base-t">Enfant cartographe</title><desc id="av-enfant-base-d">Enfant stylisé de face, cheveux courts, sourire. Couleurs stylisées, aucun genre ni origine imposés.</desc>
+  <g id="av-enfant-base">
+  <rect x="166" y="296" width="26" height="46" rx="12" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="208" y="296" width="26" height="46" rx="12" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="172" cy="348" rx="26" ry="12" fill="#3C5568" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="228" cy="348" rx="26" ry="12" fill="#3C5568" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="150" y="196" width="100" height="112" rx="34" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="116" y="210" width="26" height="76" rx="13" transform="rotate(10 129 248)" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="258" y="210" width="26" height="76" rx="13" transform="rotate(-10 271 248)" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="136" cy="145" r="12" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="264" cy="145" r="12" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="200" cy="140" r="66" class="pelage" fill="#B98A55" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 136 128 C 136 72 264 72 264 128 C 246 104 224 100 200 100 C 176 100 154 104 136 128 Z" class="cheveux" fill="#3C5568" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="172" cy="140" r="10" fill="#FFFFFF" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="228" cy="140" r="10" fill="#FFFFFF" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="174" cy="142" r="5" fill="#1B2A38"/><circle cx="230" cy="142" r="5" fill="#1B2A38"/>
+  <path d="M 182 176 Q 200 192 218 176" fill="none" stroke="#1B2A38" stroke-width="3.5" stroke-linecap="round"/></g>
+</svg>

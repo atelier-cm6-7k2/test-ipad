@@ -1,0 +1,604 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-18",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 18 : fractions",
+    "domaine_principal": "maths"
+  },
+  "exercices": [
+    {
+      "id": "S-MFRA-0001",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "lire une fraction",
+      "niveau": 1,
+      "consigne": "Une pizza est coupée en 8 parts égales. On mange 3 parts. Quelle fraction de la pizza est mangée ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3/8",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "8/3"
+        },
+        {
+          "id": "c",
+          "texte": "5/8"
+        },
+        {
+          "id": "d",
+          "texte": "3/5"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0002",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "lire une fraction",
+      "niveau": 1,
+      "consigne": "Comment lit-on la fraction 3/4 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "trois quarts",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "un quart"
+        },
+        {
+          "id": "c",
+          "texte": "trois demis"
+        },
+        {
+          "id": "d",
+          "texte": "quatre tiers"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0003",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "lire une fraction",
+      "niveau": 2,
+      "consigne": "Un gâteau est coupé en 10 parts égales. On mange 7 parts. Quelle fraction du gâteau reste-t-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3/10",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "7/10"
+        },
+        {
+          "id": "c",
+          "texte": "3/7"
+        },
+        {
+          "id": "d",
+          "texte": "10/3"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0004",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer à 1",
+      "niveau": 2,
+      "consigne": "La fraction 9/7 est-elle plus petite que 1, égale à 1 ou plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "plus grande que 1",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "plus petite que 1"
+        },
+        {
+          "id": "c",
+          "texte": "égale à 1"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0005",
+      "type": "vrai_faux",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer à 1",
+      "niveau": 3,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "La fraction 7/6 est plus petite que 1.",
+      "reponse_attendue": false,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0006",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer à 1",
+      "niveau": 3,
+      "consigne": "Quelle fraction est plus grande que 1 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "11/10",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "9/10"
+        },
+        {
+          "id": "c",
+          "texte": "7/8"
+        },
+        {
+          "id": "d",
+          "texte": "12/13"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0007",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer des fractions",
+      "niveau": 1,
+      "consigne": "Quelle fraction est la plus grande ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "1/3",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "1/6"
+        },
+        {
+          "id": "c",
+          "texte": "elles sont égales"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0008",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer des fractions",
+      "niveau": 1,
+      "consigne": "Quelle fraction est la plus petite ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "2/9",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "5/9"
+        },
+        {
+          "id": "c",
+          "texte": "elles sont égales"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0009",
+      "type": "vrai_faux",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer des fractions",
+      "niveau": 2,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "La fraction 3/5 est plus grande que la fraction 3/7.",
+      "reponse_attendue": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0010",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer des fractions",
+      "niveau": 2,
+      "consigne": "Quelle fraction est la plus grande ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "1/2",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "3/8"
+        },
+        {
+          "id": "c",
+          "texte": "elles sont égales"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0011",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "comparer des fractions",
+      "niveau": 3,
+      "consigne": "Quelle fraction est la plus grande ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "5/6",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "7/12"
+        },
+        {
+          "id": "c",
+          "texte": "elles sont égales"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0012",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "fractions égales",
+      "niveau": 3,
+      "consigne": "Complète : 2/3 = ?/12",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "2 × 12 ÷ 3"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0013",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "entier et fraction",
+      "niveau": 1,
+      "consigne": "Complète : 2 = ?/7",
+      "reponses_acceptees": [
+        "14"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0014",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "entier et fraction",
+      "niveau": 1,
+      "consigne": "Complète : 1 + 1/6 = ?/6",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "1 × 6 + 1"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0015",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "entier et fraction",
+      "niveau": 2,
+      "consigne": "Complète : 3 + 2/5 = ?/5",
+      "reponses_acceptees": [
+        "17"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "3 × 5 + 2"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0016",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "encadrer",
+      "niveau": 2,
+      "consigne": "Entre quels entiers qui se suivent se trouve 17/5 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3 et 4",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "2 et 3"
+        },
+        {
+          "id": "c",
+          "texte": "4 et 5"
+        },
+        {
+          "id": "d",
+          "texte": "17 et 18"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0017",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "entier et fraction",
+      "niveau": 3,
+      "consigne": "Complète : 29/6 = 4 + ?/6",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "29 − 4 × 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0018",
+      "type": "vrai_faux",
+      "etiquette": "M-FRA",
+      "sous_domaine": "encadrer",
+      "niveau": 3,
+      "consigne": "Vrai ou faux ?",
+      "affirmation": "La fraction 37/8 se trouve entre 5 et 6.",
+      "reponse_attendue": false,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0019",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "additionner",
+      "niveau": 1,
+      "consigne": "Calcule : 2/9 + 5/9",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "7/9",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "7/18"
+        },
+        {
+          "id": "c",
+          "texte": "3/9"
+        },
+        {
+          "id": "d",
+          "texte": "10/9"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0020",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "soustraire",
+      "niveau": 1,
+      "consigne": "Calcule : 6/11 − 2/11",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "4/11",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "4/9"
+        },
+        {
+          "id": "c",
+          "texte": "8/11"
+        },
+        {
+          "id": "d",
+          "texte": "4/22"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0021",
+      "type": "qcm",
+      "etiquette": "M-FRA",
+      "sous_domaine": "additionner",
+      "niveau": 2,
+      "consigne": "On mange 3/8 d’une tablette. Puis on mange 2/8 de la tablette. Quelle fraction est mangée en tout ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "5/8",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "5/16"
+        },
+        {
+          "id": "c",
+          "texte": "1/8"
+        },
+        {
+          "id": "d",
+          "texte": "6/8"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "soustraire",
+      "niveau": 2,
+      "consigne": "Complète : 11/15 − 4/15 = ?/15",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "11 − 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "additionner",
+      "niveau": 3,
+      "consigne": "Complète : 1/2 + 1/6 = ?/6",
+      "reponses_acceptees": [
+        "4"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "1 × 3 + 1"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0024",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "fraction d’une quantité",
+      "niveau": 1,
+      "consigne": "Combien font 1/2 de 14 ?",
+      "reponses_acceptees": [
+        "7"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "14 ÷ 2"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0025",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "fraction d’une quantité",
+      "niveau": 2,
+      "consigne": "Un sac contient 36 billes. On en prend 1/4. Combien de billes prend-on ?",
+      "reponses_acceptees": [
+        "9"
+      ],
+      "chiffres_max": 3,
+      "unite": "billes",
+      "verif": {
+        "calcul": "36 ÷ 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0026",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "fraction d’une quantité",
+      "niveau": 3,
+      "consigne": "Un livre a 84 pages. Tu lis 1/6 des pages. Combien de pages lis-tu ?",
+      "reponses_acceptees": [
+        "14"
+      ],
+      "chiffres_max": 3,
+      "unite": "pages",
+      "verif": {
+        "calcul": "84 ÷ 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MFRA-0027",
+      "type": "saisie_nombre",
+      "etiquette": "M-FRA",
+      "sous_domaine": "fraction d’une quantité",
+      "niveau": 3,
+      "consigne": "Combien font 1/12 de 96 ?",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "chiffres_max": 3,
+      "verif": {
+        "calcul": "96 ÷ 12"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

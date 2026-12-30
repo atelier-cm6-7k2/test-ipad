@@ -1,0 +1,3838 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "FRA-N2-expert-5",
+    "niveau": "FRA-N2",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-10"
+  },
+  "exercices": [
+    {
+      "id": "FRA-N2-0001",
+      "famille_id": "FRA-N2-F01",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 3,
+        "repere": 2
+      },
+      "reponses_acceptees": [
+        "2/3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/4",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 3,
+        "position": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "8 espaces de 0 à 1 : après 1 espace, c'est 1/8."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 5 espaces égaux. Le point est placé après 4 espaces. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 5.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 4 espaces.",
+          "J'écris 4 en haut et 5 en bas."
+        ],
+        "resultat": "4/5"
+      },
+      "jumeau_id": "FRA-N2-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0002",
+      "famille_id": "FRA-N2-F01",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ?",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 5,
+        "repere": 2
+      },
+      "reponses_acceptees": [
+        "2/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2/6",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 5,
+        "position": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "9 espaces de 0 à 1 : après 7 espaces, c'est 7/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 6 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 6.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 6 en bas."
+        ],
+        "resultat": "1/6"
+      },
+      "jumeau_id": "FRA-N2-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0003",
+      "famille_id": "FRA-N2-F02",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1.",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 4,
+        "repere": 3
+      },
+      "reponses_acceptees": [
+        "3/4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/5",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 4,
+        "position": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "5 espaces de 0 à 1 : après 4 espaces, c'est 4/5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 6 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 6.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 6 en bas."
+        ],
+        "resultat": "1/6"
+      },
+      "jumeau_id": "FRA-N2-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0004",
+      "famille_id": "FRA-N2-F02",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 6,
+        "repere": 5
+      },
+      "reponses_acceptees": [
+        "5/6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/7",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 6,
+        "position": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "5 espaces de 0 à 1 : après 4 espaces, c'est 4/5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 7 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 7.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 7 en bas."
+        ],
+        "resultat": "1/7"
+      },
+      "jumeau_id": "FRA-N2-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0005",
+      "famille_id": "FRA-N2-F03",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ? Choisis la bonne réponse.",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 4,
+        "repere": 1
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "1/4",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "1/5",
+          "correct": false,
+          "erreur_type": "FRA-02"
+        },
+        {
+          "id": "c",
+          "texte": "4/1",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 4,
+        "position": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "5 espaces de 0 à 1 : après 4 espaces, c'est 4/5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 6 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 6.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 6 en bas."
+        ],
+        "resultat": "1/6"
+      },
+      "jumeau_id": "FRA-N2-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0006",
+      "famille_id": "FRA-N2-F03",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1. Choisis la bonne réponse.",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 5,
+        "repere": 3
+      },
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3/6",
+          "correct": false,
+          "erreur_type": "FRA-02"
+        },
+        {
+          "id": "b",
+          "texte": "5/3",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "3/5",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 5,
+        "position": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "6 espaces de 0 à 1 : après 1 espace, c'est 1/6."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 7 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 7.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 7 en bas."
+        ],
+        "resultat": "1/7"
+      },
+      "jumeau_id": "FRA-N2-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0007",
+      "famille_id": "FRA-N2-F04",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 1 + 1/4 = ?/4",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 1,
+        "numerateur": 1,
+        "denominateur": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "2 + 1/7 : 2 entiers font 14/7, et 1/7 en plus donnent 15/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 3 + 1/2 = ?/2",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 2.",
+          "3 entiers : 3 × 2 = 6 parts.",
+          "J'ajoute 1 part de la fraction : 6 + 1 = 7.",
+          "J'écris 7 en haut et 2 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0008",
+      "famille_id": "FRA-N2-F04",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 2 + 1/5 = ?/5",
+      "reponses_acceptees": [
+        "11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 2,
+        "numerateur": 1,
+        "denominateur": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "3 + 1/7 : 3 entiers font 21/7, et 1/7 en plus donnent 22/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 3 + 1/2 = ?/2",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 2.",
+          "3 entiers : 3 × 2 = 6 parts.",
+          "J'ajoute 1 part de la fraction : 6 + 1 = 7.",
+          "J'écris 7 en haut et 2 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0009",
+      "famille_id": "FRA-N2-F05",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 1 + 2/3 = ?/3. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "3",
+          "correct": false,
+          "erreur_type": "FRA-03"
+        },
+        {
+          "id": "b",
+          "texte": "6",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "5",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 1,
+        "numerateur": 2,
+        "denominateur": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "2 + 3/4 : 2 entiers font 8/4, et 3/4 en plus donnent 11/4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 3 + 1/4 = ?/4",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 4.",
+          "3 entiers : 3 × 4 = 12 parts.",
+          "J'ajoute 1 part de la fraction : 12 + 1 = 13.",
+          "J'écris 13 en haut et 4 en bas."
+        ],
+        "resultat": "13"
+      },
+      "jumeau_id": "FRA-N2-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0010",
+      "famille_id": "FRA-N2-F05",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 2 + 1/4 = ?/4. Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "8",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "9",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "3",
+          "correct": false,
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 2,
+        "numerateur": 1,
+        "denominateur": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "3 + 1/2 : 3 entiers font 6/2, et 1/2 en plus donnent 7/2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 1 + 1/3 = ?/3",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 3.",
+          "1 entier : 1 × 3 = 3 parts.",
+          "J'ajoute 1 part de la fraction : 3 + 1 = 4.",
+          "J'écris 4 en haut et 3 en bas."
+        ],
+        "resultat": "4"
+      },
+      "jumeau_id": "FRA-N2-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0011",
+      "famille_id": "FRA-N2-F06",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 5/2 = 2 + ?/2",
+      "reponses_acceptees": [
+        "1"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 5,
+        "denominateur": 2,
+        "entier": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "23/7 = 3 + ?/7 : 3 entiers font 21 parts. 23 moins 21, il reste 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 11/3 = 3 + ?/3",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 3.",
+          "3 entiers : 3 × 3 = 9 parts.",
+          "J'enlève ces parts : 11 - 9 = 2.",
+          "Il reste 2 parts : 2/3."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N2-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0012",
+      "famille_id": "FRA-N2-F06",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 7/4 = 1 + ?/4",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "6",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 7,
+        "denominateur": 4,
+        "entier": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "11/3 = 3 + ?/3 : 3 entiers font 9 parts. 11 moins 9, il reste 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 11/5 = 2 + ?/5",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 5.",
+          "2 entiers : 2 × 5 = 10 parts.",
+          "J'enlève ces parts : 11 - 10 = 1.",
+          "Il reste 1 part : 1/5."
+        ],
+        "resultat": "1"
+      },
+      "jumeau_id": "FRA-N2-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0013",
+      "famille_id": "FRA-N2-F07",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 7,
+        "repere": 3
+      },
+      "reponses_acceptees": [
+        "3/7"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3/8",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 7,
+        "position": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "5 espaces de 0 à 1 : après 4 espaces, c'est 4/5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 8 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 8.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 8 en bas."
+        ],
+        "resultat": "1/8"
+      },
+      "jumeau_id": "FRA-N2-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0014",
+      "famille_id": "FRA-N2-F07",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ?",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 8,
+        "repere": 5
+      },
+      "reponses_acceptees": [
+        "5/8"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5/9",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 8,
+        "position": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "5 espaces de 0 à 1 : après 4 espaces, c'est 4/5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 9 espaces égaux. Le point est placé après 7 espaces. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 9.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 7 espaces.",
+          "J'écris 7 en haut et 9 en bas."
+        ],
+        "resultat": "7/9"
+      },
+      "jumeau_id": "FRA-N2-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0015",
+      "famille_id": "FRA-N2-F08",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 3 + 2/5 = ?/5",
+      "reponses_acceptees": [
+        "17"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 3,
+        "numerateur": 2,
+        "denominateur": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "4 + 1/2 : 4 entiers font 8/2, et 1/2 en plus donnent 9/2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 1 + 1/6 = ?/6",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 6.",
+          "1 entier : 1 × 6 = 6 parts.",
+          "J'ajoute 1 part de la fraction : 6 + 1 = 7.",
+          "J'écris 7 en haut et 6 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0016",
+      "famille_id": "FRA-N2-F08",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 4 + 3/4 = ?/4",
+      "reponses_acceptees": [
+        "19"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 4,
+        "numerateur": 3,
+        "denominateur": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "2 + 1/2 : 2 entiers font 4/2, et 1/2 en plus donnent 5/2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 1 + 4/5 = ?/5",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 5.",
+          "1 entier : 1 × 5 = 5 parts.",
+          "J'ajoute 4 parts de la fraction : 5 + 4 = 9.",
+          "J'écris 9 en haut et 5 en bas."
+        ],
+        "resultat": "9"
+      },
+      "jumeau_id": "FRA-N2-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0017",
+      "famille_id": "FRA-N2-F09",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Léo a 2 pizzas entières et 3/5 de pizza. Complète pour écrire cette quantité en parts de même taille : 2 + 3/5 = ?/5",
+      "reponses_acceptees": [
+        "13"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 2,
+        "numerateur": 3,
+        "denominateur": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "3 + 1/2 : 3 entiers font 6/2, et 1/2 en plus donnent 7/2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 1 + 1/6 = ?/6",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 6.",
+          "1 entier : 1 × 6 = 6 parts.",
+          "J'ajoute 1 part de la fraction : 6 + 1 = 7.",
+          "J'écris 7 en haut et 6 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0018",
+      "famille_id": "FRA-N2-F09",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Nina a 3 tartes entières et 2/7 de tarte. Complète : 3 + 2/7 = ?/7",
+      "reponses_acceptees": [
+        "23"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 3,
+        "numerateur": 2,
+        "denominateur": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "4 + 1/2 : 4 entiers font 8/2, et 1/2 en plus donnent 9/2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 1 + 1/6 = ?/6",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 6.",
+          "1 entier : 1 × 6 = 6 parts.",
+          "J'ajoute 1 part de la fraction : 6 + 1 = 7.",
+          "J'écris 7 en haut et 6 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0019",
+      "famille_id": "FRA-N2-F10",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "7/2 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+      "reponses_acceptees": [
+        "3 et 4"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7 et 8",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 7,
+        "denominateur": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "13/9 : 9/9 font 1 et 18/9 font 2. C'est entre 1 et 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "37/4 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 4.",
+          "9 entiers font 36 parts, 10 entiers font 40 parts.",
+          "37 est entre 36 et 40.",
+          "Donc la fraction est entre 9 et 10."
+        ],
+        "resultat": "9 et 10"
+      },
+      "jumeau_id": "FRA-N2-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0020",
+      "famille_id": "FRA-N2-F10",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "11/4 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+      "reponses_acceptees": [
+        "2 et 3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "11 et 12",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 11,
+        "denominateur": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "35/9 : 27/9 font 3 et 36/9 font 4. C'est entre 3 et 4."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "33/5 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 5.",
+          "6 entiers font 30 parts, 7 entiers font 35 parts.",
+          "33 est entre 30 et 35.",
+          "Donc la fraction est entre 6 et 7."
+        ],
+        "resultat": "6 et 7"
+      },
+      "jumeau_id": "FRA-N2-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0021",
+      "famille_id": "FRA-N2-F11",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Entre quels entiers qui se suivent se trouve 13/5 ? Écris : a et b.",
+      "reponses_acceptees": [
+        "2 et 3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "13 et 14",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 13,
+        "denominateur": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "3/2 : 2/2 font 1 et 4/2 font 2. C'est entre 1 et 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "22/6 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 6.",
+          "3 entiers font 18 parts, 4 entiers font 24 parts.",
+          "22 est entre 18 et 24.",
+          "Donc la fraction est entre 3 et 4."
+        ],
+        "resultat": "3 et 4"
+      },
+      "jumeau_id": "FRA-N2-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0022",
+      "famille_id": "FRA-N2-F11",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Entre quels entiers qui se suivent se trouve 17/3 ? Écris : a et b.",
+      "reponses_acceptees": [
+        "5 et 6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "17 et 18",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 17,
+        "denominateur": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/4 : 4/4 font 1 et 8/4 font 2. C'est entre 1 et 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "12/7 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 7.",
+          "1 entier fait 7 parts, 2 entiers font 14 parts.",
+          "12 est entre 7 et 14.",
+          "Donc la fraction est entre 1 et 2."
+        ],
+        "resultat": "1 et 2"
+      },
+      "jumeau_id": "FRA-N2-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0023",
+      "famille_id": "FRA-N2-F12",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Entre quels entiers qui se suivent se trouve 9/4 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "2 et 3",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "9 et 10",
+          "correct": false,
+          "erreur_type": "FRA-04"
+        },
+        {
+          "id": "c",
+          "texte": "3 et 4",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 9,
+        "denominateur": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/5 : 5/5 font 1 et 10/5 font 2. C'est entre 1 et 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "13/8 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 8.",
+          "1 entier fait 8 parts, 2 entiers font 16 parts.",
+          "13 est entre 8 et 16.",
+          "Donc la fraction est entre 1 et 2."
+        ],
+        "resultat": "1 et 2"
+      },
+      "jumeau_id": "FRA-N2-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0024",
+      "famille_id": "FRA-N2-F12",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Entre quels entiers qui se suivent se trouve 14/3 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "14 et 15",
+          "correct": false,
+          "erreur_type": "FRA-04"
+        },
+        {
+          "id": "b",
+          "texte": "5 et 6",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "4 et 5",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 14,
+        "denominateur": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "33/5 : 30/5 font 6 et 35/5 font 7. C'est entre 6 et 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "13/8 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 8.",
+          "1 entier fait 8 parts, 2 entiers font 16 parts.",
+          "13 est entre 8 et 16.",
+          "Donc la fraction est entre 1 et 2."
+        ],
+        "resultat": "1 et 2"
+      },
+      "jumeau_id": "FRA-N2-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0025",
+      "famille_id": "FRA-N2-F13",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 11/4 = 2 + ?/4",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "9",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 11,
+        "denominateur": 4,
+        "entier": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "13/3 = 4 + ?/3 : 4 entiers font 12 parts. 13 moins 12, il reste 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 19/6 = 3 + ?/6",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 6.",
+          "3 entiers : 3 × 6 = 18 parts.",
+          "J'enlève ces parts : 19 - 18 = 1.",
+          "Il reste 1 part : 1/6."
+        ],
+        "resultat": "1"
+      },
+      "jumeau_id": "FRA-N2-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0026",
+      "famille_id": "FRA-N2-F13",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 13/5 = 2 + ?/5",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "11",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 13,
+        "denominateur": 5,
+        "entier": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "14/4 = 3 + ?/4 : 3 entiers font 12 parts. 14 moins 12, il reste 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 26/6 = 4 + ?/6",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 6.",
+          "4 entiers : 4 × 6 = 24 parts.",
+          "J'enlève ces parts : 26 - 24 = 2.",
+          "Il reste 2 parts : 2/6."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N2-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0027",
+      "famille_id": "FRA-N2-F14",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Écris 17/6 comme un entier plus une fraction. Complète : 17/6 = 2 + ?/6",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "15",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 17,
+        "denominateur": 6,
+        "entier": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "8/7 = 1 + ?/7 : 1 entier fait 7 parts. 8 moins 7, il reste 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 9/8 = 1 + ?/8",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 8.",
+          "1 entier : 1 × 8 = 8 parts.",
+          "J'enlève ces parts : 9 - 8 = 1.",
+          "Il reste 1 part : 1/8."
+        ],
+        "resultat": "1"
+      },
+      "jumeau_id": "FRA-N2-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0028",
+      "famille_id": "FRA-N2-F14",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Écris 19/4 comme un entier plus une fraction. Complète : 19/4 = 4 + ?/4",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "15",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 19,
+        "denominateur": 4,
+        "entier": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "12/5 = 2 + ?/5 : 2 entiers font 10 parts. 12 moins 10, il reste 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 16/7 = 2 + ?/7",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 7.",
+          "2 entiers : 2 × 7 = 14 parts.",
+          "J'enlève ces parts : 16 - 14 = 2.",
+          "Il reste 2 parts : 2/7."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N2-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0029",
+      "famille_id": "FRA-N2-F15",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1.",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 11,
+        "repere": 4
+      },
+      "reponses_acceptees": [
+        "4/11"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4/12",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 11,
+        "position": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "19 espaces de 0 à 1 : après 10 espaces, c'est 10/19."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 9 espaces égaux. Le point est placé après 4 espaces. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 9.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 4 espaces.",
+          "J'écris 4 en haut et 9 en bas."
+        ],
+        "resultat": "4/9"
+      },
+      "jumeau_id": "FRA-N2-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0030",
+      "famille_id": "FRA-N2-F15",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Sur la demi-droite graduée de 0 à 1, quelle fraction repère le point ?",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 14,
+        "repere": 9
+      },
+      "reponses_acceptees": [
+        "9/14"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "9/15",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 14,
+        "position": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "19 espaces de 0 à 1 : après 17 espaces, c'est 17/19."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 10 espaces égaux. Le point est placé après 9 espaces. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 10.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 9 espaces.",
+          "J'écris 9 en haut et 10 en bas."
+        ],
+        "resultat": "9/10"
+      },
+      "jumeau_id": "FRA-N2-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0031",
+      "famille_id": "FRA-N2-F16",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 6 + 5/7 = ?/7",
+      "reponses_acceptees": [
+        "47"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "11",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 6,
+        "numerateur": 5,
+        "denominateur": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "1 + 1/9 : 1 entier fait 9/9, et 1/9 en plus donnent 10/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 1 + 1/3 = ?/3",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 3.",
+          "1 entier : 1 × 3 = 3 parts.",
+          "J'ajoute 1 part de la fraction : 3 + 1 = 4.",
+          "J'écris 4 en haut et 3 en bas."
+        ],
+        "resultat": "4"
+      },
+      "jumeau_id": "FRA-N2-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0032",
+      "famille_id": "FRA-N2-F16",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 8 + 7/9 = ?/9",
+      "reponses_acceptees": [
+        "79"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "15",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 8,
+        "numerateur": 7,
+        "denominateur": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "2 + 1/2 : 2 entiers font 4/2, et 1/2 en plus donnent 5/2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 1 + 3/4 = ?/4",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 4.",
+          "1 entier : 1 × 4 = 4 parts.",
+          "J'ajoute 3 parts de la fraction : 4 + 3 = 7.",
+          "J'écris 7 en haut et 4 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0033",
+      "famille_id": "FRA-N2-F17",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Hugo a 4 pizzas entières et 5/8 de pizza. Complète pour écrire cette quantité en parts de même taille : 4 + 5/8 = ?/8",
+      "reponses_acceptees": [
+        "37"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "9",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 4,
+        "numerateur": 5,
+        "denominateur": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "2 + 1/2 : 2 entiers font 4/2, et 1/2 en plus donnent 5/2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 5 + 1/4 = ?/4",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 4.",
+          "5 entiers : 5 × 4 = 20 parts.",
+          "J'ajoute 1 part de la fraction : 20 + 1 = 21.",
+          "J'écris 21 en haut et 4 en bas."
+        ],
+        "resultat": "21"
+      },
+      "jumeau_id": "FRA-N2-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0034",
+      "famille_id": "FRA-N2-F17",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Aya a 5 tartes entières et 5/6 de tarte. Complète : 5 + 5/6 = ?/6",
+      "reponses_acceptees": [
+        "35"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "10",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 5,
+        "numerateur": 5,
+        "denominateur": 6
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "4 + 4/9 : 4 entiers font 36/9, et 4/9 en plus donnent 40/9."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 3 + 1/5 = ?/5",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 5.",
+          "3 entiers : 3 × 5 = 15 parts.",
+          "J'ajoute 1 part de la fraction : 15 + 1 = 16.",
+          "J'écris 16 en haut et 5 en bas."
+        ],
+        "resultat": "16"
+      },
+      "jumeau_id": "FRA-N2-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0035",
+      "famille_id": "FRA-N2-F18",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "29/6 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+      "reponses_acceptees": [
+        "4 et 5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "29 et 30",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 29,
+        "denominateur": 6
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "39/5 : 35/5 font 7 et 40/5 font 8. C'est entre 7 et 8."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "13/8 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 8.",
+          "1 entier fait 8 parts, 2 entiers font 16 parts.",
+          "13 est entre 8 et 16.",
+          "Donc la fraction est entre 1 et 2."
+        ],
+        "resultat": "1 et 2"
+      },
+      "jumeau_id": "FRA-N2-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0036",
+      "famille_id": "FRA-N2-F18",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Entre quels entiers qui se suivent se trouve 47/9 ? Écris : a et b.",
+      "reponses_acceptees": [
+        "5 et 6"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "47 et 48",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 47,
+        "denominateur": 9
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "28/6 : 24/6 font 4 et 30/6 font 5. C'est entre 4 et 5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "53/8 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 8.",
+          "6 entiers font 48 parts, 7 entiers font 56 parts.",
+          "53 est entre 48 et 56.",
+          "Donc la fraction est entre 6 et 7."
+        ],
+        "resultat": "6 et 7"
+      },
+      "jumeau_id": "FRA-N2-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0037",
+      "famille_id": "FRA-N2-F19",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Entre quels entiers qui se suivent se trouve 38/7 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "6 et 7",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "5 et 6",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "38 et 39",
+          "correct": false,
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 38,
+        "denominateur": 7
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "71/6 : 66/6 font 11 et 72/6 font 12. C'est entre 11 et 12."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "13/9 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 9.",
+          "1 entier fait 9 parts, 2 entiers font 18 parts.",
+          "13 est entre 9 et 18.",
+          "Donc la fraction est entre 1 et 2."
+        ],
+        "resultat": "1 et 2"
+      },
+      "jumeau_id": "FRA-N2-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0038",
+      "famille_id": "FRA-N2-F19",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Entre quels entiers qui se suivent se trouve 61/8 ? Choisis la bonne réponse.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "61 et 62",
+          "correct": false,
+          "erreur_type": "FRA-04"
+        },
+        {
+          "id": "b",
+          "texte": "8 et 9",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "7 et 8",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 61,
+        "denominateur": 8
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "48/7 : 42/7 font 6 et 49/7 font 7. C'est entre 6 et 7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "48/9 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 9.",
+          "5 entiers font 45 parts, 6 entiers font 54 parts.",
+          "48 est entre 45 et 54.",
+          "Donc la fraction est entre 5 et 6."
+        ],
+        "resultat": "5 et 6"
+      },
+      "jumeau_id": "FRA-N2-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0039",
+      "famille_id": "FRA-N2-F20",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 29/6 = 4 + ?/6",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "25",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 29,
+        "denominateur": 6,
+        "entier": 4
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "22/8 = 2 + ?/8 : 2 entiers font 16 parts. 22 moins 16, il reste 6."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 30/9 = 3 + ?/9",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 9.",
+          "3 entiers : 3 × 9 = 27 parts.",
+          "J'enlève ces parts : 30 - 27 = 3.",
+          "Il reste 3 parts : 3/9."
+        ],
+        "resultat": "3"
+      },
+      "jumeau_id": "FRA-N2-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0040",
+      "famille_id": "FRA-N2-F20",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Écris 47/9 comme un entier plus une fraction. Complète : 47/9 = 5 + ?/9",
+      "reponses_acceptees": [
+        "2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "42",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 47,
+        "denominateur": 9,
+        "entier": 5
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "29/8 = 3 + ?/8 : 3 entiers font 24 parts. 29 moins 24, il reste 5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 3/2 = 1 + ?/2",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 2.",
+          "1 entier : 1 × 2 = 2 parts.",
+          "J'enlève ces parts : 3 - 2 = 1.",
+          "Il reste 1 part : 1/2."
+        ],
+        "resultat": "1"
+      },
+      "jumeau_id": "FRA-N2-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0041",
+      "famille_id": "FRA-N2-F21",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Quelle fraction repère le point sur cette demi-droite graduée de 0 à 1 ?",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 2,
+        "repere": 1
+      },
+      "reponses_acceptees": [
+        "1/2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/3",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 2,
+        "position": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "5 espaces de 0 à 1 : après 4 espaces, c'est 4/5."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 6 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 6.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 6 en bas."
+        ],
+        "resultat": "1/6"
+      },
+      "jumeau_id": "FRA-N2-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0042",
+      "famille_id": "FRA-N2-F21",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_fraction",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Écris la fraction qui repère le point de cette demi-droite graduée de 0 à 1.",
+      "figure": {
+        "type": "demi_droite",
+        "espaces": 5,
+        "repere": 1
+      },
+      "reponses_acceptees": [
+        "1/5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "1/6",
+          "erreur_type": "FRA-02"
+        }
+      ],
+      "expose": [
+        "FRA-02"
+      ],
+      "donnees": {
+        "modele": "point_demi_droite",
+        "espaces": 5,
+        "position": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Où est le point entre 0 et 1 ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Compte les espaces égaux, pas les petits traits."
+        },
+        {
+          "niveau": 3,
+          "texte": "7 espaces de 0 à 1 : après 1 espace, c'est 1/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Sur une feuille, dessine un arc sur chaque espace."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "La demi-droite graduée de 0 à 1 est partagée en 8 espaces égaux. Le point est placé après 1 espace. Quelle fraction représente-t-il ?",
+        "etapes": [
+          "Je compte les espaces égaux entre 0 et 1 : 8.",
+          "Je compte les espaces, pas les traits.",
+          "Le point est après 1 espace.",
+          "J'écris 1 en haut et 8 en bas."
+        ],
+        "resultat": "1/8"
+      },
+      "jumeau_id": "FRA-N2-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "FRA-N2-0043",
+      "famille_id": "FRA-N2-F22",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 1 + 1/2 = ?/2",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "2",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 1,
+        "numerateur": 1,
+        "denominateur": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "2 + 2/7 : 2 entiers font 14/7, et 2/7 en plus donnent 16/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 2 + 1/3 = ?/3",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 3.",
+          "2 entiers : 2 × 3 = 6 parts.",
+          "J'ajoute 1 part de la fraction : 6 + 1 = 7.",
+          "J'écris 7 en haut et 3 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0044",
+      "famille_id": "FRA-N2-F22",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 1 + 2/3 = ?/3",
+      "reponses_acceptees": [
+        "5"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3",
+          "erreur_type": "FRA-03"
+        }
+      ],
+      "expose": [
+        "FRA-03"
+      ],
+      "donnees": {
+        "modele": "entier_plus_fraction",
+        "entier": 1,
+        "numerateur": 2,
+        "denominateur": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de petites parts as-tu en tout ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts, puis compte toutes les parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "3 + 4/7 : 3 entiers font 21/7, et 4/7 en plus donnent 25/7."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche combien de parts il y a dans un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 3 + 1/2 = ?/2",
+        "etapes": [
+          "Je cherche combien de parts il y a dans un entier : 2.",
+          "3 entiers : 3 × 2 = 6 parts.",
+          "J'ajoute 1 part de la fraction : 6 + 1 = 7.",
+          "J'écris 7 en haut et 2 en bas."
+        ],
+        "resultat": "7"
+      },
+      "jumeau_id": "FRA-N2-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0045",
+      "famille_id": "FRA-N2-F23",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 4/3 = 1 + ?/3",
+      "reponses_acceptees": [
+        "1"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "3",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 4,
+        "denominateur": 3,
+        "entier": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "10/4 = 2 + ?/4 : 2 entiers font 8 parts. 10 moins 8, il reste 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 12/5 = 2 + ?/5",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 5.",
+          "2 entiers : 2 × 5 = 10 parts.",
+          "J'enlève ces parts : 12 - 10 = 2.",
+          "Il reste 2 parts : 2/5."
+        ],
+        "resultat": "2"
+      },
+      "jumeau_id": "FRA-N2-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0046",
+      "famille_id": "FRA-N2-F23",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 5/3 = 1 + ?/3",
+      "reponses_acceptees": [
+        "2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "4",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 5,
+        "denominateur": 3,
+        "entier": 1
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/2 = 3 + ?/2 : 3 entiers font 6 parts. 7 moins 6, il reste 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 16/5 = 3 + ?/5",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 5.",
+          "3 entiers : 3 × 5 = 15 parts.",
+          "J'enlève ces parts : 16 - 15 = 1.",
+          "Il reste 1 part : 1/5."
+        ],
+        "resultat": "1"
+      },
+      "jumeau_id": "FRA-N2-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0047",
+      "famille_id": "FRA-N2-F24",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "5/2 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+      "reponses_acceptees": [
+        "2 et 3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "5 et 6",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 5,
+        "denominateur": 2
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "12/7 : 7/7 font 1 et 14/7 font 2. C'est entre 1 et 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "13/9 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 9.",
+          "1 entier fait 9 parts, 2 entiers font 18 parts.",
+          "13 est entre 9 et 18.",
+          "Donc la fraction est entre 1 et 2."
+        ],
+        "resultat": "1 et 2"
+      },
+      "jumeau_id": "FRA-N2-0048",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0048",
+      "famille_id": "FRA-N2-F24",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-04",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "7/3 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+      "reponses_acceptees": [
+        "2 et 3"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7 et 8",
+          "erreur_type": "FRA-04"
+        }
+      ],
+      "expose": [
+        "FRA-04"
+      ],
+      "donnees": {
+        "modele": "encadrement",
+        "numerateur": 7,
+        "denominateur": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Entre quels nombres entiers se cache cette fraction ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Cherche combien de fois tu peux faire un entier avec ces parts."
+        },
+        {
+          "niveau": 3,
+          "texte": "12/7 : 7/7 font 1 et 14/7 font 2. C'est entre 1 et 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "13/9 est entre deux entiers qui se suivent. Écris-les sous la forme : a et b.",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 9.",
+          "1 entier fait 9 parts, 2 entiers font 18 parts.",
+          "13 est entre 9 et 18.",
+          "Donc la fraction est entre 1 et 2."
+        ],
+        "resultat": "1 et 2"
+      },
+      "jumeau_id": "FRA-N2-0047",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0049",
+      "famille_id": "FRA-N2-F25",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 10/3 = 3 + ?/3",
+      "reponses_acceptees": [
+        "1"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "7",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 10,
+        "denominateur": 3,
+        "entier": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "6/4 = 1 + ?/4 : 1 entier fait 4 parts. 6 moins 4, il reste 2."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 16/6 = 2 + ?/6",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 6.",
+          "2 entiers : 2 × 6 = 12 parts.",
+          "J'enlève ces parts : 16 - 12 = 4.",
+          "Il reste 4 parts : 4/6."
+        ],
+        "resultat": "4"
+      },
+      "jumeau_id": "FRA-N2-0050",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "FRA-N2-0050",
+      "famille_id": "FRA-N2-F25",
+      "competence_id": "FRA-N2",
+      "code_ref": "FRA-15",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_nombre",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T2"
+      ],
+      "consigne": "Complète : 17/5 = 3 + ?/5",
+      "reponses_acceptees": [
+        "2"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": true,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "14",
+          "erreur_type": "FRA-15"
+        }
+      ],
+      "expose": [
+        "FRA-15"
+      ],
+      "donnees": {
+        "modele": "decomposition",
+        "numerateur": 17,
+        "denominateur": 5,
+        "entier": 3
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien de parts y a-t-il dans les entiers déjà écrits ? Que reste-t-il ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Change d'abord chaque entier en parts du même nom. Puis enlève ces parts de la fraction de départ."
+        },
+        {
+          "niveau": 3,
+          "texte": "7/6 = 1 + ?/6 : 1 entier fait 6 parts. 7 moins 6, il reste 1."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris combien de parts font un entier, puis combien font les entiers écrits."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Complète : 8/7 = 1 + ?/7",
+        "etapes": [
+          "Je cherche combien de parts font un entier : 7.",
+          "1 entier : 1 × 7 = 7 parts.",
+          "J'enlève ces parts : 8 - 7 = 1.",
+          "Il reste 1 part : 1/7."
+        ],
+        "resultat": "1"
+      },
+      "jumeau_id": "FRA-N2-0049",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+ "en_tete": {
+  "format": "tuteur-cm1-notions",
+  "schema_version": 1
+ },
+ "notions": [
+  {
+   "code": "N-NOMBRES",
+   "libelle": "Comparer et ranger des nombres",
+   "aide": "Dire quel nombre est le plus grand, les ranger",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-ENT",
+     "sous_domaine": "comparer"
+    },
+    {
+     "etiquette": "M-ENT",
+     "sous_domaine": "ranger"
+    },
+    {
+     "etiquette": "M-ENT",
+     "sous_domaine": "encadrer"
+    },
+    {
+     "etiquette": "M-ENT",
+     "sous_domaine": "lire et écrire"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-VALEUR-CHIFFRES",
+   "libelle": "Dizaines, centaines, milliers",
+   "aide": "Dans 3 450, le 4 vaut 400",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-ENT",
+     "sous_domaine": "valeur des chiffres"
+    },
+    {
+     "etiquette": "M-ENT",
+     "sous_domaine": "dizaines"
+    },
+    {
+     "etiquette": "M-ENT",
+     "sous_domaine": "milliers"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-CALCUL-ADD",
+   "libelle": "Additionner et soustraire dans sa tête",
+   "aide": "45 + 30 ; 91 − 36 ; 100 − 70",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-CAL",
+     "sous_domaine": "addition"
+    },
+    {
+     "etiquette": "M-CAL",
+     "sous_domaine": "soustraction"
+    },
+    {
+     "etiquette": "M-CAL",
+     "sous_domaine": "complément à 100"
+    },
+    {
+     "etiquette": "M-PB",
+     "sous_domaine": "addition"
+    },
+    {
+     "etiquette": "M-PB",
+     "sous_domaine": "soustraction"
+    }
+   ],
+   "exercices": [
+    "S-MPB-0016",
+    "S-MPB-0018",
+    "S-MPB-0025",
+    "S-MPB-0027",
+    "S-MPB-0032",
+    "S-MPB-0033",
+    "S-MPB-0038"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-CALCUL-MULT",
+   "libelle": "Tables de multiplication, ×10, moitié",
+   "aide": "6 × 7 ; 12 × 8 ; la moitié de 480",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-CAL",
+     "sous_domaine": "multiplication"
+    },
+    {
+     "etiquette": "M-CAL",
+     "sous_domaine": "multiplier par 10"
+    },
+    {
+     "etiquette": "M-CAL",
+     "sous_domaine": "moitié"
+    },
+    {
+     "etiquette": "M-PB",
+     "sous_domaine": "multiplication"
+    }
+   ],
+   "exercices": [
+    "S-MPB-0016",
+    "S-MPB-0027"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-ADD-POSEE",
+   "libelle": "Addition posée",
+   "aide": "Poser 346 + 253 en colonnes, avec retenue",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-OPE",
+     "sous_domaine": "addition posée"
+    }
+   ],
+   "exercices": [
+    "S-MPB-0019",
+    "S-MPB-0028"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-SOUS-POSEE",
+   "libelle": "Soustraction posée",
+   "aide": "Poser 602 − 357 en colonnes",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-OPE",
+     "sous_domaine": "soustraction posée"
+    }
+   ],
+   "exercices": [
+    "S-MPB-0017",
+    "S-MPB-0019",
+    "S-MPB-0027",
+    "S-MPB-0037"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-MULT-POSEE",
+   "libelle": "Multiplication posée",
+   "aide": "Poser 34 × 12 en colonnes",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-OPE",
+     "sous_domaine": "multiplication"
+    }
+   ],
+   "exercices": [
+    "S-MPB-0001",
+    "S-MPB-0014",
+    "S-MPB-0026",
+    "S-MPB-0017",
+    "S-MPB-0018",
+    "S-MPB-0032",
+    "S-MPB-0033",
+    "S-MPB-0036",
+    "S-MPB-0038"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-DIVISION",
+   "libelle": "Division",
+   "aide": "Partager 84 en 6 parts égales",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-OPE",
+     "sous_domaine": "division"
+    },
+    {
+     "etiquette": "M-PB",
+     "sous_domaine": "partage"
+    }
+   ],
+   "exercices": [
+    "S-MOPE-0019",
+    "S-MPB-0029",
+    "S-MPER-0014",
+    "S-MMES-0016",
+    "S-MDUR-0023",
+    "S-MPRO-0012",
+    "S-MPRO-0014",
+    "S-MPRO-0015",
+    "S-MPRO-0017",
+    "S-MPRO-0018",
+    "S-MPRO-0019",
+    "S-MPRO-0022",
+    "S-MPRO-0025",
+    "S-MPRO-0026",
+    "S-MPRO-0027",
+    "S-MPRO-0028",
+    "S-MPRO-0029",
+    "S-MOPE-0028",
+    "S-MPER-0023"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-DIVISION-RESTE",
+   "libelle": "Division avec reste",
+   "aide": "100 œufs, boîtes de 7 : combien de boîtes ?",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-OPE",
+     "sous_domaine": "division avec reste"
+    },
+    {
+     "etiquette": "M-PB",
+     "sous_domaine": "division avec reste"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-PB-2-ETAPES",
+   "libelle": "Problèmes en deux étapes",
+   "aide": "Calculer d’abord un prix, puis ce qui reste",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-PB",
+     "sous_domaine": "deux étapes"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-PROPORTIONNALITE",
+   "libelle": "Proportionnalité",
+   "aide": "3 croissants : 6 euros, donc 5 croissants ?",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-PRO",
+     "sous_domaine": "multiplication"
+    },
+    {
+     "etiquette": "M-PRO",
+     "sous_domaine": "prix"
+    },
+    {
+     "etiquette": "M-PRO",
+     "sous_domaine": "production"
+    },
+    {
+     "etiquette": "M-PRO",
+     "sous_domaine": "recette"
+    },
+    {
+     "etiquette": "M-PRO",
+     "sous_domaine": "rythme constant"
+    },
+    {
+     "etiquette": "M-PRO",
+     "sous_domaine": "valeur d’une unité"
+    },
+    {
+     "etiquette": "M-PRO",
+     "sous_domaine": "vitesse constante"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-HEURES",
+   "libelle": "Heures et minutes",
+   "aide": "Un film de 14 h à 15 h 30 dure 90 minutes",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-DUR",
+     "sous_domaine": "heure de fin"
+    },
+    {
+     "etiquette": "M-DUR",
+     "sous_domaine": "durée entre deux heures"
+    },
+    {
+     "etiquette": "M-DUR",
+     "sous_domaine": "heures et minutes"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-JOURS-SEMAINES",
+   "libelle": "Jours, semaines, heures d’une journée",
+   "aide": "1 semaine = 7 jours ; 1 jour = 24 heures",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-DUR",
+     "sous_domaine": "jours et semaines"
+    },
+    {
+     "etiquette": "M-DUR",
+     "sous_domaine": "jours et heures"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-LONGUEURS",
+   "libelle": "Longueurs : m, cm, km, mesurer",
+   "aide": "1 m = 100 cm ; mesurer avec une règle",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-MES",
+     "sous_domaine": "longueurs"
+    },
+    {
+     "etiquette": "M-MES",
+     "sous_domaine": "mesurer des objets"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-MASSES-CONTENANCES",
+   "libelle": "Masses et contenances",
+   "aide": "1 kg = 1 000 g ; 1 L = 100 cL",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-MES",
+     "sous_domaine": "masses"
+    },
+    {
+     "etiquette": "M-MES",
+     "sous_domaine": "contenances"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-DONNEES",
+   "libelle": "Lire un tableau ou un graphique",
+   "aide": "Lire combien de livres lus chaque jour",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-DON",
+     "sous_domaine": "comparer des données"
+    },
+    {
+     "etiquette": "M-DON",
+     "sous_domaine": "lire un graphique"
+    },
+    {
+     "etiquette": "M-DON",
+     "sous_domaine": "lire un tableau"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-PERIMETRE",
+   "libelle": "Périmètre",
+   "aide": "Le tour d’un rectangle : 2 × (8 + 3)",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-PER",
+     "sous_domaine": "périmètre"
+    },
+    {
+     "etiquette": "M-GEO",
+     "sous_domaine": "périmètre sur feuille"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-AIRE",
+   "libelle": "Aire",
+   "aide": "Compter des carreaux de 1 cm²",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-PER",
+     "sous_domaine": "aire par pavage"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  },
+  {
+   "code": "N-PRESENT",
+   "libelle": "Présent",
+   "aide": "Je joue, tu finis, nous chantons",
+   "domaine": "francais",
+   "couvre": [
+    {
+     "etiquette": "F-CON",
+     "sous_domaine": "présent"
+    }
+   ],
+   "exercices": [
+    "S-FCON-0003",
+    "S-FCON-0016",
+    "S-FCON-0022"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-IMPARFAIT",
+   "libelle": "Imparfait",
+   "aide": "Il mangeait, nous étions, vous parliez",
+   "domaine": "francais",
+   "couvre": [
+    {
+     "etiquette": "F-CON",
+     "sous_domaine": "imparfait"
+    }
+   ],
+   "exercices": [
+    "S-FCON-0003",
+    "S-FCON-0013",
+    "S-FCON-0026"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-FUTUR",
+   "libelle": "Futur",
+   "aide": "Tu partiras, nous mangerons, ils iront",
+   "domaine": "francais",
+   "couvre": [
+    {
+     "etiquette": "F-CON",
+     "sous_domaine": "futur"
+    }
+   ],
+   "exercices": [
+    "S-FCON-0013",
+    "S-FCON-0016",
+    "S-FCON-0022",
+    "S-FCON-0026"
+   ],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-SYNONYMES-CONTRAIRES",
+   "libelle": "Mots de sens proche ou contraire",
+   "aide": "Lent et rapide ; joli et beau",
+   "domaine": "francais",
+   "couvre": [
+    {
+     "etiquette": "F-REL",
+     "sous_domaine": "synonymes"
+    },
+    {
+     "etiquette": "F-REL",
+     "sous_domaine": "contraires"
+    },
+    {
+     "etiquette": "F-REL",
+     "sous_domaine": "sens des mots"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-FAMILLES-MOTS",
+   "libelle": "Familles de mots et préfixes",
+   "aide": "Dent, dentiste, dentier ; refaire, défaire",
+   "domaine": "francais",
+   "couvre": [
+    {
+     "etiquette": "F-REL",
+     "sous_domaine": "familles de mots"
+    },
+    {
+     "etiquette": "F-REL",
+     "sous_domaine": "préfixes"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-ORDRE-ALPHA",
+   "libelle": "Ordre alphabétique",
+   "aide": "Ranger chat, balle, avion comme dans un dictionnaire",
+   "domaine": "francais",
+   "couvre": [
+    {
+     "etiquette": "F-REL",
+     "sous_domaine": "ordre alphabétique"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-NATURE-MOTS",
+   "libelle": "Nature des mots",
+   "aide": "Nom, verbe, adjectif, déterminant",
+   "domaine": "francais",
+   "couvre": [
+    {
+     "etiquette": "F-NAT",
+     "sous_domaine": "nature des mots"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-FRAC-LIRE",
+   "libelle": "Lire et écrire une fraction",
+   "aide": "3/4 se lit « trois quarts » ; 5/4 est plus grand que 1",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "lire une fraction"
+    },
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "comparer à 1"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-FRAC-COMPARER",
+   "libelle": "Comparer des fractions",
+   "aide": "2/3 est plus grand que 2/5 ; 1/2 est plus grand que 3/8",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "comparer des fractions"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-FRAC-EGALES",
+   "libelle": "Fractions égales",
+   "aide": "2/3 = 4/6 = 8/12",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "fractions égales"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  },
+  {
+   "code": "N-FRAC-ENTIER",
+   "libelle": "Entier et fraction, encadrer",
+   "aide": "2 + 1/3 = 7/3 ; 7/3 est entre 2 et 3",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "entier et fraction"
+    },
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "encadrer"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  },
+  {
+   "code": "N-FRAC-ADDITION",
+   "libelle": "Additionner, soustraire des fractions",
+   "aide": "1/5 + 3/5 = 4/5",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "additionner"
+    },
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "soustraire"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  },
+  {
+   "code": "N-FRAC-QUANTITE",
+   "libelle": "Fraction d’une quantité",
+   "aide": "1/3 de 12 œufs, c’est 4 œufs",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "fraction d’une quantité"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  }
+ ]
+}

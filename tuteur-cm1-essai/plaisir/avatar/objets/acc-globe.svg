@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="av-acc-globe-t av-acc-globe-d">
+  <title id="av-acc-globe-t">Petit globe</title><desc id="av-acc-globe-d">Petit globe bleu et vert tenu à la main.</desc>
+  <g id="av-acc-globe"><circle cx="296" cy="272" r="38" fill="#2E86AB" stroke="#1B2A38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 272 252 Q 288 240 300 252 Q 296 268 282 266 Q 270 266 272 252 Z M 304 276 Q 320 272 328 284 Q 322 300 308 298 Q 300 290 304 276 Z" fill="#7FB36B" stroke="#1B2A38" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="296" cy="272" rx="16" ry="38" fill="none" stroke="#F4EBD5" stroke-width="2.5" opacity=".8"/><path d="M 262 290 Q 296 312 330 290" fill="none" stroke="#1B2A38" stroke-width="3"/><path d="M 296 310 V 322 M 280 324 H 312" stroke="#1B2A38" stroke-width="5" stroke-linecap="round"/></g>
+</svg>

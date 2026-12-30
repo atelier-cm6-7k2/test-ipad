@@ -1,0 +1,732 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-07",
+    "version_ensemble": 4,
+    "titre": "Lot A1, paquet 7 : vocabulaire, conjugaison, logique",
+    "domaine_principal": "multi"
+  },
+  "exercices": [
+    {
+      "id": "S-FREL-0021",
+      "type": "saisie_texte",
+      "etiquette": "F-REL",
+      "sous_domaine": "contraires",
+      "niveau": 1,
+      "consigne": "Écris le contraire du mot « chaud ».",
+      "reponses_acceptees": [
+        "froid"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0022",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "synonymes",
+      "niveau": 1,
+      "consigne": "Quel mot veut dire presque la même chose que « beau » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "joli",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "laid"
+        },
+        {
+          "id": "c",
+          "texte": "lourd"
+        },
+        {
+          "id": "d",
+          "texte": "pâle"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0023",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "ordre alphabétique",
+      "niveau": 1,
+      "consigne": "Quel mot vient en dernier dans l’ordre alphabétique ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "pomme",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "fraise"
+        },
+        {
+          "id": "c",
+          "texte": "citron"
+        },
+        {
+          "id": "d",
+          "texte": "orange"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0024",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "familles de mots",
+      "niveau": 2,
+      "consigne": "Quel mot est de la même famille que « lait » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "laitier",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "laiton"
+        },
+        {
+          "id": "c",
+          "texte": "laisser"
+        },
+        {
+          "id": "d",
+          "texte": "laver"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0025",
+      "type": "saisie_texte",
+      "etiquette": "F-REL",
+      "sous_domaine": "contraires",
+      "niveau": 2,
+      "consigne": "Écris le contraire du mot « lourd ».",
+      "reponses_acceptees": [
+        "léger"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0026",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "contraires",
+      "niveau": 2,
+      "consigne": "Quel mot est le contraire de « sortir » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "entrer",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "regarder"
+        },
+        {
+          "id": "c",
+          "texte": "courir"
+        },
+        {
+          "id": "d",
+          "texte": "ouvrir"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0027",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "préfixes",
+      "niveau": 3,
+      "consigne": "Quel mot est le contraire de « connu » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "inconnu",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "connaître"
+        },
+        {
+          "id": "c",
+          "texte": "connaissance"
+        },
+        {
+          "id": "d",
+          "texte": "reconnu"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0028",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "familles de mots",
+      "niveau": 3,
+      "consigne": "Un seul mot n’est pas de la même famille que « terre ». Lequel ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "terrible",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "terrain"
+        },
+        {
+          "id": "c",
+          "texte": "terrasse"
+        },
+        {
+          "id": "d",
+          "texte": "enterrer"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FREL-0029",
+      "type": "qcm",
+      "etiquette": "F-REL",
+      "sous_domaine": "sens des mots",
+      "niveau": 3,
+      "consigne": "Quel mot veut dire « qui ne fait pas de bruit » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "silencieux",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "bruyant"
+        },
+        {
+          "id": "c",
+          "texte": "lumineux"
+        },
+        {
+          "id": "d",
+          "texte": "immobile"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0021",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 1,
+      "consigne": "Conjugue le verbe « regarder » au présent avec « tu ».",
+      "reponses_acceptees": [
+        "tu regardes",
+        "regardes"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0022",
+      "type": "qcm",
+      "etiquette": "F-CON",
+      "sous_domaine": "imparfait",
+      "niveau": 1,
+      "consigne": "Quelle forme est à l’imparfait ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "il mangeait",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "il mange"
+        },
+        {
+          "id": "c",
+          "texte": "il mangera"
+        },
+        {
+          "id": "d",
+          "texte": "il a mangé"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0023",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 1,
+      "consigne": "Conjugue le verbe « jouer » au présent avec « vous ».",
+      "reponses_acceptees": [
+        "vous jouez",
+        "jouez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0024",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "futur",
+      "niveau": 2,
+      "consigne": "Conjugue le verbe « finir » au futur avec « je ».",
+      "reponses_acceptees": [
+        "je finirai",
+        "finirai"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0025",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "imparfait",
+      "niveau": 2,
+      "consigne": "Conjugue le verbe « danser » à l’imparfait avec « tu ».",
+      "reponses_acceptees": [
+        "tu dansais",
+        "dansais"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0026",
+      "type": "qcm",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 2,
+      "consigne": "Quelle forme est au présent ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "nous finissons",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "nous finirons"
+        },
+        {
+          "id": "c",
+          "texte": "nous finissions"
+        },
+        {
+          "id": "d",
+          "texte": "nous avons fini"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0027",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 3,
+      "consigne": "Conjugue le verbe « faire » au présent avec « vous ».",
+      "reponses_acceptees": [
+        "vous faites",
+        "faites"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0028",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "présent",
+      "niveau": 3,
+      "consigne": "Conjugue le verbe « prendre » au présent avec « ils ».",
+      "reponses_acceptees": [
+        "ils prennent",
+        "prennent"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-FCON-0029",
+      "type": "saisie_texte",
+      "etiquette": "F-CON",
+      "sous_domaine": "futur",
+      "niveau": 3,
+      "consigne": "Conjugue le verbe « venir » au futur avec « nous ».",
+      "reponses_acceptees": [
+        "nous viendrons",
+        "viendrons"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": false
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0021",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 1,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          100,
+          90,
+          80,
+          70,
+          null
+        ],
+        "alt": "Suite de nombres : 100, 90, 80, 70, puis une case vide.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": -10
+        }
+      },
+      "reponses_acceptees": [
+        "60"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0022",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 1,
+      "variante": "intrus",
+      "consigne": "Quel mot n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "carotte",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "pomme"
+        },
+        {
+          "id": "c",
+          "texte": "poire"
+        },
+        {
+          "id": "d",
+          "texte": "banane"
+        }
+      ],
+      "melanger": true,
+      "regle_intrus": "Les autres mots sont des fruits.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0023",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de mots",
+      "niveau": 1,
+      "variante": "suite",
+      "consigne": "Quel mot continue la série : lundi, mardi, mercredi… ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "jeudi",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "vendredi"
+        },
+        {
+          "id": "c",
+          "texte": "samedi"
+        },
+        {
+          "id": "d",
+          "texte": "dimanche"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0024",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 2,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          3,
+          6,
+          12,
+          24,
+          null
+        ],
+        "alt": "Suite de nombres : 3, 6, 12, 24, puis une case vide.",
+        "regle_verif": {
+          "genre": "geometrique",
+          "raison": 2
+        }
+      },
+      "reponses_acceptees": [
+        "48"
+      ],
+      "chiffres_max": 3,
+      "indice": "Regarde comment on passe d’un nombre au suivant.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0025",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "intrus",
+      "niveau": 2,
+      "variante": "intrus",
+      "consigne": "Quel nombre n’est pas comme les autres ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "30",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "14"
+        },
+        {
+          "id": "c",
+          "texte": "21"
+        },
+        {
+          "id": "d",
+          "texte": "35"
+        }
+      ],
+      "melanger": true,
+      "regle_intrus": "Les autres nombres sont des multiples de 7.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0026",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 2,
+      "consigne": "Quel nombre manque dans la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          50,
+          45,
+          null,
+          35,
+          30
+        ],
+        "alt": "Suite de nombres : 50, 45, une case vide, 35, 30.",
+        "regle_verif": {
+          "genre": "arithmetique",
+          "pas": -5
+        }
+      },
+      "reponses_acceptees": [
+        "40"
+      ],
+      "chiffres_max": 3,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0027",
+      "type": "saisie_nombre",
+      "etiquette": "L-LOG",
+      "sous_domaine": "suite de nombres",
+      "niveau": 3,
+      "consigne": "Quel nombre manque à la fin de la suite ?",
+      "figure": {
+        "type": "suite_nombres",
+        "termes": [
+          20,
+          19,
+          17,
+          14,
+          10,
+          null
+        ],
+        "alt": "Suite de nombres : 20, 19, 17, 14, 10, puis une case vide.",
+        "regle_verif": {
+          "genre": "ecarts_progression",
+          "premier_ecart": -1,
+          "increment": -1
+        }
+      },
+      "reponses_acceptees": [
+        "5"
+      ],
+      "chiffres_max": 3,
+      "indice": "Regarde de combien on recule à chaque fois.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0028",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "analogie",
+      "niveau": 3,
+      "variante": "analogie",
+      "consigne": "La plume va avec l’oiseau. De la même façon, la fourrure va avec… ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "le chat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "le poisson"
+        },
+        {
+          "id": "c",
+          "texte": "la fleur"
+        },
+        {
+          "id": "d",
+          "texte": "le nuage"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-LLOG-0029",
+      "type": "qcm",
+      "etiquette": "L-LOG",
+      "sous_domaine": "déduction",
+      "niveau": 3,
+      "consigne": "Le chat est plus lourd que le lapin. Le lapin est plus lourd que la souris. Quel animal est le plus léger ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la souris",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "le chat"
+        },
+        {
+          "id": "c",
+          "texte": "le lapin"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

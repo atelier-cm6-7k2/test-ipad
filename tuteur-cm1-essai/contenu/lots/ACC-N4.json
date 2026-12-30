@@ -1,0 +1,3512 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "ACC-N4-expert-2",
+    "niveau": "ACC-N4",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-09"
+  },
+  "exercices": [
+    {
+      "id": "ACC-N4-0001",
+      "famille_id": "ACC-N4-F01",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, il (jouer)",
+      "reponses_acceptees": [
+        "jouera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "joura",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "il",
+        "infinitif": "jouer",
+        "forme_juste": "jouera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, on cachera : cacher, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, tu (fermer)",
+        "etapes": [
+          "Je cherche le verbe et le moment : fermer, demain.",
+          "Je garde tout l'infinitif : fermer.",
+          "Avec tu, la fin du futur est as.",
+          "J'écris : fermeras."
+        ],
+        "resultat": "fermeras"
+      },
+      "jumeau_id": "ACC-N4-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0002",
+      "famille_id": "ACC-N4-F01",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elle (chanter)",
+      "reponses_acceptees": [
+        "chantera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "chantra",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elle",
+        "infinitif": "chanter",
+        "forme_juste": "chantera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, il tombera : tomber, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, on (pêcher)",
+        "etapes": [
+          "Je cherche le verbe et le moment : pêcher, demain.",
+          "Je garde tout l'infinitif : pêcher.",
+          "Avec on, la fin du futur est a.",
+          "J'écris : pêchera."
+        ],
+        "resultat": "pêchera"
+      },
+      "jumeau_id": "ACC-N4-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0003",
+      "famille_id": "ACC-N4-F02",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, je (parler)",
+      "reponses_acceptees": [
+        "parlerai"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "parlrai",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "je",
+        "infinitif": "parler",
+        "forme_juste": "parlerai"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, on cuisinera : cuisiner, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elle (couper)",
+        "etapes": [
+          "Je cherche le verbe et le moment : couper, demain.",
+          "Je garde tout l'infinitif : couper.",
+          "Avec elle, la fin du futur est a.",
+          "J'écris : coupera."
+        ],
+        "resultat": "coupera"
+      },
+      "jumeau_id": "ACC-N4-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0004",
+      "famille_id": "ACC-N4-F02",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, tu (marcher)",
+      "reponses_acceptees": [
+        "marcheras"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "marchras",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "tu",
+        "infinitif": "marcher",
+        "forme_juste": "marcheras"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, il goûtera : goûter, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, il (tirer)",
+        "etapes": [
+          "Je cherche le verbe et le moment : tirer, demain.",
+          "Je garde tout l'infinitif : tirer.",
+          "Avec il, la fin du futur est a.",
+          "J'écris : tirera."
+        ],
+        "resultat": "tirera"
+      },
+      "jumeau_id": "ACC-N4-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0005",
+      "famille_id": "ACC-N4-F03",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, nous (danser)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "danserons",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "dansrons",
+          "correct": false,
+          "erreur_type": "ACC-FUT-01"
+        },
+        {
+          "id": "c",
+          "texte": "danserez",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "nous",
+        "infinitif": "danser",
+        "forme_juste": "danserons"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, on trouvera : trouver, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elle (rouler)",
+        "etapes": [
+          "Je cherche le verbe et le moment : rouler, demain.",
+          "Je garde tout l'infinitif : rouler.",
+          "Avec elle, la fin du futur est a.",
+          "J'écris : roulera."
+        ],
+        "resultat": "roulera"
+      },
+      "jumeau_id": "ACC-N4-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0006",
+      "famille_id": "ACC-N4-F03",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, vous (regarder)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "regardrez",
+          "correct": false,
+          "erreur_type": "ACC-FUT-01"
+        },
+        {
+          "id": "b",
+          "texte": "regarderons",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "regarderez",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "vous",
+        "infinitif": "regarder",
+        "forme_juste": "regarderez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, il fermera : fermer, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, il (ranger)",
+        "etapes": [
+          "Je cherche le verbe et le moment : ranger, demain.",
+          "Je garde tout l'infinitif : ranger.",
+          "Avec il, la fin du futur est a.",
+          "J'écris : rangera."
+        ],
+        "resultat": "rangera"
+      },
+      "jumeau_id": "ACC-N4-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0007",
+      "famille_id": "ACC-N4-F04",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (sauter)",
+      "reponses_acceptees": [
+        "sauteront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "sauterons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "sauter",
+        "forme_juste": "sauteront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous sauverons. Elles sauveront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (trouver)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : trouveront."
+        ],
+        "resultat": "trouveront"
+      },
+      "jumeau_id": "ACC-N4-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0008",
+      "famille_id": "ACC-N4-F04",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elles (porter)",
+      "reponses_acceptees": [
+        "porteront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "porterons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "porter",
+        "forme_juste": "porteront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous collerons. Elles colleront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (pêcher)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : pêcheront."
+        ],
+        "resultat": "pêcheront"
+      },
+      "jumeau_id": "ACC-N4-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0009",
+      "famille_id": "ACC-N4-F05",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (marcher)",
+      "reponses_acceptees": [
+        "marcheront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "marcherons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "marcher",
+        "forme_juste": "marcheront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous brosserons. Elles brosseront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (tirer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : tireront."
+        ],
+        "resultat": "tireront"
+      },
+      "jumeau_id": "ACC-N4-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0010",
+      "famille_id": "ACC-N4-F05",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elles (danser)",
+      "reponses_acceptees": [
+        "danseront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "danserons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "danser",
+        "forme_juste": "danseront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous creuserons. Elles creuseront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (ranger)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : rangeront."
+        ],
+        "resultat": "rangeront"
+      },
+      "jumeau_id": "ACC-N4-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0011",
+      "famille_id": "ACC-N4-F06",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, ils (dessiner)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dessinera",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "dessineront",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "dessinerons",
+          "correct": false,
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "dessiner",
+        "forme_juste": "dessineront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous visiterons. Elles visiteront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (montrer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : montreront."
+        ],
+        "resultat": "montreront"
+      },
+      "jumeau_id": "ACC-N4-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0012",
+      "famille_id": "ACC-N4-F06",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, elles (parler)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "parleront",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "parlerons",
+          "correct": false,
+          "erreur_type": "ACC-FUT-02"
+        },
+        {
+          "id": "c",
+          "texte": "parlera",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "parler",
+        "forme_juste": "parleront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous cacherons. Elles cacheront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (fêter)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : fêteront."
+        ],
+        "resultat": "fêteront"
+      },
+      "jumeau_id": "ACC-N4-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0013",
+      "famille_id": "ACC-N4-F07",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, on (porter) les sacs.",
+      "reponses_acceptees": [
+        "portera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "portra",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "on",
+        "infinitif": "porter",
+        "forme_juste": "portera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, il montrera : montrer, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, je (brosser)",
+        "etapes": [
+          "Je cherche le verbe et le moment : brosser, demain.",
+          "Je garde tout l'infinitif : brosser.",
+          "Avec je, la fin du futur est ai.",
+          "J'écris : brosserai."
+        ],
+        "resultat": "brosserai"
+      },
+      "jumeau_id": "ACC-N4-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0014",
+      "famille_id": "ACC-N4-F07",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, il (dessiner) un chat.",
+      "reponses_acceptees": [
+        "dessinera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dessinra",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "il",
+        "infinitif": "dessiner",
+        "forme_juste": "dessinera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, elle sauvera : sauver, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elle (plier)",
+        "etapes": [
+          "Je cherche le verbe et le moment : plier, demain.",
+          "Je garde tout l'infinitif : plier.",
+          "Avec elle, la fin du futur est a.",
+          "J'écris : pliera."
+        ],
+        "resultat": "pliera"
+      },
+      "jumeau_id": "ACC-N4-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0015",
+      "famille_id": "ACC-N4-F08",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, nous (écouter) la radio.",
+      "reponses_acceptees": [
+        "écouterons"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "écoutrons",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "nous",
+        "infinitif": "écouter",
+        "forme_juste": "écouterons"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, il fêtera : fêter, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, je (creuser)",
+        "etapes": [
+          "Je cherche le verbe et le moment : creuser, demain.",
+          "Je garde tout l'infinitif : creuser.",
+          "Avec je, la fin du futur est ai.",
+          "J'écris : creuserai."
+        ],
+        "resultat": "creuserai"
+      },
+      "jumeau_id": "ACC-N4-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0016",
+      "famille_id": "ACC-N4-F08",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Bientôt, vous (sauter) haut.",
+      "reponses_acceptees": [
+        "sauterez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "sautrez",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "vous",
+        "infinitif": "sauter",
+        "forme_juste": "sauterez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, je collerai : coller, puis ai."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elle (sonner)",
+        "etapes": [
+          "Je cherche le verbe et le moment : sonner, demain.",
+          "Je garde tout l'infinitif : sonner.",
+          "Avec elle, la fin du futur est a.",
+          "J'écris : sonnera."
+        ],
+        "resultat": "sonnera"
+      },
+      "jumeau_id": "ACC-N4-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0017",
+      "famille_id": "ACC-N4-F09",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, le chat (grimper) sur l'arbre.",
+      "reponses_acceptees": [
+        "grimpera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "grimpra",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "le chat",
+        "infinitif": "grimper",
+        "forme_juste": "grimpera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, elle poussera : pousser, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, je (visiter)",
+        "etapes": [
+          "Je cherche le verbe et le moment : visiter, demain.",
+          "Je garde tout l'infinitif : visiter.",
+          "Avec je, la fin du futur est ai.",
+          "J'écris : visiterai."
+        ],
+        "resultat": "visiterai"
+      },
+      "jumeau_id": "ACC-N4-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0018",
+      "famille_id": "ACC-N4-F09",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Bientôt, la voisine (ramasser) les feuilles.",
+      "reponses_acceptees": [
+        "ramassera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "ramassra",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "la voisine",
+        "infinitif": "ramasser",
+        "forme_juste": "ramassera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, je brosserai : brosser, puis ai."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elle (signer)",
+        "etapes": [
+          "Je cherche le verbe et le moment : signer, demain.",
+          "Je garde tout l'infinitif : signer.",
+          "Avec elle, la fin du futur est a.",
+          "J'écris : signera."
+        ],
+        "resultat": "signera"
+      },
+      "jumeau_id": "ACC-N4-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0019",
+      "famille_id": "ACC-N4-F10",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, tu (manger) une pomme.",
+      "reponses_acceptees": [
+        "mangeras"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "mangras",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "tu",
+        "infinitif": "manger",
+        "forme_juste": "mangeras"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, elle pliera : plier, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, on (cacher)",
+        "etapes": [
+          "Je cherche le verbe et le moment : cacher, demain.",
+          "Je garde tout l'infinitif : cacher.",
+          "Avec on, la fin du futur est a.",
+          "J'écris : cachera."
+        ],
+        "resultat": "cachera"
+      },
+      "jumeau_id": "ACC-N4-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0020",
+      "famille_id": "ACC-N4-F10",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, je (lancer) la balle.",
+      "reponses_acceptees": [
+        "lancerai"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "lancrai",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "je",
+        "infinitif": "lancer",
+        "forme_juste": "lancerai"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, vous creuserez : creuser, puis ez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, il (tomber)",
+        "etapes": [
+          "Je cherche le verbe et le moment : tomber, demain.",
+          "Je garde tout l'infinitif : tomber.",
+          "Avec il, la fin du futur est a.",
+          "J'écris : tombera."
+        ],
+        "resultat": "tombera"
+      },
+      "jumeau_id": "ACC-N4-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0021",
+      "famille_id": "ACC-N4-F11",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain soir, ils (finir) leurs devoirs.",
+      "reponses_acceptees": [
+        "finiront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "finirons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "finir",
+        "forme_juste": "finiront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous plierons. Elles plieront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (tomber)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : tomberont."
+        ],
+        "resultat": "tomberont"
+      },
+      "jumeau_id": "ACC-N4-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0022",
+      "famille_id": "ACC-N4-F11",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elles (choisir) un cadeau.",
+      "reponses_acceptees": [
+        "choisiront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "choisirons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "choisir",
+        "forme_juste": "choisiront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous sonnerons. Elles sonneront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (goûter)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : goûteront."
+        ],
+        "resultat": "goûteront"
+      },
+      "jumeau_id": "ACC-N4-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0023",
+      "famille_id": "ACC-N4-F12",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (être) contents.",
+      "reponses_acceptees": [
+        "seront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "serons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "être",
+        "forme_juste": "seront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous signerons. Elles signeront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (fermer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : fermeront."
+        ],
+        "resultat": "fermeront"
+      },
+      "jumeau_id": "ACC-N4-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0024",
+      "famille_id": "ACC-N4-F12",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elles (avoir) un chien.",
+      "reponses_acceptees": [
+        "auront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "aurons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "avoir",
+        "forme_juste": "auront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous poserons. Elles poseront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (couper)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : couperont."
+        ],
+        "resultat": "couperont"
+      },
+      "jumeau_id": "ACC-N4-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0025",
+      "famille_id": "ACC-N4-F13",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (manger) tôt.",
+      "reponses_acceptees": [
+        "mangeront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "mangerons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "manger",
+        "forme_juste": "mangeront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous frotterons. Elles frotteront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (rouler)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : rouleront."
+        ],
+        "resultat": "rouleront"
+      },
+      "jumeau_id": "ACC-N4-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0026",
+      "famille_id": "ACC-N4-F13",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Bientôt, elles (lancer) le ballon.",
+      "reponses_acceptees": [
+        "lanceront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "lancerons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "lancer",
+        "forme_juste": "lanceront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous planterons. Elles planteront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (tracer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : traceront."
+        ],
+        "resultat": "traceront"
+      },
+      "jumeau_id": "ACC-N4-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0027",
+      "famille_id": "ACC-N4-F14",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, ils (grandir) vite.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "grandirons",
+          "correct": false,
+          "erreur_type": "ACC-FUT-02"
+        },
+        {
+          "id": "b",
+          "texte": "grandira",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "grandiront",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "grandir",
+        "forme_juste": "grandiront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous laverons. Elles laveront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (sauver)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : sauveront."
+        ],
+        "resultat": "sauveront"
+      },
+      "jumeau_id": "ACC-N4-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0028",
+      "famille_id": "ACC-N4-F14",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, elles (remplir) la boîte.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "remplira",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "rempliront",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "remplirons",
+          "correct": false,
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "remplir",
+        "forme_juste": "rempliront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous tomberons. Elles tomberont."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (coller)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : colleront."
+        ],
+        "resultat": "colleront"
+      },
+      "jumeau_id": "ACC-N4-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0029",
+      "famille_id": "ACC-N4-F15",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : L'an prochain, vous (bouger) beaucoup.",
+      "reponses_acceptees": [
+        "bougerez"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "bougrez",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "vous",
+        "infinitif": "bouger",
+        "forme_juste": "bougerez"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, je planterai : planter, puis ai."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, on (frotter)",
+        "etapes": [
+          "Je cherche le verbe et le moment : frotter, demain.",
+          "Je garde tout l'infinitif : frotter.",
+          "Avec on, la fin du futur est a.",
+          "J'écris : frottera."
+        ],
+        "resultat": "frottera"
+      },
+      "jumeau_id": "ACC-N4-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0030",
+      "famille_id": "ACC-N4-F15",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : L'an prochain, nous (ramasser) des fruits.",
+      "reponses_acceptees": [
+        "ramasserons"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "ramassrons",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "nous",
+        "infinitif": "ramasser",
+        "forme_juste": "ramasserons"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, tu pêcheras : pêcher, puis as."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, tu (goûter)",
+        "etapes": [
+          "Je cherche le verbe et le moment : goûter, demain.",
+          "Je garde tout l'infinitif : goûter.",
+          "Avec tu, la fin du futur est as.",
+          "J'écris : goûteras."
+        ],
+        "resultat": "goûteras"
+      },
+      "jumeau_id": "ACC-N4-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0031",
+      "famille_id": "ACC-N4-F16",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, il (grimper) au sommet.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "grimperez",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "grimpera",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "grimpra",
+          "correct": false,
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "il",
+        "infinitif": "grimper",
+        "forme_juste": "grimpera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, tu laveras : laver, puis as."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, nous (montrer)",
+        "etapes": [
+          "Je cherche le verbe et le moment : montrer, demain.",
+          "Je garde tout l'infinitif : montrer.",
+          "Avec nous, la fin du futur est ons.",
+          "J'écris : montrerons."
+        ],
+        "resultat": "montrerons"
+      },
+      "jumeau_id": "ACC-N4-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0032",
+      "famille_id": "ACC-N4-F16",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, tu (regarder) le ciel.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "regardras",
+          "correct": false,
+          "erreur_type": "ACC-FUT-01"
+        },
+        {
+          "id": "b",
+          "texte": "regarderez",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "regarderas",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "tu",
+        "infinitif": "regarder",
+        "forme_juste": "regarderas"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, nous tirerons : tirer, puis ons."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elle (sauver)",
+        "etapes": [
+          "Je cherche le verbe et le moment : sauver, demain.",
+          "Je garde tout l'infinitif : sauver.",
+          "Avec elle, la fin du futur est a.",
+          "J'écris : sauvera."
+        ],
+        "resultat": "sauvera"
+      },
+      "jumeau_id": "ACC-N4-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0033",
+      "famille_id": "ACC-N4-F17",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (aller) à la mer.",
+      "reponses_acceptees": [
+        "iront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "irons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "aller",
+        "forme_juste": "iront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous tracerons. Elles traceront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (cuisiner)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : cuisineront."
+        ],
+        "resultat": "cuisineront"
+      },
+      "jumeau_id": "ACC-N4-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0034",
+      "famille_id": "ACC-N4-F17",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elles (faire) un tour.",
+      "reponses_acceptees": [
+        "feront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "ferons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "faire",
+        "forme_juste": "feront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous pêcherons. Elles pêcheront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (sonner)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : sonneront."
+        ],
+        "resultat": "sonneront"
+      },
+      "jumeau_id": "ACC-N4-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0035",
+      "famille_id": "ACC-N4-F18",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (dire) bonjour.",
+      "reponses_acceptees": [
+        "diront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "dirons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "dire",
+        "forme_juste": "diront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous tirerons. Elles tireront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (signer)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : signeront."
+        ],
+        "resultat": "signeront"
+      },
+      "jumeau_id": "ACC-N4-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0036",
+      "famille_id": "ACC-N4-F18",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elles (venir) avec nous.",
+      "reponses_acceptees": [
+        "viendront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "viendrons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "venir",
+        "forme_juste": "viendront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous cuisinerons. Elles cuisineront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (pousser)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : pousseront."
+        ],
+        "resultat": "pousseront"
+      },
+      "jumeau_id": "ACC-N4-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0037",
+      "famille_id": "ACC-N4-F19",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (pouvoir) venir.",
+      "reponses_acceptees": [
+        "pourront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "pourrons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "pouvoir",
+        "forme_juste": "pourront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous trouverons. Elles trouveront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (plier)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : plieront."
+        ],
+        "resultat": "plieront"
+      },
+      "jumeau_id": "ACC-N4-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0038",
+      "famille_id": "ACC-N4-F19",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : L'an prochain, elles (voir) la mer.",
+      "reponses_acceptees": [
+        "verront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "verrons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "voir",
+        "forme_juste": "verront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous fêterons. Elles fêteront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (planter)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : planteront."
+        ],
+        "resultat": "planteront"
+      },
+      "jumeau_id": "ACC-N4-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0039",
+      "famille_id": "ACC-N4-F20",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, ils (vouloir) jouer.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "voudront",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "voudrons",
+          "correct": false,
+          "erreur_type": "ACC-FUT-02"
+        },
+        {
+          "id": "c",
+          "texte": "voudra",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "vouloir",
+        "forme_juste": "voudront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous pousserons. Elles pousseront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (laver)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : laveront."
+        ],
+        "resultat": "laveront"
+      },
+      "jumeau_id": "ACC-N4-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0040",
+      "famille_id": "ACC-N4-F20",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au futur : Demain, elles (prendre) le train.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "prendra",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "prendront",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "prendrons",
+          "correct": false,
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "prendre",
+        "forme_juste": "prendront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous rangerons. Elles rangeront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (poser)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : poseront."
+        ],
+        "resultat": "poseront"
+      },
+      "jumeau_id": "ACC-N4-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0041",
+      "famille_id": "ACC-N4-F21",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, il (écouter)",
+      "reponses_acceptees": [
+        "écoutera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "écoutra",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "il",
+        "infinitif": "écouter",
+        "forme_juste": "écoutera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, nous roulerons : rouler, puis ons."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, tu (laver)",
+        "etapes": [
+          "Je cherche le verbe et le moment : laver, demain.",
+          "Je garde tout l'infinitif : laver.",
+          "Avec tu, la fin du futur est as.",
+          "J'écris : laveras."
+        ],
+        "resultat": "laveras"
+      },
+      "jumeau_id": "ACC-N4-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0042",
+      "famille_id": "ACC-N4-F21",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elle (voler)",
+      "reponses_acceptees": [
+        "volera"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "volra",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elle",
+        "infinitif": "voler",
+        "forme_juste": "volera"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, on frottera : frotter, puis a."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, vous (coller)",
+        "etapes": [
+          "Je cherche le verbe et le moment : coller, demain.",
+          "Je garde tout l'infinitif : coller.",
+          "Avec vous, la fin du futur est ez.",
+          "J'écris : collerez."
+        ],
+        "resultat": "collerez"
+      },
+      "jumeau_id": "ACC-N4-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0043",
+      "famille_id": "ACC-N4-F22",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, tu (porter) ton sac.",
+      "reponses_acceptees": [
+        "porteras"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "portras",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "tu",
+        "infinitif": "porter",
+        "forme_juste": "porteras"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, nous tracerons : tracer, puis ons."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, on (poser)",
+        "etapes": [
+          "Je cherche le verbe et le moment : poser, demain.",
+          "Je garde tout l'infinitif : poser.",
+          "Avec on, la fin du futur est a.",
+          "J'écris : posera."
+        ],
+        "resultat": "posera"
+      },
+      "jumeau_id": "ACC-N4-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0044",
+      "famille_id": "ACC-N4-F22",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, nous (marcher) longtemps.",
+      "reponses_acceptees": [
+        "marcherons"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "marchrons",
+          "erreur_type": "ACC-FUT-01"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-01"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "nous",
+        "infinitif": "marcher",
+        "forme_juste": "marcherons"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Quel verbe vois-tu, et quand se passe l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Pour ce verbe, garde tout l'infinitif, puis ajoute la fin du futur."
+        },
+        {
+          "niveau": 3,
+          "texte": "Demain, vous sonnerez : sonner, puis ez."
+        },
+        {
+          "niveau": 4,
+          "texte": "Écris l'infinitif du verbe."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, tu (cuisiner)",
+        "etapes": [
+          "Je cherche le verbe et le moment : cuisiner, demain.",
+          "Je garde tout l'infinitif : cuisiner.",
+          "Avec tu, la fin du futur est as.",
+          "J'écris : cuisineras."
+        ],
+        "resultat": "cuisineras"
+      },
+      "jumeau_id": "ACC-N4-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0045",
+      "famille_id": "ACC-N4-F23",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, ils (regarder) le film.",
+      "reponses_acceptees": [
+        "regarderont"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "regarderons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "ils",
+        "infinitif": "regarder",
+        "forme_juste": "regarderont"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous montrerons. Elles montreront."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (frotter)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : frotteront."
+        ],
+        "resultat": "frotteront"
+      },
+      "jumeau_id": "ACC-N4-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "ACC-N4-0046",
+      "famille_id": "ACC-N4-F23",
+      "competence_id": "ACC-N4",
+      "code_ref": "ACC-FUT-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T9"
+      ],
+      "consigne": "Écris le verbe au futur : Demain, elles (sauter) haut.",
+      "reponses_acceptees": [
+        "sauteront"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "sauterons",
+          "erreur_type": "ACC-FUT-02"
+        }
+      ],
+      "expose": [
+        "ACC-FUT-02"
+      ],
+      "donnees": {
+        "modele": "futur",
+        "sujet": "elles",
+        "infinitif": "sauter",
+        "forme_juste": "sauteront"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Qui fera l'action demain ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Ils et elles ont leur propre fin de verbe, différente de celle de nous. Regarde bien le sujet."
+        },
+        {
+          "niveau": 3,
+          "texte": "Nous couperons. Elles couperont."
+        },
+        {
+          "niveau": 4,
+          "texte": "Entoure le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au futur : Demain, elles (visiter)",
+        "etapes": [
+          "Je cherche le sujet : elles.",
+          "Le sujet « elles » désigne plusieurs personnes.",
+          "Avec ils ou elles, le futur se termine par ont, avec un r avant : ront.",
+          "J'écris : visiteront."
+        ],
+        "resultat": "visiteront"
+      },
+      "jumeau_id": "ACC-N4-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}

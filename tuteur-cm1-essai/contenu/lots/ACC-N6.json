@@ -1,0 +1,3671 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-lot",
+    "schema_version": 2,
+    "version_lot": "ACC-N6-expert-2",
+    "niveau": "ACC-N6",
+    "auteur": "Expert programme et pédagogie",
+    "date": "2026-12-10"
+  },
+  "exercices": [
+    {
+      "id": "ACC-N6-0001",
+      "famille_id": "ACC-N6-F01",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elles sont (arriver)",
+      "reponses_acceptees": [
+        "arrivées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "arrivée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "arrivés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chèvres sont devenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les oies sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les oies.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenues."
+        ],
+        "resultat": "revenues"
+      },
+      "jumeau_id": "ACC-N6-0002",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0002",
+      "famille_id": "ACC-N6-F01",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elles sont (aller)",
+      "reponses_acceptees": [
+        "allées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "allée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "allés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les tortues sont revenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les poules sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les poules.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sorties."
+        ],
+        "resultat": "sorties"
+      },
+      "jumeau_id": "ACC-N6-0001",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0003",
+      "famille_id": "ACC-N6-F02",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, elle est (arriver)",
+      "reponses_acceptees": [
+        "arrivée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivé",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La poule est sortie : poule est féminin, donc sortie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La tortue est (partir)",
+        "etapes": [
+          "Je cherche le sujet : la tortue.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : partie."
+        ],
+        "resultat": "partie"
+      },
+      "jumeau_id": "ACC-N6-0004",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0004",
+      "famille_id": "ACC-N6-F02",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, elle est (aller)",
+      "reponses_acceptees": [
+        "allée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La chèvre est partie : chèvre est féminin, donc partie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La poule est (devenir)",
+        "etapes": [
+          "Je cherche le sujet : la poule.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : devenue."
+        ],
+        "resultat": "devenue"
+      },
+      "jumeau_id": "ACC-N6-0003",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0005",
+      "famille_id": "ACC-N6-F03",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, ils sont (arriver)",
+      "reponses_acceptees": [
+        "arrivés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivé",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les moutons sont devenus : plusieurs moutons, donc devenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les poussins sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les poussins.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenus."
+        ],
+        "resultat": "revenus"
+      },
+      "jumeau_id": "ACC-N6-0006",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0006",
+      "famille_id": "ACC-N6-F03",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, ils sont (aller)",
+      "reponses_acceptees": [
+        "allés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les oiseaux sont revenus : plusieurs oiseaux, donc revenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les canards sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les canards.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sortis."
+        ],
+        "resultat": "sortis"
+      },
+      "jumeau_id": "ACC-N6-0005",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0007",
+      "famille_id": "ACC-N6-F04",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Elles sont (entrer)",
+      "reponses_acceptees": [
+        "entrées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "entré",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "entrée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "entrés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les poules sont sorties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les tortues sont (partir)",
+        "etapes": [
+          "Je cherche le sujet : les tortues.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : parties."
+        ],
+        "resultat": "parties"
+      },
+      "jumeau_id": "ACC-N6-0008",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0008",
+      "famille_id": "ACC-N6-F04",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Elles sont (rester)",
+      "reponses_acceptees": [
+        "restées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "resté",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "restée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "restés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les vaches sont parties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les oies sont (devenir)",
+        "etapes": [
+          "Je cherche le sujet : les oies.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : devenues."
+        ],
+        "resultat": "devenues"
+      },
+      "jumeau_id": "ACC-N6-0007",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0009",
+      "famille_id": "ACC-N6-F05",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Elle est (entrer)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "entrée",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "entré",
+          "correct": false,
+          "erreur_type": "ACC-PCE-01"
+        },
+        {
+          "id": "c",
+          "texte": "entrées",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La poule est devenue : poule est féminin, donc devenue prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La tortue est (revenir)",
+        "etapes": [
+          "Je cherche le sujet : la tortue.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : revenue."
+        ],
+        "resultat": "revenue"
+      },
+      "jumeau_id": "ACC-N6-0010",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0010",
+      "famille_id": "ACC-N6-F05",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Elle est (rester)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "resté",
+          "correct": false,
+          "erreur_type": "ACC-PCE-01"
+        },
+        {
+          "id": "b",
+          "texte": "restées",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "restée",
+          "correct": true,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La chèvre est revenue : chèvre est féminin, donc revenue prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La souris est (sortir)",
+        "etapes": [
+          "Je cherche le sujet : la souris.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : sortie."
+        ],
+        "resultat": "sortie"
+      },
+      "jumeau_id": "ACC-N6-0009",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0011",
+      "famille_id": "ACC-N6-F06",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Ils sont (entrer)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "entrée",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "entrés",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "entré",
+          "correct": false,
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les canards sont sortis : plusieurs canards, donc sortis prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les oiseaux sont (partir)",
+        "etapes": [
+          "Je cherche le sujet : les oiseaux.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : partis."
+        ],
+        "resultat": "partis"
+      },
+      "jumeau_id": "ACC-N6-0012",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0012",
+      "famille_id": "ACC-N6-F06",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 2,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Ils sont (rester)",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "restés",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "resté",
+          "correct": false,
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "id": "c",
+          "texte": "restée",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chevaux sont partis : plusieurs chevaux, donc partis prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les poussins sont (devenir)",
+        "etapes": [
+          "Je cherche le sujet : les poussins.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : devenus."
+        ],
+        "resultat": "devenus"
+      },
+      "jumeau_id": "ACC-N6-0011",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0013",
+      "famille_id": "ACC-N6-F07",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, les voisines sont (arriver) tard.",
+      "reponses_acceptees": [
+        "arrivées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "arrivée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "arrivés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les oies sont devenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les chèvres sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les chèvres.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenues."
+        ],
+        "resultat": "revenues"
+      },
+      "jumeau_id": "ACC-N6-0014",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0014",
+      "famille_id": "ACC-N6-F07",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Mes copines sont (venir) à pied.",
+      "reponses_acceptees": [
+        "venues"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venu",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "venue",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "venus",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les poules sont revenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les tortues sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les tortues.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sorties."
+        ],
+        "resultat": "sorties"
+      },
+      "jumeau_id": "ACC-N6-0013",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0015",
+      "famille_id": "ACC-N6-F08",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Tes cousines sont (tomber) dans l'herbe.",
+      "reponses_acceptees": [
+        "tombées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "tombé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "tombée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "tombés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "tombé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les vaches sont sorties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les cigognes sont (partir)",
+        "etapes": [
+          "Je cherche le sujet : les cigognes.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : parties."
+        ],
+        "resultat": "parties"
+      },
+      "jumeau_id": "ACC-N6-0016",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0016",
+      "famille_id": "ACC-N6-F08",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Les filles sont (rester) à la maison.",
+      "reponses_acceptees": [
+        "restées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "resté",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "restée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "restés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les oies sont parties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les poules sont (devenir)",
+        "etapes": [
+          "Je cherche le sujet : les poules.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : devenues."
+        ],
+        "resultat": "devenues"
+      },
+      "jumeau_id": "ACC-N6-0015",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0017",
+      "famille_id": "ACC-N6-F09",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : La voisine est (tomber) dans l'eau.",
+      "reponses_acceptees": [
+        "tombée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "tombé",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "tombé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La tortue est devenue : tortue est féminin, donc devenue prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La vache est (revenir)",
+        "etapes": [
+          "Je cherche le sujet : la vache.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : revenue."
+        ],
+        "resultat": "revenue"
+      },
+      "jumeau_id": "ACC-N6-0018",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0018",
+      "famille_id": "ACC-N6-F09",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ma cousine est (aller) au marché.",
+      "reponses_acceptees": [
+        "allée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La souris est revenue : souris est féminin, donc revenue prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La poule est (sortir)",
+        "etapes": [
+          "Je cherche le sujet : la poule.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : sortie."
+        ],
+        "resultat": "sortie"
+      },
+      "jumeau_id": "ACC-N6-0017",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0019",
+      "famille_id": "ACC-N6-F10",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : La jument est (entrer) dans la cuisine.",
+      "reponses_acceptees": [
+        "entrée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "entré",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La vache est sortie : vache est féminin, donc sortie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La chèvre est (partir)",
+        "etapes": [
+          "Je cherche le sujet : la chèvre.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : partie."
+        ],
+        "resultat": "partie"
+      },
+      "jumeau_id": "ACC-N6-0020",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0020",
+      "famille_id": "ACC-N6-F10",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ta copine est (venir) à pied.",
+      "reponses_acceptees": [
+        "venue"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venu",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La poule est partie : poule est féminin, donc partie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La vache est (devenir)",
+        "etapes": [
+          "Je cherche le sujet : la vache.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : devenue."
+        ],
+        "resultat": "devenue"
+      },
+      "jumeau_id": "ACC-N6-0019",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0021",
+      "famille_id": "ACC-N6-F11",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Les voisins sont (arriver) en retard.",
+      "reponses_acceptees": [
+        "arrivés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivé",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les lapins sont devenus : plusieurs lapins, donc devenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les chevaux sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les chevaux.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenus."
+        ],
+        "resultat": "revenus"
+      },
+      "jumeau_id": "ACC-N6-0022",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0022",
+      "famille_id": "ACC-N6-F11",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Mes cousins sont (rester) chez nous.",
+      "reponses_acceptees": [
+        "restés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "resté",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les moutons sont revenus : plusieurs moutons, donc revenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les poussins sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les poussins.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sortis."
+        ],
+        "resultat": "sortis"
+      },
+      "jumeau_id": "ACC-N6-0021",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0023",
+      "famille_id": "ACC-N6-F12",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Les chiens sont (aller) dans le jardin.",
+      "reponses_acceptees": [
+        "allés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les oiseaux sont sortis : plusieurs oiseaux, donc sortis prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les canards sont (partir)",
+        "etapes": [
+          "Je cherche le sujet : les canards.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : partis."
+        ],
+        "resultat": "partis"
+      },
+      "jumeau_id": "ACC-N6-0024",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0024",
+      "famille_id": "ACC-N6-F12",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Les lions sont (entrer) dans la cage.",
+      "reponses_acceptees": [
+        "entrés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "entré",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les lapins sont partis : plusieurs lapins, donc partis prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les moutons sont (devenir)",
+        "etapes": [
+          "Je cherche le sujet : les moutons.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : devenus."
+        ],
+        "resultat": "devenus"
+      },
+      "jumeau_id": "ACC-N6-0023",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0025",
+      "famille_id": "ACC-N6-F13",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Les chiennes sont (venir) vers nous.",
+      "reponses_acceptees": [
+        "venues"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venu",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "venue",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "venus",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les vaches sont revenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les cigognes sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les cigognes.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sorties."
+        ],
+        "resultat": "sorties"
+      },
+      "jumeau_id": "ACC-N6-0026",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0026",
+      "famille_id": "ACC-N6-F13",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Les lionnes sont (aller) à la rivière.",
+      "reponses_acceptees": [
+        "allées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "allée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "allés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les tortues sont devenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les poules sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les poules.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenues."
+        ],
+        "resultat": "revenues"
+      },
+      "jumeau_id": "ACC-N6-0025",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0027",
+      "famille_id": "ACC-N6-F14",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Les tantes sont (arriver) en voiture.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "arrivée",
+          "correct": false,
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "id": "b",
+          "texte": "arrivés",
+          "correct": false,
+          "erreur_type": "ACC-PCE-01"
+        },
+        {
+          "id": "c",
+          "texte": "arrivées",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "d",
+          "texte": "arrivé",
+          "correct": false,
+          "erreur_type": "ACC-PCE-03"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02",
+        "ACC-PCE-01",
+        "ACC-PCE-03"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les cigognes sont sorties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les vaches sont (partir)",
+        "etapes": [
+          "Je cherche le sujet : les vaches.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : parties."
+        ],
+        "resultat": "parties"
+      },
+      "jumeau_id": "ACC-N6-0028",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0028",
+      "famille_id": "ACC-N6-F14",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 3,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Mes sœurs sont (entrer) dans la classe.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "entré",
+          "correct": false,
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "id": "b",
+          "texte": "entrées",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "entrés",
+          "correct": false,
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chèvres sont parties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les tortues sont (devenir)",
+        "etapes": [
+          "Je cherche le sujet : les tortues.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : devenues."
+        ],
+        "resultat": "devenues"
+      },
+      "jumeau_id": "ACC-N6-0027",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0029",
+      "famille_id": "ACC-N6-F15",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Samedi, mes tantes sont (venir) très tôt.",
+      "reponses_acceptees": [
+        "venues"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venu",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "venue",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "venus",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les vaches sont devenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les cigognes sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les cigognes.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenues."
+        ],
+        "resultat": "revenues"
+      },
+      "jumeau_id": "ACC-N6-0030",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0030",
+      "famille_id": "ACC-N6-F15",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier soir, les louves sont (rester) près de la rivière.",
+      "reponses_acceptees": [
+        "restées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "resté",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "restée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "restés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les oies sont revenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les chèvres sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les chèvres.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sorties."
+        ],
+        "resultat": "sorties"
+      },
+      "jumeau_id": "ACC-N6-0029",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0031",
+      "famille_id": "ACC-N6-F16",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, la lionne est (tomber) du rocher.",
+      "reponses_acceptees": [
+        "tombée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "tombé",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "tombé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La tortue est sortie : tortue est féminin, donc sortie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La vache est (partir)",
+        "etapes": [
+          "Je cherche le sujet : la vache.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : partie."
+        ],
+        "resultat": "partie"
+      },
+      "jumeau_id": "ACC-N6-0032",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0032",
+      "famille_id": "ACC-N6-F16",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, ma sœur est (arriver) avant tout le monde.",
+      "reponses_acceptees": [
+        "arrivée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivé",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La souris est partie : souris est féminin, donc partie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La tortue est (devenir)",
+        "etapes": [
+          "Je cherche le sujet : la tortue.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : devenue."
+        ],
+        "resultat": "devenue"
+      },
+      "jumeau_id": "ACC-N6-0031",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0033",
+      "famille_id": "ACC-N6-F17",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Samedi, les oncles sont (venir) en voiture.",
+      "reponses_acceptees": [
+        "venus"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venu",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chevaux sont devenus : plusieurs chevaux, donc devenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les lapins sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les lapins.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenus."
+        ],
+        "resultat": "revenus"
+      },
+      "jumeau_id": "ACC-N6-0034",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0034",
+      "famille_id": "ACC-N6-F17",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, les loups sont (entrer) dans la grange.",
+      "reponses_acceptees": [
+        "entrés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "entré",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les poussins sont revenus : plusieurs poussins, donc revenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les moutons sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les moutons.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sortis."
+        ],
+        "resultat": "sortis"
+      },
+      "jumeau_id": "ACC-N6-0033",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0035",
+      "famille_id": "ACC-N6-F18",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, les ânesses sont (aller) dans le pré.",
+      "reponses_acceptees": [
+        "allées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "allée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "allés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chèvres sont sorties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les oies sont (partir)",
+        "etapes": [
+          "Je cherche le sujet : les oies.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : parties."
+        ],
+        "resultat": "parties"
+      },
+      "jumeau_id": "ACC-N6-0036",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0036",
+      "famille_id": "ACC-N6-F18",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ce matin, tes copines sont (tomber) sur le chemin.",
+      "reponses_acceptees": [
+        "tombées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "tombé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "tombée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "tombés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "tombé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les tortues sont parties : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les cigognes sont (devenir)",
+        "etapes": [
+          "Je cherche le sujet : les cigognes.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : devenues."
+        ],
+        "resultat": "devenues"
+      },
+      "jumeau_id": "ACC-N6-0035",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0037",
+      "famille_id": "ACC-N6-F19",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Samedi, les garçons sont (rester) à la maison.",
+      "reponses_acceptees": [
+        "restés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "resté",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les oiseaux sont devenus : plusieurs oiseaux, donc devenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les canards sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les canards.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenus."
+        ],
+        "resultat": "revenus"
+      },
+      "jumeau_id": "ACC-N6-0038",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0038",
+      "famille_id": "ACC-N6-F19",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 4,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier soir, les frères sont (arriver) après nous.",
+      "reponses_acceptees": [
+        "arrivés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "arrivé",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "arrivé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les lapins sont revenus : plusieurs lapins, donc revenus prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les chevaux sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les chevaux.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sortis."
+        ],
+        "resultat": "sortis"
+      },
+      "jumeau_id": "ACC-N6-0037",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0039",
+      "famille_id": "ACC-N6-F20",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Hier, la louve est (venir) près de nous.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "venue",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "venu",
+          "correct": false,
+          "erreur_type": "ACC-PCE-01"
+        },
+        {
+          "id": "c",
+          "texte": "venues",
+          "correct": false,
+          "erreur_type": null
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La vache est revenue : vache est féminin, donc revenue prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La chèvre est (sortir)",
+        "etapes": [
+          "Je cherche le sujet : la chèvre.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : sortie."
+        ],
+        "resultat": "sortie"
+      },
+      "jumeau_id": "ACC-N6-0040",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0040",
+      "famille_id": "ACC-N6-F20",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 4,
+      "type": "qcm",
+      "gabarit": "qcm_texte",
+      "usages": [
+        "entrainement",
+        "validation"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Choisis la bonne forme du verbe au passé composé : Ce matin, la tante est (entrer) dans la cuisine.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "entrées",
+          "correct": false,
+          "erreur_type": null
+        },
+        {
+          "id": "b",
+          "texte": "entrée",
+          "correct": true,
+          "erreur_type": null
+        },
+        {
+          "id": "c",
+          "texte": "entré",
+          "correct": false,
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "entré",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La poule est revenue : poule est féminin, donc revenue prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La tortue est (sortir)",
+        "etapes": [
+          "Je cherche le sujet : la tortue.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : sortie."
+        ],
+        "resultat": "sortie"
+      },
+      "jumeau_id": "ACC-N6-0039",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0041",
+      "famille_id": "ACC-N6-F21",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elles sont (venir)",
+      "reponses_acceptees": [
+        "venues"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venu",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "venue",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "venus",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les cigognes sont devenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les vaches sont (revenir)",
+        "etapes": [
+          "Je cherche le sujet : les vaches.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : revenues."
+        ],
+        "resultat": "revenues"
+      },
+      "jumeau_id": "ACC-N6-0042",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0042",
+      "famille_id": "ACC-N6-F21",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-03",
+      "difficulte": 2,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Hier, elles sont (tomber)",
+      "reponses_acceptees": [
+        "tombées"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "tombé",
+          "erreur_type": "ACC-PCE-03"
+        },
+        {
+          "valeur": "tombée",
+          "erreur_type": "ACC-PCE-02"
+        },
+        {
+          "valeur": "tombés",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-03",
+        "ACC-PCE-02",
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "tombé",
+        "sujet_genre": "f",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "De qui parle la phrase ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, pose deux questions : quel genre ? quel nombre ?"
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chèvres sont revenues : féminin et plusieurs, donc e et s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les oies sont (sortir)",
+        "etapes": [
+          "Je cherche le sujet : les oies.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : sorties."
+        ],
+        "resultat": "sorties"
+      },
+      "jumeau_id": "ACC-N6-0041",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0043",
+      "famille_id": "ACC-N6-F22",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : La fille est (rester) à la maison.",
+      "reponses_acceptees": [
+        "restée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "resté",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "resté",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La souris est sortie : souris est féminin, donc sortie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La poule est (partir)",
+        "etapes": [
+          "Je cherche le sujet : la poule.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : partie."
+        ],
+        "resultat": "partie"
+      },
+      "jumeau_id": "ACC-N6-0044",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0044",
+      "famille_id": "ACC-N6-F22",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-01",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Ta tante est (aller) au marché.",
+      "reponses_acceptees": [
+        "allée"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "allé",
+          "erreur_type": "ACC-PCE-01"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-01"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "allé",
+        "sujet_genre": "f",
+        "sujet_nombre": "s"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Le sujet est-il masculin ou féminin ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est féminin."
+        },
+        {
+          "niveau": 3,
+          "texte": "La chèvre est sortie : chèvre est féminin, donc sortie prend un e."
+        },
+        {
+          "niveau": 4,
+          "texte": "Cherche le sujet et son genre."
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : La souris est (partir)",
+        "etapes": [
+          "Je cherche le sujet : la souris.",
+          "Quel genre ? féminin, donc le participe prend un e.",
+          "Quel nombre ? un seul, donc le participe ne prend pas de s.",
+          "J'écris : partie."
+        ],
+        "resultat": "partie"
+      },
+      "jumeau_id": "ACC-N6-0043",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "ACC-N6-0045",
+      "famille_id": "ACC-N6-F23",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Les garçons sont (tomber) dans l'herbe.",
+      "reponses_acceptees": [
+        "tombés"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "tombé",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "tombé",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les canards sont partis : plusieurs canards, donc partis prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les chevaux sont (devenir)",
+        "etapes": [
+          "Je cherche le sujet : les chevaux.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : devenus."
+        ],
+        "resultat": "devenus"
+      },
+      "jumeau_id": "ACC-N6-0046",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ACC-N6-0046",
+      "famille_id": "ACC-N6-F23",
+      "competence_id": "ACC-N6",
+      "code_ref": "ACC-PCE-02",
+      "difficulte": 3,
+      "type": "saisie_libre",
+      "gabarit": "saisie_texte",
+      "usages": [
+        "decouverte",
+        "entrainement"
+      ],
+      "themes": [
+        "T10"
+      ],
+      "consigne": "Écris le verbe au passé composé : Mes frères sont (venir) à pied.",
+      "reponses_acceptees": [
+        "venus"
+      ],
+      "tolerances": {
+        "casse": true,
+        "espaces": true,
+        "accents": false,
+        "decimal": true
+      },
+      "mauvaises_reponses": [
+        {
+          "valeur": "venu",
+          "erreur_type": "ACC-PCE-02"
+        }
+      ],
+      "expose": [
+        "ACC-PCE-02"
+      ],
+      "donnees": {
+        "modele": "passe_compose_etre",
+        "participe": "venu",
+        "sujet_genre": "m",
+        "sujet_nombre": "p"
+      },
+      "aides": [
+        {
+          "niveau": 1,
+          "texte": "Combien sont-ils à faire l'action ?"
+        },
+        {
+          "niveau": 2,
+          "texte": "Avec être, vérifie si le sujet est au pluriel."
+        },
+        {
+          "niveau": 3,
+          "texte": "Les chevaux sont sortis : plusieurs chevaux, donc sortis prend un s."
+        },
+        {
+          "niveau": 4,
+          "texte": "Compte : un seul ou plusieurs ?"
+        }
+      ],
+      "exemple_travaille": {
+        "enonce": "Écris le verbe au passé composé : Les lapins sont (partir)",
+        "etapes": [
+          "Je cherche le sujet : les lapins.",
+          "Quel genre ? masculin, donc le participe ne prend pas de e.",
+          "Quel nombre ? plusieurs, donc le participe prend un s.",
+          "J'écris : partis."
+        ],
+        "resultat": "partis"
+      },
+      "jumeau_id": "ACC-N6-0045",
+      "statut_contenu": "valide",
+      "validation": {
+        "par": "expert",
+        "date": "2026-12-09"
+      }
+    }
+  ]
+}

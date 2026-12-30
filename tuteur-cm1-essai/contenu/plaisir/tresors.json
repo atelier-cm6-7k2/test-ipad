@@ -1,0 +1,900 @@
+[
+ {
+  "id": "T01",
+  "categorie": "Terre et voyages",
+  "titre": "La tour Eiffel change de taille",
+  "texte": "La tour Eiffel est faite surtout de fer. Ce métal s’allonge un peu quand il fait chaud et se resserre quand il fait froid. La tour change donc de taille avec les saisons, mais personne ne le voit.",
+  "source": {
+   "titre": "Why does the Eiffel Tower change size? (3 février 2021)",
+   "auteur_organisme": "Société d’Exploitation de la Tour Eiffel (site officiel toureiffel.paris)",
+   "reference": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Pourquoi la tour Eiffel change-t-elle de taille ?",
+   "auteur_organisme": "Nathalie Mayer, Futura Sciences",
+   "reference": "https://www.futura-sciences.com/planete/questions-reponses/monuments-tour-eiffel-change-t-elle-taille-12124/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Pourquoi la tour Eiffel change-t-elle un peu de taille ?",
+   "reponses": [
+    "Le fer s’allonge au chaud et se resserre au froid",
+    "On la démonte chaque hiver",
+    "Le vent la pousse vers le haut"
+   ],
+   "bonne_reponse": "Le fer s’allonge au chaud et se resserre au froid",
+   "explication": "Le fer s’allonge à la chaleur. Au soleil, le sommet penche un peu, du côté de l’ombre."
+  },
+  "illustration": "Une tour en triangle marron au centre, un soleil jaune à gauche et un flocon bleu à droite.",
+  "verification": "fait lu dans la source (fer puddlé, allongement au chaud, resserrement au froid, changement invisible, sommet qui s’écarte du soleil : site officiel ; fer puddlé, variation selon les saisons : Futura Sciences). Aucun chiffre : les sources se contredisent (quelques millimètres pour le site officiel, 4 à 8 cm pour la Ville de Paris, jusqu’à 10 à 20 cm pour Futura Sciences)."
+ },
+ {
+  "id": "T02",
+  "categorie": "Nature et animaux",
+  "titre": "La pieuvre a trois cœurs",
+  "texte": "La pieuvre a trois cœurs. Deux cœurs envoient le sang vers les branchies, qui prennent l’oxygène dans l’eau. Le troisième cœur pousse ensuite le sang dans tout le reste du corps.",
+  "source": {
+   "titre": "Eight Strange and Wonderful Facts About Octopuses",
+   "auteur_organisme": "Shedd Aquarium (Chicago)",
+   "reference": "https://www.sheddaquarium.org/stories/eight-strange-and-wonderful-facts-about-octopuses",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "An Ode to the Octopus",
+   "auteur_organisme": "National Aquarium (Baltimore)",
+   "reference": "https://aqua.org/stories/2020-10-08-an-ode-to-the-octopus",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "De quelle couleur est le sang de la pieuvre ?",
+   "reponses": [
+    "Rouge",
+    "Bleu",
+    "Vert"
+   ],
+   "bonne_reponse": "Bleu",
+   "explication": "Bleu ! Son sang contient du cuivre, alors que le nôtre contient du fer."
+  },
+  "illustration": "Une pieuvre violette toute ronde, avec huit bras ondulés et trois petits cœurs roses, sur fond bleu clair.",
+  "verification": "fait lu dans la source (les deux sources, texte et explication)."
+ },
+ {
+  "id": "T03",
+  "categorie": "Histoire et inventions",
+  "titre": "Un alphabet inventé à 15 ans",
+  "texte": "Louis Braille est né en 1809, près de Paris. Il était aveugle. À 15 ans, il invente un alphabet fait de petits points en relief. On le lit en touchant le papier du bout des doigts.",
+  "source": {
+   "titre": "How Louis Braille revolutionized a writing system—despite efforts to stop him",
+   "auteur_organisme": "Mary Winston Nicklin, National Geographic",
+   "reference": "https://www.nationalgeographic.com/history/article/louis-braille-writing-system-creator",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "How Louis Braille Invented a Reading and Writing System for the Blind",
+   "auteur_organisme": "Dave Roos, History.com",
+   "reference": "https://www.history.com/articles/louis-braille-reading-writing-system-blind",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Combien de points, au plus, forment une lettre en braille ?",
+   "reponses": [
+    "6",
+    "12",
+    "26"
+   ],
+   "bonne_reponse": "6",
+   "explication": "Six points, rangés en deux colonnes de trois. Chaque lettre en utilise une partie."
+  },
+  "illustration": "Un rectangle beige avec six ronds marron en deux colonnes de trois, et le contour bleu d’une main.",
+  "verification": "fait lu dans la source (âge, 1809, près de Paris, lecture avec les mains : National Geographic ; aveugle, six points : History.com)."
+ },
+ {
+  "id": "T04",
+  "categorie": "Mots et langues",
+  "titre": "Le mot robot vient du tchèque",
+  "texte": "Le mot « robot » vient de la langue tchèque. Un écrivain cherchait un nom pour les aides du futur de sa pièce de théâtre. Son frère, peintre, lui a proposé « robot », tiré de « robota ».",
+  "source": {
+   "titre": "Robot (encyclopédie)",
+   "auteur_organisme": "Larousse",
+   "reference": "https://www.larousse.fr/encyclopedie/divers/robot/88768",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "ROBOT - the most famous Czech word celebrates 100 years",
+   "auteur_organisme": "Ambassade de la République tchèque à Ottawa",
+   "reference": "https://mzv.gov.cz/ottawa/en/news_and_events/robot_the_most_famous_czech_word.html",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Que voulait dire « robota » en tchèque ?",
+   "reponses": [
+    "Un travail forcé",
+    "Une machine à laver",
+    "Un ami en métal"
+   ],
+   "bonne_reponse": "Un travail forcé",
+   "explication": "Robota voulait dire travail forcé, une sorte de corvée."
+  },
+  "illustration": "Un robot carré gris avec deux yeux ronds jaunes et une antenne, sur fond bleu clair.",
+  "verification": "fait lu dans la source (étymologie : Larousse ; frère peintre, « aides du futur » : ambassade). Année non citée : 1920 ou 1921 selon les sources."
+ },
+ {
+  "id": "T05",
+  "categorie": "Sciences et maths",
+  "titre": "Vénus, la planète qui tourne lentement",
+  "texte": "Vénus tourne très lentement sur elle-même : un tour complet dure environ 243 jours terrestres. Pour faire le tour du Soleil, il lui faut 225 jours. Son tour sur elle-même est donc plus long que son année !",
+  "source": {
+   "titre": "All About Venus",
+   "auteur_organisme": "NASA Space Place",
+   "reference": "https://spaceplace.nasa.gov/all-about-venus/",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Venus Facts",
+   "auteur_organisme": "NASA Science",
+   "reference": "https://science.nasa.gov/venus/facts",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Sur Vénus, de quel côté le Soleil se lève-t-il ?",
+   "reponses": [
+    "À l’est, comme chez nous",
+    "À l’ouest"
+   ],
+   "bonne_reponse": "À l’ouest",
+   "explication": "À l’ouest ! Vénus tourne dans le sens inverse de la Terre."
+  },
+  "illustration": "Une planète jaune pâle au centre, un grand soleil orange à droite et une flèche courbe grise autour.",
+  "verification": "fait lu dans la source (environ 243 jours, 225 jours : NASA Space Place et NASA Science ; sens de rotation inverse, Soleil levé à l’ouest : NASA Space Place)."
+ },
+ {
+  "id": "T06",
+  "categorie": "Terre et voyages",
+  "titre": "La mer où l’on flotte",
+  "texte": "L’eau de la mer Morte est beaucoup plus salée que celle de l’océan. Ce sel rend l’eau plus dense : elle porte le corps. On y flotte sans effort, comme sur un matelas.",
+  "source": {
+   "titre": "JetStream Max: \"A Funny Bath\" - The Dead Sea",
+   "auteur_organisme": "NOAA (agence océanique et atmosphérique des États-Unis)",
+   "reference": "https://www.noaa.gov/jetstream/dead-max",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Dead Sea – Climate and hydrology",
+   "auteur_organisme": "Encyclopædia Britannica",
+   "reference": "https://www.britannica.com/place/Dead-Sea/Climate-and-hydrology",
+   "date_consultation": "2026-12-09"
+  },
+  "question": {
+   "enonce": "Pourquoi est-il difficile de nager dans la mer Morte ?",
+   "reponses": [
+    "On flotte trop bien",
+    "L’eau est gelée",
+    "Il y a trop de poissons"
+   ],
+   "bonne_reponse": "On flotte trop bien",
+   "explication": "On flotte trop bien pour nager. Et aucun poisson n’y vit : l’eau est trop salée."
+  },
+  "illustration": "Une étendue d’eau turquoise, des cristaux de sel blancs sur le bord et un soleil jaune.",
+  "verification": "fait lu dans la source (sel, flottaison, nage difficile : NOAA ; aucun poisson : Britannica)."
+ },
+ {
+  "id": "T07",
+  "categorie": "Nature et animaux",
+  "titre": "Les abeilles dansent pour se parler",
+  "texte": "Quand une abeille trouve des fleurs, elle rentre à la ruche et danse. Elle dessine un huit. L’angle de sa danse montre la direction des fleurs. Sa durée montre si elles sont loin.",
+  "source": {
+   "titre": "The Honey Bee Dance Language (AG-646)",
+   "auteur_organisme": "David Tarpy et Jennifer Keller, NC State Extension, Université d’État de Caroline du Nord",
+   "reference": "https://content.ces.ncsu.edu/honey-bee-dance-language",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Bee Waggle Dance - Introduction",
+   "auteur_organisme": "Ask A Biologist, Arizona State University",
+   "reference": "https://askabiologist.asu.edu/games-sims/bee-dance-game/introduction.html",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Dehors, sur quoi l’abeille se repère-t-elle pour garder la bonne direction ?",
+   "reponses": [
+    "Le Soleil",
+    "La Lune",
+    "Les nuages"
+   ],
+   "bonne_reponse": "Le Soleil",
+   "explication": "Le Soleil. Elle vole en gardant, par rapport à lui, le même angle que dans sa danse."
+  },
+  "illustration": "Une abeille jaune et noire au-dessus d’un huit en pointillés, avec une fleur rose à côté.",
+  "verification": "fait lu dans la source (huit, durée et distance : NC State ; direction, angle, Soleil : Arizona State University)."
+ },
+ {
+  "id": "T08",
+  "categorie": "Histoire et inventions",
+  "titre": "Deux prix Nobel pour Marie Curie",
+  "texte": "Marie Curie est née en Pologne en 1867. Elle part étudier à Paris. En 1903, elle reçoit le prix Nobel de physique. En 1911, elle en reçoit un second, en chimie.",
+  "source": {
+   "titre": "Marie Curie – Facts (Prix Nobel de physique 1903)",
+   "auteur_organisme": "Nobel Prize Outreach, NobelPrize.org",
+   "reference": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Marie Curie – Biographical",
+   "auteur_organisme": "Nobel Prize Outreach, NobelPrize.org",
+   "reference": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Avant Marie Curie, quelqu’un avait-il déjà reçu deux prix Nobel ?",
+   "reponses": [
+    "Oui",
+    "Non"
+   ],
+   "bonne_reponse": "Non",
+   "explication": "Non. Elle a été la toute première personne à en recevoir deux."
+  },
+  "illustration": "Deux médailles rondes dorées côte à côte sur un ruban bleu, à côté d’un petit flacon gris.",
+  "verification": "fait lu dans la source (naissance, Paris, 1903, 1911 : les deux sources ; première personne avec deux prix : page Facts)."
+ },
+ {
+  "id": "T09",
+  "categorie": "Mots et langues",
+  "titre": "Le pantalon vient du théâtre",
+  "texte": "Pantalone est un personnage comique du théâtre italien : un marchand de Venise. Les jambes de son costume tombaient jusque sur ses pieds. Son nom a donné notre mot « pantalon ».",
+  "source": {
+   "titre": "Pantalon (9e édition, 2024)",
+   "auteur_organisme": "Dictionnaire de l’Académie française",
+   "reference": "https://dictionnaire-academie.fr/article/A9P0346-A",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Pantaloon",
+   "auteur_organisme": "Encyclopædia Britannica",
+   "reference": "https://www.britannica.com/topic/Pantaloon",
+   "date_consultation": "2026-12-12"
+  },
+  "question": {
+   "enonce": "Au départ, « Pantalon », c’était quoi ?",
+   "reponses": [
+    "Le nom d’un personnage de théâtre",
+    "Un tissu très solide",
+    "Une ville d’Italie"
+   ],
+   "bonne_reponse": "Le nom d’un personnage de théâtre",
+   "explication": "Un personnage ! Son nom est arrivé en France avec les troupes italiennes venues jouer."
+  },
+  "illustration": "Un pantalon rouge sur un cintre gris, devant un rideau de théâtre jaune.",
+  "verification": "fait lu dans la source (personnage, costume, origine du mot : Académie française ; marchand de Venise, arrivée en France avec les troupes : Britannica)."
+ },
+ {
+  "id": "T10",
+  "categorie": "Sciences et maths",
+  "titre": "Pourquoi 60 minutes dans une heure ?",
+  "texte": "Il y a très longtemps, les Babyloniens comptaient par paquets de 60, et pas de 10. Nous avons gardé cette façon de compter pour le temps : 60 secondes font une minute, 60 minutes une heure.",
+  "source": {
+   "titre": "Sexagesimal number system",
+   "auteur_organisme": "Encyclopædia Britannica",
+   "reference": "https://www.britannica.com/science/sexagesimal-number-system",
+   "date_consultation": "2026-12-12"
+  },
+  "source_complementaire": {
+   "titre": "Keeping Time: Why 60 Minutes?",
+   "auteur_organisme": "Robert Coolman, Live Science",
+   "reference": "https://www.livescience.com/44964-why-60-minutes-in-an-hour.html",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Un degré d’angle se partage en combien de « minutes d’angle » ?",
+   "reponses": [
+    "60",
+    "100",
+    "360"
+   ],
+   "bonne_reponse": "60",
+   "explication": "60. Ces minutes servent encore à repérer un lieu sur la Terre ou une étoile dans le ciel."
+  },
+  "illustration": "Une horloge ronde bleue aux aiguilles noires, avec le nombre 60 écrit en orange au centre.",
+  "verification": "fait lu dans la source (base 60 des Babyloniens, temps : Britannica et Wolfram MathWorld https://mathworld.wolfram.com/Sexagesimal.html ; degré partagé en 60 minutes, usage pour les lieux et les étoiles : Live Science). Date et raison du choix de 60 non citées : incertaines selon Britannica."
+ },
+ {
+  "id": "T11",
+  "categorie": "Terre et voyages",
+  "titre": "Un canal entre deux mers",
+  "texte": "Au 17e siècle, on creuse le canal du Midi, de Toulouse à la mer Méditerranée. Relié à d’autres voies d’eau, il permet d’aller en bateau de l’océan Atlantique à la Méditerranée, à travers la France.",
+  "source": {
+   "titre": "Canal du Midi",
+   "auteur_organisme": "Ministère de la Culture, DRAC Occitanie",
+   "reference": "https://www.culture.gouv.fr/Regions/Drac-Occitanie/La-Drac/La-Drac-et-ses-services/Patrimoines-et-architecture/Patrimoine-mondial-en-region/Canal-du-Midi",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Canal du Midi (liste du patrimoine mondial, n° 770)",
+   "auteur_organisme": "UNESCO, Centre du patrimoine mondial",
+   "reference": "https://whc.unesco.org/fr/list/770/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Le canal du Midi aide à relier quelles eaux ?",
+   "reponses": [
+    "L’océan Atlantique et la mer Méditerranée",
+    "La mer du Nord et la Manche",
+    "Deux lacs de montagne"
+   ],
+   "bonne_reponse": "L’océan Atlantique et la mer Méditerranée",
+   "explication": "L’Atlantique et la Méditerranée. Les travaux du canal ont duré de 1667 à 1694."
+  },
+  "illustration": "Un ruban d’eau bleu qui serpente entre deux grandes zones bleues à gauche et à droite, avec un petit bateau marron et trois arbres ronds verts au bord.",
+  "verification": "fait lu dans la source (1667 à 1694, liaison Méditerranée-Atlantique : Ministère de la Culture ; Toulouse à la Méditerranée, canal relié à d’autres voies d’eau : UNESCO)."
+ },
+ {
+  "id": "T12",
+  "categorie": "Nature et animaux",
+  "titre": "Le papa manchot garde l’œuf",
+  "texte": "Chez le manchot empereur, en Antarctique, c’est le père qui garde l’œuf. Il le pose sur ses pattes et le couvre d’un pli de peau. Pendant ce temps, la mère part en mer.",
+  "source": {
+   "titre": "Emperor penguin breeding cycle",
+   "auteur_organisme": "Australian Antarctic Division, gouvernement australien",
+   "reference": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Emperor penguin",
+   "auteur_organisme": "Encyclopædia Britannica",
+   "reference": "https://www.britannica.com/animal/emperor-penguin",
+   "date_consultation": "2026-12-12"
+  },
+  "question": {
+   "enonce": "Pourquoi le manchot empereur ne fait-il pas de nid ?",
+   "reponses": [
+    "Sur la glace, il n’y a rien pour en construire",
+    "Il n’aime pas les nids",
+    "Il dort toujours debout"
+   ],
+   "bonne_reponse": "Sur la glace, il n’y a rien pour en construire",
+   "explication": "Il n’y a rien pour bâtir un nid. Les pattes du père le remplacent."
+  },
+  "illustration": "Un manchot noir et blanc debout, un œuf blanc posé sur ses pattes, sur une bande de glace bleu clair.",
+  "verification": "fait lu dans la source (père qui garde l’œuf sur ses pattes sous un pli de peau, pas de matériaux pour un nid : Australian Antarctic Division ; incubation par le mâle seul, Antarctique, femelle qui part vers la mer : Britannica)."
+ },
+ {
+  "id": "T13",
+  "categorie": "Histoire et inventions",
+  "titre": "Quatre adolescents découvrent une grotte peinte",
+  "texte": "Le 12 septembre 1940, en Dordogne, quatre adolescents explorent un trou dans une colline. Ils découvrent une grotte couverte de peintures d’animaux, faites à la Préhistoire : c’est la grotte de Lascaux.",
+  "source": {
+   "titre": "La grotte de Lascaux nous émerveille depuis 80 ans !",
+   "auteur_organisme": "Ministère de la Culture, DRAC Nouvelle-Aquitaine",
+   "reference": "https://www.culture.gouv.fr/regions/DRAC-Nouvelle-Aquitaine/Actualites/La-grotte-de-Lascaux-nous-emerveille-depuis-80-ans",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "La grotte de Lascaux",
+   "auteur_organisme": "Emma Groeneveld, World History Encyclopedia (trad. Babeth Étiève-Cartwright)",
+   "reference": "https://www.worldhistory.org/trans/fr/1-15133/la-grotte-de-lascaux/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Quel animal est peint le plus souvent dans la grotte de Lascaux ?",
+   "reponses": [
+    "Le cheval",
+    "Le chat",
+    "Le poisson"
+   ],
+   "bonne_reponse": "Le cheval",
+   "explication": "Le cheval. On y voit aussi des cerfs, des bisons et des aurochs."
+  },
+  "illustration": "Un cheval simple aux contours ocre sur un fond de roche beige, avec quelques points noirs autour.",
+  "verification": "fait lu dans la source (12 septembre 1940, quatre adolescents, animaux, Préhistoire : Ministère de la Culture ; Dordogne, colline, cheval le plus peint, cerfs, bisons, aurochs : World History Encyclopedia). Écartés : l’histoire du chien (versions différentes) et l’âge exact des peintures (dates différentes selon les sources)."
+ },
+ {
+  "id": "T14",
+  "categorie": "Mots et langues",
+  "titre": "Kayak, un mot venu des Inuits",
+  "texte": "Le mot « kayak » vient de la langue des Inuits. Au départ, c’était un petit bateau pour une seule personne, fait d’un cadre en bois couvert de peaux d’animaux.",
+  "source": {
+   "titre": "Kayak",
+   "auteur_organisme": "Dictionnaire Larousse",
+   "reference": "https://www.larousse.fr/dictionnaires/francais/kayak",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Palindrome (Grand dictionnaire terminologique)",
+   "auteur_organisme": "Office québécois de la langue française",
+   "reference": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8357281/palindrome",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Lis le mot « kayak » à l’envers. Que remarques-tu ?",
+   "reponses": [
+    "C’est le même mot",
+    "Ça donne un autre mot",
+    "Il manque une lettre"
+   ],
+   "bonne_reponse": "C’est le même mot",
+   "explication": "C’est le même mot ! Un mot qui se lit pareil dans les deux sens est un palindrome."
+  },
+  "illustration": "Un kayak marron vu de côté sur une vague bleue, avec une pagaie jaune posée en travers.",
+  "verification": "fait lu dans la source (origine inuite, bateau pour une personne, cadre en bois et peaux : Larousse ; peaux d’animaux : Dictionary.com, https://www.dictionary.com/browse/kayak ; définition du palindrome : OQLF)."
+ },
+ {
+  "id": "T15",
+  "categorie": "Sciences et maths",
+  "titre": "La Lune, toujours la même face",
+  "texte": "La Lune tourne autour de la Terre. Elle tourne aussi sur elle-même, et les deux tours durent le même temps. Résultat : depuis la Terre, on voit toujours la même face de la Lune.",
+  "source": {
+   "titre": "Top Moon Questions",
+   "auteur_organisme": "NASA Science",
+   "reference": "https://science.nasa.gov/moon/top-moon-questions/",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Moon",
+   "auteur_organisme": "NASA Glenn Research Center (Beginner’s Guide to Aeronautics)",
+   "reference": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/moon/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Combien de temps met la Lune pour faire un tour sur elle-même ?",
+   "reponses": [
+    "Environ 27 jours",
+    "Un jour",
+    "Un an"
+   ],
+   "bonne_reponse": "Environ 27 jours",
+   "explication": "Environ 27 jours : c’est aussi le temps qu’elle met pour faire le tour de la Terre."
+  },
+  "illustration": "Une Terre bleue au centre, une Lune grise sur un cercle en pointillés autour, avec une petite tache jaune toujours tournée vers la Terre.",
+  "verification": "fait lu dans la source (même durée pour le tour sur elle-même et le tour de la Terre, même face tournée vers nous, 27,3 jours pour une révolution : NASA Science, page relue à l’adresse définitive le 12/12/2026 ; 27,3 jours, rotation, une face toujours vers la Terre : NASA Glenn)."
+ },
+ {
+  "id": "T16",
+  "categorie": "Terre et voyages",
+  "titre": "Une file de volcans en Auvergne",
+  "texte": "À l’ouest de Clermont-Ferrand, environ 80 volcans s’alignent sur une trentaine de kilomètres : c’est la chaîne des Puys. Depuis 2018, ce paysage est inscrit au patrimoine mondial de l’UNESCO.",
+  "source": {
+   "titre": "Patrimoine mondial de l’Unesco : une victoire volcanique (6 juillet 2018)",
+   "auteur_organisme": "Ministère de la Culture",
+   "reference": "https://www.culture.gouv.fr/actualites/Patrimoine-mondial-de-l-Unesco-une-victoire-volcanique",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Haut lieu tectonique Chaîne des Puys - faille de Limagne (n° 1434)",
+   "auteur_organisme": "UNESCO, Centre du patrimoine mondial",
+   "reference": "https://whc.unesco.org/fr/list/1434/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Un volcan de la chaîne des Puys a donné son nom à un département. Lequel ?",
+   "reponses": [
+    "Le puy de Dôme",
+    "Le mont Blanc",
+    "Le Vésuve"
+   ],
+   "bonne_reponse": "Le puy de Dôme",
+   "explication": "Le puy de Dôme. C’est le plus haut volcan de la chaîne : 1 465 mètres."
+  },
+  "illustration": "Une rangée de cinq collines vertes arrondies, chacune avec un petit creux au sommet, sous un ciel bleu clair, avec une ligne marron pour le sol.",
+  "verification": "fait lu dans la source (80 volcans, environ 32 km, ouest de Clermont-Ferrand, inscription en 2018, puy de Dôme point culminant à 1 465 m et nom du département : Ministère de la Culture ; alignement des volcans, inscription 2018 : UNESCO). Écartés : l’âge des volcans et le mot « endormis », pour ne pas inquiéter."
+ },
+ {
+  "id": "T17",
+  "categorie": "Nature et animaux",
+  "titre": "Le paresseux au pelage vert",
+  "texte": "Le paresseux bouge très lentement dans les arbres. Chacun de ses poils a de petites rainures où poussent des algues. Elles donnent au pelage une teinte verte qui l’aide à se cacher dans les feuilles.",
+  "source": {
+   "titre": "Why are Sloths So Slow? And Other Sloth Facts",
+   "auteur_organisme": "Smithsonian’s National Zoo and Conservation Biology Institute",
+   "reference": "https://www.nationalzoo.si.edu/node/11358",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Linne’s Two-toed Sloth",
+   "auteur_organisme": "Denver Zoo",
+   "reference": "https://denverzoo.org/animals/linnes-two-toed-sloth/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "À quoi sert la couleur verte du pelage du paresseux ?",
+   "reponses": [
+    "À se cacher dans les feuilles",
+    "À avoir plus chaud",
+    "À attirer les oiseaux"
+   ],
+   "bonne_reponse": "À se cacher dans les feuilles",
+   "explication": "À se cacher. Ses poils abritent aussi un papillon de nuit qui ne vit que là."
+  },
+  "illustration": "Un paresseux brun accroché sous une branche marron, avec des taches vertes sur son pelage et trois feuilles vertes autour.",
+  "verification": "fait lu dans la source (lenteur, rainures dans chaque poil, algues, teinte verte, camouflage, papillon de nuit qui ne vit que sur le paresseux : National Zoo ; algues, rainures, camouflage : Denver Zoo)."
+ },
+ {
+  "id": "T18",
+  "categorie": "Histoire et inventions",
+  "titre": "Mary Anderson et la vitre enneigée",
+  "texte": "En 1902, à New York, Mary Anderson voit un conducteur de tramway gêné par la neige sur sa vitre. Elle imagine un balai qu’on manœuvre de l’intérieur. En 1903, elle obtient un brevet pour son invention.",
+  "source": {
+   "titre": "Mary Anderson: The Unheralded Inventor of the Windshield Wiper",
+   "auteur_organisme": "National Inventors Hall of Fame",
+   "reference": "https://www.invent.org/blog/inventors/mary-anderson-windshield-wipers",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Mary Anderson",
+   "auteur_organisme": "Encyclopedia of Alabama",
+   "reference": "https://encyclopediaofalabama.org/article/mary-anderson/",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Comment faisait-on bouger le balai de Mary Anderson ?",
+   "reponses": [
+    "Avec un levier, depuis l’intérieur",
+    "Il bougeait tout seul avec le vent",
+    "Le conducteur le tenait dehors à la main"
+   ],
+   "bonne_reponse": "Avec un levier, depuis l’intérieur",
+   "explication": "Avec un levier à l’intérieur. Dehors, le balai glissait alors sur la vitre."
+  },
+  "illustration": "Un pare-brise rectangulaire bleu clair avec des flocons blancs, et une raclette noire en arc qui balaie la vitre.",
+  "verification": "fait lu dans la source (1902, New York, tramway, neige, levier à l’intérieur qui fait glisser un balai extérieur sur la vitre, brevet de 1903 : National Inventors Hall of Fame ; levier depuis l’intérieur, brevet de 1903 : Encyclopedia of Alabama). Écartés : ce que faisait le conducteur avant l’invention (les sources diffèrent) et « première » ou « inventrice de l’essuie-glace »."
+ },
+ {
+  "id": "T19",
+  "categorie": "Mots et langues",
+  "titre": "Le chandail vient des Halles",
+  "texte": "Le mot « chandail » vient de « marchand d’ail », raccourci en « chand d’ail ». À Paris, à la fin du 19e siècle, c’était le nom du gros tricot que portaient les vendeurs du marché des Halles.",
+  "source": {
+   "titre": "Chandail (étymologie)",
+   "auteur_organisme": "CNRTL, Trésor de la langue française informatisé (CNRS)",
+   "reference": "https://www.cnrtl.fr/etymologie/chandail",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "chandail, Diccionario histórico de la lengua española",
+   "auteur_organisme": "Real Academia Española",
+   "reference": "https://www.rae.es/dhle/chandail",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Dans quelle ville le mot « chandail » est-il né ?",
+   "reponses": [
+    "Paris",
+    "Marseille",
+    "Londres"
+   ],
+   "bonne_reponse": "Paris",
+   "explication": "À Paris, aux Halles, le grand marché de la ville. Le mot est daté de 1894."
+  },
+  "illustration": "Un gros pull bleu à col roulé sur un crochet, devant trois arches grises de marché couvert, sur fond blanc.",
+  "verification": "fait lu dans la source (abréviation de « marchand d’ail », tricot porté par les vendeurs des Halles de Paris, date 1894 : CNRTL ; raccourci de « marchand d’ail », Halles de Paris, nom passé au vêtement de laine : Real Academia Española). Écartés : l’origine bretonne des marchands et l’histoire du cri « marchand d’ail » (sources non institutionnelles)."
+ },
+ {
+  "id": "T20",
+  "categorie": "Sciences et maths",
+  "titre": "Voir la Terre tourner au Panthéon",
+  "texte": "En 1851, à Paris, Léon Foucault suspend une lourde boule à un fil de 67 mètres, sous le dôme du Panthéon. En se balançant, le pendule semble changer peu à peu de direction : la preuve que la Terre tourne !",
+  "source": {
+   "titre": "Foucault et la rotation de la Terre, Comptes Rendus Physique 18 (2017), p. 520-525",
+   "auteur_organisme": "Joël Sommeria, Académie des sciences",
+   "reference": "https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.11.003.pdf",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "February 3, 1851: Léon Foucault Demonstrates That Earth Rotates",
+   "auteur_organisme": "Ernie Tretkoff, APS News (American Physical Society)",
+   "reference": "https://aps.org/apsnews/2007/02/foucault-earth-rotates",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "En février 1851, où Foucault a-t-il montré son pendule ?",
+   "reponses": [
+    "À l’Observatoire de Paris",
+    "En haut de la tour Eiffel",
+    "Sur un bateau"
+   ],
+   "bonne_reponse": "À l’Observatoire de Paris",
+   "explication": "À l’Observatoire de Paris. Un mois plus tard, il refait l’expérience en grand au Panthéon."
+  },
+  "illustration": "Un dôme gris en demi-cercle, un long fil noir terminé par une boule jaune, au-dessus d’un grand cercle gris clair.",
+  "verification": "fait lu dans la source (démonstration à l’Observatoire de Paris en février 1851, Panthéon un mois plus tard, fil de 67 m, boule lourde, plan d’oscillation qui semble tourner à cause de la rotation de la Terre : les deux sources). Écartés : le diamètre de la boule (17 cm ou 38 cm selon la source) et le lieu actuel du pendule d’origine (a changé avec le temps). La tour Eiffel, construite après 1851, sert seulement de mauvaise réponse."
+ },
+ {
+  "id": "T21",
+  "categorie": "Terre et voyages",
+  "titre": "La Grande Muraille et la Lune",
+  "texte": "On dit qu’on voit la Grande Muraille de Chine depuis la Lune. C’est faux ! Même depuis une station spatiale, elle est très difficile à voir à l’œil nu : elle a presque la couleur du sol autour.",
+  "source": {
+   "titre": "China’s Wall Less Great in View from Space (9 mai 2005)",
+   "auteur_organisme": "NASA",
+   "reference": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Great Wall",
+   "auteur_organisme": "NASA",
+   "reference": "https://www.nasa.gov/image-article/great-wall",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Comment un astronaute a-t-il pu photographier la muraille depuis la station spatiale ?",
+   "reponses": [
+    "Avec un objectif photo très puissant",
+    "Avec des lunettes de soleil",
+    "En ouvrant la fenêtre"
+   ],
+   "bonne_reponse": "Avec un objectif photo très puissant",
+   "explication": "Avec un objectif très puissant. Sans lui, la muraille est difficile, voire impossible, à voir."
+  },
+  "illustration": "Une ligne brune en zigzag sur un sol beige, vue d’en haut, avec un petit croissant de Lune gris dans un coin du ciel bleu foncé.",
+  "verification": "fait lu dans la source (pas visible depuis la Lune, difficile à l’œil nu en orbite basse, couleur proche du sol autour, photo prise avec un objectif : NASA 2005 ; pas visible depuis la Lune, difficile ou impossible à voir depuis l’orbite sans objectif puissant, photo prise depuis la Station spatiale internationale : NASA, page Great Wall). Écartés : la longueur de la muraille (chiffres différents selon les sources) et l’explication par la largeur (absente des pages NASA lues)."
+ },
+ {
+  "id": "T22",
+  "categorie": "Nature et animaux",
+  "titre": "Le cou de la girafe",
+  "texte": "La girafe a un cou immense, mais il ne contient que sept vertèbres, comme le nôtre. Presque tous les mammifères en ont sept. Chez la girafe, chaque vertèbre du cou est simplement beaucoup plus longue.",
+  "source": {
+   "titre": "When Longer is Better (28 avril 2016)",
+   "auteur_organisme": "San Diego Zoo Wildlife Alliance",
+   "reference": "https://sandiegozoowildlifealliance.org/story-hub/zoonooz/when-longer-is-better",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "How Giraffes Became Winners by a Neck",
+   "auteur_organisme": "Riley Black, National Geographic",
+   "reference": "https://www.nationalgeographic.com/science/article/how-giraffes-became-winners-by-a-neck",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Quel animal fait partie des rares mammifères qui n’ont pas sept vertèbres dans le cou ?",
+   "reponses": [
+    "Le paresseux",
+    "L’éléphant",
+    "La souris"
+   ],
+   "bonne_reponse": "Le paresseux",
+   "explication": "Le paresseux, et aussi le lamantin. La souris et l’éléphant en ont sept, comme nous."
+  },
+  "illustration": "Une girafe jaune à taches marron vue de profil, avec sept petits traits blancs alignés le long du cou.",
+  "verification": "fait lu dans la source (sept vertèbres du cou, comme l’humain, presque tous les mammifères de la souris à l’éléphant, exceptions paresseux et lamantin : San Diego Zoo ; nombre standard de sept, vertèbres allongées : National Geographic). Écarté : le nombre exact chez le paresseux (5 à 9 selon les espèces, chiffres variables selon les sources). National Geographic signale qu’une vertèbre du dos peut jouer le rôle d’une huitième vertèbre du cou : non repris, le texte parle des sept vertèbres du cou au sens habituel."
+ },
+ {
+  "id": "T23",
+  "categorie": "Histoire et inventions",
+  "titre": "Katharine Blodgett et le verre invisible",
+  "texte": "En 1938, la scientifique américaine Katharine Blodgett obtient un brevet pour un verre presque sans reflets. Elle le recouvre de couches très fines qui effacent les reflets. On en trouve sur des lunettes et des objectifs photo.",
+  "source": {
+   "titre": "This Month in Physics History – March 16, 1938: Katharine Blodgett patents anti-reflective coatings (mars 2007)",
+   "auteur_organisme": "APS News (American Physical Society)",
+   "reference": "https://www.aps.org/apsnews/2007/03/this-month-in-physics-history",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Katharine Burr Blodgett",
+   "auteur_organisme": "National Inventors Hall of Fame",
+   "reference": "https://www.invent.org/inductees/katharine-burr-blodgett",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "À quoi sert un verre antireflet ?",
+   "reponses": [
+    "À éviter les reflets gênants",
+    "À rendre le verre plus lourd",
+    "À colorer la lumière"
+   ],
+   "bonne_reponse": "À éviter les reflets gênants",
+   "explication": "À éviter les reflets. Un verre ordinaire renvoie une partie de la lumière, et cela gêne la vue."
+  },
+  "illustration": "Deux rectangles de verre bleu clair côte à côte : celui de gauche barré d’un reflet blanc en biais, celui de droite sans reflet, sur fond gris clair.",
+  "verification": "fait lu dans la source (brevet du 16 mars 1938, revêtements antireflets en couches fines, verre ordinaire qui renvoie une partie de la lumière et gêne la vue, usage sur les lunettes et les objectifs photo : APS News ; revêtements antireflets en plusieurs couches, « verre invisible » : National Inventors Hall of Fame). Écartés : « première femme » à General Electric et « premier verre totalement transparent » (formulations de record), et le film de 1939 (titre d’œuvre commerciale)."
+ },
+ {
+  "id": "T24",
+  "categorie": "Mots et langues",
+  "titre": "Alpha et bêta font l’alphabet",
+  "texte": "Le mot « alphabet » vient du grec. Il est formé de alpha et bêta, les noms des deux premières lettres de l’alphabet grec. Le français utilise ce mot depuis le 14e siècle.",
+  "source": {
+   "titre": "Alphabet (9e édition, 2024)",
+   "auteur_organisme": "Dictionnaire de l’Académie française",
+   "reference": "https://dictionnaire-academie.fr/article/A9A1295",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Gamma",
+   "auteur_organisme": "Dictionnaire Larousse",
+   "reference": "https://www.larousse.fr/dictionnaires/francais/gamma/36006",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Quelle est la troisième lettre de l’alphabet grec ?",
+   "reponses": [
+    "Gamma",
+    "Oméga",
+    "Zêta"
+   ],
+   "bonne_reponse": "Gamma",
+   "explication": "Gamma. En minuscule, elle s’écrit γ."
+  },
+  "illustration": "Les lettres grecques α et β en grand, bleu foncé, sur une tablette beige aux coins arrondis.",
+  "verification": "fait lu dans la source (alpha et bêta, deux premières lettres grecques, mot attesté depuis le 14e siècle : Académie française ; confirmé par Larousse encyclopédie, https://www.larousse.fr/encyclopedie/divers/alphabet/20170 ; gamma, troisième lettre de l’alphabet grec, formes Γ et γ : dictionnaire Larousse). Retiré : la prononciation de gamma (plus de source neutre)."
+ },
+ {
+  "id": "T25",
+  "categorie": "Sciences et maths",
+  "titre": "Qui a inventé le signe égal ?",
+  "texte": "En 1557, le savant gallois Robert Recorde en a assez d’écrire sans arrêt « est égal à ». Il choisit deux traits parallèles de même longueur : le signe =. Pour lui, rien n’est plus égal que ces deux traits.",
+  "source": {
+   "titre": "Robert Recorde (1510-1558)",
+   "auteur_organisme": "Heinz Klaus Strick, trad. John O’Connor, MacTutor, Université de St Andrews",
+   "reference": "https://mathshistory.st-andrews.ac.uk/Strick/recorde.pdf",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Question of the Week: Who Invented the Equal Sign, and Why? (2 avril 1997)",
+   "auteur_organisme": "California Institute of Technology (Caltech)",
+   "reference": "https://www.caltech.edu/about/news/question-week-who-invented-equal-sign-and-why-171",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Dans quel genre d’ouvrage le signe = est-il apparu ?",
+   "reponses": [
+    "Un livre de mathématiques",
+    "Un journal",
+    "Une carte au trésor"
+   ],
+   "bonne_reponse": "Un livre de mathématiques",
+   "explication": "Un livre de mathématiques publié en 1557, qui expliquait l’algèbre."
+  },
+  "illustration": "Un grand signe = orange sur une page de livre crème, avec une plume d’oie grise posée à côté.",
+  "verification": "fait lu dans la source (signe formé de deux traits parallèles de même longueur, pour éviter de répéter le mot « égal », livre de 1557 The Whetstone of Witte, Recorde gallois : St Andrews ; inventeur, livre de 1557, raison des deux traits parallèles : Caltech). Livre consacré à l’algèbre : St Andrews. Écarté : les signes + et − (lieu de première utilisation par Recorde non vérifié)."
+ },
+ {
+  "id": "T26",
+  "categorie": "Terre et voyages",
+  "titre": "Une forêt plantée par les humains",
+  "texte": "Dans le sud-ouest de la France, la forêt des Landes a été en grande partie plantée. Une loi de 1857 oblige les communes à assécher des terres humides et à y planter des pins.",
+  "source": {
+   "titre": "Dans les forêts des Landes, le stockage de CO₂ atteint ses limites (26 août 2026)",
+   "auteur_organisme": "Thérèse Rabotin, Gilles Billen et Julia Le Noë, Sorbonne Université",
+   "reference": "https://www.sorbonne-universite.fr/actualites/dans-les-forets-des-landes-le-stockage-de-co2-atteint-ses-limites-et-ce-nest-pas",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Sensibilisation aux paysages d’Hostens et de la lagune du Gât Mort (15 juin 2012)",
+   "auteur_organisme": "Département de la Gironde (J. Laborde et A. Poirier, paysagistes)",
+   "reference": "https://www.gironde.fr/sites/default/files/2021-04/landes.pdf",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Que récoltait-on surtout sur ces pins, à partir de 1880 environ ?",
+   "reponses": [
+    "La résine",
+    "Du coton",
+    "Des plumes"
+   ],
+   "bonne_reponse": "La résine",
+   "explication": "La résine, une matière collante qui coule du pin. Sa récolte s’appelle le gemmage."
+  },
+  "illustration": "Des rangées de pins verts aux troncs marron, bien alignés, sur un sol sableux beige.",
+  "verification": "fait lu dans la source (forte extension des plantations de pins au 19e siècle, loi de 1857 obligeant les communes à planter des pins, récolte de résine appelée gemmage, activité principale vers 1880 : Sorbonne Université ; loi du 19 juin 1857, terrains assainis puis plantés, pins déjà présents sur un quart du territoire avant 1857 : Département de la Gironde). D’où « en grande partie » : la forêt n’est pas entièrement plantée. Écartés : « plus vaste forêt plantée d’Europe » (record) et les surfaces en hectares (chiffres variables)."
+ },
+ {
+  "id": "T27",
+  "categorie": "Nature et animaux",
+  "titre": "Le colibri sait voler en arrière",
+  "texte": "Le colibri bat des ailes si vite qu’il peut rester sur place dans les airs, comme suspendu. Il sait aussi voler de côté, monter tout droit, et même voler en arrière !",
+  "source": {
+   "titre": "Four Reasons Why There Is More to the Hummingbird Than Meets the Eye (2 septembre 2022)",
+   "auteur_organisme": "Megan Kalomiris, Smithsonian Magazine (blog du National Museum of Natural History)",
+   "reference": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2022/09/02/four-reasons-why-there-is-more-to-hummingbirds-than-meets-the-eye/",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Hummingbird Flight Is Like Nothing Else in the Bird World",
+   "auteur_organisme": "National Audubon Society (BirdNote)",
+   "reference": "https://audubon.org/news/hummingbird-flight-nothing-else-bird-world",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Selon les espèces, combien de fois par seconde le colibri bat-il des ailes pour rester sur place ?",
+   "reponses": [
+    "De 20 à 80 fois",
+    "Une seule fois",
+    "Mille fois"
+   ],
+   "bonne_reponse": "De 20 à 80 fois",
+   "explication": "De 20 à 80 fois par seconde. Il peut même voler la tête en bas !"
+  },
+  "illustration": "Un petit oiseau vert au long bec fin, ailes floues, devant une fleur rouge en forme de trompette, avec une flèche grise vers l’arrière.",
+  "verification": "fait lu dans la source (sur-place, vol de côté, vers le haut et en arrière : Smithsonian ; sur-place, vol en arrière, vers le haut et la tête en bas, 20 à 80 battements par seconde : Audubon). Écartés : « seul oiseau qui vole en arrière » et « aucun oiseau ne fait du sur-place aussi longtemps » (formulations de record ; d’autres oiseaux reculent un peu avec le vent) et le nombre de battements en piqué (chiffres variables)."
+ },
+ {
+  "id": "T28",
+  "categorie": "Histoire et inventions",
+  "titre": "Un pont romain pour l’eau",
+  "texte": "Il y a près de 2 000 ans, les Romains bâtissent le pont du Gard, près de Nîmes. Tout en haut de ses trois rangées d’arches, un canal amenait l’eau jusqu’à la ville.",
+  "source": {
+   "titre": "Pont du Gard (liste du patrimoine mondial, n° 344)",
+   "auteur_organisme": "UNESCO, Centre du patrimoine mondial",
+   "reference": "https://whc.unesco.org/fr/list/344/",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Pont du Gard (notice Mérimée IA30003018)",
+   "auteur_organisme": "Ministère de la Culture, plateforme POP",
+   "reference": "https://pop.culture.gouv.fr/notice/merimee/IA30003018",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "Jusqu’à quand l’aqueduc a-t-il transporté de l’eau ?",
+   "reponses": [
+    "Jusqu’au 6e siècle environ",
+    "Jusqu’en l’an 2000",
+    "Il n’a jamais servi"
+   ],
+   "bonne_reponse": "Jusqu’au 6e siècle environ",
+   "explication": "Jusqu’au 6e siècle environ. Plus tard, le pont a surtout servi à traverser la rivière."
+  },
+  "illustration": "Un pont beige à trois rangées d’arches superposées au-dessus d’une rivière bleue, avec un mince filet d’eau bleu tout en haut.",
+  "verification": "fait lu dans la source (aqueduc vers Nîmes, pont à trois niveaux, fin du fonctionnement vers le début du 6e siècle : UNESCO ; aqueduc des sources d’Eure à Nîmes, triple rangée d’arches, usage jusqu’au 6e siècle, puis passage pour franchir le Gardon : Ministère de la Culture). « Près de 2 000 ans » : les sources datent la construction d’un peu avant notre ère (UNESCO) au milieu du 1er siècle, entre 40 et 80 après J.-C. (UNESCO, Ministère de la Culture) ; aucune date précise retenue. Écartés : hauteur et longueurs (chiffres différents selon les sources), « le plus haut pont-aqueduc » (record)."
+ },
+ {
+  "id": "T29",
+  "categorie": "Mots et langues",
+  "titre": "Safari veut dire voyage",
+  "texte": "Le mot « safari » vient du swahili, une langue parlée dans l’est de l’Afrique. Là-bas, il veut simplement dire « voyage ». Le swahili l’avait lui-même emprunté à une autre langue.",
+  "source": {
+   "titre": "Safari (étymologie)",
+   "auteur_organisme": "CNRTL, Trésor de la langue française informatisé (CNRS)",
+   "reference": "https://www.cnrtl.fr/etymologie/safari",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Swahili",
+   "auteur_organisme": "Dictionnaire Larousse",
+   "reference": "https://www.larousse.fr/dictionnaires/francais/swahili/75994",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "À quelle langue le swahili a-t-il emprunté le mot « safari » ?",
+   "reponses": [
+    "L’arabe",
+    "Le japonais",
+    "Le latin"
+   ],
+   "bonne_reponse": "L’arabe",
+   "explication": "À l’arabe, où « safar » veut dire voyage."
+  },
+  "illustration": "Une piste ocre qui serpente vers un soleil orange, avec un acacia vert en forme de parasol.",
+  "verification": "fait lu dans la source (emprunt au swahili, sens de voyage ou d’expédition, emprunt du swahili à l’arabe « safar », voyage : CNRTL ; confirmé par Dictionary.com, https://www.dictionary.com/browse/safari ; swahili, langue parlée dans l’est de l’Afrique : Larousse). Écartée : la date d’entrée du mot en français (1961 selon le CNRTL, alors que l’anglais l’emploie dès le 19e siècle : dates à ne pas confondre)."
+ },
+ {
+  "id": "T30",
+  "categorie": "Sciences et maths",
+  "titre": "Comment voir un arc-en-ciel ?",
+  "texte": "Un arc-en-ciel apparaît quand le soleil brille pendant qu’il pleut. Il faut tourner le dos au soleil et regarder la pluie. La lumière entre dans les gouttes, s’y reflète et ressort en couleurs.",
+  "source": {
+   "titre": "L’arc-en-ciel (18 septembre 2024)",
+   "auteur_organisme": "Météo-France",
+   "reference": "https://meteofrance.com/meteo-a-z/larc-en-ciel",
+   "date_consultation": "2026-12-24"
+  },
+  "source_complementaire": {
+   "titre": "Comment l’arc-en-ciel apparaît-il ?",
+   "auteur_organisme": "Institut royal météorologique de Belgique (IRM)",
+   "reference": "https://www.meteo.be/fr/infos/faq/phenomenes-meteorologiques/comment-larc-en-ciel-apparait-il",
+   "date_consultation": "2026-12-24"
+  },
+  "question": {
+   "enonce": "De quelle couleur est le bord extérieur de l’arc-en-ciel ?",
+   "reponses": [
+    "Rouge",
+    "Violet",
+    "Vert"
+   ],
+   "bonne_reponse": "Rouge",
+   "explication": "Rouge. Le bord intérieur, lui, est violet."
+  },
+  "illustration": "Un arc à bandes rouge, jaune et bleue au-dessus de traits de pluie gris, avec un petit soleil jaune dans un coin.",
+  "verification": "fait lu dans la source (soleil et pluie, soleil dans le dos en regardant la pluie, lumière réfractée puis réfléchie dans les gouttes, arc rouge à l’extérieur et violet à l’intérieur : Météo-France ; dos au soleil, gouttes qui réfractent la lumière : IRM). Écartés : la liste des sept couleurs (l’IRM n’en cite que six) et l’angle de l’arc."
+ }
+]

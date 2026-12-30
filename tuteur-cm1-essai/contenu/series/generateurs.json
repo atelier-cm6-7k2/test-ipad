@@ -1,0 +1,61 @@
+{
+  "en_tete": { "format": "tuteur-cm1-generateurs", "schema_version": 1 },
+  "generateurs": [
+    { "id": "GEN-ADD-N1", "categorie": "addition", "niveau": 1, "etiquette": "M-CAL", "description": "Addition sans retenue, a de 10 à 89, b de 1 à 9, somme ≤ 99",
+      "sources": [ { "type": "addition", "a": { "min": 10, "max": 89 }, "b": { "min": 1, "max": 9 }, "retenues": { "min": 0, "max": 0 }, "resultat_max": 99 } ] },
+    { "id": "GEN-ADD-N2", "categorie": "addition", "niveau": 2, "etiquette": "M-CAL", "description": "Addition avec au moins une retenue, a de 10 à 149, b de 10 à 99, somme ≤ 200",
+      "sources": [ { "type": "addition", "a": { "min": 10, "max": 149 }, "b": { "min": 10, "max": 99 }, "retenues": { "min": 1, "max": 3 }, "resultat_max": 200 } ] },
+    { "id": "GEN-ADD-N3", "categorie": "addition", "niveau": 3, "etiquette": "M-CAL", "description": "Addition avec au moins deux retenues, a et b de 20 à 199, somme ≤ 300",
+      "sources": [ { "type": "addition", "a": { "min": 20, "max": 199 }, "b": { "min": 20, "max": 199 }, "retenues": { "min": 2, "max": 3 }, "resultat_max": 300 } ] },
+
+    { "id": "GEN-SOU-N1", "categorie": "soustraction", "niveau": 1, "etiquette": "M-CAL", "description": "Soustraction sans retenue, a de 11 à 99, b de 1 à 9 ou dizaine de 10 à 90, résultat ≥ 1",
+      "sources": [ { "type": "soustraction", "a": { "min": 11, "max": 99 }, "b": [ { "min": 1, "max": 9 }, { "min": 10, "max": 90, "pas": 10 } ], "emprunts": { "min": 0, "max": 0 }, "resultat_min": 1 } ] },
+    { "id": "GEN-SOU-N2", "categorie": "soustraction", "niveau": 2, "etiquette": "M-CAL", "description": "Soustraction avec au moins une retenue, a de 21 à 150, b de 11 à 99, résultat ≥ 1",
+      "sources": [ { "type": "soustraction", "a": { "min": 21, "max": 150 }, "b": { "min": 11, "max": 99 }, "emprunts": { "min": 1, "max": 3 }, "resultat_min": 1 } ] },
+    { "id": "GEN-SOU-N3", "categorie": "soustraction", "niveau": 3, "etiquette": "M-CAL", "description": "Soustraction avec au moins deux retenues, a de 101 à 300, b de 21 à 199, résultat ≥ 1",
+      "sources": [ { "type": "soustraction", "a": { "min": 101, "max": 300 }, "b": { "min": 21, "max": 199 }, "emprunts": { "min": 2, "max": 3 }, "resultat_min": 1 } ] },
+
+    { "id": "GEN-MUL-N1", "categorie": "multiplication", "niveau": 1, "etiquette": "M-CAL", "description": "Tables de 2, 3, 4, 5 et 10 (facteur de 2 à 10)",
+      "sources": [ { "type": "multiplication", "a": { "valeurs": [2, 3, 4, 5, 10] }, "b": { "min": 2, "max": 10 } } ] },
+    { "id": "GEN-MUL-N2", "categorie": "multiplication", "niveau": 2, "etiquette": "M-CAL", "description": "Tables de 2 à 9",
+      "sources": [ { "type": "multiplication", "a": { "min": 2, "max": 9 }, "b": { "min": 2, "max": 9 } } ] },
+    { "id": "GEN-MUL-N3", "categorie": "multiplication", "niveau": 3, "etiquette": "M-CAL", "description": "Un facteur parmi 11, 12, 15, 20, 25, 30, 50, l'autre de 2 à 9, produit ≤ 450",
+      "sources": [ { "type": "multiplication", "a": { "valeurs": [11, 12, 15, 20, 25, 30, 50] }, "b": { "min": 2, "max": 9 }, "resultat_max": 450 } ] },
+
+    { "id": "GEN-DIV-N1", "categorie": "division", "niveau": 1, "etiquette": "M-CAL", "description": "Divisions exactes des tables du niveau 1 de multiplication, diviseur ≥ 2",
+      "sources": [ { "type": "division", "diviseurs": { "valeurs": [2, 3, 4, 5, 10] }, "quotients": { "min": 2, "max": 10 } },
+                   { "type": "division", "diviseurs": { "min": 2, "max": 10 }, "quotients": { "valeurs": [2, 3, 4, 5, 10] } } ] },
+    { "id": "GEN-DIV-N2", "categorie": "division", "niveau": 2, "etiquette": "M-CAL", "description": "Divisions exactes des tables de 2 à 9",
+      "sources": [ { "type": "division", "diviseurs": { "min": 2, "max": 9 }, "quotients": { "min": 2, "max": 9 } } ] },
+    { "id": "GEN-DIV-N3", "categorie": "division", "niveau": 3, "etiquette": "M-CAL", "description": "Divisions exactes du niveau 3 de multiplication, diviseur de 2 à 9",
+      "sources": [ { "type": "division", "diviseurs": { "min": 2, "max": 9 }, "quotients": { "valeurs": [11, 12, 15, 20, 25, 30, 50] } } ] },
+
+    { "id": "GEN-DBL-N1", "categorie": "doubles_moities", "niveau": 1, "etiquette": "M-CAL", "description": "Double de 2 à 50 ; moitié d'un pair de 4 à 100",
+      "sources": [ { "type": "double", "n": { "min": 2, "max": 50 } }, { "type": "moitie", "n": { "min": 4, "max": 100, "pas": 2 } } ] },
+    { "id": "GEN-DBL-N2", "categorie": "doubles_moities", "niveau": 2, "etiquette": "M-CAL", "description": "Double de 25 à 150 ; moitié d'un pair de 50 à 300",
+      "sources": [ { "type": "double", "n": { "min": 25, "max": 150 } }, { "type": "moitie", "n": { "min": 50, "max": 300, "pas": 2 } } ] },
+    { "id": "GEN-DBL-N3", "categorie": "doubles_moities", "niveau": 3, "etiquette": "M-CAL", "description": "Double d'un multiple de 5 de 100 à 495 ; moitié d'un pair multiple de 10 de 200 à 990",
+      "sources": [ { "type": "double", "n": { "min": 100, "max": 495, "pas": 5 } }, { "type": "moitie", "n": { "min": 200, "max": 990, "pas": 10 } } ] },
+
+    { "id": "GEN-CMP-N1", "categorie": "complements", "niveau": 1, "etiquette": "M-CAL", "description": "Complément à 10 (1 à 9) et à 100 (dizaines de 10 à 90)",
+      "sources": [ { "type": "complement", "cible": 10, "n": { "min": 1, "max": 9 } }, { "type": "complement", "cible": 100, "n": { "min": 10, "max": 90, "pas": 10 } } ] },
+    { "id": "GEN-CMP-N2", "categorie": "complements", "niveau": 2, "etiquette": "M-CAL", "description": "Complément à 100 (de 1 à 99)",
+      "sources": [ { "type": "complement", "cible": 100, "n": { "min": 1, "max": 99 } } ] },
+    { "id": "GEN-CMP-N3", "categorie": "complements", "niveau": 3, "etiquette": "M-CAL", "description": "Complément à 1 000 (dizaines de 10 à 990)",
+      "sources": [ { "type": "complement", "cible": 1000, "n": { "min": 10, "max": 990, "pas": 10 } } ] },
+
+    { "id": "GEN-X10-N1", "categorie": "x10_x100", "niveau": 1, "etiquette": "M-CAL", "description": "×10 d'un nombre de 2 à 99",
+      "sources": [ { "type": "puissance10", "operation": "x10", "n": { "min": 2, "max": 99 } } ] },
+    { "id": "GEN-X10-N2", "categorie": "x10_x100", "niveau": 2, "etiquette": "M-CAL", "description": "×100 d'un chiffre de 2 à 9 ; ÷10 d'un multiple de 10 jusqu'à 990",
+      "sources": [ { "type": "puissance10", "operation": "x100", "n": { "min": 2, "max": 9 } }, { "type": "puissance10", "operation": "div10", "n": { "min": 10, "max": 990, "pas": 10 } } ] },
+    { "id": "GEN-X10-N3", "categorie": "x10_x100", "niveau": 3, "etiquette": "M-CAL", "description": "Niveau 2 + ÷100 d'un multiple de 100 de 200 à 900 + ×10 de 10 à 99",
+      "sources": [ { "type": "puissance10", "operation": "x100", "n": { "min": 2, "max": 9 } }, { "type": "puissance10", "operation": "div10", "n": { "min": 10, "max": 990, "pas": 10 } },
+                   { "type": "puissance10", "operation": "div100", "n": { "min": 200, "max": 900, "pas": 100 } }, { "type": "puissance10", "operation": "x10", "n": { "min": 10, "max": 99 } } ] },
+    { "id": "GEN-MEL-N1", "categorie": "melange", "niveau": 1, "etiquette": "M-CAL", "description": "Mélange des 4 opérations (niveau 1) : 3 additions, 3 soustractions, 3 multiplications, 3 divisions, chacune en 1 facile, 1 moyen, 1 difficile",
+      "melange": ["GEN-ADD-N1", "GEN-SOU-N1", "GEN-MUL-N1", "GEN-DIV-N1"] },
+    { "id": "GEN-MEL-N2", "categorie": "melange", "niveau": 2, "etiquette": "M-CAL", "description": "Mélange des 4 opérations (niveau 2) : 3 additions, 3 soustractions, 3 multiplications, 3 divisions, chacune en 1 facile, 1 moyen, 1 difficile",
+      "melange": ["GEN-ADD-N2", "GEN-SOU-N2", "GEN-MUL-N2", "GEN-DIV-N2"] },
+    { "id": "GEN-MEL-N3", "categorie": "melange", "niveau": 3, "etiquette": "M-CAL", "description": "Mélange des 4 opérations (niveau 3) : 3 additions, 3 soustractions, 3 multiplications, 3 divisions, chacune en 1 facile, 1 moyen, 1 difficile",
+      "melange": ["GEN-ADD-N3", "GEN-SOU-N3", "GEN-MUL-N3", "GEN-DIV-N3"] }
+  ]
+}

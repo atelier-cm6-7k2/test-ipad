@@ -1,0 +1,540 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-15",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 15 : maths",
+    "domaine_principal": "maths"
+  },
+  "exercices": [
+    {
+      "id": "S-MENT-0020",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "comparer",
+      "niveau": 1,
+      "consigne": "Quel nombre est le plus petit ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "6 128",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "6 218"
+        },
+        {
+          "id": "c",
+          "texte": "6 182"
+        },
+        {
+          "id": "d",
+          "texte": "6 281"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "valeur des chiffres",
+      "niveau": 2,
+      "consigne": "Quel est le chiffre des centaines dans 54 387 ?",
+      "reponses_acceptees": [
+        "3"
+      ],
+      "chiffres_max": 3,
+      "indice": "Les centaines sont au troisième rang, en partant de la droite.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0022",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "ranger",
+      "niveau": 2,
+      "consigne": "Quelle liste range les nombres du plus grand au plus petit ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "4 380 ; 4 308 ; 4 083",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "4 083 ; 4 308 ; 4 380"
+        },
+        {
+          "id": "c",
+          "texte": "4 308 ; 4 380 ; 4 083"
+        },
+        {
+          "id": "d",
+          "texte": "4 380 ; 4 083 ; 4 308"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-ENT",
+      "sous_domaine": "dizaines",
+      "niveau": 3,
+      "consigne": "Dans 5 830, combien y a-t-il de dizaines en tout ?",
+      "reponses_acceptees": [
+        "583"
+      ],
+      "chiffres_max": 3,
+      "indice": "Une dizaine, c’est 10.",
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MENT-0024",
+      "type": "qcm",
+      "etiquette": "M-ENT",
+      "sous_domaine": "ranger",
+      "niveau": 3,
+      "consigne": "Quelle liste va du plus grand au plus petit ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "45 306 ; 45 036 ; 43 650",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "43 650 ; 45 036 ; 45 306"
+        },
+        {
+          "id": "c",
+          "texte": "45 036 ; 45 306 ; 43 650"
+        },
+        {
+          "id": "d",
+          "texte": "45 306 ; 43 650 ; 45 036"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0020",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "addition",
+      "niveau": 1,
+      "consigne": "Calcule : 34 + 50.",
+      "reponses_acceptees": [
+        "84"
+      ],
+      "chiffres_max": 3,
+      "indice": "Ajoute d’abord les dizaines.",
+      "verif": {
+        "calcul": "34 + 50"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "soustraction",
+      "niveau": 2,
+      "consigne": "Calcule : 83 − 47.",
+      "reponses_acceptees": [
+        "36"
+      ],
+      "chiffres_max": 3,
+      "indice": "Enlève 40, puis enlève 7.",
+      "verif": {
+        "calcul": "83 − 47"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "multiplier par 10",
+      "niveau": 2,
+      "consigne": "Calcule : 35 × 10.",
+      "reponses_acceptees": [
+        "350"
+      ],
+      "chiffres_max": 3,
+      "indice": "Multiplier par 10, c’est décaler les chiffres d’un rang.",
+      "verif": {
+        "calcul": "35 × 10"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MCAL-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-CAL",
+      "sous_domaine": "moitié",
+      "niveau": 3,
+      "consigne": "Quelle est la moitié de 740 ?",
+      "reponses_acceptees": [
+        "370"
+      ],
+      "chiffres_max": 3,
+      "indice": "Partage d’abord 700, puis 40.",
+      "verif": {
+        "calcul": "740 ÷ 2"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0020",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "addition posée",
+      "niveau": 1,
+      "consigne": "Calcule : 532 + 246.",
+      "reponses_acceptees": [
+        "778"
+      ],
+      "chiffres_max": 3,
+      "indice": "Additionne les unités, puis les dizaines, puis les centaines.",
+      "verif": {
+        "calcul": "532 + 246"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "multiplication",
+      "niveau": 2,
+      "consigne": "Calcule : 47 × 6.",
+      "reponses_acceptees": [
+        "282"
+      ],
+      "chiffres_max": 3,
+      "indice": "Calcule 40 × 6, puis 7 × 6, puis additionne.",
+      "verif": {
+        "calcul": "47 × 6"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "addition posée",
+      "niveau": 2,
+      "consigne": "Calcule : 387 + 459.",
+      "reponses_acceptees": [
+        "846"
+      ],
+      "chiffres_max": 3,
+      "indice": "Pense aux retenues des unités et des dizaines.",
+      "verif": {
+        "calcul": "387 + 459"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MOPE-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-OPE",
+      "sous_domaine": "multiplication",
+      "niveau": 3,
+      "consigne": "Calcule : 63 × 14.",
+      "reponses_acceptees": [
+        "882"
+      ],
+      "chiffres_max": 3,
+      "indice": "Calcule 63 × 10, puis 63 × 4, puis additionne.",
+      "verif": {
+        "calcul": "63 × 14"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "masses",
+      "niveau": 1,
+      "consigne": "Un sac pèse 500 g. Un autre sac pèse 200 g. Quelle est la masse totale, en grammes ?",
+      "reponses_acceptees": [
+        "700"
+      ],
+      "chiffres_max": 3,
+      "unite": "g",
+      "verif": {
+        "calcul": "500 + 200"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 2,
+      "consigne": "Une planche mesure 3 m. On coupe 80 cm. Combien de centimètres reste-t-il ?",
+      "reponses_acceptees": [
+        "220"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "verif": {
+        "calcul": "300 − 80"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0023",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "masses",
+      "niveau": 2,
+      "consigne": "Un paquet de sucre pèse 250 g. Combien de grammes pèsent 3 paquets ?",
+      "reponses_acceptees": [
+        "750"
+      ],
+      "chiffres_max": 3,
+      "unite": "g",
+      "verif": {
+        "calcul": "3 × 250"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MMES-0024",
+      "type": "saisie_nombre",
+      "etiquette": "M-MES",
+      "sous_domaine": "longueurs",
+      "niveau": 3,
+      "consigne": "Un fil mesure 2 m 40 cm. Quelle est sa longueur, en centimètres ?",
+      "reponses_acceptees": [
+        "240"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "verif": {
+        "calcul": "2 × 100 + 40"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0020",
+      "type": "qcm",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 1,
+      "consigne": "Ventes de glaces. Vanille : 8. Fraise : 12. Chocolat : 5. Quel parfum a été le plus vendu ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "la fraise",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "la vanille"
+        },
+        {
+          "id": "c",
+          "texte": "le chocolat"
+        },
+        {
+          "id": "d",
+          "texte": "ils sont à égalité"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 2,
+      "consigne": "Photos prises. Samedi : 24. Dimanche : 18. Lundi : 31. Combien de photos a-t-on prises en tout ?",
+      "reponses_acceptees": [
+        "73"
+      ],
+      "chiffres_max": 3,
+      "unite": "photos",
+      "verif": {
+        "calcul": "24 + 18 + 31"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MDON-0022",
+      "type": "saisie_nombre",
+      "etiquette": "M-DON",
+      "sous_domaine": "lire un tableau",
+      "niveau": 3,
+      "consigne": "Argent gagné à la fête. Gâteaux : 45 euros. Boissons : 38 euros. Jeux : 27 euros. Combien d’euros a-t-on gagnés en tout ?",
+      "reponses_acceptees": [
+        "110"
+      ],
+      "chiffres_max": 3,
+      "unite": "euros",
+      "verif": {
+        "calcul": "45 + 38 + 27"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0030",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "addition",
+      "niveau": 1,
+      "consigne": "Un pêcheur attrape 36 poissons le matin. Il attrape 25 poissons l’après-midi. Combien de poissons attrape-t-il en tout ?",
+      "reponses_acceptees": [
+        "61"
+      ],
+      "chiffres_max": 3,
+      "unite": "poissons",
+      "verif": {
+        "calcul": "36 + 25"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0031",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "partage",
+      "niveau": 2,
+      "consigne": "On partage 72 cartes en parts égales entre 9 joueurs. Combien de cartes reçoit chaque joueur ?",
+      "reponses_acceptees": [
+        "8"
+      ],
+      "chiffres_max": 3,
+      "unite": "cartes",
+      "verif": {
+        "calcul": "72 ÷ 9"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0032",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 2,
+      "consigne": "Un magasin reçoit 6 caisses de 24 bouteilles. Il vend 50 bouteilles. Combien de bouteilles reste-t-il ?",
+      "reponses_acceptees": [
+        "94"
+      ],
+      "chiffres_max": 3,
+      "unite": "bouteilles",
+      "verif": {
+        "calcul": "6 × 24 − 50"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0033",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "deux étapes",
+      "niveau": 3,
+      "consigne": "Un marchand achète 8 cartons de 36 œufs. Il casse 19 œufs. Combien d’œufs reste-t-il ?",
+      "reponses_acceptees": [
+        "269"
+      ],
+      "chiffres_max": 3,
+      "unite": "œufs",
+      "verif": {
+        "calcul": "8 × 36 − 19"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPB-0034",
+      "type": "saisie_nombre",
+      "etiquette": "M-PB",
+      "sous_domaine": "partage",
+      "niveau": 3,
+      "consigne": "Un éleveur range 156 poules dans 12 poulaillers. Chaque poulailler a le même nombre de poules. Combien de poules y a-t-il dans un poulailler ?",
+      "reponses_acceptees": [
+        "13"
+      ],
+      "chiffres_max": 3,
+      "unite": "poules",
+      "verif": {
+        "calcul": "156 ÷ 12"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0020",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 2,
+      "consigne": "Un rectangle mesure 12 cm de long et 7 cm de large. Quel est son périmètre, en cm ?",
+      "reponses_acceptees": [
+        "38"
+      ],
+      "chiffres_max": 3,
+      "unite": "cm",
+      "verif": {
+        "calcul": "2 × (12 + 7)"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-MPER-0021",
+      "type": "saisie_nombre",
+      "etiquette": "M-PER",
+      "sous_domaine": "périmètre",
+      "niveau": 3,
+      "consigne": "Un terrain carré a un côté de 45 m. Quel est son périmètre, en m ?",
+      "reponses_acceptees": [
+        "180"
+      ],
+      "chiffres_max": 3,
+      "unite": "m",
+      "verif": {
+        "calcul": "45 × 4"
+      },
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}
