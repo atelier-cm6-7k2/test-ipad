@@ -12,6 +12,13 @@ import { adapterReponse } from './tolerances.mjs';
 import { marqueDeAide } from './habillage.mjs';
 import { presenterExercice } from './moteur/qcm.mjs';
 
+// serie-2g (étape fractions) : une fraction écrite « 3/4 » ne se coupe jamais en fin de ligne. Le texte est écrit comme avant (textContent identique) ; chaque fraction est seulement enveloppée dans un <span class="fraction"> (white-space: nowrap).
+export function ajouterTexteFractions(noeud, texte) {
+  const t = String(texte == null ? '' : texte); const re = /\d+\/\d+/g; let i = 0; let m;
+  while ((m = re.exec(t)) !== null) { if (m.index > i) noeud.append(document.createTextNode(t.slice(i, m.index))); const f = document.createElement('span'); f.className = 'fraction'; f.textContent = m[0]; noeud.append(f); i = m.index + m[0].length; }
+  if (i < t.length || !t.length) noeud.append(document.createTextNode(t.slice(i)));
+  return noeud;
+}
 export function el(nom, props = {}, ...enfants) {
   const e = document.createElement(nom);
   for (const [k, v] of Object.entries(props)) { if (k === 'texte') e.textContent = v; else if (k === 'classe') e.className = v; else e.setAttribute(k, v); }
@@ -85,7 +92,7 @@ export function creerChoix({ choix, reglages, surChoix, groupe }) {
   const boites = el('div', { classe: 'saisie saisie-choix', role: 'radiogroup', 'aria-label': groupe });
   const boutons = choix.map((c) => {
     const b = el('button', { type: 'button', classe: 'choix-gros', role: 'radio', 'aria-checked': 'false', 'data-choix': String(c.id) });
-    b.append(el('span', { classe: 'coche', 'aria-hidden': 'true' }), el('span', { classe: 'choix-texte', texte: typo(c.texte) }));
+    b.append(el('span', { classe: 'coche', 'aria-hidden': 'true' }), ajouterTexteFractions(el('span', { classe: 'choix-texte' }), typo(c.texte)));
     brancher(b, () => { if (!actif) return; courant = c.id; for (const x of boutons) { const sel = x.getAttribute('data-choix') === String(courant); x.setAttribute('aria-checked', sel ? 'true' : 'false'); x.classList.toggle('choisi', sel); } surChoix && surChoix(c.id); }, reglages.declenchement);
     return b;
   });

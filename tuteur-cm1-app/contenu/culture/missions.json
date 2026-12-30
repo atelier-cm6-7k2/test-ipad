@@ -1,0 +1,368 @@
+{
+ "version": "1.1",
+ "date": "2026-12-29",
+ "regles": [
+  "répondre suffit, juste ou non",
+  "aucune note, vitesse, sans-faute, sans-indice, date limite ni jours de suite",
+  "3 missions visibles au plus, dans l’ordre ; la suivante apparaît quand une est finie",
+  "rien n’est perdu ni retiré, pas de hasard",
+  "rien de rétroactif : tout compte à partir de l’allumage du réglage « Avatar, badges et trésors »",
+  "une mission dont le réglage nécessaire est éteint n’est pas montrée",
+  "M07 n’est montrée que si au moins un exercice est à revoir ; sinon la mission suivante prend sa place",
+  "une mission et un trophée gagnés au plus par fin de séance ; le reste attend la séance suivante",
+  "les trophées ne prennent pas de place parmi les 3 missions visibles"
+ ],
+ "modele_avancement": "{n} {unite} sur {cible}",
+ "variante_message": "compteur_affichages[code] % 3",
+ "missions": [
+  {
+   "code": "M01",
+   "ordre": 1,
+   "texte": "Termine 2 séances.",
+   "compte": "seances_terminees",
+   "cible": 2,
+   "unite_singulier": "séance",
+   "unite_pluriel": "séances",
+   "objet": "av-cou-echarpe",
+   "categorie": "cou",
+   "cadre_vignette": {
+    "x": 116,
+    "y": 174,
+    "cote": 168
+   },
+   "necessite_reglage": null,
+   "message": [
+    "Deux séances terminées. Voici une écharpe pour ton avatar !",
+    "Mission faite : une écharpe t’attend dans ta vitrine.",
+    "Tu as terminé deux séances. L’écharpe est à toi !"
+   ],
+   "fichier": "cou-echarpe.svg",
+   "nom": "Écharpe"
+  },
+  {
+   "code": "M02",
+   "ordre": 2,
+   "texte": "Lis 2 textes.",
+   "compte": "textes_lecture_finis",
+   "cible": 2,
+   "unite_singulier": "texte",
+   "unite_pluriel": "textes",
+   "objet": "av-acc-livre",
+   "categorie": "acc",
+   "cadre_vignette": {
+    "x": 214,
+    "y": 226,
+    "cote": 116
+   },
+   "necessite_reglage": "lecture",
+   "message": [
+    "Deux textes lus. Voici un livre pour ton avatar !",
+    "Mission faite : un livre t’attend dans ta vitrine.",
+    "Deux lectures terminées. Le livre est à toi !"
+   ],
+   "fichier": "acc-livre.svg",
+   "nom": "Livre"
+  },
+  {
+   "code": "M03",
+   "ordre": 3,
+   "texte": "Réponds à 10 questions découverte.",
+   "compte": "questions_culture_repondues",
+   "cible": 10,
+   "unite_singulier": "question",
+   "unite_pluriel": "questions",
+   "objet": "av-tete-explorateur",
+   "categorie": "tete",
+   "cadre_vignette": {
+    "x": 80,
+    "y": 0,
+    "cote": 240
+   },
+   "necessite_reglage": "moment_decouverte",
+   "message": [
+    "Dix questions découverte. Voici un chapeau d’explorateur !",
+    "Mission faite : un chapeau d’explorateur t’attend.",
+    "Tu as exploré dix questions. Le chapeau est à toi !"
+   ],
+   "fichier": "tete-explorateur.svg",
+   "nom": "Chapeau d’explorateur"
+  },
+  {
+   "code": "M04",
+   "ordre": 4,
+   "texte": "Fais 4 tops chrono.",
+   "compte": "tops_chrono_finis",
+   "cible": 4,
+   "unite_singulier": "top chrono",
+   "unite_pluriel": "tops chrono",
+   "objet": "av-acc-montre",
+   "categorie": "acc",
+   "cadre_vignette": {
+    "x": 92,
+    "y": 200,
+    "cote": 152
+   },
+   "necessite_reglage": "top_chrono",
+   "message": [
+    "Quatre tops chrono faits. Voici une montre à gousset !",
+    "Mission faite : une montre t’attend dans ta vitrine.",
+    "Quatre tops chrono terminés. La montre est à toi !"
+   ],
+   "fichier": "acc-montre.svg",
+   "nom": "Montre à gousset"
+  },
+  {
+   "code": "M05",
+   "ordre": 5,
+   "texte": "Fais 2 missions sur papier.",
+   "compte": "missions_papier_faites",
+   "cible": 2,
+   "unite_singulier": "mission",
+   "unite_pluriel": "missions",
+   "objet": "av-acc-crayon",
+   "categorie": "acc",
+   "cadre_vignette": {
+    "x": 196,
+    "y": 164,
+    "cote": 199
+   },
+   "necessite_reglage": "missions_papier",
+   "message": [
+    "Deux missions sur papier faites. Voici un grand crayon !",
+    "Mission faite : un grand crayon t’attend.",
+    "Deux missions sur papier terminées. Le crayon est à toi !"
+   ],
+   "fichier": "acc-crayon.svg",
+   "nom": "Grand crayon"
+  },
+  {
+   "code": "M06",
+   "ordre": 6,
+   "texte": "Cherche 12 problèmes.",
+   "compte": "problemes_repondus",
+   "cible": 12,
+   "unite_singulier": "problème",
+   "unite_pluriel": "problèmes",
+   "objet": "av-acc-boussole",
+   "categorie": "acc",
+   "cadre_vignette": {
+    "x": 158,
+    "y": 200,
+    "cote": 148
+   },
+   "necessite_reglage": null,
+   "message": [
+    "Douze problèmes cherchés. Voici une boussole pour ton avatar !",
+    "Mission faite : une boussole t’attend dans ta vitrine.",
+    "Tu as cherché douze problèmes. La boussole est à toi !"
+   ],
+   "fichier": "acc-boussole.svg",
+   "nom": "Boussole"
+  },
+  {
+   "code": "M07",
+   "ordre": 7,
+   "texte": "Refais 4 exercices à revoir.",
+   "compte": "exercices_refaits",
+   "cible": 4,
+   "unite_singulier": "exercice",
+   "unite_pluriel": "exercices",
+   "objet": "av-pieds-bottes",
+   "categorie": "pieds",
+   "cadre_vignette": {
+    "x": 122,
+    "y": 244,
+    "cote": 156
+   },
+   "necessite_reglage": null,
+   "message": [
+    "Quatre exercices retrouvés. Voici des bottes pour ton avatar !",
+    "Mission faite : des bottes t’attendent dans ta vitrine.",
+    "Tu as refait quatre exercices. Les bottes sont à toi !"
+   ],
+   "condition_affichage": "exercice_a_revoir_en_attente",
+   "fichier": "pieds-bottes.svg",
+   "nom": "Bottes"
+  },
+  {
+   "code": "M08",
+   "ordre": 8,
+   "texte": "Fais une séance pendant 3 week-ends.",
+   "compte": "weekends_avec_seance",
+   "cible": 3,
+   "unite_singulier": "week-end",
+   "unite_pluriel": "week-ends",
+   "objet": "av-cou-cape",
+   "categorie": "cou",
+   "cadre_vignette": {
+    "x": 81,
+    "y": 162,
+    "cote": 238
+   },
+   "necessite_reglage": null,
+   "message": [
+    "Trois week-ends avec une séance. Voici une cape !",
+    "Mission faite : une cape t’attend dans ta vitrine.",
+    "Trois week-ends à explorer. La cape est à toi !"
+   ],
+   "fichier": "cou-cape.svg",
+   "nom": "Cape"
+  },
+  {
+   "code": "M09",
+   "ordre": 9,
+   "texte": "Découvre les 5 thèmes de culture.",
+   "compte": "themes_culture_rencontres",
+   "cible": 5,
+   "unite_singulier": "thème",
+   "unite_pluriel": "thèmes",
+   "objet": "av-acc-globe",
+   "categorie": "acc",
+   "cadre_vignette": {
+    "x": 236,
+    "y": 220,
+    "cote": 119
+   },
+   "necessite_reglage": "moment_decouverte",
+   "message": [
+    "Cinq thèmes découverts. Voici un petit globe pour ton avatar !",
+    "Mission faite : un petit globe t’attend dans ta vitrine.",
+    "Tu as croisé les cinq thèmes. Le globe est à toi !"
+   ],
+   "fichier": "acc-globe.svg",
+   "nom": "Petit globe"
+  },
+  {
+   "code": "M10",
+   "ordre": 10,
+   "texte": "Termine 8 séances.",
+   "compte": "seances_terminees",
+   "cible": 8,
+   "unite_singulier": "séance",
+   "unite_pluriel": "séances",
+   "objet": "av-fond-nuit",
+   "categorie": "fond",
+   "cadre_vignette": {
+    "x": 0,
+    "y": 0,
+    "cote": 400
+   },
+   "necessite_reglage": null,
+   "message": [
+    "Huit séances terminées. Voici un fond de nuit étoilée !",
+    "Mission faite : une nuit étoilée t’attend dans ta vitrine.",
+    "Huit séances à ton actif. La nuit étoilée est à toi !"
+   ],
+   "fichier": "fond-nuit.svg",
+   "nom": "Nuit étoilée"
+  }
+ ],
+ "trophees": [
+  {
+   "code": "TRO1",
+   "ordre": 11,
+   "theme": "Nature et animaux",
+   "theme_libelle": "Nature et animaux",
+   "nom": "Trophée Explorateur de la nature",
+   "texte": "Réponds à 8 questions sur la nature.",
+   "compte": "questions_culture_repondues_dans_le_theme",
+   "cible": 8,
+   "unite_singulier": "question",
+   "unite_pluriel": "questions",
+   "objet": "tro-culture-nature",
+   "necessite_reglage": "moment_decouverte",
+   "message": [
+    "Huit questions sur la nature. Voici ton trophée !",
+    "Trophée gagné : tu as observé la nature de près.",
+    "Tu as exploré la nature. Ce trophée est à toi !"
+   ],
+   "fichier": "culture-nature.svg",
+   "etiquette": "C-NAT"
+  },
+  {
+   "code": "TRO2",
+   "ordre": 12,
+   "theme": "Histoire et inventions",
+   "theme_libelle": "Histoire et inventions",
+   "nom": "Trophée Fouilleur du temps",
+   "texte": "Réponds à 8 questions sur l’histoire.",
+   "compte": "questions_culture_repondues_dans_le_theme",
+   "cible": 8,
+   "unite_singulier": "question",
+   "unite_pluriel": "questions",
+   "objet": "tro-culture-histoire",
+   "necessite_reglage": "moment_decouverte",
+   "message": [
+    "Huit questions sur l’histoire. Voici ton trophée !",
+    "Trophée gagné : tu as fouillé dans le passé.",
+    "Tu as voyagé dans le temps. Ce trophée est à toi !"
+   ],
+   "fichier": "culture-histoire.svg",
+   "etiquette": "C-HIS"
+  },
+  {
+   "code": "TRO3",
+   "ordre": 13,
+   "theme": "Terre et voyages",
+   "theme_libelle": "Terre et voyages",
+   "nom": "Trophée Globe-trotteur",
+   "texte": "Réponds à 8 questions sur les voyages.",
+   "compte": "questions_culture_repondues_dans_le_theme",
+   "cible": 8,
+   "unite_singulier": "question",
+   "unite_pluriel": "questions",
+   "objet": "tro-culture-voyages",
+   "necessite_reglage": "moment_decouverte",
+   "message": [
+    "Huit questions sur la Terre. Voici ton trophée !",
+    "Trophée gagné : tu as fait le tour du monde.",
+    "Tu as parcouru la planète. Ce trophée est à toi !"
+   ],
+   "fichier": "culture-voyages.svg",
+   "etiquette": "C-TER"
+  },
+  {
+   "code": "TRO4",
+   "ordre": 14,
+   "theme": "Sciences",
+   "theme_libelle": "Sciences",
+   "nom": "Trophée Petit chercheur",
+   "texte": "Réponds à 8 questions sur les sciences.",
+   "compte": "questions_culture_repondues_dans_le_theme",
+   "cible": 8,
+   "unite_singulier": "question",
+   "unite_pluriel": "questions",
+   "objet": "tro-culture-sciences",
+   "necessite_reglage": "moment_decouverte",
+   "message": [
+    "Huit questions sur les sciences. Voici ton trophée !",
+    "Trophée gagné : tu as mené ton enquête.",
+    "Tu as exploré les sciences. Ce trophée est à toi !"
+   ],
+   "fichier": "culture-sciences.svg",
+   "etiquette": "C-SCI"
+  },
+  {
+   "code": "TRO5",
+   "ordre": 15,
+   "theme": "Mots et langues",
+   "theme_libelle": "Mots et langues",
+   "nom": "Trophée Jongleur de mots",
+   "texte": "Réponds à 8 questions sur les mots.",
+   "compte": "questions_culture_repondues_dans_le_theme",
+   "cible": 8,
+   "unite_singulier": "question",
+   "unite_pluriel": "questions",
+   "objet": "tro-culture-mots",
+   "necessite_reglage": "moment_decouverte",
+   "message": [
+    "Huit questions sur les mots. Voici ton trophée !",
+    "Trophée gagné : tu as joué avec les mots.",
+    "Tu as jonglé avec les mots. Ce trophée est à toi !"
+   ],
+   "fichier": "culture-mots.svg",
+   "etiquette": "C-MOT"
+  }
+ ],
+ "texte_onglet_trophees": "Réponds à 8 questions d’un même thème pour gagner un trophée."
+}

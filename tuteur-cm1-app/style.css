@@ -104,7 +104,7 @@ body.enfant header { display: none; }
 .grand { font-size: 20px; line-height: 1.4; } #contenu-parent h3 { font-size: 18px; margin: 14px 0 4px; }
 #calcul-reponse { font-size: 28px; min-height: 56px; width: 100%; max-width: 280px; padding: 6px 12px; margin: 8px 0; box-sizing: border-box; }
 body.parent header { display: none; } #carte-sauvegarde .ligne { align-items: center; }
-#fichier-import { min-height: 48px; font-size: 16px; }
+#fichier-import { min-height: 60px; font-size: 18px; }
 
 /* 4e-1 : « Ma carte » (liste en lecture seule) */
 .region-carte { margin-bottom: 16px; }
@@ -189,3 +189,52 @@ body.parent header { display: none; } #carte-sauvegarde .ligne { align-items: ce
 .cr-operations li.faux { background: #fbe3e3; font-weight: 600; padding: .1rem .4rem; border-radius: 6px; }
 .n-juste { color: #14532d; font-weight: 600; }
 .n-revoir { color: #8f1d1d; font-weight: 600; }
+
+/* serie-2g (décisions PM 276 à 286) : Bilan de niveau, POUR LE PARENT SEULEMENT. Pas de rouge. Le mot et le nombre restent toujours : la couleur n'est jamais seule. Mêmes valeurs que COULEURS_BILAN (bilan_niveau.mjs), vérifiées par test. */
+.bilan-table { border-collapse: collapse; width: 100%; }
+.bilan-table th, .bilan-table td { border: 1px solid #c9d3dc; padding: .5rem .5rem; text-align: center; vertical-align: top; }
+.bilan-table th[scope=row], .bilan-table thead th:first-child { text-align: left; }
+.bn-case { display: table-cell; }
+.bn-case .bn-nb, .bn-case .bn-mot, .bn-case .bn-aide { display: block; }
+.bn-case .bn-nb { font-size: 1.15rem; font-weight: 700; }
+.bn-case .bn-aide { font-size: .9rem; }
+.bn-bien { background: #dcf2e3; color: #14532d; box-shadow: inset 0 -4px 0 #2e8b57; }
+.bn-consolider { background: #fdebd3; color: #6b3a00; box-shadow: inset 0 -4px 0 #d9822b; }
+.bn-reprendre { background: #e3eaf1; color: #34495e; box-shadow: inset 0 -4px 0 #6b8299; }
+.bn-peu { background: #f1f4f7; color: #44596b; box-shadow: inset 0 -4px 0 #9fb0bd; }
+.bn-matiere h3 { margin: .8rem 0 .2rem; }
+.bn-conseil, .bn-lecon { margin: .2rem 0; font-weight: 600; }
+
+/* serie-2g : une fraction « 3/4 » ne se coupe jamais en fin de ligne (ajouterTexteFractions, composants.js). */
+.fraction { white-space: nowrap; }
+
+/* serie-2g : Moment découverte (questions de culture) et « Le savais-tu ? ». Jamais de rouge. */
+.savais-tu { margin: 12px 0 4px; padding: 12px 16px; background: #eef3f8; border-left: 6px solid #3b6ea5; border-radius: 8px; }
+.savais-tu-titre { font-size: 1.1em; margin: 0 0 4px; color: #1f3d5c; }
+.savais-tu-texte { margin: 0; }
+
+/* ---- serie-2g, étape 6 (décisions PM 305 à 310) : espace parents simplifié. Texte 18 px au moins, boutons 60 px au moins, « Retour » en haut à gauche, une colonne en portrait, deux au plus en paysage. Zone parent seulement. ---- */
+body.parent { font-size: 18px; }
+body.parent .btn, body.parent .btn.petit, body.parent .reglage .btn, body.parent .btn.gros { min-height: 60px; font-size: 18px; min-width: 60px; }
+body.parent .aide, body.parent .msg, body.parent .tableau, body.parent .tableau caption, body.parent .progres-table, body.parent .liste-etiquettes .stock, body.parent .etiquette-grisee, body.parent #fichier-import,
+body.parent .unite-serie, body.parent .nom-reglage, body.parent .cr-ligne h3, body.parent .bn-case .bn-nb, body.parent small, body.parent label, body.parent summary, body.parent li, body.parent td, body.parent th, body.parent p, body.parent .reglage { font-size: 18px; }
+body.parent .parent-haut { display: flex; justify-content: flex-start; margin: 4px 0 12px; }
+body.parent .parent-titre { font-size: 28px; margin: 8px 0 16px; }
+body.parent .parent-sous-titre { font-size: 22px; margin: 0 0 8px; }
+body.parent .parent-zone { display: block; }
+body.parent .bouton-parent { display: flex; align-items: center; justify-content: flex-start; gap: 16px; width: 100%; min-height: 84px; margin: 10px 0; padding: 12px 20px; text-align: left; }
+body.parent .bouton-parent .bouton-texte { display: flex; flex-direction: column; gap: 2px; }
+body.parent .bouton-parent .verbe { font-size: 22px; font-weight: 700; }
+body.parent .bouton-parent .etat-bouton { font-size: 18px; font-weight: 400; }
+body.parent .bouton-parent .icone-parent { flex: 0 0 auto; }
+body.parent .btn.principal { background: var(--bleu); color: #fff; border: 2px solid var(--bleu); }
+body.parent .btn.sec.bouton-parent { background: #fff; color: #0f172a; border: 2px solid var(--bleu); }
+body.parent .btn.sec.bouton-parent .icone-parent { color: var(--bleu); }
+body.parent .accueil-boutons { display: grid; grid-template-columns: 1fr; gap: 0 16px; }
+@media (min-width: 900px) and (orientation: landscape) { body.parent .accueil-boutons { grid-template-columns: 1fr 1fr; } }
+body.parent .accueil-bas { margin-top: 18px; }
+body.parent .a-faire { border: 3px solid var(--attention); }
+body.parent .zone-effacer { margin-top: 28px; padding-top: 12px; border-top: 1px solid #cbd5e1; }
+body.parent .liste-rappel { list-style: none; padding: 0; margin: 0 0 14px; } body.parent .liste-rappel li { padding: 8px 0; border-bottom: 1px solid #e2e8f0; }
+body.parent #titre-themes, body.parent #titre-notions, body.parent #cr-titre { font-size: 28px; margin: 8px 0 16px; }
+body.parent .msg:empty { min-height: 0; margin: 0; }

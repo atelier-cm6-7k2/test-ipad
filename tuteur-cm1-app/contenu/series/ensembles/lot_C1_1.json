@@ -1,0 +1,1832 @@
+{
+ "en_tete": {
+  "format": "tuteur-cm1-serie",
+  "schema_version": 1,
+  "id_ensemble": "SER-C1-LOT-01",
+  "version_ensemble": 1,
+  "titre": "Culture, paquet 1",
+  "domaine_principal": "culture"
+ },
+ "exercices": [
+  {
+   "id": "S-CNAT-0001",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 1,
+   "consigne": "Combien de pattes a une araignée ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "6 pattes"
+    },
+    {
+     "id": "b",
+     "texte": "8 pattes",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "10 pattes"
+    },
+    {
+     "id": "d",
+     "texte": "4 pattes"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Une araignée n’est pas un insecte : les insectes ont 6 pattes, et l’araignée n’a ni ailes ni antennes.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0002",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 1,
+   "consigne": "Le dauphin est-il un poisson ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Oui, c’est un poisson"
+    },
+    {
+     "id": "b",
+     "texte": "Non, c’est un reptile"
+    },
+    {
+     "id": "c",
+     "texte": "Non, c’est un mammifère",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le dauphin respire avec des poumons. Il remonte à la surface pour prendre de l’air par un trou sur sa tête : l’évent.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0003",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 1,
+   "consigne": "Que mange surtout le panda géant ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Du poisson"
+    },
+    {
+     "id": "b",
+     "texte": "Des fruits"
+    },
+    {
+     "id": "c",
+     "texte": "Du bambou",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "De l’herbe"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le bambou fait presque tout son repas, et le panda passe de longues heures chaque jour à en manger.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0004",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 1,
+   "consigne": "Où la grenouille pond-elle le plus souvent ses œufs ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Dans l’eau",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "Dans un arbre"
+    },
+    {
+     "id": "c",
+     "texte": "Dans le sable"
+    },
+    {
+     "id": "d",
+     "texte": "Sous une pierre sèche"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Des œufs sortent des têtards : ils vivent dans l’eau et respirent avec des branchies, comme les poissons.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0005",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 2,
+   "consigne": "Comment la chauve-souris trouve-t-elle les insectes dans le noir ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Grâce à ses yeux qui brillent"
+    },
+    {
+     "id": "b",
+     "texte": "Grâce à l’écho de ses cris",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Grâce à son odorat seul"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Elle pousse des cris très aigus que nous n’entendons pas. L’écho qui revient lui indique où se trouvent les insectes.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0006",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 2,
+   "consigne": "Où grandit le bébé kangourou après sa naissance ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Dans un terrier"
+    },
+    {
+     "id": "b",
+     "texte": "Dans un nid d’herbes"
+    },
+    {
+     "id": "c",
+     "texte": "Dans la poche de sa mère",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "Accroché au dos de son père"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "À sa naissance, le petit n’est pas plus gros qu’un bonbon. Il rampe tout seul jusqu’à la poche.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0007",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 2,
+   "consigne": "Que peut faire une étoile de mer qui a perdu un bras ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Le faire repousser",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "Le recoller avec sa salive"
+    },
+    {
+     "id": "c",
+     "texte": "Vivre sans jamais le remplacer"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Il lui faut de la patience : un nouveau bras peut mettre un an ou plus à repousser.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0008",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 2,
+   "consigne": "Où la tortue marine pond-elle ses œufs ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Au fond de la mer"
+    },
+    {
+     "id": "b",
+     "texte": "Dans le sable d’une plage",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Sur un rocher dans l’eau"
+    },
+    {
+     "id": "d",
+     "texte": "Dans des algues flottantes"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "La chaleur du sable compte : selon sa température, il naît plus de mâles ou plus de femelles.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0009",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 3,
+   "consigne": "Que contient la bosse du chameau ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "De l’eau"
+    },
+    {
+     "id": "b",
+     "texte": "Des os solides"
+    },
+    {
+     "id": "c",
+     "texte": "De l’air"
+    },
+    {
+     "id": "d",
+     "texte": "De la graisse",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Cette graisse est une réserve : quand la nourriture manque, le chameau l’utilise et sa bosse devient plus molle.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0010",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 3,
+   "consigne": "Qu’a de spécial l’ornithorynque, un mammifère d’Australie ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Il vole la nuit"
+    },
+    {
+     "id": "b",
+     "texte": "Il pond des œufs",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Il change de couleur"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Seules deux sortes de mammifères pondent des œufs : l’ornithorynque et l’échidné. Les petits boivent ensuite le lait de leur mère.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0011",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 3,
+   "consigne": "Pourquoi le flamant rose est-il rose ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Parce qu’il prend le soleil"
+    },
+    {
+     "id": "b",
+     "texte": "Parce qu’il naît tout rose"
+    },
+    {
+     "id": "c",
+     "texte": "À cause de ce qu’il mange",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "À cause de l’eau salée"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Ses repas d’algues et de petites crevettes contiennent un colorant rose. Le poussin, lui, naît gris ou blanc.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CNAT-0012",
+   "type": "qcm",
+   "etiquette": "C-NAT",
+   "sous_domaine": "nature et animaux",
+   "niveau": 3,
+   "consigne": "Pourquoi le hibou tourne-t-il autant la tête ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Il a un cou très long"
+    },
+    {
+     "id": "b",
+     "texte": "Ses yeux ne bougent pas",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Il entend mal d’un côté"
+    },
+    {
+     "id": "d",
+     "texte": "Il voit mal de près"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Ses yeux ont une forme de tube et restent fixes. Pour regarder ailleurs, il tourne la tête, jusqu’aux trois quarts d’un tour.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0001",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 1,
+   "consigne": "Comment appelle-t-on les peuples qui vivaient en Gaule il y a plus de 2 000 ans ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Les Vikings"
+    },
+    {
+     "id": "b",
+     "texte": "Les Gaulois",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Les Aztèques"
+    },
+    {
+     "id": "d",
+     "texte": "Les Égyptiens"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "On découvre leur vie grâce aux fouilles : les archéologues retrouvent leurs maisons, leurs outils et leurs pièces de monnaie.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0002",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 1,
+   "consigne": "Qui a été le premier humain à marcher sur la Lune, en 1969 ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Christophe Colomb"
+    },
+    {
+     "id": "b",
+     "texte": "Youri Gagarine"
+    },
+    {
+     "id": "c",
+     "texte": "Louis Pasteur"
+    },
+    {
+     "id": "d",
+     "texte": "Neil Armstrong",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Des millions de personnes dans le monde ont suivi ses premiers pas en direct à la télévision.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0003",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 1,
+   "consigne": "À quelle époque construisait-on les châteaux forts ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Au Moyen Âge",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "À la Préhistoire"
+    },
+    {
+     "id": "c",
+     "texte": "Dans l’Antiquité"
+    },
+    {
+     "id": "d",
+     "texte": "Au XXe siècle"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Les premiers étaient souvent en bois, sur une butte de terre. Plus tard, on les a construits en pierre.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0004",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 1,
+   "consigne": "Avec quoi les premiers humains fabriquaient-ils leurs outils tranchants ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Avec du fer fondu"
+    },
+    {
+     "id": "b",
+     "texte": "Avec de l’or"
+    },
+    {
+     "id": "c",
+     "texte": "Avec des pierres taillées",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "Avec des plaques de cuivre"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Pour tailler une pierre, on la frappait avec une autre pierre, appelée percuteur.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0005",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 2,
+   "consigne": "Sur quoi écrivaient souvent les anciens Égyptiens ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Sur du carton"
+    },
+    {
+     "id": "b",
+     "texte": "Sur de la soie"
+    },
+    {
+     "id": "c",
+     "texte": "Sur du verre"
+    },
+    {
+     "id": "d",
+     "texte": "Sur du papyrus",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le papyrus est une plante qui pousse au bord du Nil. Son nom a donné notre mot « papier ».",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0006",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 2,
+   "consigne": "Qu’a mis au point Gutenberg en Europe vers 1450 ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Une façon de mesurer le temps"
+    },
+    {
+     "id": "b",
+     "texte": "Une façon d’imprimer des livres",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Une façon de voir les étoiles"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "En Corée, un livre avait déjà été imprimé avec des lettres en métal en 1377, avant Gutenberg.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0007",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 2,
+   "consigne": "Qui a été la première femme à voyager dans l’espace, en 1963 ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Amelia Earhart"
+    },
+    {
+     "id": "b",
+     "texte": "Sally Ride"
+    },
+    {
+     "id": "c",
+     "texte": "Valentina Terechkova",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Seule dans sa capsule, elle a fait 48 fois le tour de la Terre en presque trois jours.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0008",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 2,
+   "consigne": "En quelle année la première ligne du métro de Paris a-t-elle ouvert ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "En 1789"
+    },
+    {
+     "id": "b",
+     "texte": "En 1850"
+    },
+    {
+     "id": "c",
+     "texte": "En 1900",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "En 1950"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Elle a été construite en seulement 17 mois, pour l’Exposition universelle. Londres avait déjà son métro depuis 1863.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0009",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 3,
+   "consigne": "En 1783, qui furent les premiers passagers du ballon des frères Montgolfier ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Deux savants et un roi"
+    },
+    {
+     "id": "b",
+     "texte": "Un mouton, un canard et un coq",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Un chat, un chien et deux lapins"
+    },
+    {
+     "id": "d",
+     "texte": "Un singe et deux pigeons"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le vol a eu lieu à Versailles, devant le roi. Deux mois plus tard, deux hommes ont volé à leur tour.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0010",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 3,
+   "consigne": "Qu’a découvert l’Anglaise Mary Anning sur la côte, il y a plus de 200 ans ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Des pièces romaines"
+    },
+    {
+     "id": "b",
+     "texte": "Une nouvelle étoile"
+    },
+    {
+     "id": "c",
+     "texte": "Une plante inconnue"
+    },
+    {
+     "id": "d",
+     "texte": "Des fossiles marins",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Vers 12 ans, elle a dégagé le squelette d’un grand reptile marin, un ichtyosaure. Son frère en avait trouvé la tête.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0011",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 3,
+   "consigne": "Qui fut la première femme connue à faire le tour du monde, au XVIIIe siècle ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Jeanne Barret",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "Marie-Antoinette"
+    },
+    {
+     "id": "c",
+     "texte": "George Sand"
+    },
+    {
+     "id": "d",
+     "texte": "Joséphine de Beauharnais"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Comme les femmes n’avaient pas le droit d’embarquer, elle s’est habillée en homme. Elle a récolté des milliers de plantes.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CHIS-0012",
+   "type": "qcm",
+   "etiquette": "C-HIS",
+   "sous_domaine": "histoire et inventions",
+   "niveau": 3,
+   "consigne": "Qu’a fait Émilie du Châtelet, une savante française du XVIIIe siècle ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Elle a inventé le téléphone"
+    },
+    {
+     "id": "b",
+     "texte": "Elle a découvert l’Amérique"
+    },
+    {
+     "id": "c",
+     "texte": "Elle a traduit un livre de Newton",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "Elle a dessiné la carte de la Lune"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Elle a travaillé des années sur ce gros livre de science. Il a été publié en 1759, après sa mort.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0001",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 1,
+   "consigne": "Quelle est la capitale de l’Italie ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Milan"
+    },
+    {
+     "id": "b",
+     "texte": "Venise"
+    },
+    {
+     "id": "c",
+     "texte": "Rome",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "Naples"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Rome est traversée par un fleuve, le Tibre. Il y a plus de 2 000 ans, elle était déjà au cœur d’un immense empire.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0002",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 1,
+   "consigne": "Sur quel continent se trouve l’Égypte ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "En Europe"
+    },
+    {
+     "id": "b",
+     "texte": "En Afrique",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "En Amérique"
+    },
+    {
+     "id": "d",
+     "texte": "En Océanie"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le Nil traverse le pays du sud au nord, puis se jette dans la mer Méditerranée.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0003",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 1,
+   "consigne": "Quel fleuve traverse Paris ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "La Loire"
+    },
+    {
+     "id": "b",
+     "texte": "Le Rhône"
+    },
+    {
+     "id": "c",
+     "texte": "La Garonne"
+    },
+    {
+     "id": "d",
+     "texte": "La Seine",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "La Seine finit son voyage en Normandie, où elle se jette dans la Manche.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0004",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 1,
+   "consigne": "Quel océan borde la France à l’ouest ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "L’océan Atlantique",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "L’océan Pacifique"
+    },
+    {
+     "id": "c",
+     "texte": "L’océan Indien"
+    },
+    {
+     "id": "d",
+     "texte": "L’océan Arctique"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "La France a aussi des côtes sur la Manche, la mer du Nord et la mer Méditerranée.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0005",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 2,
+   "consigne": "Quel est le plus long fleuve de France ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "La Seine"
+    },
+    {
+     "id": "b",
+     "texte": "La Loire",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "La Garonne"
+    },
+    {
+     "id": "d",
+     "texte": "La Dordogne"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "La Loire naît en Ardèche, au pied du mont Gerbier-de-Jonc, et se jette dans l’océan Atlantique.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0006",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 2,
+   "consigne": "Quand on monte en montagne, que devient en général la température de l’air ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Elle monte"
+    },
+    {
+     "id": "b",
+     "texte": "Elle baisse",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Elle ne change pas"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "En montagne, l’air perd environ 6 degrés à chaque fois qu’on monte de 1 000 mètres.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0007",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 2,
+   "consigne": "Comment s’appelle la ligne imaginaire qui coupe la Terre en deux moitiés, nord et sud ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Le méridien"
+    },
+    {
+     "id": "b",
+     "texte": "Le tropique"
+    },
+    {
+     "id": "c",
+     "texte": "L’équateur",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "Le pôle"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Cette ligne fait environ 40 000 kilomètres de long : c’est le tour complet de la Terre.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0008",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 2,
+   "consigne": "Dans quelle chaîne de montagnes se trouve le mont Blanc ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Les Pyrénées"
+    },
+    {
+     "id": "b",
+     "texte": "Le Jura"
+    },
+    {
+     "id": "c",
+     "texte": "Les Vosges"
+    },
+    {
+     "id": "d",
+     "texte": "Les Alpes",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le sommet du mont Blanc est couvert de glace : sa hauteur exacte change un peu selon la neige et le vent.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0009",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 3,
+   "consigne": "L’Antarctique, au pôle Sud, qu’est-ce que c’est ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Un océan gelé"
+    },
+    {
+     "id": "b",
+     "texte": "Un continent couvert de glace",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Un océan recouvert de banquise"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Au pôle Nord, c’est le contraire : l’Arctique est surtout un océan recouvert de glace.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0010",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 3,
+   "consigne": "Sur quel continent se trouve la Guyane, un département français ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "En Afrique de l’Ouest"
+    },
+    {
+     "id": "b",
+     "texte": "En Asie du Sud-Est"
+    },
+    {
+     "id": "c",
+     "texte": "Dans l’océan Indien"
+    },
+    {
+     "id": "d",
+     "texte": "En Amérique du Sud",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "La forêt amazonienne couvre la plus grande partie de la Guyane.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0011",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 3,
+   "consigne": "Où le Rhône prend-il sa source ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Dans un lac en Italie"
+    },
+    {
+     "id": "b",
+     "texte": "Dans un glacier en Suisse",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Dans une forêt en Espagne"
+    },
+    {
+     "id": "d",
+     "texte": "Dans une grotte en Belgique"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Il traverse le lac Léman, passe à Lyon, puis se jette dans la Méditerranée en formant un delta : la Camargue.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CTER-0012",
+   "type": "qcm",
+   "etiquette": "C-TER",
+   "sous_domaine": "terre et voyages",
+   "niveau": 3,
+   "consigne": "Quel surnom donne-t-on souvent à la Corse ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "L’île aux Trésors"
+    },
+    {
+     "id": "b",
+     "texte": "L’île des Vents"
+    },
+    {
+     "id": "c",
+     "texte": "L’île de Beauté",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "L’île du Soleil"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Les Grecs de l’Antiquité l’appelaient déjà « Kallisté », ce qui veut dire « la plus belle ».",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0001",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 1,
+   "consigne": "Que devient l’eau quand elle gèle ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "De la vapeur"
+    },
+    {
+     "id": "b",
+     "texte": "De la glace",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "De la buée"
+    },
+    {
+     "id": "d",
+     "texte": "De la mousse"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "En gelant, les toutes petites parties de l’eau se rangent bien en ordre, comme les cases d’un quadrillage.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0002",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 1,
+   "consigne": "Qu’est-ce que le Soleil ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Une planète"
+    },
+    {
+     "id": "b",
+     "texte": "Une étoile",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Un satellite"
+    },
+    {
+     "id": "d",
+     "texte": "Une comète"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "C’est l’étoile la plus proche de nous. Sa lumière met environ 8 minutes pour arriver jusqu’à la Terre.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0003",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 1,
+   "consigne": "Combien de planètes tournent autour du Soleil ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "9 planètes"
+    },
+    {
+     "id": "b",
+     "texte": "10 planètes"
+    },
+    {
+     "id": "c",
+     "texte": "12 planètes"
+    },
+    {
+     "id": "d",
+     "texte": "8 planètes",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Avant, on comptait Pluton parmi les planètes. Aujourd’hui, les savants l’appellent une « planète naine ».",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0004",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 1,
+   "consigne": "Quel objet un aimant peut-il attirer ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Un clou en fer",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "Une gomme"
+    },
+    {
+     "id": "c",
+     "texte": "Un crayon en bois"
+    },
+    {
+     "id": "d",
+     "texte": "Une bille en verre"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Un aimant attire même à distance : un trombone peut bouger vers lui sans le toucher.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0005",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 2,
+   "consigne": "Pendant un orage, pourquoi voit-on l’éclair avant d’entendre le tonnerre ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Le tonnerre se forme bien plus tard"
+    },
+    {
+     "id": "b",
+     "texte": "La lumière va plus vite que le son",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Nos yeux sont plus rapides que nos oreilles"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le son met environ 3 secondes pour parcourir 1 kilomètre. Bien à l’abri, compte les secondes entre l’éclair et le tonnerre !",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0006",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 2,
+   "consigne": "Quelle planète est la plus proche du Soleil ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Vénus"
+    },
+    {
+     "id": "b",
+     "texte": "Mars"
+    },
+    {
+     "id": "c",
+     "texte": "Mercure",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "La Terre"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Mercure est aussi la plus petite des huit planètes, et elle n’a aucune lune.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0007",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 2,
+   "consigne": "Pourquoi un glaçon flotte-t-il dans l’eau ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Il est rempli de sel"
+    },
+    {
+     "id": "b",
+     "texte": "Il est plus chaud que l’eau"
+    },
+    {
+     "id": "c",
+     "texte": "Il est creux à l’intérieur"
+    },
+    {
+     "id": "d",
+     "texte": "À taille égale, il est plus léger que l’eau",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "C’est rare : pour presque toutes les matières, le solide coule dans le liquide. Les icebergs flottent pour la même raison.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0008",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 2,
+   "consigne": "Qu’est-ce qu’une étoile filante ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Une étoile qui tombe"
+    },
+    {
+     "id": "b",
+     "texte": "Une poussière de l’espace",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Un avion très rapide"
+    },
+    {
+     "id": "d",
+     "texte": "Une petite planète qui passe"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Ces grains, souvent pas plus gros qu’un grain de sable, filent à environ 30 kilomètres par seconde !",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0009",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 3,
+   "consigne": "Peut-on entendre un bruit dans l’espace, loin des planètes ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Oui, mais très faiblement"
+    },
+    {
+     "id": "b",
+     "texte": "Non, car il n’y a pas d’air",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Non, car il fait trop froid"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le son a besoin d’air ou d’eau pour voyager. C’est pour cela que, dehors, les astronautes se parlent par radio.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0010",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 3,
+   "consigne": "Quelle est la plus grande planète du système solaire ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Saturne"
+    },
+    {
+     "id": "b",
+     "texte": "Neptune"
+    },
+    {
+     "id": "c",
+     "texte": "La Terre"
+    },
+    {
+     "id": "d",
+     "texte": "Jupiter",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Si Jupiter était une boule creuse, environ 1 000 Terres pourraient tenir à l’intérieur !",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0011",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 3,
+   "consigne": "Que rejettent les plantes vertes quand elles reçoivent de la lumière ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "De la fumée"
+    },
+    {
+     "id": "b",
+     "texte": "De l’oxygène",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Du sable"
+    },
+    {
+     "id": "d",
+     "texte": "Du sel"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Avec la lumière, l’eau et un gaz de l’air, les plantes fabriquent leur propre nourriture : c’est la photosynthèse.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CSCI-0012",
+   "type": "qcm",
+   "etiquette": "C-SCI",
+   "sous_domaine": "sciences",
+   "niveau": 3,
+   "consigne": "Lequel de ces métaux est attiré par un aimant ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Le cuivre"
+    },
+    {
+     "id": "b",
+     "texte": "L’aluminium"
+    },
+    {
+     "id": "c",
+     "texte": "L’or"
+    },
+    {
+     "id": "d",
+     "texte": "Le nickel",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Seuls quelques métaux sont attirés, surtout le fer, le nickel et le cobalt. Une canette en aluminium ne bouge pas.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0001",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 1,
+   "consigne": "Que veut dire « hello » en anglais ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Merci"
+    },
+    {
+     "id": "b",
+     "texte": "Au revoir"
+    },
+    {
+     "id": "c",
+     "texte": "Pardon"
+    },
+    {
+     "id": "d",
+     "texte": "Bonjour",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Au téléphone, les Anglais disent aussi « hello », comme nous disons « allô ».",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0002",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 1,
+   "consigne": "Dans quelle langue dit-on « gracias » pour dire merci ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "En espagnol",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "En italien"
+    },
+    {
+     "id": "c",
+     "texte": "En anglais"
+    },
+    {
+     "id": "d",
+     "texte": "En allemand"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Pour dire « merci beaucoup », on dit « muchas gracias ».",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0003",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 1,
+   "consigne": "Dans un dictionnaire, comment les mots sont-ils le plus souvent rangés ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Du plus court au plus long"
+    },
+    {
+     "id": "b",
+     "texte": "Dans l’ordre de l’alphabet",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Du plus facile au plus dur"
+    },
+    {
+     "id": "d",
+     "texte": "Selon leur date de naissance"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le mot « dictionnaire » vient d’un mot latin qui veut dire « discours ».",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0004",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 1,
+   "consigne": "Comment appelle-t-on un mot qui a presque le même sens qu’un autre ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Un contraire"
+    },
+    {
+     "id": "b",
+     "texte": "Un homonyme"
+    },
+    {
+     "id": "c",
+     "texte": "Un synonyme",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "Un verbe"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "« Content » et « heureux » sont des synonymes : on peut souvent remplacer l’un par l’autre.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0005",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 2,
+   "consigne": "De quelle langue vient le mot « ski » ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "De l’anglais"
+    },
+    {
+     "id": "b",
+     "texte": "Du japonais"
+    },
+    {
+     "id": "c",
+     "texte": "Du norvégien",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "Du russe"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "En Norvège, on a trouvé de très anciennes peintures sur les rochers qui montrent des personnes à ski.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0006",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 2,
+   "consigne": "Quelle langue parle-t-on au Brésil ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "L’espagnol"
+    },
+    {
+     "id": "b",
+     "texte": "Le portugais",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Le brésilien"
+    },
+    {
+     "id": "d",
+     "texte": "L’anglais"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le portugais est arrivé au Brésil avec des navigateurs venus du Portugal, il y a environ 500 ans.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0007",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 2,
+   "consigne": "Que veut dire le mot « dinosaure » ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Animal géant"
+    },
+    {
+     "id": "b",
+     "texte": "Vieil oiseau géant"
+    },
+    {
+     "id": "c",
+     "texte": "Dent pointue"
+    },
+    {
+     "id": "d",
+     "texte": "Lézard terrible",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Ce nom a été inventé par un savant au XIXe siècle, à partir de deux mots grecs.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0008",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 2,
+   "consigne": "De quelle langue vient le mot « judo » ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Du japonais",
+     "correct": true
+    },
+    {
+     "id": "b",
+     "texte": "Du chinois"
+    },
+    {
+     "id": "c",
+     "texte": "Du coréen"
+    },
+    {
+     "id": "d",
+     "texte": "Du thaï"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "En japonais, « judo » veut dire « la voie de la souplesse ».",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0009",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 3,
+   "consigne": "D’où vient le mot « pyjama » ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "D’une langue d’Afrique"
+    },
+    {
+     "id": "b",
+     "texte": "D’une langue de l’Inde",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "D’une langue du Japon"
+    },
+    {
+     "id": "d",
+     "texte": "D’une langue d’Amérique"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "À l’origine, ce mot venu du persan voulait dire « vêtement pour les jambes ». C’était un pantalon léger.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0010",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 3,
+   "consigne": "D’où vient le mot « hamac » ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "D’une langue de Chine"
+    },
+    {
+     "id": "b",
+     "texte": "D’une langue de Grèce"
+    },
+    {
+     "id": "c",
+     "texte": "D’une langue des Caraïbes",
+     "correct": true
+    },
+    {
+     "id": "d",
+     "texte": "D’une langue du nord de l’Écosse"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Il vient des Taïnos, qui dormaient dans des hamacs. Christophe Colomb en parle dans le récit de son premier voyage.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0011",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 3,
+   "consigne": "Quel nombre se cache dans l’origine du mot « cahier » ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Deux"
+    },
+    {
+     "id": "b",
+     "texte": "Quatre",
+     "correct": true
+    },
+    {
+     "id": "c",
+     "texte": "Dix"
+    },
+    {
+     "id": "d",
+     "texte": "Cent"
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Le mot vient du latin « quaterni », qui veut dire « par quatre » : au début, un cahier était un groupe de quatre feuilles.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  },
+  {
+   "id": "S-CMOT-0012",
+   "type": "qcm",
+   "etiquette": "C-MOT",
+   "sous_domaine": "mots et langues",
+   "niveau": 3,
+   "consigne": "Qui a réussi le premier à lire les hiéroglyphes égyptiens, en 1822 ?",
+   "choix": [
+    {
+     "id": "a",
+     "texte": "Christophe Colomb"
+    },
+    {
+     "id": "b",
+     "texte": "Louis Pasteur"
+    },
+    {
+     "id": "c",
+     "texte": "Napoléon Bonaparte"
+    },
+    {
+     "id": "d",
+     "texte": "Jean-François Champollion",
+     "correct": true
+    }
+   ],
+   "melanger": true,
+   "le_savais_tu": "Il s’est aidé de la pierre de Rosette, qui porte un même texte en hiéroglyphes, en démotique et en grec.",
+   "origine": "original",
+   "statut_contenu": "valide"
+  }
+ ]
+}

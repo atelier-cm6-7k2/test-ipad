@@ -1,7 +1,7 @@
 {
   "format": "tuteur-cm1-manifeste-series",
   "version": 1,
-  "version_contenu_series": 4,
+  "version_contenu_series": 5,
   "fichiers": [
     {
       "fichier": "configuration_series.json",
@@ -11,7 +11,7 @@
     {
       "fichier": "etiquettes.json",
       "role": "etiquettes",
-      "sha256": "f5c9d65faaebe03c03c5d0a46b41b9fbc89e345a27f07d930ca636d57674fce7"
+      "sha256": "8f3fb4717b799fe16fabb56b44c7af61fbbdf2b09d39bdecbae4c1d1c2174f25"
     },
     {
       "fichier": "generateurs.json",
@@ -138,12 +138,12 @@
     {
       "fichier": "indices.json",
       "role": "indices",
-      "sha256": "1f2243d5007a7f08ac253134c0f0c0a5189e3850cc9318c0c29893bf963726aa"
+      "sha256": "be0c98eb35fdf256d2c5cc974daccf0658ed50393cc0f1b359edded5560f0c16"
     },
     {
       "fichier": "notions.json",
       "role": "notions",
-      "sha256": "2100303f3c25973e65b331392241db02a975dd53ca66c7a6c1c9c0a27e1a681b"
+      "sha256": "fc352240d867413932533c50a8a0c3b16f52355071821c427bfa0f43fd00d6e7"
     },
     {
       "fichier": "ensembles/lot_A1_14_v4.json",
@@ -176,6 +176,22 @@
       "id_ensemble": "SER-A1-LOT-17",
       "version_ensemble": 1,
       "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_A1_18.json",
+      "role": "ensemble",
+      "sha256": "dd62cfdfc84fa23586e761d7c423459871db657db1cc390f626fd055729c0b34",
+      "id_ensemble": "SER-A1-LOT-18",
+      "version_ensemble": 1,
+      "exercices": 27
+    },
+    {
+      "fichier": "ensembles/lot_C1_1.json",
+      "role": "ensemble",
+      "sha256": "b495ba2744ec9b7a04c40c6dc2585990cd0e5289390ddd9058e8f0961891b6ff",
+      "id_ensemble": "SER-C1-LOT-01",
+      "version_ensemble": 1,
+      "exercices": 60
     }
   ]
 }

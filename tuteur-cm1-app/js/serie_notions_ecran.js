@@ -1,6 +1,6 @@
 // serie_notions_ecran.js : écran PARENT « Vu en classe » (serie-2e, décisions PM 227 à 234). Une ligne par notion, groupées par matière : libellé, aide, trois choix (« Vu », « Pas encore vu », « À partir du… » + date),
 // nombre d'exercices. En haut : le nombre total d'exercices encore proposés. Tout est enregistré dans meta (serie_notions) dès qu'on appuie ; jamais visible par l'enfant.
-import { el } from './composants.js';
+import { el, ajouterTexteFractions } from './composants.js';
 import { chargerSerie } from './chargeur_serie.js';
 import { lireParFetch } from './chargeur_lots.js';
 import { TEXTES_NOTIONS as T, TEXTES_PARENT, NOMS_DOMAINES } from './serie_textes.js';
@@ -36,7 +36,7 @@ export async function afficherNotions({ racine, depot, horloge, retour, lire = l
       for (const n of liste) {
         const e = etats[n.code]; const cn = c.parNotion[n.code];
         const ligne = el('div', { classe: 'notion', 'data-notion': n.code, id: `notion-${n.code}` });
-        ligne.append(el('h4', { texte: n.libelle }), el('p', { classe: 'aide', texte: typo(n.aide) }), el('p', { classe: 'aide', id: `notion-nb-${n.code}`, texte: T.nombre(cn.exercices) + (cn.fermerait && ouverte(e, aujourdhui) ? ' · ' + T.fermerait(cn.fermerait) : '') }));
+        ligne.append(el('h4', { texte: n.libelle }), ajouterTexteFractions(el('p', { classe: 'aide' }), typo(n.aide)), el('p', { classe: 'aide', id: `notion-nb-${n.code}`, texte: T.nombre(cn.exercices) + (cn.fermerait && ouverte(e, aujourdhui) ? ' · ' + T.fermerait(cn.fermerait) : '') }));
         ligne.append(el('div', { classe: 'ligne' },
           btn(T.vu, () => enregistrer(changerNotion(etats, n.code, 'vu')), { id: `notion-vu-${n.code}`, pressed: e.etat === 'vu' }),
           btn(T.pas_vu, () => enregistrer(changerNotion(etats, n.code, 'pas_vu')), { id: `notion-pasvu-${n.code}`, pressed: e.etat === 'pas_vu' }),

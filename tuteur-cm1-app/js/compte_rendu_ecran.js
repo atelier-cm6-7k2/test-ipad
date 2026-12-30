@@ -1,6 +1,6 @@
 // compte_rendu_ecran.js : l'écran « Compte rendu des séances » de la zone parent (serie-2c). JAMAIS atteint depuis l'écran de l'enfant : seule la zone parent l'ouvre.
 // Tout texte venant de l'enfant ou du contenu est écrit par textContent (jamais comme du HTML). serie-2f (décision PM 263) : couleurs pour le PARENT seulement (vert juste, rouge faux, gris-bleu passé), toujours avec le mot et un signe ✓ ✗ – ; la règle « pas de rouge » ne vaut que dans les écrans de l’enfant, qui n’importent jamais ce fichier.
-import { el } from './composants.js';
+import { el, ajouterTexteFractions } from './composants.js';
 import { chargerSerie } from './chargeur_serie.js';
 import { lireParFetch } from './chargeur_lots.js';
 import { CLE_INDEX, cleSeance } from './serie_depot.js';
@@ -22,7 +22,8 @@ export const TEXTES_CR = Object.freeze({
   titre: 'Compte rendu des séances', ouvrir: 'Compte rendu des séances', fermer: 'Fermer', retour_liste: 'Retour à la liste', aucune: 'Aucune séance de la série pour le moment.',
   filtre: 'À revoir seulement', rappel: 'Cet écran est réservé au parent : l’enfant ne le voit jamais. Le fichier partagé contient des données de l’enfant : gardez-le dans la famille (jamais dans le projet, un zip ou GitHub).',
   partager: 'Partager ou imprimer', partage_ok: 'Le fichier est prêt.', partage_repli: 'Le partage n’est pas disponible ici : le fichier a été enregistré à la place.', modifie: 'Exercice modifié depuis cette séance : ce qui est affiché peut ne plus être ce que l’enfant a vu.',
-  interrompue: (j, p) => `Séance interrompue : ${j} étape${j > 1 ? 's' : ''} sur ${p}.`, terminee: 'Séance terminée.', rien_a_revoir: 'Rien à revoir dans cette séance.' });
+  interrompue: (j, p) => `Séance interrompue : ${j} étape${j > 1 ? 's' : ''} sur ${p}.`, terminee: 'Séance terminée.', rien_a_revoir: 'Rien à revoir dans cette séance.', culture: 'Culture', culture_aide: 'Moment découverte : ne compte pas dans le niveau.',
+  a_revoir: (n, chrono) => (n && chrono ? `${n} à revoir, et le top chrono` : n ? `${n} à revoir` : 'le top chrono à revoir') });
 const sg = (statut) => el('span', { classe: 'sg', 'aria-hidden': 'true', texte: `${SIGNES_CR[statut] || ''} ` });
 const MOTS = { juste: 'Juste', faux: 'Faux', passe: 'Passé', mission: 'Mission sur papier' };
 
@@ -34,7 +35,7 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
   try { contenu = await chargerSerie({ lire }); } catch (e) { racine.append(el('section', { classe: 'carte', id: 'cr-erreur' }, el('p', { classe: 'grand etat-ko', texte: 'Le contenu des séries n’a pas pu être lu.' }), btn(TEXTES_CR.fermer, retour, { id: 'cr-fermer' }))); return; }
   const exercices = new Map(); const textes = new Map();
   for (const ens of Object.values(contenu.ensembles)) { for (const x of ens.exercices) exercices.set(x.id, x); for (const t of ens.textes || []) textes.set(t.id, t); }
-  const ctx = { exercices, textes, etiquettes: contenu.etiquettes };
+  const ctx = { exercices, textes, etiquettes: contenu.etiquettes, themesCulture: new Map(((contenu.culture && contenu.culture.themes) || []).map((t) => [t.code, t.libelle])) };
   const index = ((await depot.lireMeta(CLE_INDEX)) || []).slice(-60);
   const seances = []; for (const e of index) { const s = await depot.lireMeta(cleSeance(e.id)); if (s) seances.push(s); }
   seances.sort((a, b) => b.debut_ms - a.debut_ms);
@@ -49,7 +50,8 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
       const b = btn(`${jjmm(s.date)} à ${heure(s.debut_ms)} · ${s.mode === 'essai' ? 'parcours d’essai' : 'tirée au sort'} · ${cr.interrompue ? 'interrompue' : 'terminée'} · `, () => detail(s), { id: `cr-ouvrir-${s.id}` });
       // serie-2f (263) : « 18 justes » en vert, « 4 à revoir » en rouge, avec un signe ; le reste du bouton garde sa couleur.
       b.append(el('span', { classe: 'n-juste' }, sg('juste'), `${justes} juste${justes > 1 ? 's' : ''}`), ` sur ${j.length}`);
-      if (cr.a_revoir) b.append(' · ', el('span', { classe: 'n-revoir' }, sg('faux'), `${cr.a_revoir} à revoir`));
+      // serie-2g (décision PM 291) : le top chrono ne se compte pas parmi les exercices : « 4 à revoir, et le top chrono » (et « le top chrono à revoir » s'il est seul).
+      if (cr.a_revoir_exercices || cr.chrono_a_revoir) b.append(' · ', el('span', { classe: 'n-revoir' }, sg('faux'), typo(TEXTES_CR.a_revoir(cr.a_revoir_exercices, cr.chrono_a_revoir))));
       b.setAttribute('data-seance', s.id); ul.append(el('li', {}, b));
     }
     const ensemble = aTravaillerEnsemble(historiqueErreurs(seances.filter((x) => x.mode !== 'essai'), ctx, notes));
@@ -76,8 +78,8 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     if (l.modifie) carte.append(el('p', { classe: 'aide etat-att', id: `cr-modifie-${l.numero}`, texte: TEXTES_CR.modifie }));
     if (l.sans_copie) carte.append(el('p', { classe: 'aide', id: `cr-sans-copie-${l.numero}`, texte: TEXTE_SANS_COPIE }));
     if (!c) { carte.append(el('p', { classe: 'aide', texte: 'Cet exercice n’existe plus dans le contenu : seule la réponse enregistrée est connue.' }), el('p', { texte: `Réponse de l’enfant : ${l.reponse === null ? '(aucune)' : l.reponse}` }), el('p', { classe: `cr-statut st ${l.statut}` }, sg(l.statut), MOTS[l.statut])); return carte; }
-    if (c.texte) { const d = el('details', { classe: 'cr-texte' }, el('summary', { texte: `Texte : ${typo(c.texte.titre)}` })); for (const p of c.texte.paragraphes) d.append(el('p', { texte: typo(p) })); carte.append(d); }
-    carte.append(el('p', { classe: 'grand cr-consigne', texte: typo(c.consigne) }));
+    if (c.texte) { const d = el('details', { classe: 'cr-texte' }, el('summary', { texte: `Texte : ${typo(c.texte.titre)}` })); for (const p of c.texte.paragraphes) d.append(ajouterTexteFractions(el('p'), typo(p))); carte.append(d); }
+    carte.append(ajouterTexteFractions(el('p', { classe: 'grand cr-consigne' }), typo(c.consigne)));
     if (c.affirmation) carte.append(el('p', { classe: 'grand', texte: typo(c.affirmation) }));
     if (c.figure) { try { carte.append(dessinerFigureSerie(c.figure)); } catch (_) { carte.append(el('p', { classe: 'aide', texte: '(figure non affichée)' })); } }
     if (c.choix) {
@@ -110,6 +112,12 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     racine.append(sec);
     if (!cr.lignes.length && seulementARevoir) racine.append(el('p', { classe: 'grand', id: 'cr-rien', texte: TEXTES_CR.rien_a_revoir }));
     for (const l of cr.lignes) racine.append(l.genre === 'chrono' ? ligneChrono(l) : l.genre === 'mission' ? el('section', { classe: 'carte cr-ligne', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mission sur papier` }), ...(l.sans_copie ? [el('p', { classe: 'aide', texte: TEXTE_SANS_COPIE })] : []), el('p', { classe: 'grand', texte: typo(l.consigne || '(consigne non disponible)') }), el('p', { texte: l.faite ? 'Faite.' : 'Pas faite.' })) : ligneExercice(l, s));
+    if (!seulementARevoir && cr.culture && cr.culture.length) {       // serie-2g (326) : « Culture », à la fin, couleurs habituelles, hors niveau
+      const bloc = el('section', { classe: 'carte', id: 'cr-culture' }, el('h2', { texte: TEXTES_CR.culture }), el('p', { classe: 'aide', id: 'cr-culture-aide', texte: typo(TEXTES_CR.culture_aide) }));
+      for (const q of cr.culture) bloc.append(el('section', { classe: 'cr-ligne cr-culture-ligne', 'data-statut': q.statut }, el('h3', { texte: `${q.numero}. ${q.theme}${q.niveau ? ` · niveau ${q.niveau}` : ''}` }), el('p', { classe: 'grand cr-consigne', texte: typo(q.consigne) }),
+        el('p', { classe: `cr-reponse rep ${q.statut}` }, sg(q.statut), `Réponse de l’enfant : ${q.choisie === null ? '(aucune)' : q.choisie}`), ...(q.statut === 'faux' ? [el('p', { classe: 'cr-attendue ok-seul', texte: `Bonne réponse : ${q.attendue === null ? 'non disponible' : q.attendue}` })] : [])));
+      racine.append(bloc);
+    }
     racine.append(btn(TEXTES_CR.retour_liste, liste, { id: 'cr-retour-liste' }));
   }
   liste();

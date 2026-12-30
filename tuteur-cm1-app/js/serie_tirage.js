@@ -13,7 +13,11 @@ export const TYPES_CORRIGES = ['saisie_nombre', 'saisie_texte', 'qcm', 'vrai_fau
 export const SEUIL_STOCK_BAS_DEFAUT = 4;
 export const NIVEAUX = [1, 2, 3];
 // serie-2c (décision PM 201) : niveau du top chrono, séparé de celui des exercices. « comme » = le niveau des exercices.
-export const niveauChrono = (selection) => (selection.chrono_niveau === 1 || selection.chrono_niveau === 2 || selection.chrono_niveau === 3 ? selection.chrono_niveau : selection.niveau);
+// serie-2g (décision PM 287) : « Même niveau partout » (réglage d'avant, par défaut) ou un niveau par matière (maths, français, logique, anglais). La lecture suit le français ; le top chrono garde son propre niveau,
+// et « comme les exercices » veut dire, avec un niveau par matière, comme les maths (le top chrono est du calcul). Toute autre matière (ou aucune) : le niveau « partout ».
+export const MATIERES_NIVEAU = Object.freeze(['maths', 'francais', 'logique', 'anglais']);
+export const niveauDe = (selection, domaine) => (selection.niveau_mode === 'par_matiere' && MATIERES_NIVEAU.includes(domaine) && NIVEAUX.includes(selection.niveaux && selection.niveaux[domaine]) ? selection.niveaux[domaine] : selection.niveau);
+export const niveauChrono = (selection) => (selection.chrono_niveau === 1 || selection.chrono_niveau === 2 || selection.chrono_niveau === 3 ? selection.chrono_niveau : niveauDe(selection, 'maths'));
 
 const themeDe = (ex, ens) => (ex.theme_id !== undefined ? ex.theme_id : (ens.en_tete.theme_id !== undefined ? ens.en_tete.theme_id : null));
 const autorise = (ex, ens, themeId) => { const t = themeDe(ex, ens); return t === null || t === (themeId || null); };
@@ -56,6 +60,8 @@ export function normaliserSelection(saisie, { etiquettes, themes }) {
   return {
     etiquettes: codes,
     niveau: NIVEAUX.includes(s.niveau) ? s.niveau : 1,
+    niveau_mode: s.niveau_mode === 'par_matiere' ? 'par_matiere' : 'meme',      // serie-2g, décision PM 287 : « Même niveau partout » par défaut (réglage d'avant conservé)
+    niveaux: Object.fromEntries(MATIERES_NIVEAU.map((m) => [m, NIVEAUX.includes(s.niveaux && s.niveaux[m]) ? s.niveaux[m] : (NIVEAUX.includes(s.niveau) ? s.niveau : 1)])),
     theme_id: typeof s.theme_id === 'string' && themes.has(s.theme_id) ? s.theme_id : null,
     chrono_actif: s.chrono_actif === undefined ? true : s.chrono_actif === true,
     chrono_categorie: cats.includes(s.chrono_categorie) ? s.chrono_categorie : 'melange',      // décision PM 75 : « Mélange » par défaut
@@ -64,6 +70,7 @@ export function normaliserSelection(saisie, { etiquettes, themes }) {
     chrono_niveau: [1, 2, 3].includes(s.chrono_niveau) ? s.chrono_niveau : 'comme',      // serie-2c, décision PM 201 : « comme les exercices » par défaut, ou 1, 2, 3
     erreurs_refaites: s.erreurs_refaites === undefined ? true : s.erreurs_refaites === true,      // serie-2c, décision PM 194 : allumé par défaut
     indices_delai: normaliserDelaiIndices(s.indices_delai),      // serie-2e, décision PM 249 : « Indices disponibles après » : tout de suite, 1 minute (défaut), 2 minutes, jamais
+    decouverte: s.decouverte === undefined ? true : s.decouverte === true,      // serie-2g, décision PM 326 : « Moment découverte » allumé par défaut
     anglais: s.anglais === true,                      // serie-1k, décision PM 156 : désactivé par défaut
     ecouter: s.ecouter === true,                      // serie-2a, décision PM 168 : « Écouter les mots anglais », éteint par défaut
     date_coches: typeof s.date_coches === 'string' ? s.date_coches : null,
@@ -99,7 +106,7 @@ const classer = (liste, cle, rnd) => liste.map((x) => ({ x, k: cle(x), r: rnd() 
 export function composerSeance({ reserve, etiquettes, selection, vus = {}, composition, dureeMin, graine, generateurs, records = {}, seuil = SEUIL_STOCK_BAS_DEFAUT }) {
   if (composition.longue && dureeMin >= composition.longue.duree_min_seuil) return composerSeanceLongue({ reserve, etiquettes, selection, vus, composition, graine, generateurs, records, seuil });
   const rnd = creerAleatoire(graine);
-  const niveau = selection.niveau; const nivC = niveauChrono(selection);
+  const nivC = niveauChrono(selection); const nivEt = (code) => { const e = etiquettes.get(code); return niveauDe(selection, e ? e.domaine : null); };
   const avecExercices = new Set(reserve.corriges.map(({ ex }) => ex.etiquette));
   const ouvertes = [...etiquettes.values()].filter((e) => e.statut === 'ouvert' && e.domaine !== 'anglais' && avecExercices.has(e.code));
   let codes = selection.etiquettes.filter((c) => avecExercices.has(c) && etiquettes.has(c) && etiquettes.get(c).statut === 'ouvert' && !estAnglais(etiquettes, c));
@@ -128,6 +135,7 @@ export function composerSeance({ reserve, etiquettes, selection, vus = {}, compo
     const quotas = cs.map((_, i) => Math.floor(parDomaine / cs.length) + (i < parDomaine % cs.length ? 1 : 0));
     const dejaPris = new Set(); const bloc = [];
     cs.forEach((c, i) => {
+      const niveau = nivEt(c);
       const candidats = classer(parEtiquette(c), ({ ex }) => [vus[ex.id] ? 1 : 0, Math.abs(ex.niveau - niveau), vus[ex.id] || ''], rnd);     // décision PM 126 : jamais vu d'abord, puis le niveau le plus proche, puis le moins récemment vu
       let pris = 0;
       for (const { ex } of candidats) { if (pris >= quotas[i]) break; if (dejaPris.has(ex.id)) continue; dejaPris.add(ex.id); bloc.push(ex); pris++; if (vus[ex.id]) noter(c, 'deja_vus'); if (ex.niveau !== niveau) noter(c, 'autre_niveau'); }
@@ -180,7 +188,7 @@ export function etapesDuParcours(ensemble, numeroSeance, generateurs, graine) {
 //  (si les étiquettes cochées sont trop peu nombreuses, on relâche ce plafond puis on complète avec les autres domaines : jamais de plantage, l'alerte « manque » est gardée).
 //  Priorité au neuf (126) : jamais vu, puis niveau le plus proche, puis le moins récemment vu. Les deux moitiés mélangent les domaines.
 export function composerSeanceLongue({ reserve, etiquettes, selection, vus = {}, composition, graine, generateurs, records = {}, seuil = SEUIL_STOCK_BAS_DEFAUT }) {
-  const rnd = creerAleatoire(graine); const L = composition.longue; const niveau = selection.niveau; const nivC = niveauChrono(selection);
+  const rnd = creerAleatoire(graine); const L = composition.longue; const nivC = niveauChrono(selection); const nivEt = (code) => { const e = etiquettes.get(code); return niveauDe(selection, e ? e.domaine : null); }; const niveauFr = niveauDe(selection, 'francais');
   const avecExercices = new Set(reserve.corriges.map(({ ex }) => ex.etiquette));
   // serie-1k (décisions PM 155, 156) : sans le réglage, aucun exercice d'anglais, même en stock bas ; avec le réglage et du stock, 11 / 7 / 3 / 3 ; stock vide : retour à 13 / 8 / 3.
   let codes = selection.etiquettes.filter((c) => avecExercices.has(c) && etiquettes.has(c) && etiquettes.get(c).statut === 'ouvert' && !estAnglais(etiquettes, c));
@@ -188,13 +196,13 @@ export function composerSeanceLongue({ reserve, etiquettes, selection, vus = {},
   const ang = codesAnglais({ reserve, etiquettes, selection });
   codes = [...codes, ...ang];
   // serie-2a (165) : au plus UN texte de lecture par séance longue ; ses 3 questions se suivent et prennent la place de 3 exercices de français.
-  const groupes = lectureProposee({ reserve, selection, vus, niveau, rnd });
+  const groupes = lectureProposee({ reserve, selection, vus, niveau: niveauFr, rnd });
   const texteChoisi = groupes;
   const repartition = { ...(ang.length && L.repartition_anglais ? L.repartition_anglais : L.repartition) };
   if (texteChoisi) repartition.francais = Math.max(0, (repartition.francais || 0) - 3);
   const alertes = []; const noter = (etiquette, motif) => { if (!alertes.some((a) => a.etiquette === etiquette && a.motif === motif)) alertes.push({ etiquette, motif }); };
   const pris = new Set(); const parEt = {}; const choisis = new Map();       // domaine -> exercices
-  const rang = ({ ex }) => [vus[ex.id] ? 1 : 0, Math.abs(ex.niveau - niveau), vus[ex.id] || ''];
+  const rang = ({ ex }) => [vus[ex.id] ? 1 : 0, Math.abs(ex.niveau - nivEt(ex.etiquette)), vus[ex.id] || ''];
   const candidatsDe = (domaine) => classer(reserve.corriges.filter(({ ex }) => codes.includes(ex.etiquette) && etiquettes.get(ex.etiquette).domaine === domaine), rang, rnd);
   const prendre = (domaine, n, plafond, neufSeul = false) => {
     const l = choisis.get(domaine) || []; choisis.set(domaine, l);
@@ -202,7 +210,7 @@ export function composerSeanceLongue({ reserve, etiquettes, selection, vus = {},
       if (l.length >= n) break; if (pris.has(ex.id)) continue; if (neufSeul && vus[ex.id]) continue;
       if (plafond !== null && (parEt[ex.etiquette] || 0) >= plafond) continue;
       pris.add(ex.id); parEt[ex.etiquette] = (parEt[ex.etiquette] || 0) + 1; l.push(ex);
-      if (vus[ex.id]) noter(ex.etiquette, 'deja_vus'); if (ex.niveau !== niveau) noter(ex.etiquette, 'autre_niveau');
+      if (vus[ex.id]) noter(ex.etiquette, 'deja_vus'); if (ex.niveau !== nivEt(ex.etiquette)) noter(ex.etiquette, 'autre_niveau');
     }
   };
   const domaines = Object.keys(repartition);
@@ -219,7 +227,7 @@ export function composerSeanceLongue({ reserve, etiquettes, selection, vus = {},
     if (nb() < total) for (const { ex } of classer(reserve.corriges.filter(({ ex: e }) => codes.includes(e.etiquette) && !pris.has(e.id)), rang, rnd)) { if (nb() >= total) break; const dd = etiquettes.get(ex.etiquette).domaine; if (!choisis.has(dd)) choisis.set(dd, []); choisis.get(dd).push(ex); pris.add(ex.id); }
     if (nb() < total) for (const c of codes) noter(c, 'manque');
   }
-  for (const c of codes) if (stockBas(stockEtiquette(reserve, c, niveau, vus), seuil)) noter(c, 'stock_bas');
+  for (const c of codes) if (stockBas(stockEtiquette(reserve, c, nivEt(c), vus), seuil)) noter(c, 'stock_bas');
   // Donne en alternance aux deux moitiés (domaine par domaine), puis mélange chaque moitié.
   const liste = []; for (const [, l] of choisis) for (const ex of l) liste.push(ex);
   const A = []; const B = []; liste.forEach((ex, i) => (i % 2 === 0 ? A : B).push(ex));
@@ -236,7 +244,7 @@ export function composerSeanceLongue({ reserve, etiquettes, selection, vus = {},
   const etapes = []; let emplacement = 0;
   const chronoCat = selection.chrono_categorie === 'auto' ? categorieChronoAuto(records, nivC) : selection.chrono_categorie;
   const gen = [...generateurs.values()].find((g) => g.categorie === chronoCat && g.niveau === nivC);
-  const ancien = (c) => (records && records[`${c}|${nivC}`] && records[`${c}|${niveau}`].dernier) || '';
+  const ancien = (c) => (records && records[`${c}|${nivC}`] && records[`${c}|${nivC}`].dernier) || '';      // serie-2g : la clé du record est celle du niveau du top chrono (avant, une clé du niveau des exercices pouvait manquer)
   const autres = CATEGORIES.filter((c) => c !== chronoCat && [...generateurs.values()].some((g) => g.categorie === c && g.niveau === nivC)).sort((a, b) => (ancien(a) < ancien(b) ? -1 : ancien(a) > ancien(b) ? 1 : CATEGORIES.indexOf(a) - CATEGORIES.indexOf(b)));
   const gen2 = autres.length ? [...generateurs.values()].find((g) => g.categorie === autres[0] && g.niveau === nivC) : null;
   const chrono = (g, n) => ({ emplacement: ++emplacement, type: 'top_chrono', generateur_id: g.id, categorie: g.categorie, niveau: nivC, graine: `${graine}|chrono${n}|${g.id}` });

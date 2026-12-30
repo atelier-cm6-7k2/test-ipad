@@ -36,6 +36,8 @@ export function historiqueErreurs(seances, ctx, notes = {}) {
   }
   return h;
 }
+// serie-2g (décision PM 336) : y a-t-il au moins un exercice « à revoir » en attente de revenir ? (raté ou passé, pas arrêté, encore présent)
+export const enAttente = (h) => [...h.values()].some((x) => x.attente === true && !x.arret && !x.modifie);
 // « À travailler ensemble » : ids ratés 3 fois de suite, ou passés à la reprise.
 export const aTravaillerEnsemble = (h) => [...h].filter(([, x]) => (x.echecs >= ECHECS_MAX || x.arret) && !x.modifie).map(([id]) => id).sort();
 // Erreurs prêtes à revenir : au moins 5 jours depuis la dernière fois vue, pas arrêtée, exercice présent. Le plus ancien d'abord.

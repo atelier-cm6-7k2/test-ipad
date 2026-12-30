@@ -408,6 +408,96 @@
    "On connaît le tour du rectangle et sa longueur. On cherche sa largeur.",
    "Un rectangle a 2 longueurs et 2 largeurs : le tour est fait de ces quatre côtés.",
    "Cherche la moitié du tour. Puis enlève la longueur : il reste la largeur."
+  ],
+  "S-MFRA-0003": [
+   "On cherche la fraction du gâteau qui reste, pas celle qui est mangée.",
+   "Au départ, le gâteau est entier. Regarde en combien de parts il est coupé.",
+   "Cherche combien de parts il reste. Écris ce nombre au-dessus du nombre de parts du gâteau entier."
+  ],
+  "S-MFRA-0004": [
+   "On compare cette fraction à un entier.",
+   "Le nombre du bas dit combien de parts font un entier.",
+   "Compare le nombre du haut au nombre du bas : plus petit, pareil ou plus grand."
+  ],
+  "S-MFRA-0009": [
+   "On compare deux fractions qui ont le même nombre en haut.",
+   "Quand on coupe en plus de parts, chaque part devient plus petite.",
+   "Regarde lequel des deux nombres du bas est le plus grand : sa fraction a les parts les plus petites."
+  ],
+  "S-MFRA-0010": [
+   "On cherche laquelle des deux fractions est la plus grande.",
+   "Les parts n’ont pas la même taille : mets-les à la même taille avant de comparer.",
+   "Recoupe les grandes parts pour avoir le même nombre en bas, puis compare les nombres du haut."
+  ],
+  "S-MFRA-0015": [
+   "On écrit un entier plus une fraction en une seule fraction.",
+   "Un entier, c’est plusieurs parts : regarde combien de parts font un entier.",
+   "Change l’entier en parts, ajoute les parts de la fraction, puis garde le même nombre en bas."
+  ],
+  "S-MFRA-0016": [
+   "On cherche entre quels entiers qui se suivent se trouve la fraction.",
+   "Cherche combien de fois les parts d’un entier tiennent dans le nombre du haut.",
+   "Trouve combien d’entiers complets on peut faire : la fraction est entre ce nombre et le suivant."
+  ],
+  "S-MFRA-0021": [
+   "On cherche la fraction mangée en tout.",
+   "Toutes les parts ont la même taille : tu peux les compter ensemble.",
+   "Additionne les nombres du haut et garde le nombre du bas."
+  ],
+  "S-MFRA-0022": [
+   "On cherche combien de parts il reste.",
+   "Les parts sont de la même taille : seul le nombre du haut change.",
+   "Enlève le plus petit nombre du haut au plus grand. Le nombre du bas ne bouge pas."
+  ],
+  "S-MFRA-0025": [
+   "On cherche une part d’un tas de billes.",
+   "Le nombre du bas dit en combien de paquets égaux on partage le tas.",
+   "Partage les billes en paquets égaux, puis prends un seul paquet."
+  ],
+  "S-MFRA-0005": [
+   "On compare la fraction à un entier.",
+   "Le nombre du bas dit combien de parts font un entier.",
+   "Compare le nombre du haut au nombre du bas : si le haut est plus grand, on dépasse un entier."
+  ],
+  "S-MFRA-0006": [
+   "On cherche la fraction qui vaut plus qu’un entier.",
+   "Pour chaque fraction, regarde combien de parts font un entier.",
+   "Choisis celle où le nombre du haut est plus grand que le nombre du bas."
+  ],
+  "S-MFRA-0011": [
+   "On cherche la plus grande des deux fractions.",
+   "Les parts n’ont pas la même taille : mets-les à la même taille.",
+   "Recoupe les grandes parts pour avoir le même nombre en bas, puis compare les nombres du haut."
+  ],
+  "S-MFRA-0012": [
+   "On cherche le nombre du haut d’une fraction égale à la première.",
+   "Cherche par combien le nombre du bas a été multiplié pour passer de la petite fraction à la grande.",
+   "Multiplie le nombre du haut par ce même nombre."
+  ],
+  "S-MFRA-0017": [
+   "On cherche la part qui reste après les entiers.",
+   "Change d’abord les entiers en parts : regarde combien de parts font un entier.",
+   "Cherche combien de parts font les entiers écrits, puis enlève-les du nombre du haut."
+  ],
+  "S-MFRA-0018": [
+   "On vérifie entre quels entiers se trouve la fraction.",
+   "Cherche combien de parts font un entier, puis combien font les deux entiers proposés.",
+   "Regarde si le nombre du haut est entre ces deux nombres de parts."
+  ],
+  "S-MFRA-0023": [
+   "On additionne deux fractions dont les parts n’ont pas la même taille.",
+   "Coupe la plus grande part en parts plus petites, de la même taille que l’autre.",
+   "Recoupe les grandes parts pour avoir le même nombre en bas, puis additionne les nombres du haut."
+  ],
+  "S-MFRA-0026": [
+   "On cherche une part d’un livre.",
+   "Le nombre du bas dit en combien de paquets égaux on partage les pages.",
+   "Partage les pages en paquets égaux, puis prends un seul paquet."
+  ],
+  "S-MFRA-0027": [
+   "On cherche une part d’un nombre.",
+   "Le nombre du bas dit en combien de paquets égaux on partage le nombre.",
+   "Partage le nombre en paquets égaux, puis prends un seul paquet."
   ]
  }
 }

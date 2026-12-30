@@ -539,6 +539,102 @@
    ],
    "exercices": [],
    "defaut": "vu"
+  },
+  {
+   "code": "N-FRAC-LIRE",
+   "libelle": "Lire et écrire une fraction",
+   "aide": "3/4 se lit « trois quarts » ; 5/4 est plus grand que 1",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "lire une fraction"
+    },
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "comparer à 1"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-FRAC-COMPARER",
+   "libelle": "Comparer des fractions",
+   "aide": "2/3 est plus grand que 2/5 ; 1/2 est plus grand que 3/8",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "comparer des fractions"
+    }
+   ],
+   "exercices": [],
+   "defaut": "vu"
+  },
+  {
+   "code": "N-FRAC-EGALES",
+   "libelle": "Fractions égales",
+   "aide": "2/3 = 4/6 = 8/12",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "fractions égales"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  },
+  {
+   "code": "N-FRAC-ENTIER",
+   "libelle": "Entier et fraction, encadrer",
+   "aide": "2 + 1/3 = 7/3 ; 7/3 est entre 2 et 3",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "entier et fraction"
+    },
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "encadrer"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  },
+  {
+   "code": "N-FRAC-ADDITION",
+   "libelle": "Additionner, soustraire des fractions",
+   "aide": "1/5 + 3/5 = 4/5",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "additionner"
+    },
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "soustraire"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
+  },
+  {
+   "code": "N-FRAC-QUANTITE",
+   "libelle": "Fraction d’une quantité",
+   "aide": "1/3 de 12 œufs, c’est 4 œufs",
+   "domaine": "maths",
+   "couvre": [
+    {
+     "etiquette": "M-FRA",
+     "sous_domaine": "fraction d’une quantité"
+    }
+   ],
+   "exercices": [],
+   "defaut": "pas_vu"
   }
  ]
 }

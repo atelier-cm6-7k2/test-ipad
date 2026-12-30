@@ -7,6 +7,7 @@ import { lireParFetch } from './chargeur_lots.js';
 import { lireReglages } from './reglages.js';
 import { normaliserReglages } from './serie_reglages.js';
 import { budgetDuJour, minutesRestantesPourSeance, normaliserSeance } from './budget_jour.js';
+import { CLE_CULTURE, normaliserCulture, noterReponse, noterMomentJoue, composerMoment, momentPossible } from './culture.mjs';
 import { texteRefus, TEXTES_ENFANT } from './serie_textes.js';
 import { nouvelleSeance, noterInteraction, ajouterResultat, terminerSeance, lireSeancesSerieDuJour, enregistrerSeanceSerie, CLE_INDEX } from './serie_depot.js';
 import { creerExerciceSerie } from './serie_exercice.js';
@@ -20,7 +21,8 @@ import { typo } from './messages.js';
 import { copieDe, normaliserNotes, CLE_NOTES } from './compte_rendu.mjs';
 import { historiqueErreurs, erreursPretes, injecterErreurs } from './serie_erreurs.mjs';
 import { enregistrerFinSeance } from './plaisir.mjs';
-import { TEXTES_PLAISIR } from './plaisir_ecrans.js';
+import { evaluerMissions, dispoDepuis } from './plaisir_missions.mjs';
+import { TEXTES_PLAISIR, blocMissionsFin } from './plaisir_ecrans.js';
 import { evaluerBadges, blocBadgesFin } from './plaisir_badges.js';
 import { syntheseDuNavigateur, attendreVoix, meilleureVoix, dire, arreter } from './voix.js';
 
@@ -99,7 +101,7 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
         const histo = historiqueErreurs(anciennes, { exercices, textes: textesLecture, etiquettes: contenu.etiquettes }, notesParent);
         const inj = injecterErreurs({ etapes: r.etapes, pretes: erreursPretes(histo, date, exOf, notesParent), longue: r.longue === true, exOf, graine }); etapesTirage = inj.etapes; refaits = inj.refaits;
       }
-      plan = { mode: 'tirage', ensemble: 'TIRAGE', numero: null, theme_id: selection.theme_id, niveau: selection.niveau, etapes: etapesTirage, alertes: r.alertes, etiquettes: r.etiquettes, domaines: r.domaines, ...(refaits.length ? { refaits } : {}) };
+      plan = { mode: 'tirage', ensemble: 'TIRAGE', numero: null, longue: r.longue === true, theme_id: selection.theme_id, niveau: selection.niveau, ...(selection.niveau_mode === 'par_matiere' ? { niveaux: { ...selection.niveaux } } : {}), etapes: etapesTirage, alertes: r.alertes, etiquettes: r.etiquettes, domaines: r.domaines, ...(refaits.length ? { refaits } : {}) };
       if (!r.etapes.length) return sortie('rien-a-jouer', TEXTES_ENFANT.rien_a_jouer);
     }
     seance = { ...nouvelleSeance({ id: `${date}-${maintenant}`, date, debut_ms: maintenant, ensemble: plan.ensemble, version_contenu_series: contenu.manifeste.version_contenu_series }), numero: plan.numero, mode: plan.mode, graine, plan };
@@ -116,13 +118,47 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
   async function terminer(raison = 'termine') {
     await sauver(terminerSeance(seance, horloge.maintenant(), config.temps, raison));
     // serie-2b (décision 180) : séance terminée (fin ou plafond ou durée) ; jamais l'essai. Réglage éteint : rien n'est lu ni écrit.
-    let boutonTresor = null; let blocBadges = null;
-    if (seance.mode !== 'essai') { const r = await enregistrerFinSeance(depot, { source: 'serie', id: seance.id, date }).catch(() => null); if (r && r.nouvelle) { const bs = await evaluerBadges(depot, { date }).catch(() => []); if (bs.length) blocBadges = blocBadgesFin(bs); } if (r && r.tresor) boutonTresor = gros(TEXTES_PLAISIR.tresor_attend, () => { globalThis.location.hash = '#tresor'; }, { id: 'tresor-attend' }); }
-    ecran(illustration('fin'), el('h1', { id: 'fin-serie', texte: raison === 'plafond' ? TEXTES_ENFANT.fin_serie_plafond : TEXTES_ENFANT.fin_serie }), el('p', { classe: 'aide', texte: TEXTES_ENFANT.fin_pied }), blocBadges, boutonTresor, gros(TEXTES_ENFANT.retour_accueil, () => retour(), { id: 'retour-serie' }));
+    let boutonTresor = null; let blocBadges = null; let blocMissions = null;
+    if (seance.mode !== 'essai') { const r = await enregistrerFinSeance(depot, { source: 'serie', id: seance.id, date }).catch(() => null); if (r && r.nouvelle) { const bs = await evaluerBadges(depot, { date }).catch(() => []); if (bs.length) blocBadges = blocBadgesFin(bs); const mr = contenu.culture && contenu.culture.missions ? await evaluerMissions(depot, { seance, catalogue: contenu.culture.missions, date, dispo: dispoDepuis(selection) }).catch((err) => { console.error('missions', err); return null; }) : null; if (mr && (mr.mission || mr.trophee)) blocMissions = await blocMissionsFin(mr).catch(() => null); } if (r && r.tresor) boutonTresor = gros(TEXTES_PLAISIR.tresor_attend, () => { globalThis.location.hash = '#tresor'; }, { id: 'tresor-attend' }); }
+    ecran(illustration('fin'), el('h1', { id: 'fin-serie', texte: raison === 'plafond' ? TEXTES_ENFANT.fin_serie_plafond : TEXTES_ENFANT.fin_serie }), el('p', { classe: 'aide', texte: TEXTES_ENFANT.fin_pied }), blocBadges, blocMissions, boutonTresor, gros(TEXTES_ENFANT.retour_accueil, () => retour(), { id: 'retour-serie' }));
+  }
+  // serie-2g (décisions PM 323 à 326, 337, 338) : « Moment découverte » = 5 questions de culture après les exercices d'une séance LONGUE, s'il reste au moins 3 minutes (durée prévue ET plafond du jour). Un seul essai, pas d'indice,
+  // la bonne réponse puis « Le savais-tu ? ». Les réponses vont dans `serie_culture` et dans la séance (champ `culture`, jamais dans `emplacements` : rien n'entre dans le bilan, les progrès ni les erreurs refaites).
+  async function terminerAvecMoment() {
+    const questions = contenu.culture ? contenu.culture.questions : [];
+    if (seance.mode === 'essai' || !plan.longue || !selection.decouverte || !questions.length || !contenu.culture.rotation) return terminer();
+    const parId = new Map(questions.map((q) => [q.id, q])); let ids = seance.moment ? seance.moment.ids : null;
+    if (!ids) {
+      const etat = normaliserCulture(await depot.lireMeta(CLE_CULTURE)); const choisies = composerMoment({ questions, rotation: contenu.culture.rotation, etat });
+      const n = normaliserSeance(seance, config.temps, horloge.maintenant());
+      const resteDuree = reglages.duree_seance_min - (n ? n.actif_ms : 0) / 60000;
+      const restePlafond = minutesRestantesPourSeance({ seancesTuteur: duJourTuteur, seancesSerie: [...autres, seance], reglages, temps: config.temps, maintenantMs: horloge.maintenant() });
+      if (!momentPossible({ longue: true, actif: true, restant_min: Math.min(resteDuree, restePlafond), questions: choisies })) return terminer();
+      ids = choisies.map((q) => q.id); await sauver({ ...seance, moment: { ids } });
+    }
+    const faites = new Set((seance.culture || []).map((c) => c.id)); const aFaire = ids.filter((id) => !faites.has(id) && parId.has(id));
+    const finMoment = async () => {
+      if (!(seance.moment && seance.moment.joue)) { await depot.ecrireMeta(CLE_CULTURE, noterMomentJoue(await depot.lireMeta(CLE_CULTURE))); await sauver({ ...seance, moment: { ...seance.moment, joue: true } }); }
+      return terminer();
+    };
+    if (!aFaire.length) return finMoment();
+    const question = async (k) => {
+      if (k >= aFaire.length) return finMoment();
+      const q = parId.get(aFaire[k]); document.body.classList.add('en-exercice'); vider(racine);
+      const c = creerExerciceSerie({ ex: q, indices: null, culture: true, ecouter: null, texte: null, reglages: reglagesPres, horloge, aleatoire: aleatoire || undefined, surInteraction: note,
+        surFin: async (b) => { try {
+          const juste = b.juste === true; await depot.ecrireMeta(CLE_CULTURE, noterReponse(await depot.lireMeta(CLE_CULTURE), q.id, juste, date));
+          await sauver({ ...noterInteraction(seance, horloge.maintenant()), culture: [...(seance.culture || []), { id: q.id, etiquette: q.etiquette, niveau: q.niveau, juste, reponse: b.reponse, copie: b.copie }] });
+          await question(k + 1);
+        } catch (err) { console.error('serie', err); } } });
+      racine.append(el('p', { classe: 'aide', id: 'culture-rang', texte: TEXTES_ENFANT.decouverte_question(ids.indexOf(q.id) + 1, ids.length) }), c.noeud); c.focus();
+    };
+    if (!faites.size) { ecran(el('h1', { id: 'titre-decouverte', texte: TEXTES_ENFANT.decouverte_titre }), el('p', { classe: 'grand', id: 'intro-decouverte', texte: typo(TEXTES_ENFANT.decouverte_intro) }), gros(TEXTES_ENFANT.commencer, () => question(0), { id: 'commencer-decouverte' })); return; }
+    return question(0);
   }
   // Passage à l'étape suivante, après contrôle du budget du jour (plafond) et de la durée prévue de la séance.
   async function apres(i) {
-    if (i >= etapes.length) return terminer();
+    if (i >= etapes.length) return terminerAvecMoment();
     const d = seance.mode === 'essai' ? null : decisionApresEtape({ seance, autresSeancesSerie: autres, seancesTuteur: duJourTuteur, reglages, temps: config.temps, maintenantMs: horloge.maintenant(), dureeAvertie, restantes: etapes.length - i });
     if (d === 'plafond') return terminer('plafond');
     if (d === 'duree') {
@@ -133,7 +169,7 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
     return etape(i);
   }
   async function etape(i) {
-    if (i >= etapes.length) return terminer();
+    if (i >= etapes.length) return terminerAvecMoment();
     const e = etapes[i]; const ex = e.id ? exercices.get(e.id) : null;
     const base = { emplacement: e.emplacement, type: e.type, id: e.id || e.generateur_id, etiquette: ex ? ex.etiquette : (contenu.generateurs.get(e.generateur_id) || {}).etiquette, niveau: ex ? ex.niveau : e.niveau, ...(e.refait ? { refait: true } : {}), ...(ex && ex.texte_id ? { texte_id: ex.texte_id } : {}) };
     const suite = async (extra) => { const { exercice_en_cours: _x, ...sansProgres } = ajouterResultat(noterInteraction(seance, horloge.maintenant()), { ...base, ...extra }); await sauver(sansProgres); if (e.id) await marquerVu(e.id); await apres(i + 1); };

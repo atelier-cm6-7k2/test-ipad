@@ -1,7 +1,7 @@
 'use strict';
 // Service worker de l'application. Tout est préfixé « tuteur-cm1- » (dépôt GitHub Pages partagé).
 // VERSION : à changer à CHAQUE publication (le test tests_noeud.mjs vérifie que la liste ci-dessous est complète).
-var VERSION = 'serie-2f';
+var VERSION = 'serie-2g';
 var CACHE = 'tuteur-cm1-cache-v' + VERSION;
 var FICHIERS = [
   './',
@@ -41,6 +41,10 @@ var FICHIERS = [
   './contenu/series/ensembles/lot_A1_15.json',
   './contenu/series/ensembles/lot_A1_16.json',
   './contenu/series/ensembles/lot_A1_17.json',
+  './contenu/series/ensembles/lot_A1_18.json',
+  './contenu/series/ensembles/lot_C1_1.json',
+  './contenu/culture/missions.json',
+  './contenu/culture/rotation_culture.json',
   './contenu/series/ensembles/lot_essai_serie_v4.json',
   './contenu/series/etiquettes.json',
   './contenu/series/generateurs.json',
@@ -95,6 +99,8 @@ var FICHIERS = [
   './js/moteur/statuts.mjs',
   './js/moteur/temps.mjs',
   './js/parent.mjs',
+  './js/parent_accueil.mjs',
+  './js/parent_icones.js',
   './js/reglages.js',
   './js/regles_serie.mjs',
   './js/schema.js',
@@ -124,6 +130,10 @@ var FICHIERS = [
   './js/serie_notions_ecran.js',
   './js/progres.mjs',
   './js/progres_ecran.js',
+  './js/bilan_niveau.mjs',
+  './js/culture.mjs',
+  './js/plaisir_missions.mjs',
+  './js/bilan_niveau_ecran.js',
   './js/compte_rendu_ecran.js',
   './plaisir/avatar/enfant.svg',
   './plaisir/avatar/loutre.svg',
@@ -135,6 +145,21 @@ var FICHIERS = [
   './plaisir/avatar/objets/fond-couchant.svg',
   './plaisir/avatar/objets/tete-capitaine.svg',
   './plaisir/avatar/objets/acc-longue-vue.svg',
+  './plaisir/avatar/objets/acc-boussole.svg',
+  './plaisir/avatar/objets/acc-crayon.svg',
+  './plaisir/avatar/objets/acc-globe.svg',
+  './plaisir/avatar/objets/acc-livre.svg',
+  './plaisir/avatar/objets/acc-montre.svg',
+  './plaisir/avatar/objets/cou-cape.svg',
+  './plaisir/avatar/objets/cou-echarpe.svg',
+  './plaisir/avatar/objets/fond-nuit.svg',
+  './plaisir/avatar/objets/pieds-bottes.svg',
+  './plaisir/avatar/objets/tete-explorateur.svg',
+  './plaisir/trophees/culture-histoire.svg',
+  './plaisir/trophees/culture-mots.svg',
+  './plaisir/trophees/culture-nature.svg',
+  './plaisir/trophees/culture-sciences.svg',
+  './plaisir/trophees/culture-voyages.svg',
   './js/plaisir_historique.mjs',
   './js/plaisir_badges.js',
   './js/badges_regles.mjs',

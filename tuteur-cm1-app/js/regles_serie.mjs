@@ -22,7 +22,7 @@ export const ROTATIONS = [0, 90, 180, 270];
 export const CHAMPS_INTERDITS = ['aides', 'exemple_travaille', 'jumeau_id', 'audio', 'competence_id', 'codes_erreur'];
 const LIMITES = { consigne_mots_alerte: 40, consigne_mots_erreur: 60, consigne_car_erreur: 400, indice_car: 120, texte_reponse_car: 30, reponses_texte_max: 8, choix_car: 60, unite_car: 10, affirmation_car: 200, sous_domaine_car: 40, theme_phrase_mots: 20, vf_part_max: 0.15 };
 const TYPES_LECTURE = ['qcm', 'vrai_faux', 'saisie_texte'];   // serie-2a : types permis pour une question de lecture
-const COMMUNS = ['id', 'type', 'etiquette', 'sous_domaine', 'niveau', 'consigne', 'indice', 'lang', 'dire_en', 'texte_id', 'ordre', 'theme_id', 'origine', 'statut_contenu', 'figure', 'verif'];
+const COMMUNS = ['id', 'type', 'etiquette', 'sous_domaine', 'niveau', 'consigne', 'indice', 'lang', 'dire_en', 'texte_id', 'ordre', 'theme_id', 'origine', 'statut_contenu', 'figure', 'verif', 'le_savais_tu'];
 const PROPRES = {
   saisie_nombre: ['reponses_acceptees', 'chiffres_max', 'unite'],
   saisie_texte: ['reponses_acceptees', 'tolerances'],
@@ -390,6 +390,13 @@ export function validerContenu(source, { tirages = 500 } = {}) {
     const themeEff = ex.theme_id !== undefined ? ex.theme_id : ens.en_tete.theme_id;
     if (ex.theme_id !== undefined && !themes.has(ex.theme_id)) E('theme_inconnu', `theme_id « ${ex.theme_id} » inconnu.`);
     void themeEff;
+    // serie-2g (décisions PM 325, 343) : « Le savais-tu ? » est réservé aux questions de culture (QCM, 30 mots au plus) et obligatoire pour elles ; pas d'indice sur une question de culture.
+    if (et && et.domaine === 'culture') {
+      if (ex.type !== 'qcm') E('culture_invalide', 'une question de culture est un QCM.');
+      if (!estTexte(ex.le_savais_tu)) E('le_savais_tu_absent', 'le_savais_tu : une ou deux phrases attendues pour une question de culture.');
+      else if (mots(ex.le_savais_tu) > 30 || /[<>]/.test(ex.le_savais_tu)) E('le_savais_tu_invalide', `le_savais_tu : 30 mots au plus, sans « < » ni « > » (${mots(ex.le_savais_tu)} mots).`);
+      if (ex.indice !== undefined) E('champ_inconnu', 'pas d\'indice pour une question de culture.');
+    } else if (ex.le_savais_tu !== undefined) E('champ_inconnu', 'le_savais_tu : réservé aux questions de culture.');
     if (ex.indice !== undefined) {
       if (ex.type === 'top_chrono' || ex.type === 'mission_papier') E('champ_inconnu', `pas d'indice pour le type ${ex.type}.`);
       else if (!estTexte(ex.indice) || ex.indice.length > LIMITES.indice_car) E('indice_invalide', `indice : texte de 1 à ${LIMITES.indice_car} caractères attendu.`);

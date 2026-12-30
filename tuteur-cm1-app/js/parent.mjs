@@ -84,8 +84,9 @@ export function messageStockage(p) {
 }
 
 // Quelle date compte comme « premier jour » : la plus ancienne séance enregistrée, sinon la plus ancienne tentative.
-export function premiereDate(seances = [], tentatives = []) {
-  const ds = [...seances.map((s) => s.date), ...tentatives.map((t) => t.date)].filter(Boolean).sort();
+// serie-2g (décision PM 303) : les séances de la série (liste `serie_index` : { id, date }) comptent aussi. Avant, une famille qui n'utilisait que la série et n'avait jamais sauvegardé n'était jamais prévenue.
+export function premiereDate(seances = [], tentatives = [], seancesSerie = []) {
+  const ds = [...seances.map((s) => s.date), ...tentatives.map((t) => t.date), ...(Array.isArray(seancesSerie) ? seancesSerie : []).map((s) => s && s.date)].filter((d) => typeof d === 'string' && d).sort();
   return ds[0] || null;
 }
 
@@ -130,11 +131,12 @@ export function indicateursContenu(restants) {
 }
 
 // D6 : la date de l'iPad est antérieure à la dernière date enregistrée (séance, tentative ou création de l'état). Renvoie null si tout va bien.
-export function dateReculee({ aujourdhui, seances = [], tentatives = [], etat = null }) {
+export function dateReculee({ aujourdhui, seances = [], tentatives = [], etat = null, seancesSerie = [] }) {
   let derniere = null;
   const voir = (d) => { if (typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && (!derniere || d > derniere)) derniere = d; };
   for (const s of seances) voir(s && s.date);
   for (const t of tentatives) voir(t && t.date);
+  for (const e of seancesSerie) voir(e && e.date);      // serie-2g, étape 6 : les séances de la série comptent aussi (une famille qui n'utilise que la série est prévenue)
   if (etat) voir(etat.cree_le);
   return derniere && aujourdhui < derniere ? { aujourdhui, derniere } : null;
 }

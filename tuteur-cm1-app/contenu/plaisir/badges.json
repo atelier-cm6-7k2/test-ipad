@@ -68,7 +68,7 @@
     },
     {
       "id": "B06",
-      "nom": "Première mission",
+      "nom": "Première mission papier",
       "categorie": "effort",
       "surveillance": [],
       "condition": "Au moins une séance terminée (écran de fin atteint ET nb_items_repondus >= 5).",

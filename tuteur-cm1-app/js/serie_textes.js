@@ -38,6 +38,7 @@ export const TEXTES_ENFANT = Object.freeze({
   chrono_fini: (t) => `Top chrono terminé en ${t}.`, chrono_record_premier: 'C’est ton premier temps. Il devient ton record.', chrono_record_nouveau: 'Nouveau record !',
   chrono_record_egal: 'Tu as refait ton record.', chrono_record_autre: (t) => `Ton record reste ${t}.`, chrono_non_compte: 'Bravo d’avoir essayé. Le record ne change pas.',
   duree_ecoulee: 'Le temps prévu pour cette séance est écoulé.', duree_continuer: 'Je continue encore un peu', duree_terminer: 'Je m’arrête',
+  decouverte_titre: 'Moment découverte', decouverte_intro: 'Cinq questions pour découvrir le monde. Il n’y a rien à rater.', decouverte_question: (k, n) => `Question ${k} sur ${n}`, savais_tu: 'Le savais-tu ?',
   fin_serie: 'La série est terminée. Bravo !', fin_serie_plafond: 'C’est assez pour aujourd’hui. Bravo, à bientôt !', fin_pied: 'Tu peux fermer l’iPad.', retour_accueil: 'Retour à l’accueil',
   contenu_illisible: 'Le contenu des séries n’est pas lisible. Demande à un parent.', aucune_serie: 'Aucune série n’est prête pour le moment.',
   rien_a_jouer: 'Aucun exercice n’est prêt pour cette série. Demande à un parent.',
@@ -46,20 +47,22 @@ export const TEXTES_ENFANT = Object.freeze({
 // Textes du PARENT (écran « Thèmes de la semaine », carte de la zone parent, alertes). PROVISOIRES, listés dans le rapport.
 export const TEXTES_PARENT = Object.freeze({
   niveau_aide: 'Niveau 1 : pour commencer, calculs de tête. Niveau 2 : avec des retenues. Niveau 3 : difficile.', chrono_niveau_titre: 'Niveau du top chrono', chrono_niveau_comme: 'Comme les exercices',
+  niveau_meme: 'Même niveau partout', niveau_par_matiere: 'Un niveau par matière', niveau_par_matiere_aide: 'La lecture suit le niveau du français. Le top chrono garde son propre niveau.', chrono_niveau_comme_maths: 'Comme les mathématiques',
+  decouverte_titre: 'Moment découverte', decouverte_actif: 'Moment découverte à la fin de la séance', decouverte_aide: 'À la fin d’une séance longue, après les 24 exercices, l’enfant répond à 5 questions de culture générale (la nature, l’histoire, la Terre, les sciences, les mots), puis lit « Le savais-tu ? ». Une seule chance, pas d’indice. Rien n’entre dans le bilan de niveau. Le moment n’a pas lieu dans une séance courte, ni s’il reste moins de 3 minutes.',
   erreurs_titre: 'Erreurs refaites', erreurs_actif: 'Faire revenir les erreurs', erreurs_aide: 'Un exercice raté ou passé peut revenir 5 jours plus tard au plus tôt, à la place d’un exercice de la même matière (4 par séance longue, 2 par séance courte, jamais le premier ni le dernier). L’enfant n’en est pas informé. Réussi, il ne revient plus ; raté 3 fois, il s’arrête et apparaît dans « À travailler ensemble ». Passé une deuxième fois, il s’arrête aussi.',
   carte_titre: 'Série du week-end', themes_titre: 'Thèmes de la semaine',
-  themes_intro: 'Choisissez ce que la série travaillera cette semaine. Rien n’est obligatoire : sans case cochée, la série fait tourner toutes les étiquettes ouvertes.',
-  etiquettes_titre: 'Étiquettes', niveau_titre: 'Niveau', theme_titre: 'Thème de l’histoire', sans_theme: 'Sans thème',
+  themes_intro: 'Choisissez ce que la série travaillera cette semaine. Rien n’est obligatoire : sans case cochée, la série fait tourner tous les thèmes ouverts.',
+  etiquettes_titre: 'Thèmes', niveau_titre: 'Niveau', theme_titre: 'Thème de l’histoire', sans_theme: 'Sans thème',
   chrono_titre: 'Top chrono', chrono_actif: 'Inclure un top chrono', chrono_auto: 'Catégorie : au tour de rôle', chrono_visible: 'Montrer le chrono pendant le top chrono',
   mission_titre: 'Mission sur papier', mission_actif: 'Inclure une mission sur papier',
   reglages_titre: 'Réglages de la série',
   reglage: { duree_seance_min: 'Durée d’une séance', plafond_jour_min: 'Plafond du jour', seances_par_jour: 'Séances par jour', pause_min: 'Pause entre deux séances' },
   unite: { duree_seance_min: 'min', plafond_jour_min: 'min', seances_par_jour: '', pause_min: 'min' },
-  stock: (n, bas) => (n === 0 && bas ? 'Plus aucun exercice neuf à ce niveau.' : `${n} exercice${n > 1 ? 's' : ''} neuf${n > 1 ? 's' : ''} à ce niveau${bas ? ' : stock bas' : ''}.`),
-  aucun_exercice: 'Pas encore d’exercice pour cette étiquette.', coches_du: (d) => `Choix fait le ${d}.`,
+  stock: (n, bas) => (n === 0 && bas ? 'Plus aucun exercice neuf à ce niveau.' : `${n} exercice${n > 1 ? 's' : ''} neuf${n > 1 ? 's' : ''} à ce niveau${bas ? ' : bientôt plus d’exercices neufs' : ''}.`),
+  aucun_exercice: 'Pas encore d’exercice pour ce thème.', coches_du: (d) => `Choix fait le ${d}.`,
   lancer: 'Lancer la série', lancer_refus: 'La série ne peut pas démarrer maintenant :', retour_zone: 'Retour à la zone parent', enregistre: 'Choix enregistrés.',
-  alerte_stock_bas: (liste) => `Stock bas pour ${liste}. Des exercices déjà faits peuvent revenir.`,
-  alerte_seance: (liste) => `À noter : stock limité pour ${liste} (exercices déjà vus ou d’un autre niveau repris).`,
+  alerte_stock_bas: (liste) => `Bientôt plus d’exercices neufs en ${liste}. Des exercices déjà faits peuvent revenir.`,
+  alerte_seance: (liste) => `À noter : peu d’exercices neufs pour ${liste} (exercices déjà vus ou d’un autre niveau repris).`,
   mission_aucune: 'Aucune mission disponible pour ce thème.',
   anglais_titre: 'Anglais (initiation)', anglais_actif: 'Inclure l’anglais (initiation)',
   anglais_aide: 'Éteint : aucun exercice d’anglais. Allumé : 3 exercices d’anglais dans une séance longue, 2 dans une séance courte. Le son est un réglage à part (« Voix anglaise » ci-dessous).',
@@ -75,8 +78,9 @@ export const TEXTES_PARENT = Object.freeze({
 
 export const NOMS_CATEGORIES = Object.freeze({ melange: 'Mélange des 4 opérations', addition: 'Additions', soustraction: 'Soustractions', multiplication: 'Multiplications', division: 'Divisions', doubles_moities: 'Doubles et moitiés', complements: 'Compléments', x10_x100: '×10, ×100, ÷10, ÷100' });
 export const NOMS_DOMAINES = Object.freeze({ maths: 'Mathématiques', francais: 'Français', anglais: 'Anglais', logique: 'Logique', culture: 'Culture' });
-export const NOMS_RAISONS_ALERTE = Object.freeze({ stock_bas: 'stock bas', deja_vus: 'exercices déjà vus repris', autre_niveau: 'exercices d’un autre niveau', manque: 'pas assez d’exercices' });
+export const NOMS_RAISONS_ALERTE = Object.freeze({ stock_bas: 'peu d’exercices neufs', deja_vus: 'exercices déjà vus repris', autre_niveau: 'exercices d’un autre niveau', manque: 'pas assez d’exercices' });
 
+export const NOMS_COURTS_MATIERES = Object.freeze({ maths: 'maths', francais: 'français', anglais: 'anglais', logique: 'logique' });
 // Noms lisibles pour le parent : trois au plus (sans doublon), puis « et d'autres » (décision PM 78).
 export function nomsCourts(noms, max = 3) {
   const u = [...new Set(noms)];
@@ -88,15 +92,15 @@ export function nomsCourts(noms, max = 3) {
 export const TEXTES_NOTIONS = Object.freeze({
   bouton: 'Vu en classe',
   titre: 'Vu en classe',
-  intro: 'Votre enfant ne verra que les notions déjà vues en classe.',
+  intro: 'Votre enfant ne verra que les leçons déjà vues en classe.',
   restants: (n) => `Exercices encore proposés : ${n}.`,
-  restants_peu: 'Plus on ferme de notions, plus vite les exercices se répètent.',
+  restants_peu: 'Plus on ferme de leçons, plus vite les exercices se répètent.',
   vu: 'Vu', pas_vu: 'Pas encore vu', date: 'À partir du…',
   date_label: (libelle) => `Date d’ouverture : ${libelle}`,
   date_ok: 'Valider la date',
   date_invalide: 'Choisissez une date.',
   nombre: (n) => `${n} exercice${n > 1 ? 's' : ''}`,
-  fermerait: (n) => `Fermer cette notion en ferme ${n}.`,
+  fermerait: (n) => `Fermer cette leçon en ferme ${n}.`,
   ferme_jusqua: (d) => `Fermée jusqu’au ${d} (ouverte ce jour-là).`,
   ouvert_depuis: (d, libelle) => `Ouvert depuis le ${d} : ${libelle}. Pas encore vu ? Changez la date.`,
   retour: 'Retour à la zone parent',

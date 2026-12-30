@@ -50,7 +50,7 @@ function reponseEnTexte(copie, r) {
 }
 
 // ctx : { exercices: Map(id -> exercice), textes: Map(id -> texte), etiquettes: Map(code -> {libelle, domaine}) }
-export function construireCompteRendu(seance, { exercices = new Map(), textes = new Map(), etiquettes = new Map() } = {}) {
+export function construireCompteRendu(seance, { exercices = new Map(), textes = new Map(), etiquettes = new Map(), themesCulture = new Map() } = {}) {
   const lignes = []; let n = 0;
   for (const r of seance.emplacements || []) {
     const et = etiquettes.get(r.etiquette) || null; const base = { numero: ++n, emplacement: r.emplacement, type: r.type, etiquette: r.etiquette || null, libelle: et ? et.libelle : (r.etiquette || ''), domaine: et ? et.domaine : null, niveau: r.niveau, id_note: cleNote(seance.id, r.id || r.generateur_id || r.emplacement), exercice_id: r.id || null };
@@ -78,7 +78,10 @@ export function construireCompteRendu(seance, { exercices = new Map(), textes = 
   const parDomaine = {};
   for (const l of lignes) if (l.genre === 'exercice') { const d = nomDomaine(l.domaine); const x = (parDomaine[d] ||= { justes: 0, total: 0, passes: 0 }); x.total++; if (l.statut === 'juste') x.justes++; if (l.statut === 'passe') x.passes++; }
   const prevus = seance.plan && Array.isArray(seance.plan.etapes) ? seance.plan.etapes.length : lignes.length;
-  return { id: seance.id, date: seance.date, mode: seance.mode || 'essai', fin: seance.fin || null, interrompue: !seance.fin && !seance.fin_ms, prevus, joues: lignes.length, actif_ms: seance.temps_actif_ms || 0, lignes, par_domaine: parDomaine, a_revoir: lignes.filter((l) => l.statut === 'faux' || (l.genre === 'exercice' && l.statut === 'passe')).length, indices_usage: usageIndices(seance) };
+  // serie-2g (décision PM 326) : le Moment découverte, à part, à la fin. Il ne compte ni dans les domaines, ni dans « à revoir », ni dans le niveau.
+  const culture = (Array.isArray(seance.culture) ? seance.culture : []).map((r, i) => { const c = r.copie || {}; const choisie = (c.choix || []).find((x) => x.id === r.reponse || x.texte === r.reponse);
+    return { numero: i + 1, id: r.id, theme: themesCulture.get(r.etiquette) || r.etiquette || '', niveau: r.niveau || null, consigne: c.consigne || '', choisie: choisie ? choisie.texte : (r.reponse === null || r.reponse === undefined ? null : String(r.reponse)), attendue: c.attendue === undefined ? null : c.attendue, statut: r.juste === true ? 'juste' : 'faux' }; });
+  return { id: seance.id, date: seance.date, mode: seance.mode || 'essai', fin: seance.fin || null, interrompue: !seance.fin && !seance.fin_ms, prevus, joues: lignes.length, actif_ms: seance.temps_actif_ms || 0, lignes, par_domaine: parDomaine, culture, a_revoir: lignes.filter((l) => l.statut === 'faux' || (l.genre === 'exercice' && l.statut === 'passe')).length, a_revoir_exercices: lignes.filter((l) => l.genre === 'exercice' && (l.statut === 'faux' || l.statut === 'passe')).length, chrono_a_revoir: lignes.some((l) => l.genre === 'chrono' && l.statut === 'faux'), indices_usage: usageIndices(seance) };
 }
 export const filtrerARevoir = (cr) => ({ ...cr, lignes: cr.lignes.filter((l) => l.genre === 'exercice' ? l.statut !== 'juste' : l.genre === 'chrono' ? (l.statut !== 'juste') : false) });
 
@@ -117,6 +120,10 @@ export function htmlCompteRendu(cr, { titreDate = '' } = {}) {
     }
     // Les notes du parent ne sont JAMAIS écrites dans le fichier partagé (décision 195 : elles restent dans l'application).
     p.push('</section>');
+  }
+  if (Array.isArray(cr.culture) && cr.culture.length) {
+    p.push('<h2>Culture</h2><p class="aide">Moment découverte : ne compte pas dans le niveau.</p>');
+    for (const q of cr.culture) p.push(`<section class="ex ${esc(q.statut)}"><h3>${q.numero}. ${esc(q.theme)}${q.niveau ? ` · niveau ${esc(q.niveau)}` : ''}</h3><p><strong>${esc(q.consigne)}</strong></p><p class="rep ${esc(q.statut)}">${sg(q.statut)}Réponse de l’enfant : ${esc(q.choisie === null ? '(aucune)' : q.choisie)}</p>${q.statut === 'faux' ? `<p class="ok-seul">Bonne réponse : ${esc(q.attendue === null ? 'non disponible' : q.attendue)}</p>` : ''}</section>`);
   }
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Compte rendu de séance</title><style>body{font:18px/1.45 -apple-system,system-ui,sans-serif;max-width:46rem;margin:1rem auto;padding:0 1rem;color:#1B2A38}h1{font-size:1.5rem}h2{font-size:1.1rem;margin:0 0 .3rem}.ex{border:1px solid #9fb0bd;border-radius:10px;padding:.7rem 1rem;margin:.8rem 0;break-inside:avoid}.aide,.note{color:#44596b}.note{background:#f4ebd5;padding:.3rem .6rem;border-radius:6px}.sg{font-weight:700}.ex.juste{border-left:6px solid #2e8b57}.ex.faux{border-left:6px solid #c53030}.ex.passe{border-left:6px solid #6b8299}.rep{padding:.25rem .6rem;border-radius:8px;font-weight:600}.rep.juste,.st.juste,li.juste{color:#14532d}.rep.faux,.st.faux,li.faux{color:#8f1d1d}.rep.passe,.st.passe,li.passe{color:#34495e}.rep.juste{background:#dcf2e3}.rep.faux{background:#fbe3e3}.rep.passe{background:#e3eaf1}.ok-seul{color:#14532d;font-weight:600}.st{font-weight:600}li.faux{background:#fbe3e3;font-weight:600}.n-juste{color:#14532d;font-weight:600}.n-revoir{color:#8f1d1d;font-weight:600}</style></head><body>${p.join('\n')}</body></html>`;
 }

@@ -4,6 +4,8 @@
 // La fonction de lecture est injectée (lire(chemin) -> ArrayBuffer/Uint8Array) : le navigateur y met fetch, les tests Node y mettent readFile.
 import { empreinte } from './chargeur_lots.js';
 import { validerContenu } from './regles_serie.mjs';
+import { DOMAINE_CULTURE, validerRotation } from './culture.mjs';
+import { validerMissions } from './plaisir_missions.mjs';
 
 export const DOSSIER_SERIES = './contenu/series/';
 const F_MANIFESTE = 'manifeste_series.json';
@@ -13,7 +15,7 @@ export class ErreurSerie extends Error { constructor(code, message, details = []
 const decoder = new TextDecoder('utf-8', { fatal: true });
 const versVue = (o) => (o instanceof Uint8Array ? o : new Uint8Array(o));
 
-// Retourne { manifeste, etiquettes, themes, generateurs, configuration, ensembles: { id_ensemble: {en_tete, exercices, parcours?} }, avertissements, stats }.
+// Retourne { manifeste, etiquettes, themes, generateurs, configuration, ensembles: { id_ensemble: {en_tete, exercices, parcours?} } (SANS la culture), culture: { questions, themes, rotation, missions }, avertissements, stats }.
 export async function chargerSerie({ lire, base = DOSSIER_SERIES, subtle, tirages = TIRAGES_CHARGEMENT } = {}) {
   const fichiers = new Map();
   let man;
@@ -34,8 +36,19 @@ export async function chargerSerie({ lire, base = DOSSIER_SERIES, subtle, tirage
   for (const e of man.fichiers.filter((x) => x.role === 'ensemble')) ensembles[e.id_ensemble] = lu(e.fichier);
   const notions = unique('notions'); const indices = unique('indices');      // serie-2e : « Vu en classe » et trois indices (absents = comportement de serie-2d)
   const etiq = unique('etiquettes'); const generateurs = unique('generateurs'); const themes = unique('themes');
+  // serie-2g (décision PM 343) : la culture est mise à part. Elle n'entre dans AUCUN ensemble ni AUCUNE étiquette du reste de l'application : seul le Moment découverte la lit (`contenu.culture`).
+  const estCulture = (ens) => ens && ens.en_tete && ens.en_tete.domaine_principal === DOMAINE_CULTURE;
+  const questions = []; for (const [id, ens] of Object.entries(ensembles)) if (estCulture(ens)) { questions.push(...ens.exercices); delete ensembles[id]; }
+  const etiquettes = new Map(etiq.etiquettes.filter((x) => x.domaine !== DOMAINE_CULTURE).map((x) => [x.code, x]));
+  const themesCulture = etiq.etiquettes.filter((x) => x.domaine === DOMAINE_CULTURE);
+  let rotation = null; let missions = null;
+  if (questions.length) {
+    try { rotation = JSON.parse(decoder.decode(versVue(await lire(base + '../culture/rotation_culture.json')))); missions = JSON.parse(decoder.decode(versVue(await lire(base + '../culture/missions.json')))); }
+    catch (_) { throw new ErreurSerie('culture_illisible', 'Les fichiers de la culture (rotation, missions) sont illisibles ou absents.'); }
+    const mal = [...validerRotation(rotation, themesCulture.map((x) => x.code)), ...validerMissions(missions)]; if (mal.length) throw new ErreurSerie('culture_refusee', `Le contenu de la culture (rotation, missions) est refusé : ${mal[0]}`, mal);
+  }
   return {
     manifeste: man, configuration: unique('configuration'), notions: notions ? notions.notions : [], indices: indices ? indices.indices : {}, ensembles, avertissements: r.avertissements, stats: r.stats,
-    etiquettes: new Map(etiq.etiquettes.map((x) => [x.code, x])), themes: new Map(themes.themes.map((x) => [x.id, x])), generateurs: new Map(generateurs.generateurs.map((x) => [x.id, x])),
+    etiquettes, culture: { questions, themes: themesCulture, rotation, missions }, themes: new Map(themes.themes.map((x) => [x.id, x])), generateurs: new Map(generateurs.generateurs.map((x) => [x.id, x])),
   };
 }
