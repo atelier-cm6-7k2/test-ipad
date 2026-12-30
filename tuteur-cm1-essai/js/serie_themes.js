@@ -11,7 +11,7 @@ import { constituerReserve, normaliserSelection, stockEtiquette, stockBas, NIVEA
 import { filtreDuJour } from './serie_notions_acces.js';
 import { TEXTES_NOTIONS, TEXTES_INDICES } from './serie_textes.js';
 import { CATEGORIES } from './serie_generateur.mjs';
-import { TEXTES_PARENT, NOMS_CATEGORIES, NOMS_DOMAINES, texteRefus, nomsCourts } from './serie_textes.js';
+import { TEXTES_PARENT, NOMS_CATEGORIES, NOMS_DOMAINES, NOMS_COURTS_MATIERES, texteRefus, nomsCourts } from './serie_textes.js';
 import { CLE_SELECTION, CLE_VUS } from './serie.js';
 import { dateLocale } from './session.js';
 import { typo } from './messages.js';
@@ -23,13 +23,29 @@ const jjmm = (iso) => (iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}/${iso.slice
 
 // Y a-t-il au moins une mission sur papier utilisable pour le thème choisi (neutres + celles du thème) ? Sinon le bouton « Inclure une mission » est grisé (décision PM 79).
 export const missionDisponible = (contenu, selection, permis = null) => constituerReserve(contenu.ensembles, selection.theme_id, permis).missions.length > 0;
-// Alertes « stock bas » pour une sélection (fonction pure, réutilisée par la carte de la zone parent) : [{ code, libelle, non_vus }].
+// Alertes « stock bas » (serie-2g, décision PM 361) : par MATIÈRE ACTIVE (maths, français, logique ; anglais seulement s'il est allumé), avec les leçons ouvertes (« Vu en classe »),
+// et seulement si le parent a coché des thèmes : dans ces thèmes seulement. On alerte quand il reste moins d'exercices JAMAIS VUS (tous niveaux : un exercice neuf passe avant l'écart de niveau)
+// qu'il n'en faut pour une séance longue dans la matière (composition.longue.repartition). Jamais avant la première séance (aucun exercice vu), sauf si des thèmes cochés sont presque vides.
+// Fonction pure : [{ code, domaine, libelle, non_vus, besoin }] (`code` = `domaine`, `libelle` = nom court : « maths »).
 export function alertesStock({ contenu, selection, vus, permis = null }) {
   const reserve = constituerReserve(contenu.ensembles, selection.theme_id, permis);
-  const seuil = contenu.configuration.stock_bas_seuil;
-  const avec = new Set(reserve.corriges.map(({ ex }) => ex.etiquette));
-  const codes = selection.etiquettes.length ? selection.etiquettes : [...contenu.etiquettes.values()].filter((e) => e.statut === 'ouvert' && avec.has(e.code)).map((e) => e.code);
-  return codes.filter((c) => avec.has(c)).map((c) => ({ code: c, libelle: contenu.etiquettes.get(c).libelle, ...stockEtiquette(reserve, c, niveauDe(selection, contenu.etiquettes.get(c).domaine), vus) })).filter((s) => stockBas(s, seuil));
+  const L = contenu.configuration.composition.longue;
+  const rep = selection.anglais && L.repartition_anglais ? L.repartition_anglais : L.repartition;
+  const jamaisJoue = !vus || Object.keys(vus).length === 0;
+  if (jamaisJoue && !selection.etiquettes.length) return [];
+  const ouvert = (c) => contenu.etiquettes.has(c) && contenu.etiquettes.get(c).statut === 'ouvert';
+  const sorties = [];
+  for (const d of Object.keys(rep)) {
+    if (d === 'anglais' && !selection.anglais) continue;
+    const codesD = [...contenu.etiquettes.values()].filter((e) => e.domaine === d && ouvert(e.code)).map((e) => e.code);
+    const coches = selection.etiquettes.filter((c) => codesD.includes(c));
+    if (selection.etiquettes.length && !coches.length) continue;      // des thèmes sont cochés, aucun dans cette matière : elle n'est pas tirée
+    const codes = coches.length ? coches : codesD;
+    const neufs = reserve.corriges.filter(({ ex }) => codes.includes(ex.etiquette) && !(vus || {})[ex.id]).length
+      + (d === 'francais' ? (reserve.lecture || []).reduce((n, g) => n + g.questions.filter((q) => codes.includes(q.etiquette) && !(vus || {})[q.id]).length, 0) : 0);
+    if (neufs < rep[d]) sorties.push({ code: d, domaine: d, libelle: NOMS_COURTS_MATIERES[d] || d, non_vus: neufs, besoin: rep[d] });
+  }
+  return sorties;
 }
 
 // serie-2g, étape 6 : l'écran se montre par « vue » (une seule préoccupation à la fois) ; chaque vue garde les identifiants de ses boutons.
@@ -136,7 +152,7 @@ export async function afficherThemesSemaine({ racine, depot, horloge, retour, vu
     P('plafond').push(el('section', { classe: 'carte', id: 'themes-reglages' }, ...CLES_REGLAGES.filter((k) => k !== 'duree_seance_min').map(ligneReglage)));
     // Alerte stock bas.
     const bas = alertesStock({ contenu, selection, vus, permis });
-    if (bas.length) P('themes').push(el('section', { classe: 'carte', id: 'alerte-stock' }, el('p', { classe: 'grand etat-att', id: 'texte-alerte-stock', texte: typo(TEXTES_PARENT.alerte_stock_bas(nomsCourts(bas.map((s) => s.libelle)))) })));
+    if (bas.length) P('themes').push(el('section', { classe: 'carte', id: 'alerte-stock' }, el('p', { classe: 'grand etat-att', id: 'texte-alerte-stock', texte: typo(TEXTES_PARENT.alerte_stock_bas(nomsCourts(bas.map((s) => s.libelle), 4))) })));
     const sansEffet = cochesSansEffet(reserve, contenu.etiquettes, selection);
     if (sansEffet) P('themes').push(el('section', { classe: 'carte', id: 'coches-sans-effet' }, el('p', { classe: 'grand etat-att', id: 'texte-coches-sans-effet', texte: typo(TEXTES_NOTIONS.coches_sans_effet) })));
     racine.append(...(parts[vue] || []));

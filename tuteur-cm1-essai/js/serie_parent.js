@@ -64,7 +64,7 @@ export async function carteSerieParent({ depot, horloge, ouvrirThemes, ouvrirNot
   const bas = alertesStock({ contenu, selection, vus, permis: filtre.permis });
   if (!detail) for (const o of ouvertesDepuis(etatsNotions, contenu.notions, aujourdhui)) carte.append(el('p', { classe: 'grand etat-att', id: `serie-ouvert-${o.code}`, texte: typo(TEXTES_NOTIONS.ouvert_depuis(`${o.depuis.slice(8, 10)}/${o.depuis.slice(5, 7)}`, o.libelle)) }));
   if (!detail && sansEffet) carte.append(el('p', { classe: 'grand etat-att', id: 'serie-coches-sans-effet', texte: typo(TEXTES_NOTIONS.coches_sans_effet) }));
-  if (!detail && bas.length) carte.append(el('p', { classe: 'grand etat-att', id: 'serie-stock-bas', texte: typo(TEXTES_PARENT.alerte_stock_bas(nomsCourts(bas.map((s) => s.libelle)))) }));
+  if (!detail && bas.length) carte.append(el('p', { classe: 'grand etat-att', id: 'serie-stock-bas', texte: typo(TEXTES_PARENT.alerte_stock_bas(nomsCourts(bas.map((s) => s.libelle), 4))) }));
   const index = ((await depot.lireMeta(CLE_INDEX)) || []).slice(-30);
   const seances = []; for (const e of index) { const s = await depot.lireMeta(cleSeance(e.id)); if (s) seances.push(s); }
   if (!detail && beaucoupDIndices(seances)) carte.append(el('p', { classe: 'grand etat-att', id: 'serie-indices-beaucoup', texte: typo(TEXTES_INDICES.beaucoup) }));

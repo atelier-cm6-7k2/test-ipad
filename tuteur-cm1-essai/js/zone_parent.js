@@ -171,7 +171,7 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, ouvri
     if (etat) {
       if (etat.ouvertes.length) { const o = etat.ouvertes[0]; textes.lecons = typo(TEXTES_NOTIONS.ouvert_depuis(jjmm(o.depuis).slice(0, 5), o.libelle)); }
       textes.themes = typo(TEXTES_NOTIONS.coches_sans_effet); textes.indices = typo(TEXTES_INDICES.beaucoup);
-      if (etat.bas.length) textes.bas = typo(TEXTES_PARENT.alerte_stock_bas(nomsCourts(etat.bas.map((x) => x.libelle))));
+      if (etat.bas.length) textes.bas = typo(TEXTES_PARENT.alerte_stock_bas(nomsCourts(etat.bas.map((x) => x.libelle), 4)));
     }
     const faire = choisirAFaire({ recul, sauvegarde: rap, ouvertes: etat ? etat.ouvertes : [], sansEffet: !!(etat && etat.sansEffet), beaucoupIndices: !!(etat && etat.beaucoupIndices), textes });
     const aller = { date: ecranDate, sauvegarde: ecranSauvegarde, lecons: () => ecranLecons(accueil), themes: () => ecranVue('themes', ecranExercices), indices: () => ecranVue('indices', accueil), exercices: ecranExercices };
@@ -244,7 +244,7 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, ouvri
     const rap = rappelSauvegarde({ dernierExport: donnees.dernierExport, premiereDate: premiereDate(donnees.seances, donnees.tentatives, donnees.seancesSerie), aujourdhui });
     const zone = cadre(TEXTES_ACCUEIL.sauvegarder, accueil);
     zone.append(el('p', { classe: 'grand', id: 'sauvegarde-sert', texte: 'La sauvegarde garde les résultats de votre enfant si l’iPad a un problème.' }), el('p', { id: 'etat-sauvegarde', classe: 'grand', texte: rap.texte }),
-      el('p', { classe: 'aide', texte: 'Gardez le fichier hors de l’iPad. Il contient les réponses de l’enfant : ne le déposez ni dans un dépôt public, ni dans un zip partagé.' }));
+      el('p', { classe: 'aide', texte: 'Gardez ce fichier dans un endroit privé, en dehors de l’iPad. Il contient les réponses de votre enfant.' }));
     grosBouton(zone, { id: 'exporter', verbe: 'Sauvegarder maintenant', icone: 'sauvegarder', principal: true, fn: exporterSauvegarde });
     grosBouton(zone, { id: 'importer-ouvrir', verbe: 'Remettre une ancienne sauvegarde', fn: ecranImport });
   }

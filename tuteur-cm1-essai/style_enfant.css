@@ -272,3 +272,11 @@ body.enfant .missions-fin .mission-fin { display: flex; flex-direction: column; 
 body.enfant .ecran-enfant.ecran-vitrine { max-width: 1040px; align-items: stretch; text-align: left; }
 body.enfant .ecran-vitrine .entete-vitrine { width: 100%; }
 body.enfant .zone-avatar { text-align: center; }
+
+/* serie-2g-essai-2 (décision PM 362) : « Ma vitrine » en paysage utilise toute la largeur (le plafond de 760 px des écrans de passage ne s'applique pas ici) ; trois onglets sur une seule ligne. */
+body.enfant:not(.en-exercice) .ecran-enfant.ecran-vitrine { max-width: none; width: 100%; box-sizing: border-box; }
+body.enfant:not(.en-exercice) .ecran-enfant.ecran-vitrine > * { max-width: none; }
+body.enfant .zone-onglets .onglets { flex-wrap: nowrap; }
+body.enfant .zone-onglets .onglet { min-width: 0; padding: 8px 10px; }
+body.enfant .vitrine-grille { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
+@media (orientation: portrait) { body.enfant .vitrine-grille { grid-template-columns: minmax(0, 1fr); } }

@@ -61,7 +61,7 @@ export const TEXTES_PARENT = Object.freeze({
   stock: (n, bas) => (n === 0 && bas ? 'Plus aucun exercice neuf à ce niveau.' : `${n} exercice${n > 1 ? 's' : ''} neuf${n > 1 ? 's' : ''} à ce niveau${bas ? ' : bientôt plus d’exercices neufs' : ''}.`),
   aucun_exercice: 'Pas encore d’exercice pour ce thème.', coches_du: (d) => `Choix fait le ${d}.`,
   lancer: 'Lancer la série', lancer_refus: 'La série ne peut pas démarrer maintenant :', retour_zone: 'Retour à la zone parent', enregistre: 'Choix enregistrés.',
-  alerte_stock_bas: (liste) => `Bientôt plus d’exercices neufs pour ${liste}. Des exercices déjà faits peuvent revenir.`,
+  alerte_stock_bas: (liste) => `Bientôt plus d’exercices neufs en ${liste}. Des exercices déjà faits peuvent revenir.`,
   alerte_seance: (liste) => `À noter : peu d’exercices neufs pour ${liste} (exercices déjà vus ou d’un autre niveau repris).`,
   mission_aucune: 'Aucune mission disponible pour ce thème.',
   anglais_titre: 'Anglais (initiation)', anglais_actif: 'Inclure l’anglais (initiation)',
@@ -80,6 +80,7 @@ export const NOMS_CATEGORIES = Object.freeze({ melange: 'Mélange des 4 opérati
 export const NOMS_DOMAINES = Object.freeze({ maths: 'Mathématiques', francais: 'Français', anglais: 'Anglais', logique: 'Logique', culture: 'Culture' });
 export const NOMS_RAISONS_ALERTE = Object.freeze({ stock_bas: 'peu d’exercices neufs', deja_vus: 'exercices déjà vus repris', autre_niveau: 'exercices d’un autre niveau', manque: 'pas assez d’exercices' });
 
+export const NOMS_COURTS_MATIERES = Object.freeze({ maths: 'maths', francais: 'français', anglais: 'anglais', logique: 'logique' });
 // Noms lisibles pour le parent : trois au plus (sans doublon), puis « et d'autres » (décision PM 78).
 export function nomsCourts(noms, max = 3) {
   const u = [...new Set(noms)];
