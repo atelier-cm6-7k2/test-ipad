@@ -28,28 +28,26 @@ export async function afficherBilanNiveau({ racine, depot, horloge, retour, lire
   const b = construireBilan(seances, { exercices, textes, etiquettes: contenu.etiquettes }, { notions: contenu.notions || [], ensembles: contenu.ensembles }, auj, notes);
   const sec = el('section', { classe: 'carte', id: 'bilan' }, el('h2', { id: 'bilan-titre', texte: TEXTES_BILAN.titre }), el('p', { classe: 'aide', id: 'bilan-limite', texte: TEXTES_BILAN.limite }), el('p', { classe: 'aide', texte: TEXTES_BILAN.intro }));
   if (!b.reponses) sec.append(el('p', { classe: 'grand', id: 'bilan-aucune', texte: TEXTES_BILAN.aucune }));
-  const table = el('table', { classe: 'bilan-table', id: 'bilan-table' });
-  table.append(el('thead', {}, el('tr', {}, el('th', { scope: 'col', texte: 'Matière' }), ...NIVEAUX_BILAN.map((n) => el('th', { scope: 'col', texte: TEXTES_BILAN.niveau(n) })))));
-  const tb = el('tbody'); table.append(tb);
-  for (const m of b.matieres) {
-    const tr = el('tr', { 'data-matiere': m.matiere }, el('th', { scope: 'row', texte: m.nom }));
-    for (const c of m.cases) {
-      const td = el('td', { classe: `bn-case bn-${c.mot}`, 'data-niveau': String(c.niveau), 'data-mot': c.mot });
-      const esp = () => document.createTextNode(' ');       // les blocs s'empilent à l'écran ; l'espace sert à la lecture vocale et à la copie
-      if (c.mot === 'peu') td.append(el('strong', { classe: 'bn-mot', texte: MOTS_BILAN.peu }), esp(), el('span', { classe: 'bn-nb', texte: TEXTES_BILAN.reponses(c.total) }));
-      else { td.append(el('span', { classe: 'bn-nb', texte: TEXTES_BILAN.sur(c.justes, c.total) }), esp(), el('strong', { classe: 'bn-mot', texte: MOTS_BILAN[c.mot] })); if (c.aide > 0) td.append(esp(), el('span', { classe: 'bn-aide', texte: TEXTES_BILAN.aide(c.aide) })); }
-      tr.append(td);
-    }
-    tb.append(tr);
-  }
-  sec.append(el('div', { classe: 'progres-defile' }, table));
+  // serie-2h (décision PM 409) : une carte par matière au lieu du grand tableau ; le conseil d'abord, les trois niveaux au toucher (flèche). Calculs inchangés.
   const conseils = el('div', { id: 'bilan-conseils' });
   for (const m of b.matieres) {
+    const carte = el('section', { classe: 'carte bn-carte', 'data-matiere': m.matiere, id: `bilan-carte-${m.matiere}` });
     const bloc = el('div', { classe: 'bn-matiere', 'data-matiere': m.matiere }, el('h3', { texte: m.nom }));
     if (m.conseil) bloc.append(el('p', { classe: 'bn-conseil', texte: typo(TEXTES_BILAN.conseil(m.conseil.niveau, m.conseil.texte)) }));
     else bloc.append(el('p', { classe: 'aide bn-pas-conseil', texte: TEXTES_BILAN.aucun_conseil }));
     if (m.lecon) bloc.append(el('p', { classe: 'bn-lecon', texte: typo(texteLecon(m.lecon.libelle)) }));
-    conseils.append(bloc);
+    const bt = el('button', { type: 'button', classe: 'progres-ligne notions-tete', id: `bn-ouvrir-${m.matiere}`, 'aria-expanded': 'false' });
+    const fleche = el('span', { classe: 'fleche', 'aria-hidden': 'true', texte: '▸' }); bt.append(el('span', { classe: 'pl-nom', texte: 'Les trois niveaux' }), fleche);
+    const niv = el('div', { classe: 'bn-niveaux cache', id: `bn-niveaux-${m.matiere}` });
+    for (const c of m.cases) {
+      const td = el('div', { classe: `bn-case bn-${c.mot}`, 'data-niveau': String(c.niveau), 'data-mot': c.mot });
+      const esp = () => document.createTextNode(' ');       // l'espace sert à la lecture vocale et à la copie
+      if (c.mot === 'peu') td.append(el('strong', { classe: 'bn-mot', texte: MOTS_BILAN.peu }), esp(), el('span', { classe: 'bn-nb', texte: TEXTES_BILAN.reponses(c.total) }));
+      else { td.append(el('span', { classe: 'bn-nb', texte: TEXTES_BILAN.sur(c.justes, c.total) }), esp(), el('strong', { classe: 'bn-mot', texte: MOTS_BILAN[c.mot] })); if (c.aide > 0) td.append(esp(), el('span', { classe: 'bn-aide', texte: TEXTES_BILAN.aide(c.aide) })); }
+      niv.append(el('div', { classe: 'bn-ligne-niveau' }, el('h4', { texte: TEXTES_BILAN.niveau(c.niveau) }), td));
+    }
+    bt.addEventListener('click', () => { const ouvert = niv.classList.toggle('cache') === false; bt.setAttribute('aria-expanded', ouvert ? 'true' : 'false'); fleche.textContent = ouvert ? '▾' : '▸'; });
+    carte.append(bloc, bt, niv); conseils.append(carte);
   }
   sec.append(el('h3', { texte: TEXTES_BILAN.conseil_titre }), conseils, el('p', { classe: 'aide', id: 'bilan-exclus', texte: TEXTES_BILAN.exclus }));
   const det = el('details', { id: 'bilan-mots' }, el('summary', { texte: TEXTES_BILAN.mots_titre }), el('ul', {}, ...['bien', 'consolider', 'reprendre', 'peu'].map((k) => el('li', { 'data-mot': k }, el('strong', { texte: `${MOTS_BILAN[k]} : ` }), document.createTextNode(typo(PHRASES_AIDE[k]))))));

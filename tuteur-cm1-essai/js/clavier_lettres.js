@@ -7,8 +7,9 @@ export const APOSTROPHE = '\'';      // la même que celle d'un clavier physique
 export const RANGEES_LETTRES = Object.freeze([
   ['a', 'z', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
   ['q', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l', 'm'],
-  ['w', 'x', 'c', 'v', 'b', 'n'],
-  ['é', 'è', 'ê', 'ë', 'à', 'â', 'î', 'ï', 'ô', 'û', 'ù', 'ç', 'œ'],
+  ['w', 'x', 'c', 'v', 'b', 'n'],                              // + « effacer » (4 colonnes)
+  ['é', 'è', 'ê', 'ë', 'à', 'â', 'î', 'ï', 'ô', 'û'],
+  ['ù', 'ç', 'œ'],                                             // + apostrophe, trait d'union, espace (5 colonnes) : toujours 10 colonnes, à toutes les largeurs
 ]);
 export const TOUCHES_SPECIALES = Object.freeze({ apostrophe: APOSTROPHE, trait: '-', espace: ' ' });
 export const NOMS_TOUCHES = Object.freeze({ [APOSTROPHE]: 'apostrophe', '-': 'trait d’union', ' ': 'espace', effacer: 'Effacer', œ: 'œ' });
@@ -35,10 +36,8 @@ export function creerClavierLettres({ champ, surChange = () => {}, declenchement
     const r = el('div', { classe: `rangee-lettres rangee-${i + 1}` });
     for (const c of rangee) ajouter(r, c, c, () => { if (champ.value.length >= maxLongueur) return; modifierChamp(champ, { texte: c }); signaler('insertText', c); });
     if (i === 2) ajouter(r, 'effacer', 'Effacer', () => { if (!champ.value) return; modifierChamp(champ, { effacer: true }); signaler('deleteContentBackward'); }, 'touche-effacer').textContent = '⌫';
+    if (i === 4) for (const [nom, c] of Object.entries(TOUCHES_SPECIALES)) { const bt = ajouter(r, c, NOMS_TOUCHES[c], () => { if (champ.value.length >= maxLongueur) return; modifierChamp(champ, { texte: c }); signaler('insertText', c); }, `touche-${nom}`); bt.textContent = nom === 'espace' ? 'espace' : c; }
     racine.append(r);
   }
-  const bas = el('div', { classe: 'rangee-lettres rangee-5' });
-  for (const [nom, c] of Object.entries(TOUCHES_SPECIALES)) { const b = ajouter(bas, c, NOMS_TOUCHES[c], () => { if (champ.value.length >= maxLongueur) return; modifierChamp(champ, { texte: c }); signaler('insertText', c); }, `touche-${nom}`); b.textContent = nom === 'espace' ? 'espace' : c; }
-  racine.append(bas);
   return { noeud: racine, desactiver: () => { racine.classList.add('inactif'); for (const b of racine.querySelectorAll('button')) b.setAttribute('aria-disabled', 'true'); } };
 }

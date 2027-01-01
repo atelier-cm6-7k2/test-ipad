@@ -27,6 +27,9 @@ export const TEXTES_CR = Object.freeze({
 const sg = (statut) => el('span', { classe: 'sg', 'aria-hidden': 'true', texte: `${SIGNES_CR[statut] || ''} ` });
 const MOTS = { juste: 'Juste', faux: 'Faux', passe: 'Passé', mission: 'Mission sur papier' };
 
+const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi']; const MOIS_L = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+// « Vendredi 1er janvier » (jamais « 01/01 » seul) ; l'année n'est ajoutée que pour une date d'une autre année que l'actuelle.
+export function jourLong(d, annee = String(new Date().getFullYear())) { if (!d) return ''; const [a, m, j] = d.split('-').map(Number); const nom = JOURS[new Date(Date.UTC(a, m - 1, j)).getUTCDay()]; return `${nom[0].toUpperCase()}${nom.slice(1)} ${j === 1 ? '1er' : j} ${MOIS_L[m - 1]}${String(a) === annee ? '' : ' ' + a}`; }
 export async function afficherCompteRendu({ racine, depot, horloge, retour, lire = lireParFetch, partager = partagerFichier }) {
   vider(racine);
   const msg = el('p', { classe: 'msg', id: 'msg-cr', role: 'status', 'aria-live': 'polite' });
@@ -41,15 +44,15 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
   seances.sort((a, b) => b.debut_ms - a.debut_ms);
 
   function liste() {
-    vider(racine);
+    vider(racine); lignesOuvertes.clear();
     const sec = el('section', { classe: 'carte', id: 'cr-liste' }, el('h2', { id: 'cr-titre', texte: TEXTES_CR.titre }), el('p', { classe: 'aide', texte: TEXTES_CR.rappel }));
     if (!seances.length) sec.append(el('p', { classe: 'grand', id: 'cr-aucune', texte: TEXTES_CR.aucune }));
     const ul = el('ul', { id: 'cr-seances', classe: 'liste-cr' });
     for (const s of seances) {
       const cr = construireCompteRendu(s, ctx); const j = cr.lignes.filter((l) => l.genre === 'exercice'); const justes = j.filter((l) => l.statut === 'juste').length;
-      const b = btn(`${jjmm(s.date)} à ${heure(s.debut_ms)} · ${s.mode === 'essai' ? 'parcours d’essai' : 'tirée au sort'} · ${cr.interrompue ? 'interrompue' : 'terminée'} · `, () => detail(s), { id: `cr-ouvrir-${s.id}` });
+      const b = btn(`${jourLong(s.date)} à ${heure(s.debut_ms)} : `, () => detail(s), { id: `cr-ouvrir-${s.id}` }); b.classList.add('cr-carte-seance');
       // serie-2f (263) : « 18 justes » en vert, « 4 à revoir » en rouge, avec un signe ; le reste du bouton garde sa couleur.
-      b.append(el('span', { classe: 'n-juste' }, sg('juste'), `${justes} juste${justes > 1 ? 's' : ''}`), ` sur ${j.length}`);
+      b.append(el('span', { classe: 'n-juste' }, sg('juste'), `${justes} juste${justes > 1 ? 's' : ''}`), ` sur ${j.length}`, el('span', { classe: 'cr-sous-titre', texte: ` (${s.mode === 'essai' ? 'parcours d’essai' : 'tirée au sort'}, ${cr.interrompue ? 'interrompue' : 'terminée'})` }));
       // serie-2g (décision PM 291) : le top chrono ne se compte pas parmi les exercices : « 4 à revoir, et le top chrono » (et « le top chrono à revoir » s'il est seul).
       if (cr.a_revoir_exercices || cr.chrono_a_revoir) b.append(' · ', el('span', { classe: 'n-revoir' }, sg('faux'), typo(TEXTES_CR.a_revoir(cr.a_revoir_exercices, cr.chrono_a_revoir))));
       b.setAttribute('data-seance', s.id); ul.append(el('li', {}, b));
@@ -101,6 +104,16 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     carte.append(ol); return carte;
   }
 
+  // serie-2h (décision PM 409) : chaque réponse montre l'essentiel (numéro, thème, juste / à revoir) ; la question, la réponse et les notes s'ouvrent au toucher (flèche).
+  const lignesOuvertes = new Set();     // numéros de lignes ouvertes (gardés quand l'écran se redessine après une note) ; vidé au retour à la liste
+  function replier(carte) {
+    const num = carte.getAttribute('data-numero'); const debutOuvert = lignesOuvertes.has(num);
+    const garde = new Set([carte.querySelector('h3'), carte.querySelector('.cr-statut')]); const corps = el('div', { classe: debutOuvert ? 'cr-corps' : 'cr-corps cache' });
+    for (const n of [...carte.children]) if (!garde.has(n)) corps.append(n);
+    const bt = el('button', { type: 'button', classe: 'progres-ligne notions-tete cr-ouvrir-ligne', 'aria-expanded': debutOuvert ? 'true' : 'false' }); const fl = el('span', { classe: 'fleche', 'aria-hidden': 'true', texte: debutOuvert ? '▾' : '▸' }); bt.append(el('span', { classe: 'pl-nom', texte: 'Voir la question et la réponse' }), fl);
+    bt.addEventListener('click', () => { const ouvert = corps.classList.toggle('cache') === false; if (ouvert) lignesOuvertes.add(num); else lignesOuvertes.delete(num); bt.setAttribute('aria-expanded', ouvert ? 'true' : 'false'); fl.textContent = ouvert ? '▾' : '▸'; });
+    carte.append(bt, corps); return carte;
+  }
   function detail(s, seulementARevoir = false) {
     vider(racine); filtreActif = seulementARevoir;
     const complet = construireCompteRendu(s, ctx); const cr = seulementARevoir ? filtrerARevoir(complet) : complet;
@@ -111,7 +124,7 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     sec.append(el('div', { classe: 'ligne' }, btn(TEXTES_CR.filtre, () => detail(s, !seulementARevoir), { id: 'cr-filtre', sec: !seulementARevoir, pressed: seulementARevoir }), btn(TEXTES_CR.partager, async () => { const r = await partager({ nom: `compte-rendu-${s.date}.html`, html: htmlCompteRendu(complet, { titreDate: `du ${jjmm(s.date)}` }) }); msg.textContent = r === 'partage' ? TEXTES_CR.partage_ok : TEXTES_CR.partage_repli; }, { id: 'cr-partager' })), msg, el('p', { classe: 'aide', texte: TEXTES_CR.rappel }));
     racine.append(sec);
     if (!cr.lignes.length && seulementARevoir) racine.append(el('p', { classe: 'grand', id: 'cr-rien', texte: TEXTES_CR.rien_a_revoir }));
-    for (const l of cr.lignes) racine.append(l.genre === 'chrono' ? ligneChrono(l) : l.genre === 'lecon' ? el('section', { classe: 'carte cr-ligne cr-lecon', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mini-leçon` }), el('p', { classe: 'grand', texte: typo(phraseLecon(l)) })) : l.genre === 'mission' ? el('section', { classe: 'carte cr-ligne', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mission sur papier` }), ...(l.sans_copie ? [el('p', { classe: 'aide', texte: TEXTE_SANS_COPIE })] : []), el('p', { classe: 'grand', texte: typo(l.consigne || '(consigne non disponible)') }), el('p', { texte: l.faite ? 'Faite.' : 'Pas faite.' })) : ligneExercice(l, s));
+    for (const l of cr.lignes) racine.append(l.genre === 'chrono' ? replier(ligneChrono(l)) : l.genre === 'lecon' ? el('section', { classe: 'carte cr-ligne cr-lecon', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mini-leçon` }), el('p', { classe: 'grand', texte: typo(phraseLecon(l)) })) : l.genre === 'mission' ? el('section', { classe: 'carte cr-ligne', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mission sur papier` }), ...(l.sans_copie ? [el('p', { classe: 'aide', texte: TEXTE_SANS_COPIE })] : []), el('p', { classe: 'grand', texte: typo(l.consigne || '(consigne non disponible)') }), el('p', { texte: l.faite ? 'Faite.' : 'Pas faite.' })) : replier(ligneExercice(l, s)));
     if (!seulementARevoir && cr.culture && cr.culture.length) {       // serie-2g (326) : « Culture », à la fin, couleurs habituelles, hors niveau
       const bloc = el('section', { classe: 'carte', id: 'cr-culture' }, el('h2', { texte: TEXTES_CR.culture }), el('p', { classe: 'aide', id: 'cr-culture-aide', texte: typo(TEXTES_CR.culture_aide) }));
       for (const q of cr.culture) bloc.append(el('section', { classe: 'cr-ligne cr-culture-ligne', 'data-statut': q.statut }, el('h3', { texte: `${q.numero}. ${q.theme}${q.niveau ? ` · niveau ${q.niveau}` : ''}` }), el('p', { classe: 'grand cr-consigne', texte: typo(q.consigne) }),

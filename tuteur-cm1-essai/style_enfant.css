@@ -56,6 +56,7 @@ body.enfant .exercice { --touche: 64px; font-size: var(--corps); display: grid; 
 body.enfant .exercice.t56 { --touche: 56px; } body.enfant .exercice.t64 { --touche: 64px; } body.enfant .exercice.t72 { --touche: 72px; }
 @media (orientation: landscape) {
   body.enfant .exercice { grid-template-columns: minmax(260px, 460px) auto; column-gap: 40px; }
+  body.enfant .exercice.g-saisie_texte:has(.clavier-lettres) { grid-template-columns: minmax(0, 1fr); }
   body.enfant .exercice.g-saisie_texte, body.enfant .exercice.g-qcm, body.enfant .exercice.g-vrai_faux { grid-template-columns: minmax(0, 640px); }
   body.enfant .exercice.exemple { grid-template-columns: minmax(0, 720px); }
 }
@@ -301,3 +302,7 @@ body.enfant .rubrique-avatar { display: flex; flex-direction: column; gap: 6px; 
 body.enfant .rubrique-avatar .titre-rubrique { margin: 0; font-size: 1em; }
 
 body.enfant .clavier-lettres .touche-lettre { font-family: var(--police-titre); color: var(--encre); border-color: var(--trait); }
+/* serie-2h (décision PM 410) : avec le clavier de lettres, l'écran utilise toute la largeur */
+body.enfant .ecran-enfant:has(.clavier-lettres) { max-width: none; padding-left: 12px; padding-right: 12px; box-sizing: border-box; }
+body.enfant .ecran-enfant:has(.clavier-lettres) .exercice { width: 100%; max-width: none; box-sizing: border-box; }
+@media (max-width: 500px) { body.enfant .ecran-enfant:has(.clavier-lettres) { padding-left: 4px; padding-right: 4px; } body.enfant .exercice:has(.clavier-lettres) { padding-left: 6px; padding-right: 6px; } body.enfant .exercice:has(.clavier-lettres) .clavier-lettres { width: 100%; margin-inline: 0; } }

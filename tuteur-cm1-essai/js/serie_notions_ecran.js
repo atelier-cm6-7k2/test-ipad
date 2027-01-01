@@ -21,6 +21,7 @@ export async function afficherNotions({ racine, depot, horloge, retour, lire = l
   let etats = await lireEtatsNotions(depot, contenu);
   const msg = el('p', { classe: 'msg', id: 'msg-notions', role: 'status', 'aria-live': 'polite' });
   let clicEnregistre = false;     // un appui sur un choix de la ligne a déjà été traité : il ne sert pas aussi à « acquitter » le message
+  const domainesOuverts = new Set();     // matières dont la carte est ouverte (gardé entre deux affichages)
   const saisies = {};     // code -> valeur du champ date en cours (non enregistrée)
   const enregistrer = async (n) => { clicEnregistre = true; etats = n; await ecrireEtatsNotions(depot, etats); await dessiner(); msg.textContent = T.enregistre; };
   const btn = (texte, fn, { id, pressed } = {}) => { const b = el('button', { type: 'button', classe: 'btn petit sec' + (pressed ? ' choisi' : ''), id }); b.textContent = texte; if (pressed !== undefined) b.setAttribute('aria-pressed', pressed ? 'true' : 'false'); b.addEventListener('click', () => fn()); return b; };
@@ -32,7 +33,13 @@ export async function afficherNotions({ racine, depot, horloge, retour, lire = l
     racine.append(el('h2', { id: 'titre-notions', texte: T.titre }), el('p', { classe: 'aide', id: 'notions-intro', texte: typo(T.intro) }), el('p', { classe: 'grand', id: 'notions-restants', texte: T.restants(c.proposes) }), el('p', { classe: 'aide', texte: T.restants_peu }));
     for (const d of ['maths', 'francais']) {
       const liste = contenu.notions.filter((n) => n.domaine === d); if (!liste.length) continue;
-      const sect = el('section', { classe: 'carte', id: `notions-${d}` }, el('h3', { texte: NOMS_DOMAINES[d] || d }));
+      // serie-2h (décision PM 409) : une carte par matière, FERMÉE au départ ; « 17 leçons ouvertes sur 18 » ; les leçons et leurs dates s'ouvrent au toucher (flèche).
+      const nbOuvertes = liste.filter((n) => ouverte(etats[n.code], aujourdhui)).length; const estOuvert = domainesOuverts.has(d);
+      const sect = el('section', { classe: 'carte carte-notions-matiere', id: `notions-${d}` });
+      const tete = el('button', { type: 'button', classe: 'progres-ligne notions-tete', id: `notions-ouvrir-${d}`, 'aria-expanded': estOuvert ? 'true' : 'false' });
+      tete.append(el('span', { classe: 'pl-nom', texte: NOMS_DOMAINES[d] || d }), el('span', { classe: 'pl-nb', texte: `${nbOuvertes} leçon${nbOuvertes > 1 ? 's' : ''} ouverte${nbOuvertes > 1 ? 's' : ''} sur ${liste.length}` }), el('span', { classe: 'fleche', 'aria-hidden': 'true', texte: estOuvert ? '▾' : '▸' }));
+      tete.addEventListener('click', () => { if (domainesOuverts.has(d)) domainesOuverts.delete(d); else domainesOuverts.add(d); dessiner(); });
+      const corps = el('div', { classe: estOuvert ? 'notions-corps' : 'notions-corps cache', id: `notions-liste-${d}` }); sect.append(tete, corps);
       for (const n of liste) {
         const e = etats[n.code]; const cn = c.parNotion[n.code];
         const ligne = el('div', { classe: 'notion', 'data-notion': n.code, id: `notion-${n.code}` });
@@ -48,7 +55,7 @@ export async function afficherNotions({ racine, depot, horloge, retour, lire = l
         }
         // Toucher la ligne acquitte le message « Ouvert depuis… ».
         ligne.addEventListener('click', async () => { if (clicEnregistre) return; if (etats[n.code] && !etats[n.code].acquitte) { etats = acquitter(etats, n.code); await ecrireEtatsNotions(depot, etats); } });
-        sect.append(ligne);
+        corps.append(ligne);
       }
       racine.append(sect);
     }

@@ -239,18 +239,17 @@ body.parent .liste-rappel { list-style: none; padding: 0; margin: 0 0 14px; } bo
 body.parent #titre-themes, body.parent #titre-notions, body.parent #cr-titre { font-size: 28px; margin: 8px 0 16px; }
 body.parent .msg:empty { min-height: 0; margin: 0; }
 
-/* serie-2h, étape 4 : clavier de lettres de l'application (décisions PM 384, 404). Touches d'au moins 60 px de haut ; lisible en portrait et en paysage. */
-.clavier-lettres { display: flex; flex-direction: column; gap: 6px; margin: 10px auto 0; width: 100%; max-width: 980px; }
-.clavier-lettres .rangee-lettres { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; }
-.clavier-lettres .touche-lettre { min-width: 60px; height: 64px; padding: 0 8px; flex: 0 1 76px; font: 600 28px/1 -apple-system, system-ui, sans-serif; color: #0f172a; background: #fff; border: 3px solid #334155; border-radius: 12px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+/* serie-2h, étape 4 (corrigé, décision PM 410) : clavier de lettres. Toujours 10 colonnes (largeur de touche calculée), cinq rangées, jamais de retour à la ligne. */
+.clavier-lettres { display: flex; flex-direction: column; gap: 5px; margin: 8px auto 0; width: 100%; max-width: none; box-sizing: border-box; }
+.clavier-lettres .rangee-lettres { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 5px; }
+.clavier-lettres .touche-lettre { min-width: 0; width: 100%; height: clamp(48px, 6.4vh, 60px); padding: 0; font: 600 clamp(18px, 3.2vw, 28px)/1 -apple-system, system-ui, sans-serif; color: #0f172a; background: #fff; border: 2px solid #334155; border-radius: 10px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
 .clavier-lettres .touche-lettre:active { background: #dbeafe; }
-.clavier-lettres .touche-effacer { flex-basis: 110px; background: #e2e8f0; }
-.clavier-lettres .touche-espace { flex: 1 1 260px; max-width: 420px; font-size: 22px; }
-.clavier-lettres .touche-apostrophe, .clavier-lettres .touche-trait { flex-basis: 76px; background: #e2e8f0; }
+.clavier-lettres .touche-effacer { grid-column: span 4; background: #e2e8f0; }
+.clavier-lettres .touche-espace { grid-column: span 5; font-size: clamp(14px, 2.4vw, 22px); }
+.clavier-lettres .touche-apostrophe, .clavier-lettres .touche-trait { background: #e2e8f0; }
 .clavier-lettres.inactif { opacity: .55; pointer-events: none; }
 .avec-clavier-lettres .champ { caret-color: #0f172a; }
-@media (orientation: landscape) and (max-height: 700px) { .clavier-lettres .touche-lettre { height: 60px; font-size: 24px; } .clavier-lettres { gap: 4px; } }
-
+@media (max-width: 500px) { .clavier-lettres { gap: 3px; } .clavier-lettres .rangee-lettres { gap: 3px; } .clavier-lettres .touche-lettre { height: 44px; border-width: 1px; border-radius: 6px; } }
 /* serie-2h, étape 5 (décision PM 405) : écrans du parent aérés ; texte 18 px au moins, boutons 60 px au moins */
 body.parent .progres-periodes { flex-wrap: wrap; gap: 10px; margin: 12px 0; }
 body.parent .progres-periodes .btn, body.parent .progres-dates .btn, body.parent .progres-ligne { min-height: 60px; font-size: 18px; }
@@ -262,4 +261,11 @@ body.parent .progres-periodes .btn, body.parent .progres-dates .btn, body.parent
 .progres-detail { padding: 4px 10px 12px; font-size: 18px; } .progres-detail.cache { display: none; }
 body.parent .bn-matiere, body.parent .notion, body.parent .cr-seance { background: #f8fafc; border: 1px solid #c9d3dc; border-radius: 14px; padding: 14px 16px; margin: 14px 0; }
 body.parent .carte { margin: 20px 0; padding: 20px; }
+/* serie-2h : avec le clavier de lettres, l'écran utilise toute la largeur en paysage et le clavier se tasse pour que « Valider » reste visible sans défiler (décision PM 410) */
+@media (orientation: landscape) { .exercice.g-saisie_texte:has(.clavier-lettres) { max-width: none; margin: 0; } }
+@media (orientation: landscape) and (max-height: 900px) { .exercice:has(.clavier-lettres) { gap: 6px; } .clavier-lettres { gap: 4px; margin-top: 4px; } .clavier-lettres .rangee-lettres { gap: 4px; } .clavier-lettres .touche-lettre { height: 48px; } }
+@media (max-width: 500px) { .clavier-lettres { width: calc(100% + 24px); margin-inline: -12px; gap: 3px; } }
+body.parent .bn-carte { margin: 18px 0; } body.parent .bn-niveaux { display: grid; gap: 10px; padding: 6px 2px 2px; } body.parent .bn-niveaux.cache { display: none; }
+body.parent .bn-ligne-niveau { border: 1px solid #c9d3dc; border-radius: 10px; padding: 10px 14px; background: #fff; } body.parent .bn-ligne-niveau h4 { margin: 0 0 4px; font-size: 18px; } body.parent .bn-niveaux .bn-case { display: block; padding: 0; }
+body.parent .cr-corps.cache { display: none; } body.parent .cr-carte-seance { text-align: left; } body.parent .cr-sous-titre { font-size: 18px; opacity: .8; }
 #repere-essai { background: #fde68a; color: #1f2937; font: 700 16px/1.2 system-ui, sans-serif; text-align: center; padding: 6px 8px; border-bottom: 2px solid #b45309; }
