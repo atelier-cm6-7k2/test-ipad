@@ -49,7 +49,7 @@ export function alertesStock({ contenu, selection, vus, permis = null }) {
 }
 
 // serie-2g, étape 6 : l'écran se montre par « vue » (une seule préoccupation à la fois) ; chaque vue garde les identifiants de ses boutons.
-export const VUES_THEMES = Object.freeze({ themes: 'Travailler un thème précis', niveau: 'Niveau', duree: 'Durée d’une séance', plafond: 'Plafond du jour', histoire: 'Histoire (thème)', chrono: 'Top chrono', mission: 'Mission sur papier', erreurs: 'Erreurs refaites', decouverte: 'Moment découverte', indices: 'Indices', anglais: 'Anglais et voix' });
+export const VUES_THEMES = Object.freeze({ themes: 'Travailler un thème précis', niveau: 'Niveau', duree: 'Durée d’une séance', plafond: 'Plafond du jour', histoire: 'Histoire (thème)', chrono: 'Top chrono', mission: 'Mission sur papier', erreurs: 'Erreurs refaites', decouverte: 'Moment découverte', indices: 'Indices', anglais: 'Anglais et voix', clavier: 'Clavier de l’application' });
 export async function afficherThemesSemaine({ racine, depot, horloge, retour, vue = 'themes', lire = lireParFetch }) {
   let contenu;
   try { contenu = await chargerSerie({ lire }); }
@@ -121,6 +121,10 @@ export async function afficherThemesSemaine({ racine, depot, horloge, retour, vu
       ...(missionDisponible(contenu, selection, permis) ? [] : [el('p', { classe: 'aide etat-att', id: 'mission-aucune', texte: TEXTES_PARENT.mission_aucune })])));
     // serie-2c (décision PM 194) : erreurs refaites, allumées par défaut.
     P('erreurs').push(el('section', { classe: 'carte', id: 'themes-erreurs' }, el('h3', { texte: TEXTES_PARENT.erreurs_titre }), el('div', { classe: 'ligne' }, btn(TEXTES_PARENT.erreurs_actif, () => enregistrerSelection({ erreurs_refaites: !selection.erreurs_refaites }), { id: 'erreurs-actif', pressed: selection.erreurs_refaites })), el('p', { classe: 'aide', texte: typo(TEXTES_PARENT.erreurs_aide) })));
+    // serie-2h (décision PM 403) : « Mini-leçons », allumées par défaut.
+    P('erreurs').push(el('section', { classe: 'carte', id: 'themes-lecons' }, el('h3', { texte: TEXTES_PARENT.lecons_titre }), el('div', { classe: 'ligne' }, btn(TEXTES_PARENT.lecons_actif, () => enregistrerSelection({ mini_lecons: !selection.mini_lecons }), { id: 'lecons-actif', pressed: selection.mini_lecons })), el('p', { classe: 'aide', texte: typo(TEXTES_PARENT.lecons_aide) })));
+    // serie-2h (décision PM 404) : « Clavier de l'application », allumé par défaut.
+    P('clavier').push(el('section', { classe: 'carte', id: 'themes-clavier' }, el('h3', { texte: TEXTES_PARENT.clavier_titre }), el('div', { classe: 'ligne' }, btn(TEXTES_PARENT.clavier_actif, () => enregistrerSelection({ clavier_app: !selection.clavier_app }), { id: 'clavier-actif', pressed: selection.clavier_app })), el('p', { classe: 'aide', texte: typo(TEXTES_PARENT.clavier_aide) })));
     // serie-2g (décision PM 326) : « Moment découverte », allumé par défaut.
     P('decouverte').push(el('section', { classe: 'carte', id: 'themes-decouverte' }, el('h3', { texte: TEXTES_PARENT.decouverte_titre }), el('div', { classe: 'ligne' }, btn(TEXTES_PARENT.decouverte_actif, () => enregistrerSelection({ decouverte: !selection.decouverte }), { id: 'decouverte-actif', pressed: selection.decouverte })), el('p', { classe: 'aide', texte: typo(TEXTES_PARENT.decouverte_aide) })));
     // serie-2e (décision PM 249) : « Indices disponibles après », 1 minute par défaut.

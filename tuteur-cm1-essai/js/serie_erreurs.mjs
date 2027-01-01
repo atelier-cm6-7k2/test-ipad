@@ -58,7 +58,7 @@ export function injecterErreurs({ etapes, pretes, longue, exOf, graine }) {
   const pos = etapes.map((e, i) => (e.type === 'exercice' ? i : -1)).filter((i) => i >= 0);
   if (pos.length < 3 || !pretes.length) return { etapes, refaits: [] };
   const deja = new Set(etapes.filter((e) => e.type === 'exercice').map((e) => e.id));
-  const libres = pos.slice(1, -1).filter((i) => { const e = exOf(etapes[i].id); return e && e.texte_id === undefined; });        // ni la première ni la dernière place, ni une question de lecture
+  const libres = pos.slice(1, -1).filter((i) => { const e = exOf(etapes[i].id); return e && e.texte_id === undefined && !etapes[i].bloc_mots; });        // ni la première ni la dernière place, ni une question de lecture
   const sortie = etapes.map((e) => ({ ...e })); const refaits = []; const comptes = { maths: 0, francais: 0, autre: 0 };
   const plafond = (d) => (!longue ? MAX_COURTE : d === 'maths' ? MAX_LONGUE.maths : d === 'francais' ? MAX_LONGUE.francais : MAX_LONGUE.autre);
   const cle = (d) => (d === 'maths' || d === 'francais' ? d : 'autre');

@@ -1,5 +1,5 @@
 {
- "version": "1.1",
+ "version": "2.0",
  "date": "2026-12-29",
  "regles": [
   "répondre suffit, juste ou non",
@@ -255,6 +255,257 @@
    ],
    "fichier": "fond-nuit.svg",
    "nom": "Nuit étoilée"
+  },
+  {
+   "code": "M11",
+   "ordre": 11,
+   "texte": "Fais une séance pendant 6 week-ends.",
+   "compte": "weekends_avec_seance",
+   "cible": 6,
+   "unite_singulier": "week-end",
+   "unite_pluriel": "week-ends",
+   "objet": "av-lunettes-rondes",
+   "categorie": "lunettes",
+   "cadre_vignette": {
+    "x": 113,
+    "y": 53,
+    "cote": 174
+   },
+   "necessite_reglage": null,
+   "seance_estimee": 9,
+   "message": [
+    "Six week-ends avec une séance. Voici des lunettes rondes !",
+    "Mission faite : des lunettes rondes t’attendent dans ta vitrine.",
+    "Six week-ends à explorer. Les lunettes sont à toi !"
+   ],
+   "fichier": "lunettes-rondes.svg",
+   "nom": "Lunettes rondes"
+  },
+  {
+   "code": "M12",
+   "ordre": 12,
+   "texte": "Réponds à 50 questions découverte.",
+   "compte": "questions_culture_repondues",
+   "cible": 50,
+   "unite_singulier": "question",
+   "unite_pluriel": "questions",
+   "objet": "av-cheveux-couettes",
+   "categorie": "cheveux",
+   "cadre_vignette": {
+    "x": 80,
+    "y": 22,
+    "cote": 240
+   },
+   "necessite_reglage": "moment_decouverte",
+   "seance_estimee": 10,
+   "message": [
+    "Cinquante questions découverte. Voici une coiffure à couettes !",
+    "Mission faite : des couettes t’attendent dans ta vitrine.",
+    "Tu as exploré cinquante questions. Les couettes sont à toi !"
+   ],
+   "fichier": "cheveux-couettes.svg",
+   "nom": "Couettes"
+  },
+  {
+   "code": "M13",
+   "ordre": 13,
+   "texte": "Termine 12 séances.",
+   "compte": "seances_terminees",
+   "cible": 12,
+   "unite_singulier": "séance",
+   "unite_pluriel": "séances",
+   "objet": "av-haut-cire",
+   "categorie": "haut",
+   "cadre_vignette": {
+    "x": 102,
+    "y": 157,
+    "cote": 196
+   },
+   "necessite_reglage": null,
+   "seance_estimee": 12,
+   "message": [
+    "Douze séances terminées. Voici un ciré jaune !",
+    "Mission faite : un ciré jaune t’attend dans ta vitrine.",
+    "Douze séances à ton actif. Le ciré est à toi !"
+   ],
+   "fichier": "haut-cire.svg",
+   "nom": "Ciré jaune"
+  },
+  {
+   "code": "M14",
+   "ordre": 14,
+   "texte": "Fais 30 tops chrono.",
+   "compte": "tops_chrono_finis",
+   "cible": 30,
+   "unite_singulier": "top chrono",
+   "unite_pluriel": "tops chrono",
+   "objet": "av-fond-plage",
+   "categorie": "fond",
+   "cadre_vignette": {
+    "x": 0,
+    "y": 0,
+    "cote": 400
+   },
+   "necessite_reglage": "top_chrono",
+   "seance_estimee": 14,
+   "message": [
+    "Trente tops chrono faits. Voici un fond de plage !",
+    "Mission faite : une plage t’attend dans ta vitrine.",
+    "Trente tops chrono terminés. La plage est à toi !"
+   ],
+   "fichier": "fond-plage.svg",
+   "nom": "Plage de l’île"
+  },
+  {
+   "code": "M15",
+   "ordre": 15,
+   "texte": "Lis 15 textes.",
+   "compte": "textes_lecture_finis",
+   "cible": 15,
+   "unite_singulier": "texte",
+   "unite_pluriel": "textes",
+   "objet": "av-cou-coquillages",
+   "categorie": "cou",
+   "cadre_vignette": {
+    "x": 132,
+    "y": 168,
+    "cote": 136
+   },
+   "necessite_reglage": "lecture",
+   "seance_estimee": 16,
+   "message": [
+    "Quinze textes lus. Voici un collier de coquillages !",
+    "Mission faite : un collier de coquillages t’attend.",
+    "Quinze lectures terminées. Le collier est à toi !"
+   ],
+   "fichier": "cou-coquillages.svg",
+   "nom": "Collier de coquillages"
+  },
+  {
+   "code": "M16",
+   "ordre": 16,
+   "texte": "Cherche 30 problèmes.",
+   "compte": "problemes_repondus",
+   "cible": 30,
+   "unite_singulier": "problème",
+   "unite_pluriel": "problèmes",
+   "objet": "av-bas-pantacourt",
+   "categorie": "bas",
+   "cadre_vignette": {
+    "x": 130,
+    "y": 247,
+    "cote": 140
+   },
+   "necessite_reglage": null,
+   "seance_estimee": 17,
+   "message": [
+    "Trente problèmes cherchés. Voici un pantacourt rayé !",
+    "Mission faite : un pantacourt t’attend dans ta vitrine.",
+    "Tu as cherché trente problèmes. Le pantacourt est à toi !"
+   ],
+   "fichier": "bas-pantacourt.svg",
+   "nom": "Pantacourt rayé"
+  },
+  {
+   "code": "M17",
+   "ordre": 17,
+   "texte": "Termine 20 séances.",
+   "compte": "seances_terminees",
+   "cible": 20,
+   "unite_singulier": "séance",
+   "unite_pluriel": "séances",
+   "objet": "av-lunettes-soleil",
+   "categorie": "lunettes",
+   "cadre_vignette": {
+    "x": 115,
+    "y": 58,
+    "cote": 170
+   },
+   "necessite_reglage": null,
+   "seance_estimee": 20,
+   "message": [
+    "Vingt séances terminées. Voici des lunettes de soleil !",
+    "Mission faite : des lunettes de soleil t’attendent.",
+    "Vingt séances à ton actif. Les lunettes sont à toi !"
+   ],
+   "fichier": "lunettes-soleil.svg",
+   "nom": "Lunettes de soleil"
+  },
+  {
+   "code": "M18",
+   "ordre": 18,
+   "texte": "Termine 4 mini-leçons.",
+   "compte": "mini_lecons_finies",
+   "cible": 4,
+   "unite_singulier": "mini-leçon",
+   "unite_pluriel": "mini-leçons",
+   "objet": "av-cheveux-boucles",
+   "categorie": "cheveux",
+   "cadre_vignette": {
+    "x": 91,
+    "y": 0,
+    "cote": 218
+   },
+   "necessite_reglage": "mini_lecons",
+   "seance_estimee": 22,
+   "message": [
+    "Quatre mini-leçons terminées. Voici une coiffure à boucles !",
+    "Mission faite : des boucles t’attendent dans ta vitrine.",
+    "Quatre mini-leçons à ton actif. Les boucles sont à toi !"
+   ],
+   "fichier": "cheveux-boucles.svg",
+   "nom": "Boucles"
+  },
+  {
+   "code": "M19",
+   "ordre": 19,
+   "texte": "Refais 12 exercices à revoir.",
+   "compte": "exercices_refaits",
+   "cible": 12,
+   "unite_singulier": "exercice",
+   "unite_pluriel": "exercices",
+   "objet": "av-pieds-palmes",
+   "categorie": "pieds",
+   "cadre_vignette": {
+    "x": 92,
+    "y": 184,
+    "cote": 216
+   },
+   "necessite_reglage": null,
+   "seance_estimee": 24,
+   "message": [
+    "Douze exercices refaits. Voici des palmes pour ton avatar !",
+    "Mission faite : des palmes t’attendent dans ta vitrine.",
+    "Douze exercices retrouvés. Les palmes sont à toi !"
+   ],
+   "fichier": "pieds-palmes.svg",
+   "nom": "Palmes",
+   "condition_affichage": "exercice_a_revoir_en_attente"
+  },
+  {
+   "code": "M20",
+   "ordre": 20,
+   "texte": "Termine 28 séances.",
+   "compte": "seances_terminees",
+   "cible": 28,
+   "unite_singulier": "séance",
+   "unite_pluriel": "séances",
+   "objet": "av-tete-bandana",
+   "categorie": "tete",
+   "cadre_vignette": {
+    "x": 120,
+    "y": 22,
+    "cote": 192
+   },
+   "necessite_reglage": null,
+   "seance_estimee": 28,
+   "message": [
+    "Vingt-huit séances terminées. Voici un bandana de voyage !",
+    "Mission faite : un bandana t’attend dans ta vitrine.",
+    "Vingt-huit séances à ton actif. Le bandana est à toi !"
+   ],
+   "fichier": "tete-bandana.svg",
+   "nom": "Bandana"
   }
  ],
  "trophees": [
@@ -364,5 +615,14 @@
    "etiquette": "C-MOT"
   }
  ],
- "texte_onglet_trophees": "Réponds à 8 questions d’un même thème pour gagner un trophée."
+ "texte_onglet_trophees": "Réponds à 8 questions d’un même thème pour gagner un trophée.",
+ "compagnon": {
+  "code": "CMP1",
+  "gagne_avec": "M20",
+  "fichier": "compagnon-mouette.svg",
+  "categorie": "compagnon",
+  "nom": "mouette",
+  "message": "Une petite mouette vient vivre près de ton avatar !",
+  "annonce": false
+ }
 }

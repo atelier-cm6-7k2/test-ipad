@@ -3,6 +3,7 @@
 // La mise en forme est dans style.css ; les tailles dépendent de classes (t56, t64, t72, f-grande...), jamais d'attributs style (CSP stricte).
 import { complet, manque, valeur, annonce } from './etat_clavier.js';
 import { etatVide, appliquer } from './etat_clavier_serie.js';
+import { creerClavierLettres } from './clavier_lettres.js';
 import { appliquerFlux, etatInitial, dureeEssai, resultat as resultatFlux, NIVEAUX_AIDE } from './flux.js';
 import { dessinerFigure } from './figures.js';
 import { DESSINS } from './habillage_svg.js';
@@ -79,11 +80,14 @@ export function creerClavier({ mode, reglages, surChange, surTouche, chiffresMax
 }
 
 // ---------- Saisie texte : clavier du système (Q85). Tout ce qui peut modifier ou proposer du texte est désactivé. ----------
-export function creerChampTexte({ surSaisie, surEntree }) {
-  const champ = el('input', { type: 'text', classe: 'champ', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'none', spellcheck: 'false', enterkeyhint: 'done', inputmode: 'text', 'aria-label': 'Ta réponse' });
+export function creerChampTexte({ surSaisie, surEntree, clavier = false, declenchement = 'relachement' }) {
+  // serie-2h (décisions PM 384, 404) : `clavier` = clavier de lettres de l'application (inputmode="none" : celui de l'iPad ne s'ouvre pas, pas de micro, pas de suggestions). Éteint : comme avant.
+  const champ = el('input', { type: 'text', classe: 'champ', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'none', spellcheck: 'false', enterkeyhint: 'done', inputmode: clavier ? 'none' : 'text', maxlength: '60', 'aria-label': 'Ta réponse' });
   champ.addEventListener('input', (ev) => surSaisie && surSaisie(String(ev.inputType || '')));
   champ.addEventListener('keydown', (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); surEntree && surEntree(); } });
-  return { noeud: el('div', { classe: 'saisie saisie-texte' }, champ), champ, valeur: () => champ.value, complet: () => champ.value.trim() !== '', manque: () => 'Écris ta réponse, puis appuie sur Valider.', desactiver: () => { champ.disabled = true; }, focus: () => champ.focus() };
+  const noeud = el('div', { classe: `saisie saisie-texte${clavier ? ' avec-clavier-lettres' : ''}` }, champ);
+  let kb = null; if (clavier) { kb = creerClavierLettres({ champ, declenchement }); noeud.append(kb.noeud); }
+  return { noeud, champ, valeur: () => champ.value, complet: () => champ.value.trim() !== '', manque: () => 'Écris ta réponse, puis appuie sur Valider.', desactiver: () => { champ.disabled = true; if (kb) kb.desactiver(); }, focus: () => champ.focus({ preventScroll: true }) };
 }
 
 // ---------- QCM et vrai/faux : on choisit, puis « Valider » (Q87) ----------
@@ -136,7 +140,7 @@ export function creerExercice({ ex, config, rng, horloge, reglages, surEvenement
   const majValider = () => valider.setAttribute('aria-disabled', saisie.complet() ? 'false' : 'true');
   let saisie;
   if (gabarit === 'saisie_fraction' || gabarit === 'saisie_nombre') saisie = creerClavier({ mode: gabarit === 'saisie_fraction' ? 'fraction' : 'nombre', reglages, surChange: () => { if (saisie) majValider(); }, surTouche: (kind, effet) => { emettre('touche', { kind, effet }); retour.textContent = ''; retour.className = 'retour'; } });
-  else if (gabarit === 'saisie_texte') saisie = creerChampTexte({ surSaisie: (t) => { emettre('saisie', { inputType: t }); majValider(); }, surEntree: () => tenterValider() });
+  else if (gabarit === 'saisie_texte') saisie = creerChampTexte({ surSaisie: (t) => { emettre('saisie', { inputType: t }); majValider(); }, surEntree: () => tenterValider(), clavier: reglages.clavier_app === true, declenchement: reglages.declenchement });
   else if (gabarit === 'qcm_texte') saisie = creerChoix({ choix: presente.choix, reglages, groupe: 'Réponses possibles', surChoix: (id) => { emettre('choix', { choix: id }); majValider(); } });
   else saisie = creerChoix({ choix: [{ id: 'vrai', texte: BOUTONS.vrai }, { id: 'faux', texte: BOUTONS.faux }], reglages, groupe: 'Vrai ou faux', surChoix: (id) => { emettre('choix', { choix: id }); majValider(); } });
   majValider();

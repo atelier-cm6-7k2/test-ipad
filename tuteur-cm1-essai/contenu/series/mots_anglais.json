@@ -1,0 +1,140 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-mots",
+    "schema_version": 1
+  },
+  "groupes": [
+    {
+      "id": "G-SAL",
+      "titre": "Salutations",
+      "etiquette": "E-SAL",
+      "mots": [
+        {
+          "en": "hello",
+          "fr": "bonjour",
+          "dire_en": "hello"
+        },
+        {
+          "en": "goodbye",
+          "fr": "au revoir",
+          "dire_en": "goodbye"
+        },
+        {
+          "en": "thanks",
+          "fr": "merci",
+          "dire_en": "thanks"
+        }
+      ]
+    },
+    {
+      "id": "G-NBR",
+      "titre": "Nombres",
+      "etiquette": "E-NBR",
+      "mots": [
+        {
+          "en": "one",
+          "fr": "un",
+          "dire_en": "one"
+        },
+        {
+          "en": "two",
+          "fr": "deux",
+          "dire_en": "two"
+        },
+        {
+          "en": "three",
+          "fr": "trois",
+          "dire_en": "three"
+        }
+      ]
+    },
+    {
+      "id": "G-FAM",
+      "titre": "Famille",
+      "etiquette": "E-FAM",
+      "mots": [
+        {
+          "en": "mother",
+          "fr": "mère",
+          "dire_en": "mother"
+        },
+        {
+          "en": "father",
+          "fr": "père",
+          "dire_en": "father"
+        },
+        {
+          "en": "brother",
+          "fr": "frère",
+          "dire_en": "brother"
+        }
+      ]
+    },
+    {
+      "id": "G-ECO",
+      "titre": "École",
+      "etiquette": "E-ECO",
+      "mots": [
+        {
+          "en": "book",
+          "fr": "livre",
+          "dire_en": "book"
+        },
+        {
+          "en": "pen",
+          "fr": "stylo",
+          "dire_en": "pen"
+        },
+        {
+          "en": "bag",
+          "fr": "sac",
+          "dire_en": "bag"
+        }
+      ]
+    },
+    {
+      "id": "G-EMO",
+      "titre": "Émotions",
+      "etiquette": "E-EMO",
+      "mots": [
+        {
+          "en": "happy",
+          "fr": "content",
+          "dire_en": "happy"
+        },
+        {
+          "en": "sad",
+          "fr": "triste",
+          "dire_en": "sad"
+        },
+        {
+          "en": "angry",
+          "fr": "en colère",
+          "dire_en": "angry"
+        }
+      ]
+    },
+    {
+      "id": "G-ANI",
+      "titre": "Animaux",
+      "etiquette": "E-ANI",
+      "mots": [
+        {
+          "en": "dog",
+          "fr": "chien",
+          "dire_en": "dog"
+        },
+        {
+          "en": "cat",
+          "fr": "chat",
+          "dire_en": "cat"
+        },
+        {
+          "en": "bird",
+          "fr": "oiseau",
+          "dire_en": "bird"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "format": "tuteur-cm1-manifeste-series",
   "version": 1,
-  "version_contenu_series": 5,
+  "version_contenu_series": 6,
   "fichiers": [
     {
       "fichier": "configuration_series.json",
@@ -11,7 +11,7 @@
     {
       "fichier": "etiquettes.json",
       "role": "etiquettes",
-      "sha256": "8f3fb4717b799fe16fabb56b44c7af61fbbdf2b09d39bdecbae4c1d1c2174f25"
+      "sha256": "bd315620b6d3ffe60cfb1fbb819a7781745993a47b43b7402ff4bd709345fae3"
     },
     {
       "fichier": "generateurs.json",
@@ -112,14 +112,6 @@
       "exercices": 9
     },
     {
-      "fichier": "ensembles/lot_A1_11_v3.json",
-      "role": "ensemble",
-      "sha256": "a90cc89e389385d96cc640b81870fa81489a0ea43a1416c2349473492ebc7e0c",
-      "id_ensemble": "SER-A1-LOT-11",
-      "version_ensemble": 3,
-      "exercices": 27
-    },
-    {
       "fichier": "ensembles/lot_A1_12_v3.json",
       "role": "ensemble",
       "sha256": "c5de0a960735f37d04436afa62641b7f8207aec986457dffc23ea1afdf54ee20",
@@ -192,6 +184,24 @@
       "id_ensemble": "SER-C1-LOT-01",
       "version_ensemble": 1,
       "exercices": 60
+    },
+    {
+      "fichier": "ensembles/lot_A1_19.json",
+      "role": "ensemble",
+      "sha256": "4fede7aefdc006f95e06ca57d45e4ba8d51b3b5eefcec35835baa3682091e6b3",
+      "id_ensemble": "SER-A1-LOT-19",
+      "version_ensemble": 1,
+      "exercices": 36
+    },
+    {
+      "fichier": "mots_anglais.json",
+      "role": "mots_anglais",
+      "sha256": "c8aa0b2fd33f2c5123bc802eafbb54dd4bec719ae28f042feb2252ad18c6244c"
+    },
+    {
+      "fichier": "lecons.json",
+      "role": "lecons",
+      "sha256": "a218279df8c951877e1f464d979faaf0232d9c4b3ca839c04ebc098336c8b750"
     }
   ]
 }

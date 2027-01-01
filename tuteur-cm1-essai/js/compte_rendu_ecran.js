@@ -13,7 +13,7 @@ import { normaliserNotes, changerNote, CLE_NOTES, ETATS_NOTE, NOTE_MAX, cleNote 
 import { TEXTE_SANS_COPIE, LIBELLE_REPRISE } from './compte_rendu.mjs';
 import { texteIndices } from './serie_indices.mjs';
 import { SIGNES_CR } from './compte_rendu.mjs';
-import { construireCompteRendu, filtrerARevoir, dureeTexte, htmlCompteRendu } from './compte_rendu.mjs';
+import { construireCompteRendu, phraseLecon, filtrerARevoir, dureeTexte, htmlCompteRendu } from './compte_rendu.mjs';
 
 const vider = (n) => { while (n.firstChild) n.removeChild(n.firstChild); };
 const jjmm = (d) => `${d.slice(8, 10)}/${d.slice(5, 7)}`;
@@ -111,7 +111,7 @@ export async function afficherCompteRendu({ racine, depot, horloge, retour, lire
     sec.append(el('div', { classe: 'ligne' }, btn(TEXTES_CR.filtre, () => detail(s, !seulementARevoir), { id: 'cr-filtre', sec: !seulementARevoir, pressed: seulementARevoir }), btn(TEXTES_CR.partager, async () => { const r = await partager({ nom: `compte-rendu-${s.date}.html`, html: htmlCompteRendu(complet, { titreDate: `du ${jjmm(s.date)}` }) }); msg.textContent = r === 'partage' ? TEXTES_CR.partage_ok : TEXTES_CR.partage_repli; }, { id: 'cr-partager' })), msg, el('p', { classe: 'aide', texte: TEXTES_CR.rappel }));
     racine.append(sec);
     if (!cr.lignes.length && seulementARevoir) racine.append(el('p', { classe: 'grand', id: 'cr-rien', texte: TEXTES_CR.rien_a_revoir }));
-    for (const l of cr.lignes) racine.append(l.genre === 'chrono' ? ligneChrono(l) : l.genre === 'mission' ? el('section', { classe: 'carte cr-ligne', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mission sur papier` }), ...(l.sans_copie ? [el('p', { classe: 'aide', texte: TEXTE_SANS_COPIE })] : []), el('p', { classe: 'grand', texte: typo(l.consigne || '(consigne non disponible)') }), el('p', { texte: l.faite ? 'Faite.' : 'Pas faite.' })) : ligneExercice(l, s));
+    for (const l of cr.lignes) racine.append(l.genre === 'chrono' ? ligneChrono(l) : l.genre === 'lecon' ? el('section', { classe: 'carte cr-ligne cr-lecon', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mini-leçon` }), el('p', { classe: 'grand', texte: typo(phraseLecon(l)) })) : l.genre === 'mission' ? el('section', { classe: 'carte cr-ligne', 'data-numero': String(l.numero) }, el('h3', { texte: `${l.numero}. Mission sur papier` }), ...(l.sans_copie ? [el('p', { classe: 'aide', texte: TEXTE_SANS_COPIE })] : []), el('p', { classe: 'grand', texte: typo(l.consigne || '(consigne non disponible)') }), el('p', { texte: l.faite ? 'Faite.' : 'Pas faite.' })) : ligneExercice(l, s));
     if (!seulementARevoir && cr.culture && cr.culture.length) {       // serie-2g (326) : « Culture », à la fin, couleurs habituelles, hors niveau
       const bloc = el('section', { classe: 'carte', id: 'cr-culture' }, el('h2', { texte: TEXTES_CR.culture }), el('p', { classe: 'aide', id: 'cr-culture-aide', texte: typo(TEXTES_CR.culture_aide) }));
       for (const q of cr.culture) bloc.append(el('section', { classe: 'cr-ligne cr-culture-ligne', 'data-statut': q.statut }, el('h3', { texte: `${q.numero}. ${q.theme}${q.niveau ? ` · niveau ${q.niveau}` : ''}` }), el('p', { classe: 'grand cr-consigne', texte: typo(q.consigne) }),

@@ -1,0 +1,966 @@
+{
+  "en_tete": {
+    "format": "tuteur-cm1-serie",
+    "schema_version": 1,
+    "id_ensemble": "SER-A1-LOT-19",
+    "version_ensemble": 1,
+    "titre": "Lot A1, paquet 19 : les 3 mots du jour (anglais)",
+    "domaine_principal": "anglais"
+  },
+  "exercices": [
+    {
+      "id": "S-ESAL-0101",
+      "type": "qcm",
+      "etiquette": "E-SAL",
+      "sous_domaine": "salutations",
+      "niveau": 1,
+      "consigne": "Que veut dire « hello » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "bonjour",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "au revoir"
+        },
+        {
+          "id": "c",
+          "texte": "merci"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "hello"
+    },
+    {
+      "id": "S-ESAL-0102",
+      "type": "qcm",
+      "etiquette": "E-SAL",
+      "sous_domaine": "salutations",
+      "niveau": 1,
+      "consigne": "Que veut dire « goodbye » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "au revoir",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "bonjour"
+        },
+        {
+          "id": "c",
+          "texte": "merci"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "goodbye"
+    },
+    {
+      "id": "S-ESAL-0103",
+      "type": "qcm",
+      "etiquette": "E-SAL",
+      "sous_domaine": "salutations",
+      "niveau": 1,
+      "consigne": "Que veut dire « thanks » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "merci",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "bonjour"
+        },
+        {
+          "id": "c",
+          "texte": "au revoir"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "thanks"
+    },
+    {
+      "id": "S-ESAL-0104",
+      "type": "qcm",
+      "etiquette": "E-SAL",
+      "sous_domaine": "salutations",
+      "niveau": 2,
+      "consigne": "Comment dit-on « bonjour » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "hello",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "goodbye"
+        },
+        {
+          "id": "c",
+          "texte": "thanks"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-ESAL-0105",
+      "type": "qcm",
+      "etiquette": "E-SAL",
+      "sous_domaine": "salutations",
+      "niveau": 2,
+      "consigne": "Comment dit-on « au revoir » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "goodbye",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "hello"
+        },
+        {
+          "id": "c",
+          "texte": "thanks"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-ESAL-0106",
+      "type": "qcm",
+      "etiquette": "E-SAL",
+      "sous_domaine": "salutations",
+      "niveau": 2,
+      "consigne": "Comment dit-on « merci » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "thanks",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "hello"
+        },
+        {
+          "id": "c",
+          "texte": "goodbye"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-ENBR-0101",
+      "type": "qcm",
+      "etiquette": "E-NBR",
+      "sous_domaine": "nombres",
+      "niveau": 1,
+      "consigne": "Que veut dire « one » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "un",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "deux"
+        },
+        {
+          "id": "c",
+          "texte": "trois"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "one"
+    },
+    {
+      "id": "S-ENBR-0102",
+      "type": "qcm",
+      "etiquette": "E-NBR",
+      "sous_domaine": "nombres",
+      "niveau": 1,
+      "consigne": "Que veut dire « two » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "deux",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "un"
+        },
+        {
+          "id": "c",
+          "texte": "trois"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "two"
+    },
+    {
+      "id": "S-ENBR-0103",
+      "type": "qcm",
+      "etiquette": "E-NBR",
+      "sous_domaine": "nombres",
+      "niveau": 1,
+      "consigne": "Que veut dire « three » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "trois",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "un"
+        },
+        {
+          "id": "c",
+          "texte": "deux"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "three"
+    },
+    {
+      "id": "S-ENBR-0104",
+      "type": "qcm",
+      "etiquette": "E-NBR",
+      "sous_domaine": "nombres",
+      "niveau": 2,
+      "consigne": "Comment dit-on « un » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "one",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "two"
+        },
+        {
+          "id": "c",
+          "texte": "three"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-ENBR-0105",
+      "type": "qcm",
+      "etiquette": "E-NBR",
+      "sous_domaine": "nombres",
+      "niveau": 2,
+      "consigne": "Comment dit-on « deux » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "two",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "one"
+        },
+        {
+          "id": "c",
+          "texte": "three"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-ENBR-0106",
+      "type": "qcm",
+      "etiquette": "E-NBR",
+      "sous_domaine": "nombres",
+      "niveau": 2,
+      "consigne": "Comment dit-on « trois » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "three",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "one"
+        },
+        {
+          "id": "c",
+          "texte": "two"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EFAM-0101",
+      "type": "qcm",
+      "etiquette": "E-FAM",
+      "sous_domaine": "famille",
+      "niveau": 1,
+      "consigne": "Que veut dire « mother » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "mère",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "père"
+        },
+        {
+          "id": "c",
+          "texte": "frère"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "mother"
+    },
+    {
+      "id": "S-EFAM-0102",
+      "type": "qcm",
+      "etiquette": "E-FAM",
+      "sous_domaine": "famille",
+      "niveau": 1,
+      "consigne": "Que veut dire « father » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "père",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "mère"
+        },
+        {
+          "id": "c",
+          "texte": "frère"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "father"
+    },
+    {
+      "id": "S-EFAM-0103",
+      "type": "qcm",
+      "etiquette": "E-FAM",
+      "sous_domaine": "famille",
+      "niveau": 1,
+      "consigne": "Que veut dire « brother » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "frère",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "mère"
+        },
+        {
+          "id": "c",
+          "texte": "père"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "brother"
+    },
+    {
+      "id": "S-EFAM-0104",
+      "type": "qcm",
+      "etiquette": "E-FAM",
+      "sous_domaine": "famille",
+      "niveau": 2,
+      "consigne": "Comment dit-on « mère » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "mother",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "father"
+        },
+        {
+          "id": "c",
+          "texte": "brother"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EFAM-0105",
+      "type": "qcm",
+      "etiquette": "E-FAM",
+      "sous_domaine": "famille",
+      "niveau": 2,
+      "consigne": "Comment dit-on « père » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "father",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "mother"
+        },
+        {
+          "id": "c",
+          "texte": "brother"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EFAM-0106",
+      "type": "qcm",
+      "etiquette": "E-FAM",
+      "sous_domaine": "famille",
+      "niveau": 2,
+      "consigne": "Comment dit-on « frère » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "brother",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "mother"
+        },
+        {
+          "id": "c",
+          "texte": "father"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EECO-0101",
+      "type": "qcm",
+      "etiquette": "E-ECO",
+      "sous_domaine": "matériel",
+      "niveau": 1,
+      "consigne": "Que veut dire « book » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "livre",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "stylo"
+        },
+        {
+          "id": "c",
+          "texte": "sac"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "book"
+    },
+    {
+      "id": "S-EECO-0102",
+      "type": "qcm",
+      "etiquette": "E-ECO",
+      "sous_domaine": "matériel",
+      "niveau": 1,
+      "consigne": "Que veut dire « pen » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "stylo",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "livre"
+        },
+        {
+          "id": "c",
+          "texte": "sac"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "pen"
+    },
+    {
+      "id": "S-EECO-0103",
+      "type": "qcm",
+      "etiquette": "E-ECO",
+      "sous_domaine": "matériel",
+      "niveau": 1,
+      "consigne": "Que veut dire « bag » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "sac",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "livre"
+        },
+        {
+          "id": "c",
+          "texte": "stylo"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "bag"
+    },
+    {
+      "id": "S-EECO-0104",
+      "type": "qcm",
+      "etiquette": "E-ECO",
+      "sous_domaine": "matériel",
+      "niveau": 2,
+      "consigne": "Comment dit-on « livre » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "book",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "pen"
+        },
+        {
+          "id": "c",
+          "texte": "bag"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EECO-0105",
+      "type": "qcm",
+      "etiquette": "E-ECO",
+      "sous_domaine": "matériel",
+      "niveau": 2,
+      "consigne": "Comment dit-on « stylo » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "pen",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "book"
+        },
+        {
+          "id": "c",
+          "texte": "bag"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EECO-0106",
+      "type": "qcm",
+      "etiquette": "E-ECO",
+      "sous_domaine": "matériel",
+      "niveau": 2,
+      "consigne": "Comment dit-on « sac » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "bag",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "book"
+        },
+        {
+          "id": "c",
+          "texte": "pen"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EEMO-0101",
+      "type": "qcm",
+      "etiquette": "E-EMO",
+      "sous_domaine": "émotions",
+      "niveau": 1,
+      "consigne": "Que veut dire « happy » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "content",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "triste"
+        },
+        {
+          "id": "c",
+          "texte": "en colère"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "happy"
+    },
+    {
+      "id": "S-EEMO-0102",
+      "type": "qcm",
+      "etiquette": "E-EMO",
+      "sous_domaine": "émotions",
+      "niveau": 1,
+      "consigne": "Que veut dire « sad » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "triste",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "content"
+        },
+        {
+          "id": "c",
+          "texte": "en colère"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "sad"
+    },
+    {
+      "id": "S-EEMO-0103",
+      "type": "qcm",
+      "etiquette": "E-EMO",
+      "sous_domaine": "émotions",
+      "niveau": 1,
+      "consigne": "Que veut dire « angry » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "en colère",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "content"
+        },
+        {
+          "id": "c",
+          "texte": "triste"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "angry"
+    },
+    {
+      "id": "S-EEMO-0104",
+      "type": "qcm",
+      "etiquette": "E-EMO",
+      "sous_domaine": "émotions",
+      "niveau": 2,
+      "consigne": "Comment dit-on « content » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "happy",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "sad"
+        },
+        {
+          "id": "c",
+          "texte": "angry"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EEMO-0105",
+      "type": "qcm",
+      "etiquette": "E-EMO",
+      "sous_domaine": "émotions",
+      "niveau": 2,
+      "consigne": "Comment dit-on « triste » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "sad",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "happy"
+        },
+        {
+          "id": "c",
+          "texte": "angry"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EEMO-0106",
+      "type": "qcm",
+      "etiquette": "E-EMO",
+      "sous_domaine": "émotions",
+      "niveau": 2,
+      "consigne": "Comment dit-on « en colère » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "angry",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "happy"
+        },
+        {
+          "id": "c",
+          "texte": "sad"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EANI-0101",
+      "type": "qcm",
+      "etiquette": "E-ANI",
+      "sous_domaine": "animaux",
+      "niveau": 1,
+      "consigne": "Que veut dire « dog » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "chien",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "chat"
+        },
+        {
+          "id": "c",
+          "texte": "oiseau"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "dog"
+    },
+    {
+      "id": "S-EANI-0102",
+      "type": "qcm",
+      "etiquette": "E-ANI",
+      "sous_domaine": "animaux",
+      "niveau": 1,
+      "consigne": "Que veut dire « cat » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "chat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "chien"
+        },
+        {
+          "id": "c",
+          "texte": "oiseau"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "cat"
+    },
+    {
+      "id": "S-EANI-0103",
+      "type": "qcm",
+      "etiquette": "E-ANI",
+      "sous_domaine": "animaux",
+      "niveau": 1,
+      "consigne": "Que veut dire « bird » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "oiseau",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "chien"
+        },
+        {
+          "id": "c",
+          "texte": "chat"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide",
+      "dire_en": "bird"
+    },
+    {
+      "id": "S-EANI-0104",
+      "type": "qcm",
+      "etiquette": "E-ANI",
+      "sous_domaine": "animaux",
+      "niveau": 2,
+      "consigne": "Comment dit-on « chien » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "dog",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "cat"
+        },
+        {
+          "id": "c",
+          "texte": "bird"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EANI-0105",
+      "type": "qcm",
+      "etiquette": "E-ANI",
+      "sous_domaine": "animaux",
+      "niveau": 2,
+      "consigne": "Comment dit-on « chat » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "cat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "dog"
+        },
+        {
+          "id": "c",
+          "texte": "bird"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    },
+    {
+      "id": "S-EANI-0106",
+      "type": "qcm",
+      "etiquette": "E-ANI",
+      "sous_domaine": "animaux",
+      "niveau": 2,
+      "consigne": "Comment dit-on « oiseau » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "bird",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "texte": "dog"
+        },
+        {
+          "id": "c",
+          "texte": "cat"
+        }
+      ],
+      "melanger": true,
+      "origine": "original",
+      "statut_contenu": "valide"
+    }
+  ]
+}

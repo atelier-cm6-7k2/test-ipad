@@ -12,7 +12,7 @@ import { etatIndices, avancerActif, NB_INDICES } from './serie_indices.mjs';
 // options : { ex, reglages, horloge, aleatoire, surInteraction(ms), surFin({ juste, passe, reponse, debut_ms, fin_ms }) }
 // serie-2e (décisions PM 235 à 253) : `indices` = les 3 textes de cet exercice (ou null), `delaiIndices` = réglage du parent, `progres` = { actif_ms, ouverts_a } repris si la séance reprend,
 // `surProgres({ actif_ms, ouverts_a })` = enregistrement (à l'ouverture d'un indice, toutes les 10 s de temps actif, quand la page se masque).
-export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages, horloge, aleatoire = Math.random, surInteraction, surFin, indices = null, delaiIndices = 60, progres = null, surProgres = null, culture = false, documentRef = globalThis.document }) {
+export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages, horloge, aleatoire = Math.random, surInteraction, surFin, indices = null, delaiIndices = 60, progres = null, surProgres = null, culture = false, revoirLecon = null, documentRef = globalThis.document }) {
   const debut_ms = horloge.maintenant(); let termine = false;
   const note = () => { if (surInteraction) surInteraction(horloge.maintenant()); };
   const racine = el('section', { classe: `exercice serie t${reglages.taille_touche} f-${reglages.police} g-${ex.type}`, 'data-exercice': ex.id, 'data-type': ex.type });
@@ -57,7 +57,7 @@ export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages,
     saisie = creerClavier({ mode: 'nombre', reglages, chiffresMax: ex.chiffres_max === undefined ? 3 : ex.chiffres_max, surChange: () => { if (saisie) { majValider(); note(); } } });
     if (ex.unite) enonce.append(el('p', { classe: 'unite-serie', texte: `Réponse en ${ex.unite}` }));
   } else if (ex.type === 'saisie_texte') {
-    saisie = creerChampTexte({ surSaisie: () => { majValider(); note(); }, surEntree: () => tenter() });
+    saisie = creerChampTexte({ surSaisie: () => { majValider(); note(); }, surEntree: () => tenter(), clavier: reglages.clavier_app === true, declenchement: reglages.declenchement });
   } else if (ex.type === 'qcm') {
     choixAffiches = ordreChoix(ex, aleatoire);
     saisie = creerChoix({ choix: choixAffiches, reglages, groupe: 'Réponses possibles', surChoix: () => { majValider(); note(); } });
@@ -68,6 +68,7 @@ export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages,
   majValider();
   const bPasse = el('button', { type: 'button', classe: `btn sec passe${culture ? ' cache' : ''}`, texte: TEXTES_ENFANT.je_passe });      // serie-2g (323 à 326) : moment découverte = un seul essai, pas de « Je passe », pas d'indices
   const bSuivant = el('button', { type: 'button', classe: 'btn suivant cache', texte: TEXTES_ENFANT.suivant });
+  const bRevoir = revoirLecon ? el('button', { type: 'button', classe: 'btn sec revoir-lecon cache', id: 'revoir-lecon', texte: TEXTES_ENFANT.lecon_revoir }) : null;      // serie-2h (376) : « Revoir la leçon » seulement APRÈS la réponse
   // serie-2a (décisions PM 165, 166) : question de lecture : le texte reste affiché pendant la question (paysage : à côté ; portrait : au-dessus, avec défilement). Texte brut seulement (textContent).
   if (texte) {
     racine.classList.add('avec-texte');
@@ -80,7 +81,7 @@ export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages,
     const b = el('button', { type: 'button', classe: 'btn sec ecouter', id: 'ecouter-mot', texte: TEXTES_ENFANT.ecouter, lang: 'fr' });
     b.addEventListener('click', () => { note(); ecouter(ex.dire_en); }); enonce.insertBefore(b, retour);
   }
-  racine.append(enonce, el('div', { classe: 'reponse', ...(ex.lang === 'en' ? { lang: 'en' } : {}) }, saisie.noeud, el('div', { classe: 'actions' }, valider, bPasse, bSuivant)));
+  racine.append(enonce, el('div', { classe: 'reponse', ...(ex.lang === 'en' ? { lang: 'en' } : {}) }, saisie.noeud, el('div', { classe: 'actions' }, valider, bPasse, bSuivant, ...(bRevoir ? [bRevoir] : []))));
 
   let bilan = null;
   function conclure(juste, passe, reponse) {
@@ -89,7 +90,7 @@ export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages,
     const fin_ms = horloge.maintenant();
     bilan = { juste: passe ? null : juste, passe, reponse: reponse === undefined ? null : reponse, debut_ms, fin_ms, copie: copieDe(ex, choixAffiches, texte), ...(avecIndices ? { indices: ouverts_a.length } : {}) };   // serie-2c (190) : copie de ce qui a été affiché, pour le compte rendu du parent
     saisie.desactiver(); if (ex.type === 'saisie_nombre') saisie.noeud.classList.add('clavier-masque');
-    valider.classList.add('cache'); bPasse.classList.add('cache'); bSuivant.classList.remove('cache');
+    valider.classList.add('cache'); bPasse.classList.add('cache'); bSuivant.classList.remove('cache'); if (bRevoir) bRevoir.classList.remove('cache');
     // Jamais de rouge, jamais « faux » ou « raté » : une réponse juste est saluée ; sinon, la bonne réponse est montrée sur fond neutre.
     if (culture) {       // serie-2g (325) : juste ou non, la bonne réponse puis « Le savais-tu ? » ; jamais de rouge, jamais « faux »
       retour.textContent = ''; ajouterTexteFractions(retour, typo(juste && !passe ? `${TEXTES_ENFANT.juste} ${TEXTES_ENFANT.la_reponse_est(c.attendue)}` : TEXTES_ENFANT.la_reponse_est(c.attendue))); retour.className = `retour retour-serie ${juste && !passe ? 'juste' : 'neutre'}`;
@@ -108,5 +109,6 @@ export function creerExerciceSerie({ ex, texte = null, ecouter = null, reglages,
   brancher(valider, tenter, reglages.declenchement);
   brancher(bPasse, () => { if (!termine) conclure(false, true, null); }, reglages.declenchement);
   bSuivant.addEventListener('click', () => { if (surFin && bilan) surFin(bilan); });
+  if (bRevoir) bRevoir.addEventListener('click', () => { note(); revoirLecon(); });
   return { noeud: racine, focus: () => { if (saisie.focus) saisie.focus(); }, bilan: () => bilan };
 }

@@ -4,7 +4,7 @@ import { el, brancher } from './composants.js';
 import { lireJsonParFetch, lireTexteParFetch } from './chargeur_lots.js';
 import { lireReglages } from './reglages.js';
 import { badgesVisibles, lireEtat, estActif, tresorEnAttente, tresorsVisibles, marquer, noterAvatar } from './plaisir.mjs';
-import { cadrerVignette, PERSONNAGES, PALETTES, tousObjets, avatarValide, basculer, couches, recolorer, urlDonnees, objetsNouveaux } from './plaisir_avatar.mjs';
+import { cadrerVignette, PERSONNAGES, PALETTES, tousObjets, avatarValide, basculer, couches, recolorer, urlDonnees, objetsNouveaux, couleurCheveux, recolorerCheveux, RUBRIQUES } from './plaisir_avatar.mjs';
 import { typo } from './messages.js';
 import { chargerSerie } from './chargeur_serie.js';
 import { lireParFetch } from './chargeur_lots.js';
@@ -93,6 +93,14 @@ async function contexteMissions(ctx, etat) {
     return { catalogue, visibles, contenu };
   } catch (e) { console.error('vitrine', e); return null; }
 }
+// serie-2h : une couche de l'aperçu. Chaîne = objet tel quel ; { cheveux } = coiffure recolorée avec les cheveux du personnage ; { base } = personnage avec sa palette.
+const imgCouche = (c, textes, perso) => {
+  if (typeof c === 'string') return el('img', { src: c, alt: '', classe: 'couche-avatar' });
+  if (c.cheveux) return el('img', { src: textes['obj:' + c.cheveux] ? urlDonnees(recolorerCheveux(textes['obj:' + c.cheveux], couleurCheveux(textes[perso]))) : c.url, alt: '', classe: 'couche-avatar', 'data-objet-couche': c.cheveux });
+  return el('img', { src: urlDonnees(recolorer(textes[c.base], c.palette)), alt: '', classe: 'couche-avatar', 'data-base': c.base });
+};
+const lireCoiffures = async (textes, extra, lire) => { for (const o of extra) if (o.cat === 'cheveux') { try { textes['obj:' + o.id] = await lire(`./plaisir/avatar/objets/${o.id}.svg`); } catch (_) { /* couleur d'origine */ } } };
+
 export async function afficherVitrine(ctx) {
   const { ecran, gros, etat } = await preparer(ctx);
   if (!estActif(etat)) return ctx.retour();
@@ -106,7 +114,8 @@ export async function afficherVitrine(ctx) {
   // Zone 1 : l'avatar tel qu'il est porté.
   const nb = etat.seances.length; const avatar = avatarValide(etat.avatar, nb, extra); const apercu = el('div', { classe: 'apercu-avatar apercu-vitrine', id: 'apercu-vitrine' });
   const textes = {}; for (const p of PERSONNAGES) textes[p] = await lireTexte(`./plaisir/avatar/${p}.svg`);
-  for (const c of couches(avatar, extra)) apercu.appendChild(el('img', typeof c === 'string' ? { src: c, alt: '', classe: 'couche-avatar' } : { src: urlDonnees(recolorer(textes[c.base], c.palette)), alt: '', classe: 'couche-avatar', 'data-base': c.base }));
+  await lireCoiffures(textes, extra, lireTexte);
+  for (const c of couches(avatar, extra)) apercu.appendChild(imgCouche(c, textes, avatar.perso));
   const zoneAvatar = el('section', { classe: 'zone-vitrine zone-avatar', id: 'zone-avatar' }, el('h2', { texte: TEXTES_PLAISIR.mon_avatar }), apercu, gros(TEXTES_PLAISIR.changer, () => { globalThis.location.hash = '#avatar'; }, { id: 'vitrine-avatar', sec: true }));
   // Zone 2 : trois missions au plus, dans l'ordre ; jamais une case vide.
   let zoneMissions = null;
@@ -141,14 +150,17 @@ export async function afficherAvatar(ctx) {
   const nb = etat.seances.length; let extra = []; try { extra = objetsDeMissions(await chargerMissions(ctx.lireJson || lireJsonParFetch), etat); } catch (_) { extra = []; }
   const obtenus = tousObjets(nb, extra); let avatar = avatarValide(etat.avatar, nb, extra); const nouveaux = new Set(objetsNouveaux(nb, etat.objets_vus));
   const textes = {}; for (const p of PERSONNAGES) textes[p] = await (ctx.lireTexte || lireTexteParFetch)(`./plaisir/avatar/${p}.svg`);
+  await lireCoiffures(textes, extra, ctx.lireTexte || lireTexteParFetch);
   const vignettes = {}; for (const o of obtenus) vignettes[o.id] = urlDonnees(cadrerVignette(await (ctx.lireTexte || lireTexteParFetch)(`./plaisir/avatar/objets/${o.id}.svg`), o.id, extra));       // serie-2d : vignettes cadrées sur l'objet
   const apercu = el('div', { classe: 'apercu-avatar', id: 'apercu-avatar' });
   const dessiner = () => { while (apercu.firstChild) apercu.removeChild(apercu.firstChild);
-    for (const c of couches(avatar, extra)) apercu.appendChild(el('img', typeof c === 'string' ? { src: c, alt: '', classe: 'couche-avatar' } : { src: urlDonnees(recolorer(textes[c.base], c.palette)), alt: '', classe: 'couche-avatar', 'data-base': c.base })); };
+    for (const c of couches(avatar, extra)) apercu.appendChild(imgCouche(c, textes, avatar.perso)); };
   const enregistrer = async () => { await noterAvatar(ctx.depot, avatar).catch(() => null); };
   const boutonsPerso = PERSONNAGES.map((p) => { const b = el('button', { type: 'button', classe: 'choix-avatar', id: `perso-${p}`, 'aria-pressed': String(avatar.perso === p) }, el('span', { texte: p === 'loutre' ? TEXTES_PLAISIR.la_loutre : TEXTES_PLAISIR.l_enfant })); return b; });
   const boutonsPal = PALETTES.map((c, i) => { const b = el('button', { type: 'button', classe: 'palette-avatar', id: `pal-${i}`, 'aria-label': `Palette ${i + 1}`, 'aria-pressed': String(avatar.palette === i) }, el('span', { classe: `pastille pastille-${i}` })); return b; });
   const boutonsObj = obtenus.map((o) => { const b = el('button', { type: 'button', classe: 'objet-avatar' + (nouveaux.has(o.id) ? ' badge-nouveau' : ''), id: `obj-${o.id}`, 'data-objet': o.id, 'aria-label': o.nom, 'aria-pressed': String(avatar.portes.includes(o.id)) }, el('img', { src: vignettes[o.id], alt: '', width: '72', height: '72' })); return b; });
+  // serie-2h (décision PM 397) : les objets gagnés, rangés par rubrique ; une rubrique sans objet gagné n'apparaît pas.
+  const rubriques = RUBRIQUES.map(([cat, nom]) => { const bs = boutonsObj.filter((b, i) => obtenus[i].cat === cat); return bs.length ? el('div', { classe: 'rubrique-avatar', 'data-rubrique': cat }, el('h3', { classe: 'titre-rubrique', texte: nom }), el('div', { classe: 'rangee-avatar objets' }, ...bs)) : null; }).filter(Boolean);
   const maj = () => { boutonsPerso.forEach((b, i) => b.setAttribute('aria-pressed', String(avatar.perso === PERSONNAGES[i]))); boutonsPal.forEach((b, i) => b.setAttribute('aria-pressed', String(avatar.palette === i))); boutonsObj.forEach((b, i) => b.setAttribute('aria-pressed', String(avatar.portes.includes(obtenus[i].id)))); dessiner(); };
   boutonsPerso.forEach((b, i) => b.addEventListener('click', async () => { avatar = { ...avatar, perso: PERSONNAGES[i] }; maj(); await enregistrer(); }));
   boutonsPal.forEach((b, i) => b.addEventListener('click', async () => { avatar = { ...avatar, palette: i }; maj(); await enregistrer(); }));
@@ -158,6 +170,6 @@ export async function afficherAvatar(ctx) {
     el('div', { classe: 'avatar-mise-en-page' }, apercu, el('div', { classe: 'avatar-choix' },
       el('h2', { texte: TEXTES_PLAISIR.mon_personnage }), el('div', { classe: 'rangee-avatar' }, ...boutonsPerso),
       el('h2', { texte: TEXTES_PLAISIR.mes_couleurs }), el('div', { classe: 'rangee-avatar palettes' }, ...boutonsPal),
-      el('h2', { texte: TEXTES_PLAISIR.mes_objets }), el('div', { classe: 'rangee-avatar objets' }, ...boutonsObj))));
+      el('h2', { texte: TEXTES_PLAISIR.mes_objets }), ...rubriques)));
   if (nouveaux.size) await noterAvatar(ctx.depot, avatar, obtenus.length).catch(() => null);   // les objets vus ne réapparaissent plus doucement
 }

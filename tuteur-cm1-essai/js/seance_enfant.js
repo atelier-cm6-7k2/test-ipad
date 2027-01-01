@@ -38,6 +38,7 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour, ouv
     return;
   }
   const reglages = await lireReglages(depot);
+  try { const sel = await depot.lireMeta('serie_selection'); reglages.clavier_app = !(sel && sel.clavier_app === false); } catch (_) { reglages.clavier_app = true; }   // serie-2h : clavier de lettres (décision PM 404)
   const session = creerSession({ ctx, depot, horloge, rng: rngSysteme });
   globalThis.__seance = session;
   const msg = (id, rang) => texteMessage(donnees.messages, id, rang);   // rang absent : variante de la séance en cours (rotation sans écriture, voir textes.js)
@@ -161,7 +162,7 @@ export async function afficherSeanceEnfant({ racine, depot, horloge, retour, ouv
     const majV = () => bV.setAttribute('aria-disabled', saisie && saisie.complet() ? 'false' : 'true');
     if (g === 'saisie_fraction' || g === 'saisie_nombre') saisie = creerClavier({ mode: g === 'saisie_fraction' ? 'fraction' : 'nombre', reglages, surChange: () => majV() });
     else if (g === 'oui_non') saisie = creerChoix({ choix: [{ id: 'oui', texte: 'Oui' }, { id: 'non', texte: 'Non' }], reglages, groupe: 'Oui ou non', surChoix: () => majV() });   // deux boutons : aucune saisie absurde possible
-    else saisie = creerChampTexte({ surSaisie: () => majV(), surEntree: () => valider() });
+    else saisie = creerChampTexte({ surSaisie: () => majV(), surEntree: () => valider(), clavier: reglages.clavier_app === true, declenchement: reglages.declenchement });
     let pris = false;
     const valider = () => { if (pris || !saisie.complet()) return; pris = true; saisie.desactiver(); termine({ reponse: saisie.valeur() }); };
     brancher(bV, valider, reglages.declenchement); brancher(bP, () => { if (pris) return; pris = true; termine({ passe: true }); }, reglages.declenchement);

@@ -19,6 +19,8 @@ import { el, brancher, illustration } from './composants.js';
 import { dateLocale } from './session.js';
 import { typo } from './messages.js';
 import { copieDe, normaliserNotes, CLE_NOTES } from './compte_rendu.mjs';
+import { montrerMiniLecon, ouvrirRevoirLecon } from './serie_lecon_ecran.js';
+import { CLE_LECONS, normaliserLecons, noterLecon, choisirLecon, insererLecon, leconDeExercice } from './serie_lecons.mjs';
 import { historiqueErreurs, erreursPretes, injecterErreurs } from './serie_erreurs.mjs';
 import { enregistrerFinSeance } from './plaisir.mjs';
 import { evaluerMissions, dispoDepuis } from './plaisir_missions.mjs';
@@ -68,10 +70,12 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
   let seance = toutesSeances.find((s) => !s.fin_ms && !s.fin && ((s.mode === 'essai') === (mode === 'essai'))) || null;           // séance ouverte aujourd'hui (du même genre) : on la reprend
   const duJourTuteur = (await depot.lireSeancesDuJour(date)).filter(vraieSeanceTuteur);
   const selection = normaliserSelection(await depot.lireMeta(CLE_SELECTION), contenu);
+  reglagesPres.clavier_app = selection.clavier_app;      // serie-2h, étape 4 : clavier de lettres de l'application (allumé par défaut)
   const exercices = new Map(); for (const ens of Object.values(contenu.ensembles)) for (const x of ens.exercices) exercices.set(x.id, x);
   // serie-2a : la voix n'est cherchée que si le parent a allumé « Écouter les mots anglais ».
   let ecouter = null; let envVoix = null;
   if (selection.ecouter) { const env = syntheseDuNavigateur(); envVoix = env; const voix = env ? meilleureVoix(await attendreVoix(env, 800)) : null; if (voix) ecouter = (t) => { dire(env, t, voix); }; }
+  const filtreJour = (await filtreDuJour(depot, contenu, date)).filtre;      // serie-2h : « Revoir la leçon » respecte « Vu en classe »
   const textesLecture = new Map(); for (const ens of Object.values(contenu.ensembles)) for (const t of ens.textes || []) textesLecture.set(t.id, t);
 
   if (!seance) {
@@ -92,7 +96,7 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
       const { filtre } = await filtreDuJour(depot, contenu, date);       // serie-2e : « Vu en classe », une seule fois, à la constitution de la réserve
       const reserve = constituerReserve(contenu.ensembles, selection.theme_id, filtre.permis);
       if (cochesSansEffet(reserve, contenu.etiquettes, selection)) return sortie('rien-a-jouer', TEXTES_ENFANT.rien_a_jouer);       // thèmes cochés pas encore vus en classe : jamais de reprise silencieuse de tous les thèmes
-      const r = composerSeance({ reserve, etiquettes: contenu.etiquettes, selection, vus, composition: config.composition, dureeMin: reglages.duree_seance_min, graine, generateurs: contenu.generateurs, records, seuil: config.stock_bas_seuil });
+      const r = composerSeance({ reserve, etiquettes: contenu.etiquettes, selection, vus, composition: config.composition, dureeMin: reglages.duree_seance_min, graine, generateurs: contenu.generateurs, records, seuil: config.stock_bas_seuil, mots: contenu.mots || [] });
       let etapesTirage = r.etapes; let refaits = [];
       if (selection.erreurs_refaites) {       // serie-2c (194) : quelques erreurs d'avant reviennent à la place d'exercices de leur matière ; rien n'est dit à l'enfant
         const exOf = (id) => { const ex = exercices.get(id); return ex && filtre.permis(ex) ? { domaine: (contenu.etiquettes.get(ex.etiquette) || {}).domaine, texte_id: ex.texte_id } : null; };
@@ -101,7 +105,13 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
         const histo = historiqueErreurs(anciennes, { exercices, textes: textesLecture, etiquettes: contenu.etiquettes }, notesParent);
         const inj = injecterErreurs({ etapes: r.etapes, pretes: erreursPretes(histo, date, exOf, notesParent), longue: r.longue === true, exOf, graine }); etapesTirage = inj.etapes; refaits = inj.refaits;
       }
-      plan = { mode: 'tirage', ensemble: 'TIRAGE', numero: null, longue: r.longue === true, theme_id: selection.theme_id, niveau: selection.niveau, ...(selection.niveau_mode === 'par_matiere' ? { niveaux: { ...selection.niveaux } } : {}), etapes: etapesTirage, alertes: r.alertes, etiquettes: r.etiquettes, domaines: r.domaines, ...(refaits.length ? { refaits } : {}) };
+      let leconId = null;       // serie-2h (374 à 377, 403) : une mini-leçon au plus, séance longue seulement, avant le premier exercice de sa leçon
+      if (selection.mini_lecons && r.longue === true && (contenu.lecons || []).length) {
+        const anciennesLecons = []; for (const e of index) { const x = await depot.lireMeta(`serie_seance:${e.id}`); if (x && x.mode !== 'essai' && x.emplacements) anciennesLecons.push(x); }
+        const choix = choisirLecon({ lecons: contenu.lecons, notions: contenu.notions || [], ensembles: contenu.ensembles, etapes: etapesTirage, exOf: (id) => exercices.get(id) || null, fermees: filtre.fermees, vues: normaliserLecons(await depot.lireMeta(CLE_LECONS)).vues, seances: anciennesLecons, aujourdhui: date });
+        if (choix) { etapesTirage = insererLecon(etapesTirage, choix.lecon, choix.position); leconId = choix.lecon.id; }
+      }
+      plan = { mode: 'tirage', ensemble: 'TIRAGE', numero: null, longue: r.longue === true, theme_id: selection.theme_id, niveau: selection.niveau, ...(selection.niveau_mode === 'par_matiere' ? { niveaux: { ...selection.niveaux } } : {}), etapes: etapesTirage, alertes: r.alertes, etiquettes: r.etiquettes, domaines: r.domaines, ...(refaits.length ? { refaits } : {}), ...(leconId ? { lecon_id: leconId } : {}) };
       if (!r.etapes.length) return sortie('rien-a-jouer', TEXTES_ENFANT.rien_a_jouer);
     }
     seance = { ...nouvelleSeance({ id: `${date}-${maintenant}`, date, debut_ms: maintenant, ensemble: plan.ensemble, version_contenu_series: contenu.manifeste.version_contenu_series }), numero: plan.numero, mode: plan.mode, graine, plan };
@@ -168,9 +178,16 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
     }
     return etape(i);
   }
+  const motsMontres = new Set();
+  // serie-2h (378, 402) : écran « Les 3 mots du jour » juste avant les 3 questions du groupe ; aucun résultat n'y est noté.
+  function ecranMots(i, groupe) {
+    const lignes = groupe.mots.map((m, k) => { const l = el('div', { classe: 'ligne-mot' }, el('p', { classe: 'grand', id: `mot-${k + 1}`, texte: typo(`${m.en} = ${m.fr}`) })); if (ecouter && m.dire_en) l.append(gros(TEXTES_ENFANT.mots_ecouter, () => ecouter(m.dire_en), { id: `mot-ecouter-${k + 1}`, sec: true })); return l; });
+    ecran(el('h1', { id: 'titre-mots', texte: TEXTES_ENFANT.mots_titre }), el('div', { classe: 'colonne', id: 'liste-mots' }, ...lignes), gros(TEXTES_ENFANT.mots_parti, () => { motsMontres.add(i); etape(i); }, { id: 'mots-parti' }));
+  }
   async function etape(i) {
     if (i >= etapes.length) return terminerAvecMoment();
     const e = etapes[i]; const ex = e.id ? exercices.get(e.id) : null;
+    if (e.mots_groupe && !motsMontres.has(i)) { const g = (contenu.mots || []).find((x) => x.id === e.mots_groupe); if (g) return ecranMots(i, g); }
     const base = { emplacement: e.emplacement, type: e.type, id: e.id || e.generateur_id, etiquette: ex ? ex.etiquette : (contenu.generateurs.get(e.generateur_id) || {}).etiquette, niveau: ex ? ex.niveau : e.niveau, ...(e.refait ? { refait: true } : {}), ...(ex && ex.texte_id ? { texte_id: ex.texte_id } : {}) };
     const suite = async (extra) => { const { exercice_en_cours: _x, ...sansProgres } = ajouterResultat(noterInteraction(seance, horloge.maintenant()), { ...base, ...extra }); await sauver(sansProgres); if (e.id) await marquerVu(e.id); await apres(i + 1); };
     if (e.type === 'top_chrono') {
@@ -192,6 +209,14 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
         } });
       racine.append(c.noeud); return;
     }
+    if (e.type === 'mini_lecon') {       // serie-2h : mini-leçon ; les 2 questions ne comptent ni dans le bilan, ni dans les progrès, ni dans les erreurs refaites
+      const lecon = (contenu.lecons || []).find((x) => x.id === e.lecon_id);
+      if (!lecon) { await suite({ juste: null, passe: false, reponse: null, lecon_id: e.lecon_id, lecon_titre: '', finie: false, lecon_absente: true }); return; }
+      montrerMiniLecon({ lecon, graine: seance.id, horloge, ecran, gros, note: () => note(horloge.maintenant()), surFin: async ({ lu_ms, reponses }) => {
+        try { await depot.ecrireMeta(CLE_LECONS, noterLecon(normaliserLecons(await depot.lireMeta(CLE_LECONS)), lecon.id, date)); await suite({ juste: null, passe: false, reponse: null, lecon_id: lecon.id, lecon_titre: lecon.titre, finie: true, lu_ms, justes: reponses.filter(Boolean).length, sur: 2 }); } catch (err) { console.error('serie', err); }
+      } });
+      return;
+    }
     if (e.type === 'mission_papier') {
       const noeuds = [illustration('mission'), el('h1', { id: 'titre-mission', texte: TEXTES_ENFANT.mission_titre }), el('p', { classe: 'grand', id: 'consigne-mission', texte: typo(ex.consigne) })];
       if (ex.explication_adulte === true) noeuds.push(el('p', { classe: 'grand', id: 'explication-adulte', texte: typo(TEXTES_ENFANT.explication_adulte) }));
@@ -203,7 +228,8 @@ export async function afficherSerie({ racine, depot, horloge, retour, lire = lir
     const textesIndices = selection.indices_delai !== 'jamais' && contenu.indices ? contenu.indices[ex.id] || null : null;
     const prog = seance.exercice_en_cours && seance.exercice_en_cours.emplacement === e.emplacement ? seance.exercice_en_cours : null;
     const surProgres = (p) => { sauver({ ...seance, exercice_en_cours: { emplacement: e.emplacement, actif_ms: p.actif_ms, ouverts_a: p.ouverts_a } }).catch((err) => console.error('serie', err)); };
-    const c = creerExerciceSerie({ ex, indices: textesIndices, delaiIndices: selection.indices_delai, progres: prog, surProgres, ecouter, texte: ex.texte_id ? textesLecture.get(ex.texte_id) || null : null, reglages: reglagesPres, horloge, aleatoire: aleatoire || undefined, surInteraction: note, surFin: async (bilan) => { try { arreter(envVoix); await suite(bilan); } catch (err) { console.error('serie', err); } } });
+    const leconLiee = selection.mini_lecons && seance.mode !== 'essai' ? leconDeExercice({ lecons: contenu.lecons || [], notions: contenu.notions || [], ensembles: contenu.ensembles, exerciceId: ex.id, fermees: filtreJour.fermees }) : null;
+    const c = creerExerciceSerie({ ex, indices: textesIndices, revoirLecon: leconLiee ? () => ouvrirRevoirLecon({ lecon: leconLiee, racine, gros, note: () => note(horloge.maintenant()) }) : null, delaiIndices: selection.indices_delai, progres: prog, surProgres, ecouter, texte: ex.texte_id ? textesLecture.get(ex.texte_id) || null : null, reglages: reglagesPres, horloge, aleatoire: aleatoire || undefined, surInteraction: note, surFin: async (bilan) => { try { arreter(envVoix); await suite(bilan); } catch (err) { console.error('serie', err); } } });
     racine.append(c.noeud); c.focus();
   }
   async function accueil() {

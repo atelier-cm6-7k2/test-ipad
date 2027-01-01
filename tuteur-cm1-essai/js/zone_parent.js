@@ -303,6 +303,7 @@ export async function afficherZoneParent({ racine, depot, horloge, retour, ouvri
     ecranCourant = ecranApplication; const zone = cadre('Temps, tuteur et application', ecranAutres);
     grosBouton(zone, { id: 't-plafond', verbe: 'Plafond du jour', fn: () => ecranVue('plafond', ecranApplication) });
     grosBouton(zone, { id: 't-tuteur', verbe: 'Tuteur (niveaux)', fn: ecranTuteur });
+    grosBouton(zone, { id: 't-clavier', verbe: 'Clavier de l’application', fn: () => ecranVue('clavier', ecranApplication) });
     grosBouton(zone, { id: 't-code', verbe: 'Changer mon code', fn: async () => { vider(racine); await choisirCode(async () => { await ouvrir(); await ecranAutres(); await ecranApplication(); }, async () => { await ouvrir(); await ecranAutres(); await ecranApplication(); }); } });
     grosBouton(zone, { id: 't-maj', verbe: 'Mettre à jour', etat: 'Chercher une mise à jour', fn: async () => { if (ouvrirTechnique) ouvrirTechnique(); else globalThis.location.hash = '#technique'; } });
     grosBouton(zone, { id: 't-technique', verbe: 'Informations techniques', fn: ecranTechnique });

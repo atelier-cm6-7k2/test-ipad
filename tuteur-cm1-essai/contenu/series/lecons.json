@@ -1,0 +1,324 @@
+{
+ "en_tete": {
+  "format": "tuteur-cm1-lecons",
+  "schema_version": 1
+ },
+ "lecons": [
+  {
+   "id": "LE-DIVISION",
+   "titre": "Diviser, c’est partager",
+   "regle": "Diviser, c’est partager en parts égales. Le reste est toujours plus petit que le nombre de parts.",
+   "exemple": [
+    "On partage 67 billes dans 9 sacs.",
+    "9 fois 7 font 63. Il reste 4 billes.",
+    "Chaque sac a 7 billes. Il en reste 4 : moins que 9."
+   ],
+   "dessin": "lecon-division.svg",
+   "questions": [
+    {
+     "consigne": "Diviser, c’est…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "partager en parts égales",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "réunir des nombres"
+      },
+      {
+       "id": "c",
+       "texte": "répéter un nombre"
+      }
+     ],
+     "explication": "Diviser, c’est partager en parts égales."
+    },
+    {
+     "consigne": "Le reste d’une division est…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "plus petit que le nombre de parts",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "plus grand que le nombre de parts"
+      },
+      {
+       "id": "c",
+       "texte": "toujours égal à zéro"
+      }
+     ],
+     "explication": "Si le reste était plus grand, on pourrait encore partager."
+    }
+   ],
+   "notion": "N-DIVISION",
+   "texte_alternatif": "Neuf sacs avec sept billes chacun, et quatre billes à côté."
+  },
+  {
+   "id": "LE-DEUX-ETAPES",
+   "titre": "Un problème, deux calculs",
+   "regle": "Avant de répondre, cherche le nombre qui te manque. Calcule-le d’abord, puis sers-t’en pour répondre.",
+   "exemple": [
+    "6 fournées de 19 pains. On en vend 43. Combien en reste-t-il ?",
+    "D’abord, tous les pains : 6 fois 19 font 114.",
+    "Ensuite, on enlève les pains vendus : 114 moins 43 font 71."
+   ],
+   "dessin": "lecon-deux-etapes.svg",
+   "questions": [
+    {
+     "consigne": "Avant de répondre, je cherche…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "le nombre qui me manque",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "le plus grand nombre"
+      },
+      {
+       "id": "c",
+       "texte": "le dernier mot"
+      }
+     ],
+     "explication": "Ce nombre manque dans l’énoncé : on le calcule en premier."
+    },
+    {
+     "consigne": "Le résultat du premier calcul sert…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "pour le second calcul",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "à rien"
+      },
+      {
+       "id": "c",
+       "texte": "à choisir la question"
+      }
+     ],
+     "explication": "On utilise ce premier résultat pour faire le second calcul."
+    }
+   ],
+   "notion": "N-PB-2-ETAPES",
+   "texte_alternatif": "Deux cases reliées par une flèche : le calcul 1, puis le calcul 2."
+  },
+  {
+   "id": "LE-LIRE-FRACTION",
+   "titre": "Lire une fraction",
+   "regle": "Le nombre du bas dit en combien de parts égales on coupe. Le nombre du haut dit combien de parts on prend.",
+   "exemple": [
+    "Un ruban est coupé en 16 parts égales.",
+    "On en prend 3 : c’est le nombre du haut.",
+    "Le nombre du bas est 16 : la fraction est 3/16."
+   ],
+   "dessin": "lecon-lire-fraction.svg",
+   "questions": [
+    {
+     "consigne": "Le nombre du bas d’une fraction dit…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "en combien de parts on coupe",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "combien de parts on prend"
+      },
+      {
+       "id": "c",
+       "texte": "combien de touts on a"
+      }
+     ],
+     "explication": "Le nombre du bas dit en combien de parts égales on coupe."
+    },
+    {
+     "consigne": "Le nombre du haut d’une fraction dit…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "combien de parts on prend",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "en combien de parts on coupe"
+      },
+      {
+       "id": "c",
+       "texte": "la couleur des parts"
+      }
+     ],
+     "explication": "Le nombre du haut dit combien de parts on prend."
+    }
+   ],
+   "notion": "N-FRAC-LIRE",
+   "texte_alternatif": "Une bande coupée en 16 parts égales, dont 3 sont coloriées."
+  },
+  {
+   "id": "LE-COMPARER-FRACTIONS",
+   "titre": "Comparer des fractions",
+   "regle": "Même nombre en bas : compare les nombres du haut. Même nombre en haut : plus on coupe, plus les parts sont petites.",
+   "exemple": [
+    "Compare 4/7 et 4/11 : le nombre du haut est le même.",
+    "Coupée en 11, la bande a des parts plus petites.",
+    "Donc 4/7 est la plus grande."
+   ],
+   "dessin": "lecon-comparer-fractions.svg",
+   "questions": [
+    {
+     "consigne": "Même nombre en bas : on compare…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "les nombres du haut",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "les nombres du bas"
+      },
+      {
+       "id": "c",
+       "texte": "rien du tout"
+      }
+     ],
+     "explication": "Les parts sont pareilles : on compte combien on en prend."
+    },
+    {
+     "consigne": "On coupe en plus de parts. Chaque part devient…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "plus petite",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "plus grande"
+      },
+      {
+       "id": "c",
+       "texte": "pareille"
+      }
+     ],
+     "explication": "Plus on coupe, plus chaque part est petite."
+    }
+   ],
+   "notion": "N-FRAC-COMPARER",
+   "texte_alternatif": "Deux bandes de même longueur. En haut, 4 parts sur 7 ; en bas, 4 parts sur 11."
+  },
+  {
+   "id": "LE-IMPARFAIT",
+   "titre": "L’imparfait",
+   "regle": "Prends « nous » au présent et enlève ons. Ajoute : ais, ais, ait, ions, iez, aient.",
+   "exemple": [
+    "« Nous racontons » : j’enlève ons, il reste racont-.",
+    "Pour « je », j’ajoute la terminaison ais.",
+    "Je racontais."
+   ],
+   "dessin": null,
+   "questions": [
+    {
+     "consigne": "À l’imparfait, quelle terminaison va avec « il » ?",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "ait",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "ions"
+      },
+      {
+       "id": "c",
+       "texte": "iez"
+      }
+     ],
+     "explication": "Il, elle, on : la terminaison est ait."
+    },
+    {
+     "consigne": "Quelle phrase est à l’imparfait ?",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "Nous rêvions.",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "Nous rêvons."
+      },
+      {
+       "id": "c",
+       "texte": "Nous rêverons."
+      }
+     ],
+     "explication": "Rêvions a la terminaison ions : c’est l’imparfait."
+    }
+   ],
+   "notion": "N-IMPARFAIT"
+  },
+  {
+   "id": "LE-FUTUR",
+   "titre": "Le futur",
+   "regle": "Au futur, on part souvent de l’infinitif du verbe. On ajoute : ai, as, a, ons, ez, ont.",
+   "exemple": [
+    "L’infinitif est « écouter ».",
+    "Pour « nous », j’ajoute la terminaison ons.",
+    "Nous écouterons."
+   ],
+   "dessin": null,
+   "questions": [
+    {
+     "consigne": "Au futur, on part souvent de…",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "l’infinitif du verbe",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "le participe passé"
+      },
+      {
+       "id": "c",
+       "texte": "l’imparfait"
+      }
+     ],
+     "explication": "On garde l’infinitif et on ajoute la terminaison."
+    },
+    {
+     "consigne": "Quelle terminaison va avec « nous » au futur ?",
+     "choix": [
+      {
+       "id": "a",
+       "texte": "ons",
+       "correct": true
+      },
+      {
+       "id": "b",
+       "texte": "ont"
+      },
+      {
+       "id": "c",
+       "texte": "ez"
+      }
+     ],
+     "explication": "Nous : ons. Ils : ont."
+    }
+   ],
+   "notion": "N-FUTUR"
+  }
+ ]
+}

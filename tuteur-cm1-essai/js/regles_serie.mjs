@@ -7,8 +7,8 @@ import {
   enumererGenerateur, tirerSerie, ErreurGenerateur, aTroisReponsesIdentiquesDeSuite,
 } from './serie_generateur.mjs';
 
-export const FORMATS = { manifeste: 'tuteur-cm1-manifeste-series', etiquettes: 'tuteur-cm1-etiquettes', themes: 'tuteur-cm1-themes', generateurs: 'tuteur-cm1-generateurs', ensemble: 'tuteur-cm1-serie', configuration: 'tuteur-cm1-configuration-series', notions: 'tuteur-cm1-notions', indices: 'tuteur-cm1-indices' };
-export const ROLES = ['etiquettes', 'themes', 'generateurs', 'ensemble', 'configuration', 'notions', 'indices'];
+export const FORMATS = { manifeste: 'tuteur-cm1-manifeste-series', etiquettes: 'tuteur-cm1-etiquettes', themes: 'tuteur-cm1-themes', generateurs: 'tuteur-cm1-generateurs', ensemble: 'tuteur-cm1-serie', configuration: 'tuteur-cm1-configuration-series', notions: 'tuteur-cm1-notions', indices: 'tuteur-cm1-indices', mots: 'tuteur-cm1-mots', lecons: 'tuteur-cm1-lecons' };
+export const ROLES = ['etiquettes', 'themes', 'generateurs', 'ensemble', 'configuration', 'notions', 'indices', 'mots_anglais', 'lecons'];
 export const DOMAINES = ['maths', 'francais', 'anglais', 'logique', 'culture'];
 export const STATUTS_ETIQUETTE = ['ouvert', 'plus_tard', 'exclu', 'papier'];
 export const TYPES_EXERCICE = ['saisie_nombre', 'saisie_texte', 'qcm', 'vrai_faux', 'top_chrono', 'mission_papier'];
@@ -126,7 +126,7 @@ export function validerContenu(source, { tirages = 500 } = {}) {
   const presents = [...F.keys()].filter((f) => f !== fManifeste).sort();
   const listes = new Set();
   const lus = {};            // fichier → objet JSON
-  const parRole = { etiquettes: [], themes: [], generateurs: [], ensemble: [], configuration: [], notions: [], indices: [] };
+  const parRole = { etiquettes: [], themes: [], generateurs: [], ensemble: [], configuration: [], notions: [], indices: [], mots_anglais: [], lecons: [] };
   for (const e of man.fichiers) {
     if (!estObjet(e) || !estTexte(e.fichier) || !ROLES.includes(e.role) || !/^[0-9a-f]{64}$/.test(e.sha256 || '')) { err('manifeste_invalide', fManifeste, `entrée de fichier invalide : ${JSON.stringify(e)}.`); continue; }
     if (listes.has(e.fichier)) { err('manifeste_invalide', fManifeste, `fichier listé deux fois : ${e.fichier}.`); continue; }
@@ -138,7 +138,7 @@ export function validerContenu(source, { tirages = 500 } = {}) {
   }
   for (const f of presents) if (!listes.has(f)) err('fichier_non_liste', f, 'fichier présent dans le dossier mais absent du manifeste.');
   for (const r of ['etiquettes', 'themes', 'generateurs']) if (parRole[r].length !== 1) err('manifeste_invalide', fManifeste, `un seul fichier de rôle « ${r} » est attendu (trouvé : ${parRole[r].length}).`);
-  for (const r of ['notions', 'indices']) if (parRole[r].length > 1) err('manifeste_invalide', fManifeste, `au plus un fichier de rôle « ${r} » est attendu (trouvé : ${parRole[r].length}).`);
+  for (const r of ['notions', 'indices', 'mots_anglais', 'lecons']) if (parRole[r].length > 1) err('manifeste_invalide', fManifeste, `au plus un fichier de rôle « ${r} » est attendu (trouvé : ${parRole[r].length}).`);
   if (parRole.configuration.length > 1) err('manifeste_invalide', fManifeste, `au plus un fichier de rôle « configuration » est attendu (trouvé : ${parRole.configuration.length}).`);
   const idsEnsembles = new Set();
   for (const e of parRole.ensemble) { if (!estTexte(e.id_ensemble) || !entier(e.version_ensemble) || !entier(e.exercices)) err('manifeste_invalide', e.fichier, 'entrée d\'ensemble : id_ensemble, version_ensemble et exercices attendus.'); else if (idsEnsembles.has(e.id_ensemble)) err('manifeste_invalide', e.fichier, `id_ensemble en double : ${e.id_ensemble}.`); else idsEnsembles.add(e.id_ensemble); }
@@ -636,6 +636,53 @@ export function validerContenu(source, { tirages = 500 } = {}) {
     }
   }
 
+  // ---- serie-2h : « Les 3 mots du jour » (décisions PM 378, 402). 6 groupes de 3 mots ; chaque groupe a une étiquette d'anglais et, dans les ensembles, 3 questions de niveau 1 et 3 de niveau 2 ----
+  const fMo = parRole.mots_anglais[0] && parRole.mots_anglais[0].fichier;
+  if (fMo && lus[fMo] !== undefined) {
+    const d = enTete(fMo, null, FORMATS.mots);
+    if (d) {
+      const liste = Array.isArray(d.groupes) ? d.groupes : null; const ids = new Set();
+      if (!liste || !liste.length) err('mots_invalides', fMo, 'groupes : liste non vide attendue.');
+      else for (const g of liste) {
+        const id = estObjet(g) && estTexte(g.id) ? g.id : null;
+        if (!id || !/^G-[A-Z0-9-]{1,20}$/.test(id)) { err('mots_invalides', fMo, 'groupe sans identifiant valide (G-… en majuscules).'); continue; }
+        if (ids.has(id)) err('mots_invalides', fMo, 'identifiant de groupe en double.', id); ids.add(id);
+        if (!estTexte(g.titre) || g.titre.length > 40) err('mots_invalides', fMo, 'titre : texte de 1 à 40 caractères attendu.', id);
+        const et = etiquettes.get(g.etiquette); if (!et || et.domaine !== 'anglais') err('mots_invalides', fMo, `étiquette « ${g.etiquette} » : une étiquette d'anglais connue est attendue.`, id);
+        if (!Array.isArray(g.mots) || g.mots.length !== 3) { err('mots_invalides', fMo, 'exactement 3 mots attendus par groupe.', id); continue; }
+        for (const w of g.mots) { if (!estObjet(w) || !estTexte(w.en) || !estTexte(w.fr) || w.en.length > 20 || w.fr.length > 24) err('mots_invalides', fMo, 'mot : « en » et « fr » (texte court) attendus.', id); else { verifierTexte(w.en, fMo, id, 'mot anglais'); verifierTexte(w.fr, fMo, id, 'mot français'); if (w.dire_en !== undefined && !estTexte(w.dire_en)) err('mots_invalides', fMo, 'dire_en : texte attendu.', id); } }
+        for (const niv of [1, 2]) { const n = [...exInfo.values()].filter((e) => e.etiquette === g.etiquette && e.niveau === niv && e.type === 'qcm').length; if (n !== 3) err('mots_invalides', fMo, `étiquette ${g.etiquette}, niveau ${niv} : ${n} question(s) QCM, 3 attendues.`, id); }
+      }
+    }
+  }
+
+  // ---- serie-2h : mini-leçons (décisions PM 374 à 377, 391 à 395). Une règle, un exemple résolu, un dessin (facultatif), deux questions à trois choix dont un seul bon ----
+  const fLe = parRole.lecons[0] && parRole.lecons[0].fichier;
+  if (fLe && lus[fLe] !== undefined) {
+    const d = enTete(fLe, null, FORMATS.lecons);
+    if (d) {
+      const codesNotions = new Set(); { const fN = parRole.notions[0] && parRole.notions[0].fichier; const dn = fN && lus[fN] !== undefined ? lus[fN] : null; if (dn && Array.isArray(dn.notions)) for (const n of dn.notions) if (estObjet(n) && estTexte(n.code)) codesNotions.add(n.code); }
+      const liste = Array.isArray(d.lecons) ? d.lecons : null; const ids = new Set(); const notionsVues = new Set();
+      if (!liste || !liste.length) err('lecons_invalides', fLe, 'lecons : liste non vide attendue.');
+      else for (const l of liste) {
+        const id = estObjet(l) && estTexte(l.id) ? l.id : null;
+        if (!id || !/^LE-[A-Z0-9-]{1,40}$/.test(id)) { err('lecons_invalides', fLe, 'leçon sans identifiant valide (LE-… en majuscules).'); continue; }
+        if (ids.has(id)) err('identifiant_double', fLe, 'identifiant de leçon déjà utilisé.', id); ids.add(id);
+        const court = (v, max, champ) => { if (!estTexte(v) || v.length > max) err('lecons_invalides', fLe, `${champ} : texte de 1 à ${max} caractères attendu.`, id); else verifierTexte(v, fLe, id, champ); };
+        court(l.titre, 40, 'titre'); court(l.regle, 260, 'regle');
+        if (!Array.isArray(l.exemple) || l.exemple.length < 2 || l.exemple.length > 5) err('lecons_invalides', fLe, 'exemple : 2 à 5 lignes attendues.', id); else for (const x of l.exemple) court(x, 120, 'exemple');
+        if (l.dessin !== undefined && l.dessin !== null) { if (!/^[a-z0-9-]+\.svg$/.test(String(l.dessin))) err('lecons_invalides', fLe, 'dessin : nom de fichier .svg attendu.', id); if (!estTexte(l.texte_alternatif)) err('lecons_invalides', fLe, 'texte_alternatif : obligatoire avec un dessin.', id); else court(l.texte_alternatif, 200, 'texte_alternatif'); }
+        if (!estTexte(l.notion) || (codesNotions.size && !codesNotions.has(l.notion))) err('lecons_invalides', fLe, `notion « ${l.notion} » : code de notion connu attendu.`, id); else { if (notionsVues.has(l.notion)) err('lecons_invalides', fLe, 'deux leçons pour la même notion.', id); notionsVues.add(l.notion); }
+        if (!Array.isArray(l.questions) || l.questions.length !== 2) { err('lecons_invalides', fLe, 'exactement 2 questions attendues.', id); continue; }
+        for (const q of l.questions) {
+          court(q.consigne, 120, 'consigne'); court(q.explication, 160, 'explication');
+          if (!Array.isArray(q.choix) || q.choix.length !== 3) { err('lecons_invalides', fLe, 'question : exactement 3 choix attendus.', id); continue; }
+          if (new Set(q.choix.map((c) => c && c.id)).size !== 3 || q.choix.filter((c) => c && c.correct === true).length !== 1) err('lecons_invalides', fLe, 'question : 3 identifiants différents et un seul bon choix.', id);
+          for (const c of q.choix) court(c && c.texte, 60, 'choix');
+        }
+      }
+    }
+  }
   // ---- Règles d'ensemble de contenu ----
   if (nbVF > 0) {
     if (nbVF / Math.max(1, nbCorriges) > LIMITES.vf_part_max) avert('vrai_faux_trop_frequent', null, `vrai ou faux = ${nbVF} sur ${nbCorriges} exercices corrigés (> ${LIMITES.vf_part_max * 100} %).`);

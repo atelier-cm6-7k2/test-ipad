@@ -50,6 +50,8 @@ function reponseEnTexte(copie, r) {
 }
 
 // ctx : { exercices: Map(id -> exercice), textes: Map(id -> texte), etiquettes: Map(code -> {libelle, domaine}) }
+// serie-2h : phrase du compte rendu d'une mini-leçon, ex. « Mini-leçon : Division, lue en 40 s, 2 justes sur 2 ».
+export const phraseLecon = (l) => `Mini-leçon : ${l.titre || 'leçon'}${l.finie ? `${l.lu_s !== null ? `, lue en ${l.lu_s} s` : ''}${l.justes !== null ? `, ${l.justes} juste${l.justes > 1 ? 's' : ''} sur ${l.sur}` : ''}` : ', non terminée'}.`;
 export function construireCompteRendu(seance, { exercices = new Map(), textes = new Map(), etiquettes = new Map(), themesCulture = new Map() } = {}) {
   const lignes = []; let n = 0;
   for (const r of seance.emplacements || []) {
@@ -60,6 +62,7 @@ export function construireCompteRendu(seance, { exercices = new Map(), textes = 
       lignes.push({ ...base, genre: 'chrono', categorie: r.categorie, saute: !!r.saute, temps_ms: r.temps_ms, repondues: r.repondues, erreurs: r.erreurs, statut: r.saute ? 'passe' : (r.erreurs > 0 ? 'faux' : 'juste'), operations: ops.map((o) => ({ ...o, lent: typeof o.temps_ms === 'number' && o.temps_ms >= seuil })) });
       continue;
     }
+    if (r.type === 'mini_lecon') { lignes.push({ ...base, genre: 'lecon', lecon_id: r.lecon_id, titre: r.lecon_titre || r.lecon_id || '', finie: r.finie === true, lu_s: Number.isFinite(r.lu_ms) ? Math.round(r.lu_ms / 1000) : null, justes: Number.isInteger(r.justes) ? r.justes : null, sur: Number.isInteger(r.sur) ? r.sur : 2, statut: 'lecon' }); continue; }       // serie-2h : ne compte dans aucun bilan
     const ex = exercices.get(r.id) || null;
     if (r.type === 'mission_papier') { const c = r.copie || (ex ? copieDe(ex) : null); lignes.push({ ...base, genre: 'mission', consigne: c ? c.consigne : null, faite: r.mission_faite === true, sans_copie: !r.copie && !!ex, modifie: !r.copie && !ex, statut: 'mission' }); continue; }
     const avecCopie = !!r.copie; let copie = r.copie || null; let modifie = false;
@@ -105,11 +108,12 @@ export function htmlCompteRendu(cr, { titreDate = '' } = {}) {
   if (cr.indices_usage && cr.indices_usage.avec > 0) p.push(`<p>${esc(texteUsageIndices(cr.indices_usage.ouverts, cr.indices_usage.avec))}</p>`);
   p.push('<ul>' + Object.entries(cr.par_domaine).map(([d, x]) => `<li>${esc(d)} : ${x.justes} juste${x.justes > 1 ? 's' : ''} sur ${x.total}${x.passes ? `, ${x.passes} passé${x.passes > 1 ? 's' : ''}` : ''}</li>`).join('') + '</ul>');
   for (const l of cr.lignes) {
-    p.push(`<section class="ex ${l.genre === 'mission' ? '' : esc(l.statut)}"><h2>${l.numero}. ${esc(l.libelle || (l.genre === 'chrono' ? 'Top chrono' : 'Mission'))}${l.niveau ? ` · niveau ${esc(l.niveau)}` : ''}</h2>`);
+    p.push(`<section class="ex ${l.genre === 'mission' || l.genre === 'lecon' ? '' : esc(l.statut)}"><h2>${l.numero}. ${esc(l.libelle || (l.genre === 'chrono' ? 'Top chrono' : l.genre === 'lecon' ? 'Mini-leçon' : 'Mission'))}${l.niveau ? ` · niveau ${esc(l.niveau)}` : ''}</h2>`);
     if (l.genre === 'chrono') {
       p.push(`<p>${l.saute ? 'Passé (« Pas aujourd’hui »).' : `Temps : ${esc(dureeTexte(l.temps_ms))} · ${l.repondues} réponse${l.repondues > 1 ? 's' : ''}, ${l.erreurs} erreur${l.erreurs > 1 ? 's' : ''}.`}</p>`);
       if (!l.saute) p.push('<ol>' + l.operations.map((o) => { const st = o.donnee === null ? 'passe' : o.juste === false ? 'faux' : 'juste'; return `<li class="${st}">${sg(st)}${esc(o.affichage)} = ${esc(o.donnee === null ? '(passé)' : o.donnee)}${o.juste === false ? ` (attendu : ${esc(o.attendue)})` : ''}${o.temps_ms !== null ? ` · ${esc(dureeTexte(o.temps_ms))}` : ''}${o.lent ? ' · lent' : ''}</li>`; }).join('') + '</ol>');
-    } else if (l.genre === 'mission') p.push(`<p>${esc(l.consigne)}</p>${l.sans_copie ? `<p class="note">${esc(TEXTE_SANS_COPIE)}</p>` : ''}<p>${l.faite ? 'Faite.' : 'Pas faite.'}</p>`);
+    } else if (l.genre === 'lecon') p.push(`<p>${esc(phraseLecon(l))}</p>`);
+    else if (l.genre === 'mission') p.push(`<p>${esc(l.consigne)}</p>${l.sans_copie ? `<p class="note">${esc(TEXTE_SANS_COPIE)}</p>` : ''}<p>${l.faite ? 'Faite.' : 'Pas faite.'}</p>`);
     else {
       const c = l.copie;
       if (l.modifie) p.push('<p class="note">Exercice modifié depuis cette séance : ce qui est affiché peut ne plus être ce que l’enfant a vu.</p>');

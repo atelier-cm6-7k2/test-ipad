@@ -238,4 +238,28 @@ body.parent .zone-effacer { margin-top: 28px; padding-top: 12px; border-top: 1px
 body.parent .liste-rappel { list-style: none; padding: 0; margin: 0 0 14px; } body.parent .liste-rappel li { padding: 8px 0; border-bottom: 1px solid #e2e8f0; }
 body.parent #titre-themes, body.parent #titre-notions, body.parent #cr-titre { font-size: 28px; margin: 8px 0 16px; }
 body.parent .msg:empty { min-height: 0; margin: 0; }
+
+/* serie-2h, étape 4 : clavier de lettres de l'application (décisions PM 384, 404). Touches d'au moins 60 px de haut ; lisible en portrait et en paysage. */
+.clavier-lettres { display: flex; flex-direction: column; gap: 6px; margin: 10px auto 0; width: 100%; max-width: 980px; }
+.clavier-lettres .rangee-lettres { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; }
+.clavier-lettres .touche-lettre { min-width: 60px; height: 64px; padding: 0 8px; flex: 0 1 76px; font: 600 28px/1 -apple-system, system-ui, sans-serif; color: #0f172a; background: #fff; border: 3px solid #334155; border-radius: 12px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.clavier-lettres .touche-lettre:active { background: #dbeafe; }
+.clavier-lettres .touche-effacer { flex-basis: 110px; background: #e2e8f0; }
+.clavier-lettres .touche-espace { flex: 1 1 260px; max-width: 420px; font-size: 22px; }
+.clavier-lettres .touche-apostrophe, .clavier-lettres .touche-trait { flex-basis: 76px; background: #e2e8f0; }
+.clavier-lettres.inactif { opacity: .55; pointer-events: none; }
+.avec-clavier-lettres .champ { caret-color: #0f172a; }
+@media (orientation: landscape) and (max-height: 700px) { .clavier-lettres .touche-lettre { height: 60px; font-size: 24px; } .clavier-lettres { gap: 4px; } }
+
+/* serie-2h, étape 5 (décision PM 405) : écrans du parent aérés ; texte 18 px au moins, boutons 60 px au moins */
+body.parent .progres-periodes { flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+body.parent .progres-periodes .btn, body.parent .progres-dates .btn, body.parent .progres-ligne { min-height: 60px; font-size: 18px; }
+.progres-dates { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 10px 0; font-size: 18px; }
+.progres-matiere { margin: 22px 0; padding: 18px; }
+.progres-theme { border-top: 1px solid #c9d3dc; }
+.progres-ligne { display: grid; grid-template-columns: 1fr auto auto 28px; gap: 12px; align-items: center; width: 100%; text-align: left; background: transparent; border: 0; padding: 10px 6px; color: inherit; font: inherit; font-size: 18px; }
+.progres-ligne .pl-nb { font-weight: 700; } .progres-ligne .pl-mot { font-size: 18px; padding: 2px 10px; border-radius: 999px; border: 2px solid #334155; } .progres-ligne .mot-peu { border-style: dashed; }
+.progres-detail { padding: 4px 10px 12px; font-size: 18px; } .progres-detail.cache { display: none; }
+body.parent .bn-matiere, body.parent .notion, body.parent .cr-seance { background: #f8fafc; border: 1px solid #c9d3dc; border-radius: 14px; padding: 14px 16px; margin: 14px 0; }
+body.parent .carte { margin: 20px 0; padding: 20px; }
 #repere-essai { background: #fde68a; color: #1f2937; font: 700 16px/1.2 system-ui, sans-serif; text-align: center; padding: 6px 8px; border-bottom: 2px solid #b45309; }

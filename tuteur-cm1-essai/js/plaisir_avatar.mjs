@@ -10,7 +10,7 @@ export const OBJETS = [
 ];
 export const NB_DEPART = 4;
 // serie-2g (décision PM 334) : ordre fond, personnage, bas, pieds, haut, cou, acc, tete. Les accessoires de missions (`extra`) ne sont JAMAIS mêlés à OBJETS : `objetsObtenus` compte par position, les 8 objets gardent leur règle et leurs cadres.
-export const CATEGORIES_PILE = ['fond', 'bas', 'pieds', 'haut', 'cou', 'acc', 'tete'];   // du fond vers l'avant ; le personnage se pose entre « fond » et « bas »
+export const CATEGORIES_PILE = ['fond', 'compagnon', 'bas', 'pieds', 'haut', 'cou', 'acc', 'cheveux', 'lunettes', 'tete'];   // du fond vers l'avant ; le personnage se pose entre « compagnon » et « bas » (serie-2h, décision PM 397 : fond, compagnon, base, bas, pieds, haut, cou, acc, cheveux, lunettes, tete)
 export const objetsObtenus = (nbSeances) => OBJETS.slice(0, Math.min(OBJETS.length, NB_DEPART + Math.floor(Math.max(0, nbSeances || 0) / 2)));
 export const avatarParDefaut = () => ({ perso: 'loutre', palette: 0, portes: OBJETS.slice(0, NB_DEPART).map((o) => o.id) });
 // Lecture tolérante : une valeur abîmée redonne le défaut ; on ne porte jamais un objet non obtenu.
@@ -29,8 +29,8 @@ export function basculer(avatar, idObjet, nbSeances, extra = []) {
 }
 // Les couches à empiler, dans l'ordre (pas de HTML : des images).
 export function couches(avatar, extra = []) {
-  const par = (cat) => avatar.portes.map((id) => trouver(id, extra)).filter((o) => o && o.cat === cat).map((o) => `./plaisir/avatar/objets/${o.id}.svg`);
-  return [...par('fond'), { base: avatar.perso, palette: avatar.palette }, ...CATEGORIES_PILE.filter((c) => c !== 'fond').flatMap((c) => par(c))];
+  const par = (cat) => avatar.portes.map((id) => trouver(id, extra)).filter((o) => o && o.cat === cat).map((o) => (cat === 'cheveux' ? { cheveux: o.id, url: `./plaisir/avatar/objets/${o.id}.svg` } : `./plaisir/avatar/objets/${o.id}.svg`));
+  const derriere = ['fond', 'compagnon']; return [...derriere.flatMap((c) => par(c)), { base: avatar.perso, palette: avatar.palette }, ...CATEGORIES_PILE.filter((c) => !derriere.includes(c)).flatMap((c) => par(c))];
 }
 // Change les couleurs du personnage dans le texte du SVG (pelage et ventre), sans analyser de HTML.
 export function recolorer(texteSvg, palette) {
@@ -47,3 +47,9 @@ export function cadrerVignette(texteSvg, idObjet, extra = []) {
 export const urlDonnees = (texteSvg) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(texteSvg);
 // Objets pas encore vus (pour l'apparition douce, une fois).
 export const objetsNouveaux = (nbSeances, vus = NB_DEPART) => objetsObtenus(nbSeances).slice(Math.max(NB_DEPART, vus || 0)).map((o) => o.id);
+
+// serie-2h (décision PM 397) : les cheveux ajoutés prennent la couleur des cheveux du personnage. La couleur est celle des éléments `class="cheveux"` du dessin du personnage (l'enfant) ; la loutre n'en a pas : bleu-gris d'origine.
+export const couleurCheveux = (texteBase) => { const m = /class="cheveux" fill="(#[0-9A-Fa-f]{6})"/.exec(texteBase || ''); return m ? m[1] : null; };
+export const recolorerCheveux = (texteCoiffure, couleur) => (couleur ? texteCoiffure.replace(/class="cheveux" fill="#[0-9A-Fa-f]{6}"/g, `class="cheveux" fill="${couleur}"`) : texteCoiffure);
+// Ordre et noms des rubriques de « Mon avatar » (seuls les objets gagnés y figurent).
+export const RUBRIQUES = [['fond', 'Fonds'], ['compagnon', 'Compagnon'], ['bas', 'Bas'], ['pieds', 'Pieds'], ['haut', 'Hauts'], ['cou', 'Cou'], ['acc', 'Accessoires'], ['cheveux', 'Cheveux'], ['lunettes', 'Lunettes'], ['tete', 'Têtes']];

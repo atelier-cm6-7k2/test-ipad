@@ -36,7 +36,7 @@
     {"code": "E-EMO", "libelle": "Émotions", "domaine": "anglais", "statut": "ouvert"},
     {"code": "E-NBR", "libelle": "Chiffres et nombres", "domaine": "anglais", "statut": "ouvert"},
     {"code": "E-LIE", "libelle": "Environnement proche et lieux", "domaine": "anglais", "statut": "plus_tard", "raison": "anglais écrit : phase A2"},
-    {"code": "E-ANI", "libelle": "Animaux", "domaine": "anglais", "statut": "plus_tard", "sur_coche": true, "raison": "hors programme cité : seulement si le parent la coche ; phase A2"},
+    {"code": "E-ANI", "libelle": "Animaux", "domaine": "anglais", "statut": "ouvert"},
     {"code": "E-NOU", "libelle": "Nourriture et boissons", "domaine": "anglais", "statut": "plus_tard", "sur_coche": true, "raison": "hors programme cité : seulement si le parent la coche ; phase A2"},
     {"code": "C-NAT", "libelle": "Nature et animaux", "domaine": "culture", "statut": "ouvert"},
     {"code": "C-HIS", "libelle": "Histoire et inventions", "domaine": "culture", "statut": "ouvert"},

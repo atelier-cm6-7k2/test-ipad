@@ -38,7 +38,7 @@ export function resumerSeries(seances, { temps, maintenantMs }) {
     let justes = 0, total = 0, passes = 0; const chronos = [];
     for (const r of s.emplacements || []) {
       if (r.type === 'top_chrono') { if (!r.saute) chronos.push({ categorie: r.categorie, niveau: r.niveau, temps_ms: r.temps_ms, erreurs: r.erreurs, repondues: r.repondues, record: r.record, par_operation: r.categorie === 'melange' ? erreursParOperation(r.operations) : null }); continue; }
-      if (r.type === 'mission_papier') continue;
+      if (r.type === 'mission_papier' || r.type === 'mini_lecon') continue;
       total++; if (r.passe) passes++; if (r.juste === true) justes++;
       const e = (etiquettes[r.etiquette] ||= { justes: 0, total: 0, passes: 0 }); e.total++; if (r.passe) e.passes++; if (r.juste === true) e.justes++;
     }
